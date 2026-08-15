@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- Background with gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fce7f3;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgGradient)"/>
+
+  <!-- Header -->
+  <rect x="40" y="30" width="720" height="70" rx="20" fill="white" fill-opacity="0.85" filter="url(#shadow)"/>
+  <text x="400" y="72" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#4b5563" text-anchor="middle">M!LKメンバーのMBTI｜5人の性格ギャップ</text>
+
+  <!-- Member Card 1: 佐野勇斗 ENFJ -->
+  <rect x="40" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="40" y="120" width="140" height="32" rx="15" fill="#f59e0b"/>
+  <rect x="40" y="140" width="140" height="12" fill="#f59e0b"/>
+  <text x="110" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">ENFJ</text>
+  <text x="110" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#4b5563" text-anchor="middle">佐野勇斗</text>
+  <text x="110" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">主人公型</text>
+  <text x="110" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">みんなを繋ぐ</text>
+  <text x="110" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">場を活気づける</text>
+
+  <!-- Member Card 2: 吉田仁人 INTP -->
+  <rect x="195" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="195" y="120" width="140" height="32" rx="15" fill="#6366f1"/>
+  <rect x="195" y="140" width="140" height="12" fill="#6366f1"/>
+  <text x="265" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">INTP</text>
+  <text x="265" y="180" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563" text-anchor="middle">吉田仁人</text>
+  <text x="265" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">論理学者型</text>
+  <text x="265" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">理性担当</text>
+  <text x="265" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">冷静に判断</text>
+
+  <!-- Member Card 3: 塩﨑太智 ENTJ -->
+  <rect x="350" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="350" y="120" width="140" height="32" rx="15" fill="#10b981"/>
+  <rect x="350" y="140" width="140" height="12" fill="#10b981"/>
+  <text x="420" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">ENTJ</text>
+  <text x="420" y="180" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563" text-anchor="middle">塩﨑太智</text>
+  <text x="420" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">指揮官型</text>
+  <text x="420" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">行動派</text>
+  <text x="420" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">前に進める</text>
+
+  <!-- Member Card 4: 山中柔太朗 ISFJ -->
+  <rect x="505" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="505" y="120" width="140" height="32" rx="15" fill="#14b8a6"/>
+  <rect x="505" y="140" width="140" height="12" fill="#14b8a6"/>
+  <text x="575" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">ISFJ</text>
+  <text x="575" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#4b5563" text-anchor="middle">山中柔太朗</text>
+  <text x="575" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">擁護者型</text>
+  <text x="575" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">安定装置</text>
+  <text x="575" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">細部に気づく</text>
+
+  <!-- Member Card 5: 曽野舜太 ENTJ -->
+  <rect x="660" y="120" width="100" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="660" y="120" width="100" height="32" rx="15" fill="#10b981"/>
+  <rect x="660" y="140" width="100" height="12" fill="#10b981"/>
+  <text x="710" y="142" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">ENTJ</text>
+  <text x="710" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#4b5563" text-anchor="middle">曽野舜太</text>
+  <text x="710" y="215" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">指揮官型</text>
+  <text x="710" y="240" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">実行・推進</text>
+
+  <!-- Team Balance Diagram -->
+  <rect x="40" y="290" width="720" height="60" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="60" y="320" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#4b5563">チーム方程式</text>
+  <text x="60" y="340" font-family="Arial, sans-serif" font-size="14" fill="#6b7280">ENFJ（繋ぐ）+ INTP（判断）+ ENTJ（行動）+ ISFJ（安定）+ ENTJ（推進）= 絶妙なバランス</text>
+
+  <!-- Footer Tagline -->
+  <rect x="40" y="370" width="720" height="55" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="400" y="402" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#9333ea" text-anchor="middle">違うからこそ生まれる化学反応</text>
+</svg>
