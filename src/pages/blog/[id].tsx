@@ -6,28 +6,34 @@ import Seo from '../../components/Seo';
 import { ArticleStructuredData, BreadcrumbStructuredData } from '../../components/StructuredData';
 import MarkdownRenderer from '../../components/MarkdownRenderer';
 import seoConfig from '../../config/seo.config';
+import { getBlogAvailableLocales } from '../../lib/blog';
+import { locales, normalizeLocale, type Locale } from '../../i18n/config';
+import { useI18n } from '../../i18n';
 
 import type { BlogPost, BlogPostMeta } from '../../lib/blog';
 
 interface BlogPostPageProps {
   post: BlogPost | null;
   relatedPosts: BlogPostMeta[];
+  availableLocales: Locale[];
 }
 
-const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
+const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts, availableLocales }) => {
+  const { t, formatDate, localePath } = useI18n();
+
   if (!post) {
     return (
       <>
         <div className="min-h-screen bg-gray-50 flex items-center justify-center">
           <div className="text-center">
             <h1 className="text-4xl font-bold text-gray-900 mb-4">404</h1>
-            <p className="text-xl text-gray-600 mb-8">記事が見つかりませんでした</p>
-            <Link 
+            <p className="text-xl text-gray-600 mb-8">{t('blog.notFound')}</p>
+            <Link
               href="/blog"
               className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
             >
               <ArrowLeft className="w-5 h-5 mr-2" />
-              ブログ一覧に戻る
+              {t('blog.backToBlog')}
             </Link>
           </div>
         </div>
@@ -35,22 +41,14 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
     );
   }
 
-  const formatDate = (dateString: string) => {
-    return new Date(dateString).toLocaleDateString('ja-JP', {
-      year: 'numeric',
-      month: 'long',
-      day: 'numeric'
-    });
-  };
-
   return (
     <>
-      <Seo 
+      <Seo
         title={`${post.title}`}
         description={post.excerpt}
         type="article"
         image={post.image}
-        canonical={`${seoConfig.siteUrl}/blog/${post.id}`}
+        availableLocales={availableLocales}
         article={{
           publishedTime: new Date(post.publishDate).toISOString(),
           author: post.author,
@@ -63,37 +61,33 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
         author={post.author}
         publishDate={post.publishDate}
         image={post.image}
-        url={`${seoConfig.siteUrl}/blog/${post.id}`}
+        url={`${seoConfig.siteUrl}${localePath(`/blog/${post.id}`)}`}
       />
       <BreadcrumbStructuredData
         items={[
-          { name: 'ホーム', url: seoConfig.siteUrl },
-          { name: 'ブログ', url: `${seoConfig.siteUrl}/blog` },
-          { name: post.title, url: `${seoConfig.siteUrl}/blog/${post.id}` }
+          { name: t('common.home'), url: `${seoConfig.siteUrl}${localePath('/')}` },
+          { name: t('nav.blog'), url: `${seoConfig.siteUrl}${localePath('/blog')}` },
+          { name: post.title, url: `${seoConfig.siteUrl}${localePath(`/blog/${post.id}`)}` }
         ]}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* 戻るボタン */}
         <div className="mb-8">
-          <Link 
+          <Link
             href="/blog"
             className="inline-flex items-center text-blue-600 hover:text-blue-800 transition-colors"
           >
             <ArrowLeft className="w-5 h-5 mr-2" />
-            ブログ一覧に戻る
+            {t('blog.backToBlog')}
           </Link>
         </div>
 
         {/* 記事ヘッダー */}
         <article className="bg-white rounded-lg shadow-md overflow-hidden">
-          {/* 記事画像 */} 
           <div className="p-6 md:p-8">
-            {/* タイトル（画像がない場合） */}
-            { (
-              <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-                {post.title}
-              </h1>
-            )}
+            <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+              {post.title}
+            </h1>
 
             {/* メタ情報 */}
             <div className="flex flex-wrap items-center gap-6 text-sm text-gray-500 mb-6 border-b border-gray-200 pb-6">
@@ -107,7 +101,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
               </div>
               <div className="flex items-center">
                 <Clock className="w-4 h-4 mr-2" />
-                <span>読了時間: {post.readTime}分</span>
+                <span>{t('common.minutesRead', { count: post.readTime })}</span>
               </div>
             </div>
 
@@ -115,22 +109,24 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
             <div className="bg-blue-50 border-l-4 border-blue-500 p-4 mb-8">
               <p className="text-blue-800 font-medium">{post.excerpt}</p>
             </div>
-              {/* imamge */}
-              {post.image && (
-                <div className="mb-8 flex justify-center">
-                  <img
-                    src={post.image}
-                    alt={post.title}
-                    className="w-4/5 h-auto rounded-lg shadow-md" 
-                  />
-                </div>
-              )}
+
+            {/* image */}
+            {post.image && (
+              <div className="mb-8 flex justify-center">
+                <img
+                  src={post.image}
+                  alt={post.title}
+                  className="w-4/5 h-auto rounded-lg shadow-md"
+                />
+              </div>
+            )}
+
             {/* 記事本文 - 使用 MarkdownRenderer 解析 */}
             <MarkdownRenderer content={post.content} />
 
             {/* タグ */}
             <div className="mt-8 pt-6 border-t border-gray-200">
-              <h3 className="text-lg font-semibold text-gray-900 mb-4">タグ</h3>
+              <h3 className="text-lg font-semibold text-gray-900 mb-4">{t('blog.tags')}</h3>
               <div className="flex flex-wrap gap-2">
                 {post.tags.map((tag: string) => (
                   <Link
@@ -147,13 +143,13 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
 
             {/* シェアボタン */}
             <div className="mt-8 pt-6 border-t border-gray-200">
-              <h3 className="text-lg font-semibold text-gray-900 mb-4">この記事をシェア</h3>
+              <h3 className="text-lg font-semibold text-gray-900 mb-4">{t('blog.shareTitle')}</h3>
               <div className="flex flex-wrap gap-3">
                 {/* Twitter シェア */}
-                <button 
+                <button
                   onClick={() => {
                     const url = encodeURIComponent(window.location.href);
-                    const text = encodeURIComponent(`${post.title} - MBTI診断ガイド`);
+                    const text = encodeURIComponent(`${post.title} - ${t('common.footerSiteName')}`);
                     window.open(`https://twitter.com/intent/tweet?url=${url}&text=${text}`, '_blank', 'width=550,height=420');
                   }}
                   className="flex items-center px-4 py-2 bg-blue-400 text-white rounded-lg hover:bg-blue-500 transition-colors"
@@ -165,7 +161,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
                 </button>
 
                 {/* Facebook シェア */}
-                <button 
+                <button
                   onClick={() => {
                     const url = encodeURIComponent(window.location.href);
                     window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank', 'width=626,height=436');
@@ -179,10 +175,10 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
                 </button>
 
                 {/* LINE シェア */}
-                <button 
+                <button
                   onClick={() => {
                     const url = encodeURIComponent(window.location.href);
-                    const text = encodeURIComponent(`${post.title} - MBTI診断ガイド`);
+                    const text = encodeURIComponent(`${post.title} - ${t('common.footerSiteName')}`);
                     window.open(`https://social-plugins.line.me/lineit/share?url=${url}&text=${text}`, '_blank', 'width=500,height=500');
                   }}
                   className="flex items-center px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition-colors"
@@ -194,10 +190,10 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
                 </button>
 
                 {/* Hatena Bookmark シェア */}
-                <button 
+                <button
                   onClick={() => {
                     const url = encodeURIComponent(window.location.href);
-                    const title = encodeURIComponent(`${post.title} - MBTI診断ガイド`);
+                    const title = encodeURIComponent(`${post.title} - ${t('common.footerSiteName')}`);
                     window.open(`https://b.hatena.ne.jp/entry/panel/?url=${url}&title=${title}`, '_blank', 'width=500,height=400');
                   }}
                   className="flex items-center px-4 py-2 bg-blue-800 text-white rounded-lg hover:bg-blue-900 transition-colors"
@@ -205,7 +201,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
                   <svg className="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-1.5 18c-1.381 0-2.5-1.119-2.5-2.5s1.119-2.5 2.5-2.5 2.5 1.119 2.5 2.5-1.119 2.5-2.5 2.5zm6-7c0 1.105-.895 2-2 2s-2-.895-2-2V7c0-1.105.895-2 2-2s2 .895 2 2v4z"/>
                   </svg>
-                  はてブ
+                  Hatena
                 </button>
               </div>
             </div>
@@ -215,29 +211,29 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
         {/* 関連記事 */}
         {relatedPosts.length > 0 && (
           <section className="mt-12">
-            <h2 className="text-2xl font-bold text-gray-900 mb-6">関連記事</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-6">{t('blog.relatedPosts')}</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {relatedPosts.map((relatedPost) => (
-                <article 
+                <article
                   key={relatedPost.id}
                   className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow"
-                >  
+                >
                   <div className="p-4">
                     <h3 className="font-bold text-gray-900 mb-2 line-clamp-2 text-sm">
-                      <Link 
+                      <Link
                         href={`/blog/${relatedPost.id}`}
                         className="hover:text-blue-600 transition-colors"
                       >
                         {relatedPost.title}
                       </Link>
                     </h3>
-                    
+
                     <p className="text-gray-600 text-sm line-clamp-2 mb-3">
                       {relatedPost.excerpt}
                     </p>
-                    
+
                     <div className="flex items-center justify-between text-xs text-gray-500">
-                      <span>{relatedPost.readTime}分</span>
+                      <span>{t('common.readTime', { count: relatedPost.readTime })}</span>
                       <span>{formatDate(relatedPost.publishDate)}</span>
                     </div>
                   </div>
@@ -246,61 +242,42 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts }) => {
             </div>
           </section>
         )}
-
-        {/* CTA セクション */}
-        {/* <section className="mt-12 bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg p-8 text-center text-white">
-          <h2 className="text-2xl font-bold mb-4">
-            あなたのMBTIタイプを知っていますか？
-          </h2>
-          <p className="text-lg mb-6 opacity-90">
-            詳しい診断で自分の性格タイプを発見し、より深い自己理解を得ましょう。
-          </p>
-          <div className="space-x-4">
-            <Link 
-              href="/diagnostics"
-              className="inline-flex items-center px-6 py-3 bg-white text-blue-600 rounded-lg hover:bg-gray-100 transition-colors font-medium"
-            >
-              診断を受ける
-            </Link>
-            <Link 
-              href="/types"
-              className="inline-flex items-center px-6 py-3 border-2 border-white text-white rounded-lg hover:bg-white hover:text-blue-600 transition-colors font-medium"
-            >
-              全タイプを見る
-            </Link>
-          </div>
-        </section> */}
-
       </div>
     </>
   );
 };
 
 // 获取所有可能的博客ID路径
-export const getStaticPaths: GetStaticPaths = async () => {
+export const getStaticPaths: GetStaticPaths = async ({ locales: buildLocales }) => {
   const { getAllBlogIds } = await import('../../lib/blog');
-  const paths = getAllBlogIds().map((id) => ({ params: { id } }));
+  const paths: Array<{ params: { id: string }; locale: string }> = [];
+  for (const locale of buildLocales ?? locales) {
+    for (const id of getAllBlogIds(normalizeLocale(locale))) {
+      paths.push({ params: { id }, locale });
+    }
+  }
 
   return {
     paths,
-    fallback: false, // 404页面用于不存在的路径
+    fallback: false, // 404ページ用于不存在的路径
   };
 };
 
 // 获取特定博客文章的数据
-export const getStaticProps: GetStaticProps<BlogPostPageProps> = async ({ params }) => {
+export const getStaticProps: GetStaticProps<BlogPostPageProps> = async ({ params, locale }) => {
   const id = params?.id as string;
+  const activeLocale = normalizeLocale(locale);
   const { getBlogById, getAllBlogMetas } = await import('../../lib/blog');
   let post: BlogPost | null = null;
   try {
-    post = getBlogById(id);
+    post = getBlogById(id, activeLocale);
   } catch {
     post = null;
   }
 
   // 获取相关文章
   const relatedPosts = post
-    ? getAllBlogMetas()
+    ? getAllBlogMetas(activeLocale)
         .filter((p) => p.id !== post.id && p.tags.some((tag) => post.tags.includes(tag)))
         .slice(0, 9)
     : [];
@@ -309,6 +286,7 @@ export const getStaticProps: GetStaticProps<BlogPostPageProps> = async ({ params
     props: {
       post,
       relatedPosts,
+      availableLocales: getBlogAvailableLocales(id),
     },
   };
 };

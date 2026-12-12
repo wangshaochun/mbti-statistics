@@ -4,13 +4,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a Japanese MBTI (Myers-Briggs Type Indicator) information site built with Next.js, featuring:
+This is a multilingual MBTI (Myers-Briggs Type Indicator) information site built with Next.js, featuring:
 - 16 personality type detailed descriptions
 - Compatibility analysis between types
-- Statistics on type distribution in Japan
+- Statistics on type distribution in Japan and worldwide
 - Blog system with Markdown support
 - Free MBTI diagnostic test
 - Character analysis (anime/manga characters)
+- Six locales: Japanese (default), English, Korean, Spanish, Simplified Chinese and Russian
 
 **Tech Stack:** Next.js 14, TypeScript, Tailwind CSS, MDX/Markdown support
 
@@ -126,9 +127,20 @@ The project uses Next.js static generation with `getStaticProps()`. Blog posts a
 
 MBTI types in `types.ts` are uppercase keys (e.g., `ENFJ`, `INFP`) but routes use lowercase (e.g., `/type/infp`). The `allTypes` export provides lowercase array for routing.
 
-### Japanese Content
+### Internationalization (i18n)
 
-All user-facing content is in Japanese. When adding new content, ensure proper Japanese text and cultural context.
+The site uses Next.js built-in i18n routing:
+
+- Locales: `ja` (default, no URL prefix), `en`, `ko`, `es`, `zh` (Simplified Chinese), `ru`
+- URLs: `/`, `/en`, `/ko`, `/es`, `/zh`, `/ru`
+- `next.config.js` defines the locale list; do not add a locale without also adding a dictionary and data overrides.
+- UI strings live in `src/i18n/messages/{locale}.ts`. The Japanese file is the source of truth for keys and all locale files must have exactly the same keys.
+- `src/i18n/provider.tsx` exposes `useI18n()` with `t()`, `localePath()`, `formatDate()` and locale metadata.
+- SEO helpers (`src/components/Seo.tsx`) output canonical URLs, hreflang alternates and localized OG tags.
+- Localized data is stored in `src/data/locales/*.{locale}.ts` and merged over the Japanese source in `src/data/localized.ts`. Missing fields fall back to Japanese, so new core content must add all locale overrides.
+- Blog content is under `src/content/blog/{locale}/*.md`; `src/lib/blog.ts` only lists posts for the requested locale. Japanese posts live directly in `src/content/blog/*.md`.
+- Diagnostic question banks are `public/question/{93,145,200}_{jp,en,ko,es,cn,ru}.json`. The UI only offers a test version when the bank for the active locale exists.
+- Language preference is stored in the `NEXT_LOCALE` cookie by the header switcher.
 
 ## Common Tasks
 

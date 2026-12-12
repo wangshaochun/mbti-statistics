@@ -1,0 +1,2450 @@
+[
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Мне трудно начать или поддерживать разговор с конкретным человеком"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Я легко и подолгу общаюсь со многими людьми"
+      }
+    ],
+    "questionName": "Как вы обычно чувствуете себя в компании?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Нравятся необычные или оригинальные способы выражения"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Нравится, когда автор точно выражает свою мысль"
+      }
+    ],
+    "questionName": "Когда вы читаете для удовольствия, вам"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Чувства берут верх над разумом"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Разум берёт верх над чувствами"
+      }
+    ],
+    "questionName": "Чего у вас обычно больше?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "С людьми с богатым воображением"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "С практичными людьми"
+      }
+    ],
+    "questionName": "С какими людьми вам обычно легче ладить?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Свободно выражать свои чувства"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Не показывать внутренние переживания"
+      }
+    ],
+    "questionName": "Что вам обычно ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Чтобы меня поняли, нужно много времени"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Меня понимают быстро"
+      }
+    ],
+    "questionName": "Сколько времени, по-вашему, обычно нужно другим, чтобы вас понять?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "У человека с хорошим характером, но при этом часто непоследовательного в словах и поступках"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "У человека резкого на словах, но всегда логичного"
+      }
+    ],
+    "questionName": "Под чьим руководством (или у какого преподавателя) вы предпочли бы работать?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Людей, у которых всегда есть новые идеи"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Очень практичных людей"
+      }
+    ],
+    "questionName": "Каких людей вы хотели бы видеть среди друзей?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Участвовать в общем разговоре"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Общаться один на один с близким человеком"
+      }
+    ],
+    "questionName": "Что вы обычно предпочитаете, когда находитесь в большой компании?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Мне это нравится: можно всё организовать заранее"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Чувствую себя связанным, и мне это немного неприятно"
+      }
+    ],
+    "questionName": "Что вы чувствуете, когда что-то заранее запланировано на определённое время?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Скорее много говорите"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "В основном слушаете"
+      }
+    ],
+    "questionName": "На вечеринках и других встречах вы"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Строить глубокую дружбу с немногими людьми"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Поддерживать широкие (неглубокие) связи со многими разными людьми"
+      }
+    ],
+    "questionName": "Что вам обычно ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Рутина — идеальный способ избегать ошибок"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Лучше уж ошибаться, чем быть привязанным к рутине"
+      }
+    ],
+    "questionName": "Что вы думаете о рутине (заведённом порядке действий)?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Те, где объясняют понятия и принципы"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Те, где сообщают факты и цифры"
+      }
+    ],
+    "questionName": "Какие уроки вам обычно нравятся?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Браться за дело сразу, особо не задумываясь"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Доводить дело до конца по плану"
+      }
+    ],
+    "questionName": "Когда у вас много дел, какой способ вы предпочитаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Практичным"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Обладающим творческими способностями"
+      }
+    ],
+    "questionName": "Каким человеком вы хотели бы выглядеть?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "У вас есть дар предвидения"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "У вас есть здравый смысл"
+      }
+    ],
+    "questionName": "Какой комплимент, на ваш взгляд, ценнее для человека?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Они знают, что я чувствую почти по любому поводу"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Они понимают мои чувства, только когда я сам хочу их показать"
+      }
+    ],
+    "questionName": "Как, по-вашему, близкие люди воспринимают вас?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Всегда получаете удовольствие"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Иногда скучаете"
+      }
+    ],
+    "questionName": "На вечеринках и других встречах вы"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Сначала подробно всё планирую"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Разбираюсь по ходу дела"
+      }
+    ],
+    "questionName": "Как вы предпочитаете действовать, когда нужно выполнить особое задание?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "К рутине (заведённому порядку)"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "К постоянным переменам"
+      }
+    ],
+    "questionName": "К чему вам труднее приспособиться?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Быть общительным человеком"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Быть очень тихим и замкнутым"
+      }
+    ],
+    "questionName": "Что вам обычно ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Начать пораньше и закончить пораньше, оставив запас времени"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Собраться и сделать всё в последний момент перед сроком"
+      }
+    ],
+    "questionName": "На что вы полагаетесь, когда нужно завершить работу?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Мне это приятно или по крайней мере легко"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Это требует от меня немалых усилий"
+      }
+    ],
+    "questionName": "Что вы чувствуете, когда вам предстоит познакомиться с незнакомыми людьми?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Когда справляюсь с непредвиденными обстоятельствами"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Когда выполняю тщательно продуманный план"
+      }
+    ],
+    "questionName": "В какой ситуации вы можете проявить свои способности в полной мере?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Заранее договариваться о встречах и планах"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Свободно делать то, что в тот момент покажется интересным"
+      }
+    ],
+    "questionName": "Что вы предпочитаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Это удобный для меня способ выполнять задачи"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Даже если это необходимо, мне это в тягость"
+      }
+    ],
+    "questionName": "Что вы думаете о ежедневном следовании заведённому распорядку?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Видеть возможности в той или иной ситуации"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Подстраиваться под реальные обстоятельства"
+      }
+    ],
+    "questionName": "Что, по-вашему, важнее?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Сопоставлять факты"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Учитывать чувства и мнения людей"
+      }
+    ],
+    "questionName": "Что важнее при принятии решений?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Сначала посмотреть, что произойдёт, а потом строить планы"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Планировать заранее"
+      }
+    ],
+    "questionName": "Что вы предпочитаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Испытывать настоящее удовлетворение от того, что закончил работу до срока"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Наслаждаться скоростью и эффективностью работы в последний момент перед сроком"
+      }
+    ],
+    "questionName": "Что вам ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Заранее спланировать дела и время"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Решать на месте, куда пойти"
+      }
+    ],
+    "questionName": "Что вы предпочитаете, когда уходите из дома на весь день?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Узнаёте о том, что происходит, последним"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Обычно хорошо осведомлены о том, что у всех происходит"
+      }
+    ],
+    "questionName": "Среди друзей вы"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Мне это нравится"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Мне это не по душе"
+      }
+    ],
+    "questionName": "Что вы думаете об идее составить список дел на выходные?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Наслаждаетесь ощущением гонки со временем"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Обычно планируете всё так, чтобы не работать под давлением"
+      }
+    ],
+    "questionName": "В повседневной работе вы"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Мне приятно"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Ощущается как ограничение"
+      }
+    ],
+    "questionName": "Соблюдение расписания"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Иногда это необходимо, но обычно мне не нравится"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "В большинстве случаев это помогает, и мне это нравится"
+      }
+    ],
+    "questionName": "Что вы думаете о том, чтобы следовать плану?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Можете легко и сколько угодно говорить почти с кем угодно"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Много говорите только с определёнными людьми или в определённых ситуациях"
+      }
+    ],
+    "questionName": "Вы"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Предпочитаю заканчивать работу прямо перед сроком"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Заканчивать работу прямо перед сроком для меня тревожно"
+      }
+    ],
+    "questionName": "Что вам ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "По настроению дня"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "По намеченному плану"
+      }
+    ],
+    "questionName": "Как вы предпочитаете заниматься большинством дел?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Я скорее спонтанный человек (действую по наитию)"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Я скорее организованный и люблю планировать"
+      }
+    ],
+    "questionName": "Что вы о себе думаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Заранее строить планы на общение"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Действовать по настроению, не задумываясь"
+      }
+    ],
+    "questionName": "Что вы обычно предпочитаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Очень традиционного человека, который никогда не стремится выделиться"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Очень необычного и самобытного человека, которого не волнует, заметен ли он"
+      }
+    ],
+    "questionName": "Кого вы больше уважаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Оригинальность"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Следование привычному порядку"
+      }
+    ],
+    "questionName": "Что вы предпочитаете в своём образе жизни?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Сразу"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Только после того, как действительно меня узнают"
+      }
+    ],
+    "questionName": "Как быстро новые знакомые узнают, что вам интересно?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Поддерживать уже существующие хорошие подходы"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Анализировать оставшиеся ошибки и решать нерешённые проблемы"
+      }
+    ],
+    "questionName": "Что вы предпочитаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Искренний человек"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Всегда рассудительный человек"
+      }
+    ],
+    "questionName": "Какое определение для вас лестнее?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Я отношусь к вещам с большей страстью, чем большинство людей"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Я отношусь к вещам с меньшей страстью, чем большинство людей"
+      }
+    ],
+    "questionName": "Что вы о себе думаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Компетентность"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Отзывчивость"
+      }
+    ],
+    "questionName": "Какая характеристика, по-вашему, лестнее?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Находиться с другими людьми"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Проводить большую часть времени в одиночестве"
+      }
+    ],
+    "questionName": "Что вам обычно ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Разбираться по ходу, что нужно делать"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "С самого начала разбить необходимые задачи на шаги"
+      }
+    ],
+    "questionName": "В целом, когда вы берётесь за большое дело, что вам обычно ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Не высказываю своё мнение"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Возражаю"
+      }
+    ],
+    "questionName": "Что вы обычно делаете, когда не можете согласиться с чьими-то словами?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Делать это общепринятым способом"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Придумывать собственный новый способ"
+      }
+    ],
+    "questionName": "Когда вы делаете то, что делают многие, что вы предпочитаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Уроки, на которых передают факты"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Уроки, посвящённые теории"
+      }
+    ],
+    "questionName": "Если бы вы были учителем, что бы вы хотели преподавать?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Помогать с организацией мероприятия"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Наблюдать, как другие веселятся так, как им нравится"
+      }
+    ],
+    "questionName": "Что вы предпочитаете на вечеринке?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Замкнутый человек"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Очень жизнерадостный (общительный) человек"
+      }
+    ],
+    "questionName": "Что, по-вашему, большинство людей сказало бы о вас?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Его никогда не стоит использовать, если он ранит чьи-то чувства"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Это очень эффективное средство выражения, и от него не стоит отказываться"
+      }
+    ],
+    "questionName": "Что вы думаете о сарказме?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "У меня прибавляется энергии"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Это отнимает у меня много энергии"
+      }
+    ],
+    "questionName": "Что вы чувствуете, когда находитесь в большой компании?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Только с теми, у кого такие же увлечения и интересы"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Почти с любым человеком"
+      }
+    ],
+    "questionName": "С какими людьми вы можете поддерживать разговор долго?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Быстрые умом и одарённые"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Рассудительные и практичные"
+      }
+    ],
+    "questionName": "Какие люди вызывают у вас больший интерес?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Представляю других"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Жду, когда меня представят другие"
+      }
+    ],
+    "questionName": "Что вы чаще делаете в большой компании?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Плыть по течению"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Действовать по плану"
+      }
+    ],
+    "questionName": "Что вы предпочитаете в большинстве случаев?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Тратите время на то, чтобы составить список задач и определить порядок их выполнения"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Сразу берётесь за дело"
+      }
+    ],
+    "questionName": "Когда вы берётесь за большой проект со сроком через неделю, вы"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Быть человеком, которого легко понять"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Быть человеком, которого трудно понять"
+      }
+    ],
+    "questionName": "Что вам ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "На чувства людей"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "На права людей"
+      }
+    ],
+    "questionName": "На что вы больше обращаете внимание?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Посвящать большую часть времени тому, что захочется делать в этот день"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Заранее знать, что нужно сделать в этот день"
+      }
+    ],
+    "questionName": "Что вы предпочитаете, когда планируете поездку?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Сразу возвращаю всё на место"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Оставляю под рукой, пока не закончу основную работу"
+      }
+    ],
+    "questionName": "Что вы обычно делаете, закончив пользоваться инструментами, оборудованием или справочниками?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "На уединение"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "На общение с другими людьми"
+      }
+    ],
+    "questionName": "На что вы обычно тратите больше времени?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Ставить чувства выше логики"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Ставить логику выше чувств"
+      }
+    ],
+    "questionName": "К чему вы больше склонны?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Человек, который всё откладывает на потом"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Человек, который торопится"
+      }
+    ],
+    "questionName": "Как люди чаще всего вас описывают?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Стараетесь говорить с теми, кто вам нравится"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Проводите время со всеми"
+      }
+    ],
+    "questionName": "В компании вы"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Не доверять секреты никому или максимум одному человеку"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Иметь много близких друзей"
+      }
+    ],
+    "questionName": "Какая привычка вам свойственна?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Известное"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Неизвестное"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Реалистичный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Сентиментальный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Согласие"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Спор"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Дела"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Слова"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Излагать факты"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Понимать концепции"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Миротворец"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Эксперт"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Мечтательный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Реалистичный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Систематичный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Спонтанный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Не склонный критиковать"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Склонный критиковать"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Факты"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Точка зрения"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Обладающий воображением"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Практичный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Сочувствие"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Дальновидность"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Производство"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Проектирование"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Мягкость"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Сила"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Не любящий ограничений"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Любящий планировать"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Руководитель"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Учёный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Аналитичный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Сентиментальный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Незаурядный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Традиционный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Волевой"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Увлечённый"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Тихий"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Жизнерадостный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Согласие"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Скепсис"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Мягкий"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Строгий"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Организованный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Свободный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Ремесло"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Творчество"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Убеждать"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Впечатлять"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Справедливый"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Любящий"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Чуткий"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Беспристрастный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Терпимый"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Твёрдый"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Мягкий"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Строгий"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Строить"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Создавать"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Объективный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Страстный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Волевой"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Добросердечный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Мудрый"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Обаятельный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Подробный анализ"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Согласие"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Увлечённый"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Объективный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Практичный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Новаторский"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Любящий планировать"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Не любящий планировать"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Ориентированный на результат"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Теоретический"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Откровенный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Ценящий личное пространство"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Теория"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Определённость"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Общительный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Отстранённый"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Выгода"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Счастье"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Сдержанный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Разговорчивый"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Вечеринка"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Театр"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Компетентный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Добрый"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Тихий"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Дружелюбный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Справедливость"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Милосердие"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Отзывчивый"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Логичный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Возможность"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Определённость"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Конкретный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Абстрактный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Анализ"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Сочувствие"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Публичность"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Приватность"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Признак"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Символический смысл"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Активный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Интеллектуальный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Новый"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Известный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Спокойный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Активный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Увлечённый"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Тихий"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Доброжелательный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Эффективный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Находчивый"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Доверчивый"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Прощение"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Терпимость"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Теория"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Факты"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Решительный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Увлечённый"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Систематичный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Спонтанный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Абстрактный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Обоснованный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Говорить"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Писать"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Пунктуальность"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Свобода"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Соперничество"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Сотрудничество"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Принимать"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Менять"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Идея"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Реальность"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Импульс"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Решение"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Мысль"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Ощущение"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Несколько близких друзей"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Много друзей"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  }
+]

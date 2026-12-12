@@ -2,24 +2,35 @@ import Seo from '../components/Seo';
 import { FAQStructuredData, BreadcrumbStructuredData } from '../components/StructuredData';
 import Link from 'next/link';
 import { ArrowLeft, HelpCircle, ChevronDown, ChevronUp, Search } from 'lucide-react';
-import { useState } from 'react';
-import { faqData  } from '../data/faqs';
+import { useEffect, useState } from 'react';
+import { getFaqData } from '../data/localized';
+import type { FAQItem } from '../data/faqs';
+import { useI18n } from '../i18n';
+import { normalizeLocale } from '../i18n/config';
+import { seoConfig } from '../config/seo.config';
 
- 
-const categories = [
-  'すべて',
-  'MBTIの基礎知識',
-  '診断に関する質問',
-  'タイプ別の悩み',
-  '相性・人間関係',
-  'キャリア・職業選択',
-  'よくある誤解'
-];
+type FAQPageProps = { faqs: FAQItem[] };
 
-export default function FAQPage() {
-  const [selectedCategory, setSelectedCategory] = useState('すべて');
+export default function FAQPage({ faqs }: FAQPageProps) {
+  const { t, localePath } = useI18n();
+  const allCategory = t('faq.allCategory');
+  const [selectedCategory, setSelectedCategory] = useState(allCategory);
   const [searchTerm, setSearchTerm] = useState('');
   const [openItems, setOpenItems] = useState<Set<string>>(new Set());
+
+  useEffect(() => {
+    setSelectedCategory(allCategory);
+  }, [allCategory]);
+
+  const categories = [
+    allCategory,
+    t('faq.category.basics'),
+    t('faq.category.diagnosis'),
+    t('faq.category.typeConcerns'),
+    t('faq.category.relationships'),
+    t('faq.category.career'),
+    t('faq.category.misconceptions'),
+  ];
 
   const toggleItem = (id: string) => {
     setOpenItems(prev => {
@@ -33,9 +44,9 @@ export default function FAQPage() {
     });
   };
 
-  const filteredFAQs = faqData.filter(faq => {
-    const matchesCategory = selectedCategory === 'すべて' || faq.category === selectedCategory;
-    const matchesSearch = searchTerm === '' || 
+  const filteredFAQs = faqs.filter(faq => {
+    const matchesCategory = selectedCategory === allCategory || faq.category === selectedCategory;
+    const matchesSearch = searchTerm === '' ||
       faq.question.toLowerCase().includes(searchTerm.toLowerCase()) ||
       faq.answer.toLowerCase().includes(searchTerm.toLowerCase());
     return matchesCategory && matchesSearch;
@@ -43,29 +54,29 @@ export default function FAQPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-purple-50 py-12">
-      <Seo 
-        title="MBTI よくある質問（FAQ） | 診断・相性・キャリアの疑問を解決"
-        description="MBTIに関するよくある質問と回答。診断の正確性、タイプの変化、相性診断、職業選択など、あなたの疑問を解決します。"
+      <Seo
+        title={t('faq.seoTitle')}
+        description={t('faq.seoDescription')}
       />
-      <FAQStructuredData 
-        faqs={faqData.map(faq => ({
+      <FAQStructuredData
+        faqs={faqs.map(faq => ({
           question: faq.question,
           answer: faq.answer
         }))}
       />
-      <BreadcrumbStructuredData 
+      <BreadcrumbStructuredData
         items={[
-          { name: 'ホーム', url: 'https://mbti-aisho.com/' },
-          { name: 'FAQ', url: 'https://mbti-aisho.com/faq' }
+          { name: t('common.home'), url: `${seoConfig.siteUrl}${localePath('/')}` },
+          { name: 'FAQ', url: `${seoConfig.siteUrl}${localePath('/faq')}` }
         ]}
       />
-      
+
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Navigation */}
         <div className="mb-8">
           <Link href="/" className="flex items-center text-blue-600 hover:text-blue-700 transition-colors">
             <ArrowLeft className="w-4 h-4 mr-2" />
-            ホームに戻る
+            {t('common.backHome')}
           </Link>
         </div>
 
@@ -75,10 +86,10 @@ export default function FAQPage() {
             <HelpCircle className="w-8 h-8 text-white" />
           </div>
           <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-            よくある質問（FAQ）
+            {t('faq.title')}
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            MBTIに関する疑問や質問にお答えします。
+            {t('faq.subtitle')}
           </p>
         </div>
 
@@ -88,7 +99,7 @@ export default function FAQPage() {
             <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5" />
             <input
               type="text"
-              placeholder="質問を検索..."
+              placeholder={t('faq.searchPlaceholder')}
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="w-full pl-12 pr-4 py-4 border-2 border-gray-200 rounded-xl focus:border-blue-500 focus:outline-none transition-colors"
@@ -119,15 +130,15 @@ export default function FAQPage() {
         <div className="space-y-4">
           {filteredFAQs.length === 0 ? (
             <div className="text-center py-12 bg-white rounded-xl border border-gray-200">
-              <p className="text-gray-600">該当する質問が見つかりませんでした。</p>
+              <p className="text-gray-600">{t('faq.noResults')}</p>
               <button
                 onClick={() => {
                   setSearchTerm('');
-                  setSelectedCategory('すべて');
+                  setSelectedCategory(allCategory);
                 }}
                 className="mt-4 px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
               >
-                フィルターをリセット
+                {t('blog.clearFilter')}
               </button>
             </div>
           ) : (
@@ -156,7 +167,7 @@ export default function FAQPage() {
                       <ChevronDown className="w-6 h-6 text-gray-400 flex-shrink-0" />
                     )}
                   </button>
-                  
+
                   {isOpen && (
                     <div className="px-6 pb-6 pt-2">
                       <div className="pl-4 border-l-4 border-blue-500">
@@ -174,49 +185,49 @@ export default function FAQPage() {
 
         {/* Related Links */}
         <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6">
-          <Link 
+          <Link
             href="/types"
             className="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-gray-100"
           >
-            <h3 className="font-bold text-gray-900 mb-2">16タイプ一覧</h3>
-            <p className="text-sm text-gray-600">各タイプの詳細な特徴を確認</p>
+            <h3 className="font-bold text-gray-900 mb-2">{t('faq.relatedTypes')}</h3>
+            <p className="text-sm text-gray-600">{t('types.allSubtitle')}</p>
           </Link>
-          
-          <Link 
+
+          <Link
             href="/compatibility"
             className="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-gray-100"
           >
-            <h3 className="font-bold text-gray-900 mb-2">相性診断</h3>
-            <p className="text-sm text-gray-600">タイプ別の相性を詳しく分析</p>
+            <h3 className="font-bold text-gray-900 mb-2">{t('faq.relatedCompatibility')}</h3>
+            <p className="text-sm text-gray-600">{t('compat.subtitle1')}</p>
           </Link>
-          
-          <Link 
+
+          <Link
             href="/diagnostics"
             className="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-gray-100"
           >
-            <h3 className="font-bold text-gray-900 mb-2">無料診断</h3>
-            <p className="text-sm text-gray-600">自分のMBTIタイプを診断</p>
+            <h3 className="font-bold text-gray-900 mb-2">{t('faq.relatedDiagnostics')}</h3>
+            <p className="text-sm text-gray-600">{t('diag.subtitle')}</p>
           </Link>
         </div>
 
         {/* CTA */}
         <div className="mt-16 text-center bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 text-white">
-          <h3 className="text-2xl font-bold mb-4">まだ質問が解決しませんでしたか？</h3>
+          <h3 className="text-2xl font-bold mb-4">{t('faq.ctaTitle')}</h3>
           <p className="text-blue-100 mb-6">
-            各タイプの詳細ページやブログ記事でさらに詳しい情報をご覧いただけます
+            {t('faq.ctaSubtitle')}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/blog"
               className="inline-block px-8 py-3 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-50 transition-colors"
             >
-              ブログを見る
+              {t('nav.blog')}
             </Link>
             <Link
               href="/types"
               className="inline-block px-8 py-3 bg-transparent border-2 border-white text-white font-semibold rounded-lg hover:bg-white/10 transition-colors"
             >
-              タイプ一覧を見る
+              {t('nav.types')}
             </Link>
           </div>
         </div>
@@ -225,3 +236,11 @@ export default function FAQPage() {
   );
 }
 
+export async function getStaticProps({ locale }: { locale?: string }) {
+  const activeLocale = normalizeLocale(locale);
+  return {
+    props: {
+      faqs: getFaqData(activeLocale),
+    },
+  };
+}

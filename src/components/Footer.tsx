@@ -1,28 +1,31 @@
 // React 17+ 新的 JSX 运行时无需显式导入 React
 import { Heart, Users, BarChart3, Brain } from 'lucide-react';
 import Link from 'next/link';
+import { useI18n } from '../i18n';
 
 const Footer = () => {
+  const { t } = useI18n();
+
   const footerLinks = {
-    'MBTI基本情報': [
-      { label: 'MBTI一覧', path: '/types#types-overview' },
-      { label: '16タイプの特徴', path: '/types#all-types' },
-      { label: 'MBTI分類', path: '/types#categories' }
+    [t('footer.basics')]: [
+      { label: t('footer.basics.types'), path: '/types#types-overview' },
+      { label: t('footer.basics.features'), path: '/types#all-types' },
+      { label: t('footer.basics.categories'), path: '/types#categories' },
     ],
-    '相性・恋愛': [
-      { label: '相性一覧', path: '/compatibility#compatibility-matrix' },
-      { label: 'MBTI恋愛相性', path: '/compatibility#popular-pairs' },
-      { label: '友情の相性', path: '/compatibility#compatibility-tips' }
+    [t('footer.love')]: [
+      { label: t('footer.love.matrix'), path: '/compatibility#compatibility-matrix' },
+      { label: t('footer.love.romance'), path: '/compatibility#popular-pairs' },
+      { label: t('footer.love.friendship'), path: '/compatibility#compatibility-tips' },
     ],
-    '統計・データ': [
-      { label: 'MBTI割合', path: '/statistics#distribution-chart' },
-      { label: 'タイプ別人気ランキング', path: '/statistics#featured-types' },
-      { label: '職業別分布', path: '/statistics#career-stats' }
+    [t('footer.stats')]: [
+      { label: t('footer.stats.distribution'), path: '/statistics#distribution-chart' },
+      { label: t('footer.stats.ranking'), path: '/statistics#featured-types' },
+      { label: t('footer.stats.career'), path: '/statistics#career-stats' },
     ],
-    'エンタメ・キャラ': [
-      { label: 'アニメキャラMBTI', path: '/characters#character-grid' },
-      { label: 'ワンピースMBTI', path: '/characters?series=ワンピース#character-grid' },
-      { label: 'ハイキューMBTI', path: '/characters?series=ハイキュー!!#character-grid' }
+    [t('footer.entertainment')]: [
+      { label: t('footer.entertainment.anime'), path: '/characters#character-grid' },
+      { label: t('footer.entertainment.onepiece'), path: '/characters?series=one-piece#character-grid' },
+      { label: t('footer.entertainment.haikyuu'), path: '/characters?series=haikyuu#character-grid' },
     ],
   };
 
@@ -48,37 +51,37 @@ const Footer = () => {
             </div>
           ))}
         </div>
-        
+
         <div className="border-t border-gray-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex items-center space-x-2 mb-4 md:mb-0">
               <div className="w-8 h-8 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center">
                 <Users className="w-5 h-5 text-white" />
               </div>
-              <span className="text-xl font-bold">MBTI診断ガイド</span>
+              <span className="text-xl font-bold">{t('common.footerSiteName')}</span>
             </div>
-            
+
             <div className="flex items-center space-x-6">
               <div className="flex items-center space-x-4 text-sm text-gray-400">
                 <span className="flex items-center space-x-1">
                   <Brain className="w-4 h-4" />
-                  <span>16タイプ分析</span>
+                  <span>{t('footer.feature.types')}</span>
                 </span>
                 <span className="flex items-center space-x-1">
                   <Heart className="w-4 h-4" />
-                  <span>相性診断</span>
+                  <span>{t('footer.feature.compatibility')}</span>
                 </span>
                 <span className="flex items-center space-x-1">
                   <BarChart3 className="w-4 h-4" />
-                  <span>統計データ</span>
+                  <span>{t('footer.feature.stats')}</span>
                 </span>
               </div>
             </div>
           </div>
-          
+
           <div className="text-center text-gray-400 text-sm mt-6">
-            <p>© 2025 MBTI診断ガイド. All rights reserved.</p>
-            <p className="mt-1">※ このサイトはMBTI理論に基づく性格分析ツールです。公式のMBTI診断ではありません。</p>
+            <p>{t('footer.copyright')}</p>
+            <p className="mt-1">{t('footer.disclaimer')}</p>
           </div>
         </div>
       </div>

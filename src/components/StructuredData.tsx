@@ -1,4 +1,5 @@
 import Head from 'next/head';
+import { useI18n } from '../i18n';
 
 type FAQStructuredDataProps = {
   faqs: Array<{
@@ -48,6 +49,7 @@ export function ArticleStructuredData({
   image,
   url
 }: ArticleStructuredDataProps) {
+  const { t } = useI18n();
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -61,7 +63,7 @@ export function ArticleStructuredData({
     ...(image && { image: image }),
     publisher: {
       '@type': 'Organization',
-      name: 'MBTI相性診断ガイド',
+      name: t('common.siteName'),
       logo: {
         '@type': 'ImageObject',
         url: 'https://mbti-aisho.com/logo.png' // Update with actual logo URL
@@ -154,6 +156,7 @@ type WebPageStructuredDataProps = {
 };
 
 export function WebPageStructuredData({ name, description, url }: WebPageStructuredDataProps) {
+  const { t } = useI18n();
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -162,7 +165,7 @@ export function WebPageStructuredData({ name, description, url }: WebPageStructu
     url: url,
     isPartOf: {
       '@type': 'WebSite',
-      name: 'MBTI相性診断ガイド',
+      name: t('common.siteName'),
       url: 'https://mbti-aisho.com' // Update with actual site URL
     }
   };

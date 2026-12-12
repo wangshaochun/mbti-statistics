@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Heart, Users, Briefcase } from 'lucide-react';
+import { useI18n } from '../i18n';
 
 const compatibilityMatrix: Record<'love' | 'friendship' | 'work', Record<string, { excellent: string[]; good: string[]; challenging: string[] }>> = {
     love: {
@@ -58,19 +59,21 @@ const compatibilityMatrix: Record<'love' | 'friendship' | 'work', Record<string,
     }
   } as const;
 
-const contexts = [
-    { key: 'love' as const, label: '恋愛関係', icon: Heart, color: 'bg-rose-500' },
-    { key: 'friendship' as const, label: '友人関係', icon: Users, color: 'bg-blue-500' },
-    { key: 'work' as const, label: '職場関係', icon: Briefcase, color: 'bg-green-500' }
-  ];
+const contextMeta = [
+    { key: 'love' as const, labelKey: 'compat.love', icon: Heart, color: 'bg-rose-500' },
+    { key: 'friendship' as const, labelKey: 'compat.friendship', icon: Users, color: 'bg-blue-500' },
+    { key: 'work' as const, labelKey: 'compat.work', icon: Briefcase, color: 'bg-green-500' }
+  ] as const;
 
 type Level = 'excellent' | 'good' | 'challenging';
 
 const allTypes = Object.keys(compatibilityMatrix.love) as string[];
 
 const CompatibilityPreview: React.FC = () => {
+  const { t } = useI18n();
   const [selectedContext, setSelectedContext] = useState<'love' | 'friendship' | 'work'>('love');
   const [selectedType, setSelectedType] = useState<string>('ENFJ');
+  const contexts = contextMeta.map((item) => ({ ...item, label: t(item.labelKey) }));
   const getCompatibilityColor = (level: Level | 'neutral'): string => {
     switch (level) {
       case 'excellent': return 'bg-green-100 border-green-300 text-green-800';
@@ -93,7 +96,7 @@ const CompatibilityPreview: React.FC = () => {
     <div className="max-w-4xl mx-auto">
       <div className="bg-white rounded-2xl shadow-lg p-6">
         <div className="mb-6">
-          <label className="block text-lg font-semibold text-gray-900 mb-3">関係性をプレビュー:</label>
+          <label className="block text-lg font-semibold text-gray-900 mb-3">{t('preview.relationship')}</label>
           <div className="flex gap-3">
             {contexts.map((c) => {
               const Icon = c.icon;
@@ -112,7 +115,7 @@ const CompatibilityPreview: React.FC = () => {
         </div>
 
         <div className="mb-6">
-          <label htmlFor="type-select" className="block text-lg font-semibold text-gray-900 mb-3">あなたのMBTIタイプを選択:</label>
+          <label htmlFor="type-select" className="block text-lg font-semibold text-gray-900 mb-3">{t('preview.selectType')}</label>
           <select
             id="type-select"
             value={selectedType}
@@ -142,18 +145,18 @@ const CompatibilityPreview: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
           <div className="text-center">
             <div className="w-4 h-4 bg-green-500 rounded-full mx-auto mb-2"></div>
-            <div className="font-semibold">抜群の相性 (★★★)</div>
-            <div className="text-gray-600">深い理解と成長</div>
+            <div className="font-semibold">{t('preview.excellent')}</div>
+            <div className="text-gray-600">{t('preview.excellentDesc')}</div>
           </div>
           <div className="text-center">
             <div className="w-4 h-4 bg-blue-500 rounded-full mx-auto mb-2"></div>
-            <div className="font-semibold">良好な相性 (★★☆)</div>
-            <div className="text-gray-600">安定した関係</div>
+            <div className="font-semibold">{t('preview.good')}</div>
+            <div className="text-gray-600">{t('preview.goodDesc')}</div>
           </div>
           <div className="text-center">
             <div className="w-4 h-4 bg-red-500 rounded-full mx-auto mb-2"></div>
-            <div className="font-semibold">要注意の相性 (★☆☆)</div>
-            <div className="text-gray-600">理解に努力が必要</div>
+            <div className="font-semibold">{t('preview.challenging')}</div>
+            <div className="text-gray-600">{t('preview.challengingDesc')}</div>
           </div>
         </div>
       </div>

@@ -1,0 +1,2450 @@
+[
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Me cuesta iniciar o mantener una conversación con determinadas personas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Puedo conversar fácilmente con muchas personas durante largos períodos"
+      }
+    ],
+    "questionName": "En situaciones sociales, ¿cómo te sientes normalmente?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Prefiero formas de expresión originales o novedosas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Prefiero que el autor exprese sus ideas con precisión"
+      }
+    ],
+    "questionName": "Cuando lees por placer, ¿qué prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Dejo que los sentimientos se impongan a la razón"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Dejo que la razón se imponga a los sentimientos"
+      }
+    ],
+    "questionName": "¿Cuál de las dos cosas te ocurre con más frecuencia?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Una persona imaginativa"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Una persona realista"
+      }
+    ],
+    "questionName": "Normalmente, ¿con qué tipo de personas te llevas bien?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Expreso mis emociones con libertad"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No muestro mis emociones internas"
+      }
+    ],
+    "questionName": "Normalmente, ¿cuál de las dos opciones te describe?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Tardo mucho en que los demás me entiendan"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Los demás me entienden rápidamente"
+      }
+    ],
+    "questionName": "¿Cuánto tiempo suele necesitar la gente para entenderte?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Tiene buen carácter, pero a menudo sus palabras y acciones no son coherentes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Habla con dureza, pero siempre es lógico"
+      }
+    ],
+    "questionName": "Si trabajaras bajo un jefe (o profesor) con la siguiente personalidad, ¿cuál preferirías?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Alguien que siempre tiene ideas nuevas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Alguien muy práctico"
+      }
+    ],
+    "questionName": "¿Qué tipo de persona te gustaría que fuera tu amigo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Participo en la conversación de todo el grupo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Hablo cara a cara con personas cercanas"
+      }
+    ],
+    "questionName": "Cuando estás con mucha gente, ¿qué sueles preferir hacer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Me parece bien porque puedo organizarlo con antelación"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Me siento un poco incómodo, como si estuviera atado"
+      }
+    ],
+    "questionName": "Cuando tienes algo programado con antelación para una hora concreta, ¿cómo te sientes?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Suelo hablar mucho"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Suelo adoptar el papel de oyente"
+      }
+    ],
+    "questionName": "En una fiesta u otra reunión, ¿qué sueles hacer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Construyo amistades profundas con pocas personas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Tengo relaciones amplias (y superficiales) con muchas personas diferentes"
+      }
+    ],
+    "questionName": "Normalmente, ¿cuál de las dos opciones te describe?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "La rutina es la forma ideal de evitar errores"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Prefiero cometer errores antes que estar atado a una rutina"
+      }
+    ],
+    "questionName": "¿Qué opinas de las rutinas (los procedimientos establecidos)?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Clases que enseñan conceptos y principios"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Clases que enseñan hechos y datos"
+      }
+    ],
+    "questionName": "Normalmente, ¿qué tipo de clases prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Actúo sin pensarlo demasiado, sobre la marcha"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Lo termino siguiendo un plan"
+      }
+    ],
+    "questionName": "Cuando tienes que hacer muchas cosas, ¿qué método prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Una persona realista"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Alguien con talento creativo"
+      }
+    ],
+    "questionName": "¿Cómo te gustaría que te vieran los demás?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Tiene visión de futuro"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Tiene sentido común"
+      }
+    ],
+    "questionName": "¿Cuál de estas dos palabras consideras un elogio mayor hacia una persona?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Sabe cómo me siento ante la mayoría de las cosas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Solo entiende mis sentimientos cuando decido expresarlos"
+      }
+    ],
+    "questionName": "¿Qué crees que piensan de ti las personas cercanas a ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Siempre me estoy divirtiendo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "A veces me siento aburrido"
+      }
+    ],
+    "questionName": "En una fiesta u otra reunión, ¿qué sueles hacer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Planifico todo con detalle antes de empezar"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Descubro lo necesario a medida que avanzo"
+      }
+    ],
+    "questionName": "Cuando tienes que llevar a cabo una tarea especial, ¿qué prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "La rutina (los procedimientos establecidos)"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "El cambio constante"
+      }
+    ],
+    "questionName": "¿A cuál de las dos situaciones te resulta más difícil adaptarte?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Una persona sociable"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Una persona muy callada e introvertida"
+      }
+    ],
+    "questionName": "Normalmente, ¿cuál de las dos opciones te describe?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Empezar pronto, terminar pronto y tener margen de tiempo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Terminarlo todo de golpe justo antes de la fecha límite"
+      }
+    ],
+    "questionName": "A la hora de completar un trabajo, ¿en qué te apoyas?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Es divertido, o al menos relajado"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Requiere bastante esfuerzo (energía)"
+      }
+    ],
+    "questionName": "Cuando tienes que conocer a desconocidos, ¿cómo te sientes?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Cuando afronto situaciones imprevistas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Cuando ejecuto un plan cuidadosamente elaborado"
+      }
+    ],
+    "questionName": "¿En qué tipo de situación puedes desarrollar al máximo tus capacidades?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Fijar con antelación las citas y reuniones"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Hacer libremente lo que me apetece cuando llega el momento"
+      }
+    ],
+    "questionName": "¿Cuál prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Es una forma cómoda para mí de realizar las tareas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Aunque sea necesario, me resulta doloroso"
+      }
+    ],
+    "questionName": "¿Qué te parece seguir una rutina fija todos los días?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Detectar las posibilidades que ofrece una situación"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Adaptarme a la situación real"
+      }
+    ],
+    "questionName": "¿Cuál de las dos cosas consideras más importante?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Comparar y analizar los hechos"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Tener en cuenta los sentimientos y opiniones de las personas"
+      }
+    ],
+    "questionName": "A la hora de tomar una decisión, ¿qué es más importante?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Esperar a ver qué pasa y luego planificar"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Planificar con antelación"
+      }
+    ],
+    "questionName": "¿Cuál prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Terminar el trabajo antes del plazo me produce una satisfacción real"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Disfruto de la velocidad y la eficiencia de los últimos momentos antes del plazo"
+      }
+    ],
+    "questionName": "¿Cuál de las dos opciones eres tú?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Planificar lo que hay que hacer y cuándo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Decidir sobre la marcha"
+      }
+    ],
+    "questionName": "Cuando sales todo el día, ¿qué prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Suelo ser de los últimos en enterarme de lo que pasa"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Suelo estar bien informado de la situación de todos"
+      }
+    ],
+    "questionName": "Entre tus amigos, ¿cómo eres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Me parece deseable"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "No me apetece (lo detesto)"
+      }
+    ],
+    "questionName": "¿Qué te parece la idea de hacer una lista de las cosas que debes hacer el fin de semana?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Disfruto de la sensación de urgencia, como en una carrera contra el tiempo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Normalmente planifico para no tener que trabajar bajo presión"
+      }
+    ],
+    "questionName": "En tu trabajo diario, ¿cómo actúas?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Me resulta agradable"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Siento que me limita"
+      }
+    ],
+    "questionName": "Cumplir los horarios"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "A veces es necesario, pero por lo general no es deseable"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "En la mayoría de los casos ayuda y es deseable"
+      }
+    ],
+    "questionName": "¿Qué opinas de hacer las cosas según lo planeado?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Puedo hablar con casi cualquiera con toda la soltura que quiera"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Solo hablo mucho con determinadas personas o en determinadas situaciones"
+      }
+    ],
+    "questionName": "¿Cómo eres tú?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Prefiero terminar el trabajo justo antes del plazo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Terminar el trabajo justo antes del plazo me genera ansiedad"
+      }
+    ],
+    "questionName": "¿Cuál de las dos opciones eres tú?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Según mi estado de ánimo del día"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Según un plan establecido"
+      }
+    ],
+    "questionName": "¿De cuál de las dos maneras prefieres hacer la mayoría de las cosas?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Soy una persona más espontánea (que actúa según le surge)"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Soy una persona más organizada y planificadora"
+      }
+    ],
+    "questionName": "¿Qué piensas de ti mismo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Planificar con antelación los compromisos sociales"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Actuar sin pensarlo mucho, según el ánimo del momento"
+      }
+    ],
+    "questionName": "Normalmente, ¿cuál prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Una persona muy tradicional que nunca intenta destacar"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Una persona muy original y peculiar a la que no le importa destacar"
+      }
+    ],
+    "questionName": "¿A qué tipo de persona respetas más?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Tener originalidad"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Seguir las convenciones (la rutina)"
+      }
+    ],
+    "questionName": "En tu estilo de vida, ¿qué prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "De inmediato"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Solo se sabe después de que realmente me conozcan"
+      }
+    ],
+    "questionName": "¿Con qué rapidez puede saber alguien que acaba de conocerte qué te interesa?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Apoyar los buenos métodos ya existentes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Analizar los errores que quedan y abordar los problemas pendientes"
+      }
+    ],
+    "questionName": "¿Cuál prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Una persona sincera"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Una persona siempre racional"
+      }
+    ],
+    "questionName": "¿Cuál de estas palabras te halaga más que te digan?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Soy más apasionado que la mayoría de la gente"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Soy menos apasionado que la mayoría de la gente"
+      }
+    ],
+    "questionName": "¿Qué piensas de ti mismo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Ser competente"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Ser compasivo"
+      }
+    ],
+    "questionName": "¿Cuál de estas dos características consideras un elogio mayor?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Estar con otras personas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Pasar la mayor parte del tiempo solo"
+      }
+    ],
+    "questionName": "Normalmente, ¿cuál de las dos opciones te describe?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Descubrir lo necesario sobre la marcha"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Dividir las tareas necesarias en pasos desde el principio"
+      }
+    ],
+    "questionName": "En general, cuando llevas a cabo una gran tarea, ¿cuál suele ser tu actitud?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "No dar mi opinión"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Rebatir"
+      }
+    ],
+    "questionName": "Cuando no estás de acuerdo con algo que dice otra persona, ¿qué sueles hacer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Hacerlo de la forma generalmente aceptada"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Idear mi propio método nuevo"
+      }
+    ],
+    "questionName": "Cuando haces lo que hace la mayoría, ¿qué prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Clases que transmiten hechos"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Clases sobre teoría"
+      }
+    ],
+    "questionName": "Si fueras profesor, ¿qué preferirías enseñar?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Ayudar a organizar el evento"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Dejar que los demás disfruten como quieran"
+      }
+    ],
+    "questionName": "Cuando vas a una fiesta, ¿qué prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Una persona introvertida"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Una persona muy alegre (sociable)"
+      }
+    ],
+    "questionName": "¿Qué crees que dice la mayoría sobre ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Nunca debería usarse si hiere los sentimientos de alguien"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Es una forma de expresión muy eficaz, así que no debería descartarse"
+      }
+    ],
+    "questionName": "¿Qué opinas del sarcasmo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Me llena de energía"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Consume mucha energía"
+      }
+    ],
+    "questionName": "Cuando estás entre mucha gente, ¿cómo te sientes?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Solo con personas que comparten mis aficiones e intereses"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Con casi todo el mundo"
+      }
+    ],
+    "questionName": "¿Podrías mantener una conversación durante mucho tiempo con el siguiente tipo de persona?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Una persona rápida de mente y con talento"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Una persona realista y con mucho sentido común"
+      }
+    ],
+    "questionName": "¿Qué tipo de persona te interesa más?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Presento a los demás"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Dejo que los demás me presenten"
+      }
+    ],
+    "questionName": "Cuando estás con mucha gente, ¿cuál de las dos cosas haces más?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Dejarme llevar"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Actuar según el plan"
+      }
+    ],
+    "questionName": "En la mayoría de los casos, ¿cuál prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Dedico tiempo a enumerar las tareas y decidir el orden"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Me pongo manos a la obra de inmediato"
+      }
+    ],
+    "questionName": "Cuando empiezas un proyecto importante con plazo dentro de una semana, ¿qué haces?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Una persona fácil de entender"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Una persona difícil de entender"
+      }
+    ],
+    "questionName": "¿Cuál de las dos opciones eres tú?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Los sentimientos de las personas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Los derechos de las personas"
+      }
+    ],
+    "questionName": "¿A cuál de las dos cosas prestas más atención?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Dedico la mayor parte del tiempo a lo que me apetece hacer ese día"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Tengo claro de antemano lo que hay que hacer ese día"
+      }
+    ],
+    "questionName": "Cuando planificas un viaje, ¿qué prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Lo devuelvo a su sitio de inmediato"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Lo dejo a un lado hasta terminar el trabajo principal"
+      }
+    ],
+    "questionName": "Cuando terminas de usar una herramienta, un equipo o un libro de referencia, ¿qué haces normalmente?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Pasar tiempo solo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Pasar tiempo con otras personas"
+      }
+    ],
+    "questionName": "Normalmente, ¿a cuál de las dos cosas dedicas más tiempo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Valoro más los sentimientos que la lógica"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Valoro más la lógica que los sentimientos"
+      }
+    ],
+    "questionName": "¿Cuál de las dos tendencias tienes?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Una persona que deja las cosas para después"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Una persona impaciente"
+      }
+    ],
+    "questionName": "¿Cómo suele describirte la gente con más frecuencia?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Intento hablar con las personas que me gustan"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Paso el tiempo con todos"
+      }
+    ],
+    "questionName": "En situaciones sociales, ¿qué haces?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "No le cuento mis secretos a nadie, o como mucho a una sola persona"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Tengo muchos amigos íntimos"
+      }
+    ],
+    "questionName": "¿Cuál de estos hábitos tienes?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Lo conocido"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Lo desconocido"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Realista"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Sentimental"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Estar de acuerdo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Discutir"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Las cosas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Las palabras"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Describir hechos"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Comprender conceptos"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Mediador"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Perito"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Imaginario"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Realista"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Sistemático"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Fortuito"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "No crítico"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Crítico"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Hechos"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Punto de vista"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Imaginativo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Práctico"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Compasión"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Visión de futuro"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Producción"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Diseño"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Dócil"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Fuerza"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Rechaza las ataduras"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Planificador"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Ejecutivo (alto directivo)"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Erudito"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Analítico"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Sentimental"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Extraordinario"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Convencional"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "De voluntad firme"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Entusiasta"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Callado"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Alegre"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Estar de acuerdo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Escepticismo"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Tranquilo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Estricto"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Ordenado"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Libre"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Fabricación"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Creación artística"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Convencer"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Conmover"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Imparcial"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Afectuoso"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Sensible"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Justo"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Tolerante"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Firme"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Afable"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Riguroso"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Construcción"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Creación"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Objetivo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Apasionado"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "De gran voluntad"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "De buen corazón"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Sensato"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Atractivo"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Análisis detallado"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Apoyo"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Dedicado"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Objetivo"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Realista"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Innovador"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Planificador"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Sin planificación"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Busca resultados prácticos"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Teórico"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Franco"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Valora la privacidad"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Teoría"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Definitivo"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Sociable"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Distante"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Beneficio"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Felicidad"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Discreto"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Hablador"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Fiesta"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Teatro"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Competente"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Amable"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Callado"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Amistoso"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Justo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Lástima"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Compasivo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Lógico"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Posibilidad"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Certeza"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Concreto"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Abstracto"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Análisis"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Compasión"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Público"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Privacidad"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Indicio"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Significado simbólico"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Activo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Intelectual"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Novedoso"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Lo conocido"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Tranquilo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Activo"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Dedicado"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Callado"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Cordial"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Eficaz"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Ingenioso"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Confiar"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Perdón"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Tolerancia"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Teoría"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Hechos"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Decidido"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Dedicado"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Sistemático"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Espontáneo"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Abstracto"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Fundamentado"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Hablar"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Escribir"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Puntualidad"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Despreocupado"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Competencia"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Cooperación"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Aceptar"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Cambiar"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Idea"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Situación actual"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Impulso"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Decisión"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Pensamiento"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Sensación"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "selección de antónimos",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Pocos amigos"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Muchos amigos"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  }
+]

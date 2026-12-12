@@ -1,4 +1,5 @@
 import React from 'react';
+import { useI18n } from '../../i18n';
 
 type CompatibilityRadarProps = {
   love: number;
@@ -9,6 +10,7 @@ type CompatibilityRadarProps = {
 };
 
 export default function CompatibilityRadar({ love, friendship, work, type1, type2 }: CompatibilityRadarProps) {
+  const { t } = useI18n();
   // SVG configuration
   const size = 300;
   const center = size / 2;
@@ -62,9 +64,9 @@ export default function CompatibilityRadar({ love, friendship, work, type1, type
         <polygon points={points} fill="rgba(59, 130, 246, 0.5)" stroke="#2563eb" strokeWidth="2" />
 
         {/* Labels */}
-        <text x={center} y={center - radius - 15} textAnchor="middle" className="text-sm font-bold fill-gray-700">恋愛: {love}</text>
-        <text x={center + radius * 0.86 + 10} y={center + radius * 0.5 + 10} textAnchor="start" className="text-sm font-bold fill-gray-700">仕事: {work}</text>
-        <text x={center - radius * 0.86 - 10} y={center + radius * 0.5 + 10} textAnchor="end" className="text-sm font-bold fill-gray-700">友情: {friendship}</text>
+        <text x={center} y={center - radius - 15} textAnchor="middle" className="text-sm font-bold fill-gray-700">{t('compat.loveShort')}: {love}</text>
+        <text x={center + radius * 0.86 + 10} y={center + radius * 0.5 + 10} textAnchor="start" className="text-sm font-bold fill-gray-700">{t('compat.workShort')}: {work}</text>
+        <text x={center - radius * 0.86 - 10} y={center + radius * 0.5 + 10} textAnchor="end" className="text-sm font-bold fill-gray-700">{t('compat.friendshipShort')}: {friendship}</text>
 
         {/* Center label */}
         <text x={center} y={center + 5} textAnchor="middle" className="text-xs fill-gray-500 font-medium">

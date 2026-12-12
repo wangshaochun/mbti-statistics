@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { Calendar, Clock, User, ArrowRight } from 'lucide-react';
 import type { BlogPostMeta } from '../lib/blog';
+import { useI18n } from '../i18n';
 
 interface BlogPreviewProps {
   limit?: number;
@@ -9,23 +10,16 @@ interface BlogPreviewProps {
   posts?: BlogPostMeta[];
 }
 
-const BlogPreview: React.FC<BlogPreviewProps> = ({ 
-  limit = 3, 
+const BlogPreview: React.FC<BlogPreviewProps> = ({
+  limit = 3,
   showTitle = true,
   posts = []
 }) => {
+  const { t, formatDate } = useI18n();
   const latestPosts = posts
     .slice()
     .sort((a, b) => new Date(b.publishDate).getTime() - new Date(a.publishDate).getTime())
     .slice(0, limit);
-
-  const formatDate = (dateString: string) => {
-    return new Date(dateString).toLocaleDateString('ja-JP', {
-      year: 'numeric',
-      month: 'long',
-      day: 'numeric'
-    });
-  };
 
   return (
     <section className="py-16 bg-gray-50">
@@ -33,17 +27,17 @@ const BlogPreview: React.FC<BlogPreviewProps> = ({
         {showTitle && (
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              最新のブログ記事
+              {t('blog.latestTitle')}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              MBTI性格診断に関する最新の知見や実践的なアドバイスをお届けします
+              {t('blog.latestSubtitle')}
             </p>
           </div>
         )}
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {latestPosts.map((post) => (
-            <article 
+            <article
               key={post.id}
               className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow group"
             >
@@ -59,7 +53,7 @@ const BlogPreview: React.FC<BlogPreviewProps> = ({
               <div className="p-6">
                 {/* タイトル */}
                 <h3 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
-                  <Link 
+                  <Link
                     href={`/blog/${post.id}`}
                     className="hover:text-blue-600 transition-colors"
                   >
@@ -81,7 +75,7 @@ const BlogPreview: React.FC<BlogPreviewProps> = ({
                     </div>
                     <div className="flex items-center">
                       <Clock className="w-4 h-4 mr-1" />
-                      <span>{post.readTime}分</span>
+                      <span>{t('common.readTime', { count: post.readTime })}</span>
                     </div>
                   </div>
                   <div className="flex items-center">
@@ -93,7 +87,7 @@ const BlogPreview: React.FC<BlogPreviewProps> = ({
                 {/* タグ */}
                 <div className="flex flex-wrap gap-2 mb-4">
                   {post.tags.slice(0, 2).map((tag: string) => (
-                    <span 
+                    <span
                       key={tag}
                       className="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded"
                     >
@@ -108,11 +102,11 @@ const BlogPreview: React.FC<BlogPreviewProps> = ({
                 </div>
 
                 {/* 続きを読むボタン */}
-                <Link 
+                <Link
                   href={`/blog/${post.id}`}
                   className="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors group"
                 >
-                  続きを読む 
+                  {t('blog.readMore')}
                   <ArrowRight className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" />
                 </Link>
               </div>
@@ -123,11 +117,11 @@ const BlogPreview: React.FC<BlogPreviewProps> = ({
         {/* 全記事を見るボタン */}
         {showTitle && (
           <div className="text-center mt-12">
-            <Link 
+            <Link
               href="/blog"
               className="inline-flex items-center px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
             >
-              すべての記事を見る
+              {t('blog.viewAllPosts')}
               <ArrowRight className="w-5 h-5 ml-2" />
             </Link>
           </div>

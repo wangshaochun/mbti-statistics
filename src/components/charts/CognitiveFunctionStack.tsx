@@ -1,4 +1,5 @@
 import React from 'react';
+import { useI18n } from '../../i18n';
 
 type FunctionStackProps = {
   type: string;
@@ -6,6 +7,7 @@ type FunctionStackProps = {
 };
 
 export default function CognitiveFunctionStack({ type, functions }: FunctionStackProps) {
+  const { t } = useI18n();
   const functionColors: Record<string, string> = {
     Ni: '#bfdbfe', // blue-200
     Ne: '#93c5fd', // blue-300
@@ -17,11 +19,16 @@ export default function CognitiveFunctionStack({ type, functions }: FunctionStac
     Fe: '#fca5a5', // red-300
   };
 
-  const labels = ['主機能 (Dominant)', '補助機能 (Auxiliary)', '代替機能 (Tertiary)', '劣等機能 (Inferior)'];
+  const labels = [
+    t('typeDetail.cognitive.dominant'),
+    t('typeDetail.cognitive.auxiliary'),
+    t('typeDetail.cognitive.tertiary'),
+    t('typeDetail.cognitive.inferior'),
+  ];
   
   return (
     <div className="w-full max-w-md mx-auto bg-white p-4 rounded-xl shadow-sm border border-gray-100">
-      <h3 className="text-center font-bold text-gray-800 mb-4">{type}の認知機能スタック</h3>
+      <h3 className="text-center font-bold text-gray-800 mb-4">{type} · {t('compare.cognitiveStack')}</h3>
       <div className="space-y-2">
         {functions.map((func, index) => {
           // Extract the 2-letter function code for color (e.g. "Fi" from "Fi（内向的感情）")

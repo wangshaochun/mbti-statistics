@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
+import { defaultLocale, locales, type Locale } from '../i18n/config';
 
 export interface BlogPostMeta {
   id: string;
@@ -17,12 +18,19 @@ export interface BlogPost extends BlogPostMeta {
   content: string;
 }
 
-const BLOG_DIR = path.join(process.cwd(), 'src', 'content', 'blog');
+const BLOG_ROOT = path.join(process.cwd(), 'src', 'content', 'blog');
 
-function ensureBlogDirExists() {
-  if (!fs.existsSync(BLOG_DIR)) {
-    throw new Error(`Blog directory not found: ${BLOG_DIR}`);
-  }
+function blogDir(locale: Locale = defaultLocale): string {
+  return locale === defaultLocale ? BLOG_ROOT : path.join(BLOG_ROOT, locale);
+}
+
+function listMarkdownFiles(locale: Locale): string[] {
+  const dir = blogDir(locale);
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir, { withFileTypes: true })
+    .filter((entry) => entry.isFile() && entry.name.toLowerCase().endsWith('.md'))
+    .map((entry) => entry.name);
 }
 
 function normalizeIdFromFilename(filename: string) {
@@ -57,26 +65,19 @@ function parseFrontmatter(data: unknown, fallbackId: string): BlogPostMeta {
   return image ? { ...base, image } : base;
 }
 
-export function getAllBlogIds(): string[] {
-  ensureBlogDirExists();
-  const files = fs
-    .readdirSync(BLOG_DIR)
-    .filter((f) => f.toLowerCase().endsWith('.md'));
-
-  return files
+export function getAllBlogIds(locale: Locale = defaultLocale): string[] {
+  return listMarkdownFiles(locale)
     .map((f) => normalizeIdFromFilename(f))
     .filter(Boolean);
 }
 
-export function getAllBlogMetas(): BlogPostMeta[] {
-  ensureBlogDirExists();
-  const files = fs
-    .readdirSync(BLOG_DIR)
-    .filter((f) => f.toLowerCase().endsWith('.md'));
+export function getAllBlogMetas(locale: Locale = defaultLocale): BlogPostMeta[] {
+  const dir = blogDir(locale);
+  const files = listMarkdownFiles(locale);
 
   const metas = files.map((filename) => {
     const id = normalizeIdFromFilename(filename);
-    const fullPath = path.join(BLOG_DIR, filename);
+    const fullPath = path.join(dir, filename);
     const raw = fs.readFileSync(fullPath, 'utf8');
     const parsed = matter(raw);
     return parseFrontmatter(parsed.data, id);
@@ -85,9 +86,11 @@ export function getAllBlogMetas(): BlogPostMeta[] {
   return metas.sort((a, b) => new Date(b.publishDate).getTime() - new Date(a.publishDate).getTime());
 }
 
-export function getBlogById(id: string): BlogPost {
-  ensureBlogDirExists();
-  const fullPath = path.join(BLOG_DIR, `${id}.md`);
+export function getBlogById(id: string, locale: Locale = defaultLocale): BlogPost {
+  const fullPath = path.join(blogDir(locale), `${id}.md`);
+  if (!fs.existsSync(fullPath)) {
+    throw new Error(`Blog post not found: ${locale}/${id}`);
+  }
   const raw = fs.readFileSync(fullPath, 'utf8');
   const parsed = matter(raw);
   const meta = parseFrontmatter(parsed.data, id);
@@ -98,8 +101,8 @@ export function getBlogById(id: string): BlogPost {
   };
 }
 
-export function getPopularTags(limit = 18): string[] {
-  const metas = getAllBlogMetas();
+export function getPopularTags(locale: Locale = defaultLocale, limit = 18): string[] {
+  const metas = getAllBlogMetas(locale);
   const counts = new Map<string, number>();
 
   for (const post of metas) {
@@ -109,7 +112,16 @@ export function getPopularTags(limit = 18): string[] {
   }
 
   return [...counts.entries()]
-    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ja'))
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], locale))
     .slice(0, limit)
     .map(([tag]) => tag);
+}
+
+/** Which locales have a translation of this post. Used for hreflang and language switching. */
+export function getBlogAvailableLocales(id: string): Locale[] {
+  return locales.filter((locale) => fs.existsSync(path.join(blogDir(locale), `${id}.md`)));
+}
+
+export function hasBlogPost(id: string, locale: Locale = defaultLocale): boolean {
+  return fs.existsSync(path.join(blogDir(locale), `${id}.md`));
 }

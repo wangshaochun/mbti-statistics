@@ -1,0 +1,3402 @@
+[
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Жизнь с целью"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Жизнь, открытую бесконечным возможностям"
+      }
+    ],
+    "questionName": "Что вы предпочитаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Подумаю, почему здесь растёт только одно такое дерево и не принесла ли семя издалека какая-нибудь птица"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Внимательно рассмотрю и потрогаю необычное дерево, а если возможно, сфотографирую его для заметок"
+      }
+    ],
+    "questionName": "Что вы сделаете, если на пикнике увидите необычное дерево?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Сначала следую логике, затем своим чувствам"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Сначала следую своим чувствам, затем логике"
+      }
+    ],
+    "questionName": "Как вы обычно принимаете решения?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "«Привидение»"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Документальный фильм «Неудобная правда»"
+      }
+    ],
+    "questionName": "Какой фильм вам больше нравится?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Сразу применять проверенные методы"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Анализировать, в чём проблема и какие задачи остаются нерешёнными"
+      }
+    ],
+    "questionName": "У вас есть привычка сразу применять проверенные методы или сначала анализировать, в чём проблема и какие задачи остаются нерешёнными?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Скучаю и чувствую, что трачу жизнь впустую"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Наслаждаюсь свободным временем"
+      }
+    ],
+    "questionName": "Что вы делаете, когда вам нечем заняться?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Да, я не понимаю, почему люди так к ним стремятся"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Нет, мне нравится, когда вокруг оживлённо"
+      }
+    ],
+    "questionName": "Часто ли вам кажется, что вечеринки и другие светские мероприятия не нужны?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Мне очень приятно"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Мне больше нравится слышать возражения: это для меня полезнее"
+      }
+    ],
+    "questionName": "О похвале:"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "В спокойной и доброжелательной"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "В конкурентной, полной вызовов"
+      }
+    ],
+    "questionName": "В какой атмосфере вам нравится работать?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "С творческими задачами"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "С повседневными задачами"
+      }
+    ],
+    "questionName": "С чем вам больше хочется иметь дело?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "«Там видно будет»"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "«Надо готовиться»"
+      }
+    ],
+    "questionName": "Какое выражение вам ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Абстрактный и обобщённый взгляд"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Конкретное и достоверное описание"
+      }
+    ],
+    "questionName": "Что вам больше нравится?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Умный и быстро соображающий"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Спокойный и приземлённый"
+      }
+    ],
+    "questionName": "Какой человек для вас привлекательнее?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Естественно заговорю с соседом"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Молчать неловко, но я не знаю, о чём говорить"
+      }
+    ],
+    "questionName": "Как вы поведёте себя на банкете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Архитектор Бэй Юймин"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Эдисон"
+      }
+    ],
+    "questionName": "Кто из них вам ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Полон энтузиазма, идей и вдохновения"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Внимателен к деталям, безупречен и надёжен"
+      }
+    ],
+    "questionName": "Какие качества вы чаще проявляете в работе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Стратегия и долгосрочная выгода"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Практичный результат"
+      }
+    ],
+    "questionName": "Что для вас важнее?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "В отношении традиций я придерживаюсь принципа: отбрасывать плохое и брать хорошее"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Вынужден признать, что подсознательно связан традиционными взглядами, но получаю от них пользу"
+      }
+    ],
+    "questionName": "Какое утверждение больше вам подходит?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "На то, что это такое"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "На то, почему это так"
+      }
+    ],
+    "questionName": "На что вы чаще обращаете внимание?"
+  },
+  {
+    "questionDescription": "",
+    "記述式": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Мне будет хорошо: плотное расписание даёт ощущение полноты жизни"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Мне будет плохо: я почувствую себя связанным"
+      }
+    ],
+    "questionName": "Что вы почувствуете, если ваша жизнь будет расписана по часам?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Нет, мне больше нравится смотреть в будущее"
+      }
+    ],
+    "questionName": "Считаете ли вы, что мудр только тот, кто умеет жить настоящим?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Оригинальный и свежий способ выражения"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Когда автор ясно объясняет свою мысль"
+      }
+    ],
+    "questionName": "Что вы предпочитаете, когда читаете для удовольствия?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Выхожу сразу, как только возникла мысль"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Сначала думаю, куда пойду, когда вернусь и что взять с собой"
+      }
+    ],
+    "questionName": "Что вы обычно делаете, когда хотите пойти погулять?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Тем, кто умеет создавать настроение"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Тем, кто мало говорит и скорее наблюдает"
+      }
+    ],
+    "questionName": "Каким человеком вы бываете в большой компании?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Импровизировать"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Действовать по правилам"
+      }
+    ],
+    "questionName": "Что вам удаётся лучше?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Мне нравится"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Мне не по душе"
+      }
+    ],
+    "questionName": "Вам по душе идея составить список дел на выходные?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Задумываться об истинном смысле жизни"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Усердно заниматься работой и учёбой"
+      }
+    ],
+    "questionName": "Что, по-вашему, важнее для человека?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "С людьми с богатым воображением, которых не устраивает существующее положение"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "С людьми практичными, традиционными и консервативными"
+      }
+    ],
+    "questionName": "С какими людьми вам обычно легко ладить?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Часто начинаю в спешке в последний момент"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Обычно задачи уже выполнены: у меня есть привычка начинать заранее"
+      }
+    ],
+    "questionName": "Что вы делаете, когда приближается срок?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "К ястребам (сторонникам чёткой и жёсткой позиции на переговорах)"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "К голубям (сторонникам гибкой и мягкой позиции на переговорах)"
+      }
+    ],
+    "questionName": "Если выбирать между ястребами и голубями, к кому вы склоняетесь?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Мне будет очень неприятно"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Ничего: я и так не люблю бывать на мероприятиях"
+      }
+    ],
+    "questionName": "Что вы почувствуете, узнав, что вас не пригласили на мероприятие?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "С острым умом и большими способностями"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Практичные, с богатым здравым смыслом"
+      }
+    ],
+    "questionName": "Какие люди привлекают вас больше?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Своей интуиции"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Своим непосредственным наблюдениям и имеющемуся опыту"
+      }
+    ],
+    "questionName": "Чему вы больше склонны доверять?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Соответствие законам и правилам"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Чувства и мнения людей"
+      }
+    ],
+    "questionName": "Что вы больше учитываете при принятии решений?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Аналитический подход: прежде чем возникнут проблемы, нужно продумать все возможности"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Оптимистичный подход: главное — радоваться каждому дню"
+      }
+    ],
+    "questionName": "Какой подход к жизни вам ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Размышляю и позволяю мыслям свободно блуждать"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Люблю внимательно наблюдать за вещами"
+      }
+    ],
+    "questionName": "Что вы делаете, когда вам скучно?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Делать это общепринятым способом"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Делать это по-своему"
+      }
+    ],
+    "questionName": "Когда вы делаете то, что делают многие, что вы предпочитаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Если подумать о завтрашних планах перед сном, я сплю спокойно"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Если думать перед сном о завтрашних делах, я чувствую давление и плохо сплю"
+      }
+    ],
+    "questionName": "К чему вы больше склонны?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Мне всё равно"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Меня это очень злит"
+      }
+    ],
+    "questionName": "Как вы реагируете, когда вас критикуют за «странность» или «непохожесть на других»?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Рукоделие: вышивка, резьба и т. п."
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Небольшие изобретения"
+      }
+    ],
+    "questionName": "Какое хобби вам больше нравится?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Богатая, живая натура: не люблю правила и ограничения, предпочитаю быстро реагировать"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Спокойный, надёжный в работе, умею ладить с окружающими"
+      }
+    ],
+    "questionName": "Что вы считаете своей основной чертой?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Когда свободен и ничем не связан"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Когда следую инструкциям"
+      }
+    ],
+    "questionName": "В каком состоянии вам лучше работается?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Слишком абстрактный: могу оказаться непрактичным в конкретных действиях"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Слишком осторожный: могу сузить свой кругозор"
+      }
+    ],
+    "questionName": "Что больше вам подходит?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Уметь по одной вещи выводить другие и применять знания"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Уметь видеть мельчайшие детали"
+      }
+    ],
+    "questionName": "Какие способности вы цените выше?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Надёжным, осязаемым вещам"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Вдохновению и рассуждению"
+      }
+    ],
+    "questionName": "Чему вы больше доверяете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Практичным"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Интеллектуальным"
+      }
+    ],
+    "questionName": "Каким человеком вы хотели бы выглядеть?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Когда людям нужна эмоциональная поддержка"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Когда люди поступают нелогично"
+      }
+    ],
+    "questionName": "Что вы обычно замечаете раньше?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Наедине с собой"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "С кем-нибудь вместе"
+      }
+    ],
+    "questionName": "Как вы проводите большую часть времени?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Часто сплю до полудня и ем только два раза в день"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Встаю рано и сохраняю регулярный режим трёхразового питания"
+      }
+    ],
+    "questionName": "Как вы обычно проводите выходные и отпуск?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Практичным человеком"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Одарённым человеком"
+      }
+    ],
+    "questionName": "Каким вы хотели бы казаться?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Людям, живущим размеренно и незаметно"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Людям, идущим собственным путём"
+      }
+    ],
+    "questionName": "Чему вы больше завидуете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Второго или третьего спикера (быстро реагировать на аргументы противника)"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Первого спикера (формулировать и излагать позицию своей стороны)"
+      }
+    ],
+    "questionName": "Какую роль вы хотели бы играть в дебатах?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Стремлюсь к сути вещей"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Полностью понимаю и контролирую текущее положение"
+      }
+    ],
+    "questionName": "Какое описание больше вам подходит?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Сам представлю их друг другу"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет, обычно я пассивно жду, когда меня представят, и редко представляю сам"
+      }
+    ],
+    "questionName": "Вы гуляете с другом по городу, и навстречу идёт ещё один ваш друг. Что вы сделаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Иногда я прибегаю к «благородной лжи» и другим житейским уловкам"
+      }
+    ],
+    "questionName": "Есть ли у вас привычка всегда честно смотреть в лицо любой ситуации?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Материальное богатство, приносящее практическую пользу и повышающее качество жизни"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Духовное богатство: знания, культуру, глубину понимания жизни"
+      }
+    ],
+    "questionName": "Если выбирать из двух, что бы вы предпочли?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "«Кто не обращает внимания на мелочи, никогда не совершит великих дел»"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "«Чтобы преуспеть в мире, нужно обладать великой мудростью и уметь казаться глупцом»"
+      }
+    ],
+    "questionName": "Какой афоризм вам больше нравится?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Большую часть времени я живу «здесь и сейчас» и редко оглядываюсь на прошлое или задумываюсь о далёком будущем"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Большую часть времени я думаю о сущностных вопросах вроде «в чём смысл жизни»"
+      }
+    ],
+    "questionName": "Что вам ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "То, что убеждает"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "То, что трогает"
+      }
+    ],
+    "questionName": "Что находит у вас больший отклик?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Тех, у кого всегда есть новые идеи"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Приземлённых людей"
+      }
+    ],
+    "questionName": "Каких друзей вы предпочитаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Добросердечным"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Твёрдым, не идущим легко на компромисс"
+      }
+    ],
+    "questionName": "Каким человеком вы хотели бы выглядеть?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Один из первых, кто это пробует"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Мне это не очень интересно"
+      }
+    ],
+    "questionName": "Что вы обычно делаете, когда что-то входит в моду?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Ставить чувства выше логики"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Ставить логику выше чувств"
+      }
+    ],
+    "questionName": "К чему вы больше склонны?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Интеллектуальную совместимость: общие важные идеи, объективные обсуждения и споры"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Эмоциональную совместимость"
+      }
+    ],
+    "questionName": "Что вы больше цените в общении с друзьями?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "С человеком добрым в душе, но часто непоследовательным в словах и поступках"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "С человеком резким на словах, но всегда логичным"
+      }
+    ],
+    "questionName": "С каким человеком вы хотели бы работать?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Оригинальность"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Следование традициям"
+      }
+    ],
+    "questionName": "Что вы предпочитаете в образе жизни?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Гибкими"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Организованными"
+      }
+    ],
+    "questionName": "Какими вы хотели бы видеть дом и работу?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Дотошно разбираться в мельчайших подробностях"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Наблюдать настоящее, чтобы понимать прошлое и будущее"
+      }
+    ],
+    "questionName": "Какой образ мысли вам больше нравится?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Уоррен Баффет"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Стив Джобс"
+      }
+    ],
+    "questionName": "Кто из них вам больше нравится?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Фриланс, где можно свободно распределять время"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Работу с фиксированным графиком"
+      }
+    ],
+    "questionName": "Что вы предпочитаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Быть инициативным и постоянно браться за новые вызовы"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Быть основательным и продвигаться шаг за шагом"
+      }
+    ],
+    "questionName": "Что, по-вашему, важнее?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "У меня появляется энергия"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Часто чувствую себя физически и душевно истощённым"
+      }
+    ],
+    "questionName": "Что вы чувствуете в большой компании?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Включаю беззвучный режим на телефоне и сосредоточиваюсь на текущей задаче; звонки меня раздражают"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Иногда заглядываю в соцсети, чтобы немного развеяться; не хочу постоянно быть в напряжении"
+      }
+    ],
+    "questionName": "Как вы обычно работаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "У меня постоянно появляются новые идеи, и я считаю, что многое можно решить лучше"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Обращаю внимание на реальных людей и реальные вещи"
+      }
+    ],
+    "questionName": "Как вы обычно поступаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Резкая и краткая, любимая фраза — «я думаю, что...»"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Эмоциональная, любимая фраза — «я хочу...»"
+      }
+    ],
+    "questionName": "Какая манера речи вам ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Людей с большим жизненным опытом и здравым смыслом"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Людей с очень быстрой реакцией и высоким интеллектом"
+      }
+    ],
+    "questionName": "Что вы предпочитаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Хочу занимать ведущую позицию"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Плыву по течению, держусь скромно и скорее пассивно"
+      }
+    ],
+    "questionName": "Как вы ведёте себя в отношениях с людьми?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Нет"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Да"
+      }
+    ],
+    "questionName": "Нужна ли вам работа, которая бросает вызов и требует высокой квалификации?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Амбициозным и логичным"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Спокойным"
+      }
+    ],
+    "questionName": "Каким человеком вас считают коллеги?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Уважать реализм и здравый смысл"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Уважать воображение и новое"
+      }
+    ],
+    "questionName": "Что вам обычно ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Платона"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Ли Кашин (предприниматель)"
+      }
+    ],
+    "questionName": "Кого вы больше уважаете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Быстро схожусь с людьми"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Держусь тихо и скромно"
+      }
+    ],
+    "questionName": "Что вам обычно ближе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Традиционность и консерватизм, не люблю оригинальничать"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Во всём стремлюсь к индивидуальности, следую только своим интересам и не придерживаюсь заданных форм"
+      }
+    ],
+    "questionName": "Что больше вам подходит?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Чувствую негативное давление"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Это давление помогает мне работать лучше"
+      }
+    ],
+    "questionName": "Как на вас действует работа по графику?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "«По моему опыту...»"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "«По моим рассуждениям...»"
+      }
+    ],
+    "questionName": "Что вам неприятнее слышать при совместной работе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Незаурядным, с выдающимися способностями"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Практичным и приземлённым"
+      }
+    ],
+    "questionName": "Каким человеком вы хотели бы быть?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Предвидеть то, что вот-вот произойдёт"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Справляться с реальной ситуацией"
+      }
+    ],
+    "questionName": "Что вам удаётся лучше?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "«Успех зависит от умения управлять временем»"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "«Тише едешь — дальше будешь»"
+      }
+    ],
+    "questionName": "Какой афоризм вам больше нравится?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "«Предположим, что...»"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "«Опыт показывает, что...»"
+      }
+    ],
+    "questionName": "Какое выражение вы чаще всего используете?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "описательный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Хорошо их помню"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Часто забываю, но в важных делах никогда не допускаю неясности"
+      }
+    ],
+    "questionName": "Как вы обычно относитесь к мелким повседневным делам?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Часто ли вам кажется, что чужая боль вас не касается?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Любите ли вы планировать будущее?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Вы человек с бесконечной страстью и интересом к жизни?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Часто ли в определённом настроении вы теряетесь в мечтах и забрасываете работу?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Считаете ли вы, что большинство людей в основе своей доброжелательны?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Вам никогда не бывает интересно то, что не имеет формы?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Есть ли у вас привычка доходить до сути вещей и относиться ко всему с сомнением?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Верите ли вы, что верность гораздо важнее способностей?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Часто ли вы сомневаетесь в искренних мотивах людей, которые неожиданно проявляют к вам слишком много доброты?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Цените ли вы процесс и метод решения выше результата?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Любите ли вы предсказывать тенденции?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Когда вы о чём-то думаете, редко ли представляете дальнейшее развитие событий и чаще сосредоточиваетесь на текущем положении?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Хотели бы вы жить в шумном центре, а не в тихом пригороде?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Нравится ли вам армейский порядок и дисциплина?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Всегда ли вы решаете вопросы по принципу «что правильно, а что нет»?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Трудно ли вам шутить и рассказывать забавные истории?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Чувствуете ли вы себя хорошо только в большом скоплении людей?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Тишина для вас очень важна, и шумная обстановка вам не подходит?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Любите ли вы говорить на макротемы — о ситуации, расстановке сил и т. п.?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "В глубине души считаете ли вы себя умнее обычных людей и не принимаете их всерьёз?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Считаете ли вы, что проблемы, которые нельзя решить доводами, иногда приходится решать силой?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "В большинстве случаев вы способны оставаться рассудительным и не поддаваться эмоциям?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Хотели бы вы стать специалистом по общественным наукам, а не инженером-механиком?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Вам обычно всё равно, если с другими обращаются несправедливо?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Часто ли вы поддаётесь эмоциям и не можете из них выбраться?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Вы человек понятный и легко понимаемый другими?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Способны ли вы сохранять душевную энергию даже в трудной ситуации?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Хотите ли вы быть не таким, как все?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Случается ли вам иногда быть сентиментальным?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Вы человек с сильным чувством цели (ориентацией на результат)?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Бывает ли, что при разговоре с новым знакомым окружающие думают, что вы давно дружите?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Часто ли меняется ваш интерес к людям и вещам?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Предпочитаете ли вы статистику и данные, а не догадки?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "«Перемены всегда опережают план», поэтому вы не склонны строить планы?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Способны ли вы сосредоточиться на работе даже в обстановке разлада?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Считают ли вас близкие друзья «болтуном»?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Искренне ли вы считаете, что общение с людьми утомляет и душевно, и физически?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Теряетесь ли вы, когда в общественном месте вдруг оказываетесь в центре внимания?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Считаете ли вы, что видимое и осязаемое надёжнее теорий и законов?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Часто ли друзья удивляются, откуда у вас столько энергии?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Есть ли у вас способность с первого взгляда видеть суть проблемы?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Часто ли вы подбадриваете унывающих друзей и заряжаете их позитивом?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Часто ли вы теряетесь перед сложными ситуациями, которые встречаются в жизни?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Когда друг не выходит из дома на выходных, всегда ли вы уговариваете его пойти куда-нибудь вместе?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Часто ли вы первым хвалите других?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Нравится ли вам проверять вещи самостоятельно?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Часто ли перемена погоды или обстановки влияет на ваше настроение?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Нравится ли вам работать в атмосфере, основанной на фактах, и не любите ли вы неясные отношения между людьми?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Есть ли у вас привычка доходить до сути? Если что-то непонятно, вы во что бы то ни стало стараетесь понять это, иначе остаётся неприятное чувство незавершённости?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Не жертвуете ли вы своими интересами ради интересов группы?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Редко ли эмоции влияют на ваши решения?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Хорошо ли вы контролируете выражение своего лица?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Считаете ли вы, что большинство отношений сильно истощают и требуют времени на отдых и восстановление?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Если бы вам пришлось весь день провести дома в одиночестве, вы бы изнывали от скуки?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Предпочитаете ли вы упорядоченную жизнь свободной?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Есть ли у вас привычка заряжаться энергией от окружающей обстановки, впитывать хорошую «ауру» других людей, из-за чего вам нужно много общения?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Часто ли друзья звонят вам, чтобы излить душу?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Мечтаете ли вы о свободной жизни больше, чем о жизни, связанной установленными правилами?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Вы часто бываете на вечеринках, танцевальных вечерах и других светских мероприятиях?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "оценочный",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Да"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Нет"
+      }
+    ],
+    "questionName": "Хотите ли вы быть в центре внимания?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Сдержанный, уважающий личное пространство"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Разговорчивый, открытый и прямой"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Концептуальные вещи"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Реально существующие конкретные вещи"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Сопереживание, умение встать на место другого"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Рассудок и способность судить"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Требовательность"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Поддержка"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Объективный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Добрый"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Трудно сосредоточиться на одном деле"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Умею сосредоточиться на одном деле и не хочу, чтобы мешали"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Люди, которые меня знают, обычно понимают, что для меня важно"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Кроме близких, я не рассказываю, что для меня важно"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Общительный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Держу дистанцию"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Деловой"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Дружелюбный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Внутренний мир"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Внешний мир"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Строгий"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Увлечённый"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Планировать заранее"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Меняться в ногу со временем"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Стратегия"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Исполнение"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Скрупулёзный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Непринуждённый"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Организованный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Свободный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Увлечённый"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Безмятежный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Полон страсти и обаяния, но иногда бываю эмоциональным"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Не выставляю страсть напоказ и редко поддаюсь эмоциям"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Слушать звуки природы"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Вливаться в городскую среду"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Предвидение"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Личный опыт"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Свежее и рискованное"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Неизменное и надёжное"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Обычно думаю, пока говорю"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Обычно думаю, прежде чем говорить"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Пунктуальный, но лишённый новизны"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Полный вдохновения, но без чувства времени"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Трогательный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Убедительный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Сначала попробовать что-то и посмотреть, что выйдет"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Прежде чем пробовать, хочу знать, что получится"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Дальновидный, способный видеть далёкую перспективу"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Внимательный к мельчайшим деталям"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Максимизация пользы"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Поиск и приключения"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Стремление к абсолютному совершенству"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Умение уловить общее направление"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Тихий и скромный человек"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Общительный человек"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Страсть"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Хладнокровие"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Утверждение"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Понятие"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Мягкий, ценящий дружбу"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Основательный, ценящий общую картину"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Твёрдость"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Верность"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Часто бываю в обществе и веду себя активно"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Предпочитаю тихую, скромную жизнь"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Известное"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Неизвестное"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Планомерный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Спонтанный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Готовность рассматривать новые варианты"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Желание идти по плану"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Исполнение"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Новаторство"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Мёртвая тишина"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Шумное оживление"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Ценю эффективность и результат"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Ценю человечность"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Вечеринка"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Чтение"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Буквальный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Метафорический"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Упорядоченный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Гибкий и манёвренный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Трудолюбивый"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Сообразительный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Умею находить вызов в переменах"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Имею привычку продвигаться шаг за шагом"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Говорю и действую осторожно"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Хорошо выражаю себя и охотно общаюсь"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Ловлю прекрасные мгновения жизни"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Ищу смысл и истину жизни"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Конкретный"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Абстрактный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Хочу гибкую работу, которая вдохновляет"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Хочу упорядоченную, организованную работу"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Мудрый"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Обаятельный"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "выбор антонима",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Чувства людей"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Принципы"
+      }
+    ],
+    "questionName": "Выберите слово, которое точнее вас описывает"
+  }
+]

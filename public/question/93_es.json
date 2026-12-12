@@ -1,0 +1,1583 @@
+[
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Cuando ves una serie o una película, ¿te implicas mucho emocionalmente?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Te molesta mucho que llegue tarde"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Como yo también llego tarde a menudo, no me importa en absoluto"
+      }
+    ],
+    "questionName": "Cuando quedas con un amigo,"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "En mi observación directa y en mi experiencia previa"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "En mi intuición"
+      }
+    ],
+    "questionName": "¿En cuál de las dos tiendes a confiar más?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Al empresario Rockefeller"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "A Einstein"
+      }
+    ],
+    "questionName": "¿A cuál de los dos valoras más?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Cosas realistas y concretas del aquí y ahora. Por ejemplo, el viaje que vas a hacer pronto"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "El futuro y las posibilidades de mejorar o inventar cosas. Por ejemplo, los nuevos descubrimientos científicos"
+      }
+    ],
+    "questionName": "Cuando charlas tranquilamente con amigos, ¿qué temas prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Sí, puedo llevarme bien con cualquiera"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No hace falta ser amigo de todos; con unos pocos amigos de verdad es suficiente"
+      }
+    ],
+    "questionName": "¿Eres de los que hacen amigos con facilidad?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Yo llego puntual y los demás llegan tarde"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Los demás llegan puntuales y solo yo llego tarde"
+      }
+    ],
+    "questionName": "¿Cuál de estas dos situaciones te ocurre más a menudo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿En tu interior anhelas la aventura?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Se te da bien descubrir los principios universales que hay detrás de los hechos concretos?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Sí, me gustan las cosas bonitas, lindas y llamativas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No, con una camiseta y unos vaqueros tengo suficiente"
+      }
+    ],
+    "questionName": "¿Te gustan los adornos y arreglarte con estilo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Conocer el plan de antemano: adónde ir, quién vendrá y cuánto tiempo quedarse"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "No planear demasiado y dejarme llevar por lo que surja"
+      }
+    ],
+    "questionName": "¿Qué prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Tu escritorio está siempre ordenado?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Te preocupa un poco si vas a molestar"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Te acercas con confianza y tranquilidad"
+      }
+    ],
+    "questionName": "Cuando tienes que dirigirte tú mismo a un desconocido,"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Si las cosas no tienen una explicación lógica y sistemática, me resultan confusas y poco claras"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Disfruto de la vida y de lo cotidiano. Añadir interpretaciones abstractas a todo me cansa"
+      }
+    ],
+    "questionName": "¿Cuál de estas descripciones se ajusta más a ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Primero sigo la lógica y después mis sentimientos"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Primero sigo mis sentimientos y después la lógica"
+      }
+    ],
+    "questionName": "¿Cómo tiendes a tomar decisiones?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Para mí no son importantes; solo quiero valorar el aquí y ahora"
+      }
+    ],
+    "questionName": "¿Te gusta hacer conjeturas, predicciones y análisis?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "La vida es como un viaje: importan más el paisaje del camino y el ánimo del momento que el destino"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "En la vida hay que fijarse metas y esforzarse. Cuando te centras en la meta, no queda margen para disfrutar del paisaje"
+      }
+    ],
+    "questionName": "¿Cuál de estas formas de pensar encaja más contigo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "No, soy impulsivo en lo que digo y hago, y no precisamente muy sereno"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Sí, hablo poco y tengo un carácter muy tranquilo"
+      }
+    ],
+    "questionName": "¿Tus amigos te dicen que eres una persona muy tranquila?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Cuando la gente actúa de forma ilógica"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Cuando la gente necesita apoyo emocional"
+      }
+    ],
+    "questionName": "¿En cuál de las dos cosas tiendes a fijarte más?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Prefiero hablar con alguien o participar en actividades de ocio"
+      }
+    ],
+    "questionName": "¿Te sientes más cómodo haciendo las cosas por tu cuenta?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Sí, así es"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No, no es así"
+      }
+    ],
+    "questionName": "¿Te dejas influir con facilidad por las emociones intensas?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "De los amigos"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "De mis propios pensamientos"
+      }
+    ],
+    "questionName": "¿De dónde sueles obtener energía?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Sí, así es"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No, no es así"
+      }
+    ],
+    "questionName": "¿Te resulta difícil hablar de tus sentimientos?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "En general, ¿eres más bien reservado y distante al comunicarte?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Primero tengo que revisar mi agenda"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Hago la maleta enseguida"
+      }
+    ],
+    "questionName": "Si tienes tiempo y dinero, y un amigo te propone un viaje al extranjero para mañana, ¿qué haces?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Con una percepción realista de la situación actual"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Con la imaginación y las expectativas sobre las posibilidades que pueden darse"
+      }
+    ],
+    "questionName": "¿De qué manera sueles recoger información?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Sí, me doy cuenta enseguida incluso de que un amigo se ha cambiado de anillo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "No, a veces ni me doy cuenta de que alguien se ha cambiado de ropa"
+      }
+    ],
+    "questionName": "¿Eres sensible a los cambios de las personas de tu alrededor?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No, prefiero los ambientes animados"
+      }
+    ],
+    "questionName": "¿Prefieres alejarte del bullicio del mundo exterior?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "No tengo la costumbre de planificar el tiempo; me gusta dejarme llevar por lo que me apetece"
+      }
+    ],
+    "questionName": "¿Sabes aprovechar cada minuto de forma significativa?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Eres puntual?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Si puedo elegir, prefiero estar tranquilo a solas"
+      }
+    ],
+    "questionName": "¿Te gusta tener un círculo amplio de amistades?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Me alegra mucho y su simpatía me cae bien"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Respondo con amabilidad, pero me pregunto por qué será tan amable; sospecho un poco que puede haber algún interés"
+      }
+    ],
+    "questionName": "En una fiesta, alguien a quien acabas de conocer te trata con mucha amabilidad. ¿Qué haces?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Preguntar «¿por qué?» o desmontar juguetes para ver cómo funcionan"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Dibujar o expresar con palabras lo que veía"
+      }
+    ],
+    "questionName": "De niño, ¿qué te apasionaba más?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Me gusta ir a fiestas"
+      }
+    ],
+    "questionName": "¿Sueles preferir quedarte en casa leyendo antes que ir a una fiesta?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Sí, así es"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "No, suelo especular más sobre las posibilidades del futuro"
+      }
+    ],
+    "questionName": "Cuando piensas en las cosas, ¿sueles centrarte más en el objetivo actual que en las posibilidades futuras?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Resolver problemas con lógica, análisis y pensamiento crítico"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Resolver problemas aprovechando las relaciones personales"
+      }
+    ],
+    "questionName": "¿En cuál de las dos cosas destacas más?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Personas con la mente rápida e ingeniosas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Personas tranquilas y constantes"
+      }
+    ],
+    "questionName": "¿Qué tipo de personas te atraen?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Al resolver un problema, ¿prefieres usar métodos conocidos antes que nuevos?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Sueles decidir más por lo que sientes en ese momento que por un plan previo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Piensas a menudo en la humanidad y en su destino?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Sí, me pasa a menudo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No me ha pasado algo así"
+      }
+    ],
+    "questionName": "Después de un rato largo de socializar, ¿sientes ganas de apartarte y estar solo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Improviso según la situación"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Si no lo preparo bien con antelación, me pongo nervioso"
+      }
+    ],
+    "questionName": "Cuando tienes una cita o una reunión, ¿eres de improvisar sobre la marcha o de prepararlo todo con antelación?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Dicen que parezco tranquilo por fuera, pero por dentro soy apasionado (o tengo un lado inesperado)"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Dicen que soy alegre y activo, y que soy demasiado animado"
+      }
+    ],
+    "questionName": "¿Cuál de estas descripciones se acerca más a cómo te ven tus amigos?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Libros de fotografía"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Reflexiones filosóficas"
+      }
+    ],
+    "questionName": "En tu tiempo libre, ¿qué tipo de libros te gusta leer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Lógico y claro"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Apasionado y sensible"
+      }
+    ],
+    "questionName": "¿Cómo suelen describirte quienes te conocen?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿En las multitudes sueles quedarte en un lugar donde no llamas la atención?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Preparo todo con prisas justo antes de salir y llego a la estación casi a la hora de partida... es que soy un poco tranquilo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Hago la maleta con antelación y el día del viaje llego bastante temprano a la estación y espero el primero"
+      }
+    ],
+    "questionName": "Al preparar un viaje largo, ¿cuál se parece más a ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Pecar de abstracto, de modo que las acciones necesarias resultan poco realistas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Fijarme demasiado en los detalles, de modo que mi visión se estrecha"
+      }
+    ],
+    "questionName": "¿Cuál se parece más a ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Una persona muy racional"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Una persona que valora los sentimientos"
+      }
+    ],
+    "questionName": "¿Por cuál de los dos te suelen tomar?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "La afinidad emocional: ser sensible a las necesidades emocionales del otro"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "La afinidad intelectual: compartir ideas importantes y poder debatirlas con objetividad"
+      }
+    ],
+    "questionName": "Al relacionarte con amigos, ¿qué sueles valorar más?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Sí, estar solo me sienta bien"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No, ¡no me dejes solo!"
+      }
+    ],
+    "questionName": "¿Te gusta hacer las cosas solo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Por fuera parezco tradicional, pero por dentro soy abierto y apasionado. Quiero ponerme a prueba"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Por fuera parezco abierto, pero solo quiero ser yo mismo; por dentro soy conservador y tradicional"
+      }
+    ],
+    "questionName": "¿Cuál se parece más a ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "No entiendo ni acepto las relaciones en las que se congenia rápido pero por dentro hay frialdad"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Depende del objetivo de la relación social. Si el objetivo es beneficioso, no me importa"
+      }
+    ],
+    "questionName": "¿Qué opinas de las personas hábiles y encantadoras en las situaciones sociales?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Me gustan las sorpresas y me adapto a los cambios de última hora"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "No me gustan los cambios; busco estabilidad y constancia"
+      }
+    ],
+    "questionName": "¿Cuál se parece más a ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Una persona práctica"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Una persona imaginativa que valora la inspiración"
+      }
+    ],
+    "questionName": "¿Cómo te gustaría que te vieran?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Muchos conocidos y muchos amigos cercanos"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Pocos amigos cercanos y pocos conocidos"
+      }
+    ],
+    "questionName": "¿Qué tipo de relaciones sueles tener?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Prefiero descubrir y vivir cosas bellas"
+      }
+    ],
+    "questionName": "Para ti, ¿resolver problemas es un placer en sí mismo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Cuando estoy en un entorno sin contacto con la gente, siento la alegría de vivir"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Aunque haya algo de ruido, es mejor que estar completamente solo"
+      }
+    ],
+    "questionName": "¿Cuál se parece más a ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No, busco nuevas experiencias"
+      }
+    ],
+    "questionName": "¿Te resulta más cómodo un estilo de vida tradicional?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Ante algo repentino, como que suene el teléfono de golpe, ¿eres de reaccionar de inmediato?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Me mantengo bastante callado y reservado hasta que logro relajarme"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "En general, hablo mucho"
+      }
+    ],
+    "questionName": "En una reunión de antiguos alumnos, ¿cómo sueles actuar?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "A menudo me dejo llevar"
+      }
+    ],
+    "questionName": "¿Sabes controlar bien tus deseos y las tentaciones externas?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Te pasa a menudo que, por pensar demasiado en la posición del otro, la tuya queda difusa?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No, más bien soy de carácter sensible"
+      }
+    ],
+    "questionName": "¿Tiendes a tener una actitud científica ante todo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No suelo mostrar mucho mis emociones"
+      }
+    ],
+    "questionName": "¿Te resulta fácil expresar tus sensaciones y emociones con naturalidad o ponerlas en palabras?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Puntualidad"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Tranquilidad y vivir sin prisas"
+      }
+    ],
+    "questionName": "Elige la palabra que mejor te describa"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Rara vez"
+      }
+    ],
+    "questionName": "¿A veces actúas por impulso?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "De los que primero quieren hacerse una idea del conjunto"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "De los que primero quieren conocer los detalles"
+      }
+    ],
+    "questionName": "Por lo general, ¿qué tipo de persona eres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Siento que siempre tiene que haber una forma mejor de resolver las cosas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Me centro en las personas y las cosas reales; no me gusta mucho perderme en fantasías"
+      }
+    ],
+    "questionName": "¿Cuál se parece más a ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Busco lo original en todo, actúo según mis intereses y no sigo un esquema fijo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Soy tradicional y conservador. No me gusta llamar la atención con excentricidades"
+      }
+    ],
+    "questionName": "¿Cuál se parece más a ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "No, estoy más acostumbrado a la libertad y a hacer lo que me apetece"
+      }
+    ],
+    "questionName": "¿Te alegra ordenar y organizar las cosas?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Sí, que la gente se preocupe por mí me sienta bien"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No, prefiero que no se metan demasiado"
+      }
+    ],
+    "questionName": "¿Te gusta que los demás se preocupen por ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Valoras más el proceso y el método que el resultado a la hora de resolver un problema?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Sueles ir siempre con prisa, como si algo te persiguiera?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Siento cierta reticencia, aunque sea leve"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No me intimido especialmente"
+      }
+    ],
+    "questionName": "Cuando conoces a un desconocido, ¿cómo te sientes normalmente?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Rara vez interrogo o reprocho a los demás; quiero ser tranquilo y tolerante"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No quiero ser un buenazo. Si veo que alguien se equivoca, se lo digo claramente"
+      }
+    ],
+    "questionName": "¿Cuál se parece más a ti?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Un trabajo planificado y con ritmo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Un trabajo flexible y relativamente libre"
+      }
+    ],
+    "questionName": "¿Qué prefieres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Prefieres pasar a la acción enseguida en lugar de sopesar las opciones una y otra vez?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Se te ocurren a menudo ideas nuevas?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Adaptarme a las circunstancias"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Planificar con antelación"
+      }
+    ],
+    "questionName": "Por lo general, ¿cuál de las dos tendencias tienes?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No, prefiero estar solo"
+      }
+    ],
+    "questionName": "¿Los días libres sueles relacionarte con mucha gente, ir a fiestas o ir de compras?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Flujo natural y flexibilidad"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Horarios y organización"
+      }
+    ],
+    "questionName": "¿De qué está llena la vida que eliges?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "¡No solo cinco: diez tampoco es problema!"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "¡Si me lo preguntas de repente, no me acuerdo! No puede ser que tenga tan pocos amigos..."
+      }
+    ],
+    "questionName": "¿Puedes decir enseguida el nombre de cinco amigos?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "«¿No puedes estar un poco más callado?»"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "«¿Por qué no sales un poco de tu mundo?»"
+      }
+    ],
+    "questionName": "¿Qué suelen decirte tus mejores amigos?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Te apasiona descubrir cosas nuevas y entender conceptos nuevos?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Me gusta centrarme en una sola cosa durante un tiempo hasta terminarla"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Me divierte llevar varias cosas a la vez"
+      }
+    ],
+    "questionName": "¿De cuál de los dos tipos eres?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Intento no herir sus sentimientos; si pudiera herirle, no lo digo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Normalmente hablo sin tapujos. Lo correcto es correcto, así que también se lo digo claro a mis amigos"
+      }
+    ],
+    "questionName": "Cuando no estás de acuerdo con la idea de un amigo, ¿qué haces?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Me duele, pero en cuanto lo asumo me recupero enseguida"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Me hundo profundamente en la emoción y me cuesta mucho recuperarme"
+      }
+    ],
+    "questionName": "Cuando te sientes herido o frustrado emocionalmente, ¿qué te pasa?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Sí, así es"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "¿Te gusta disfrutar de tu tiempo libre a solas o relajarte en un ambiente tranquilo en casa?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "No lo creo. Aunque haya amor, las cosas tienen un límite"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Sí lo creo. El amor hace olvidar todo lo desagradable"
+      }
+    ],
+    "questionName": "¿Crees que con amor se puede perdonar todo?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Sí"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Rara vez lloro por esas cosas. Solo lloro cuando me ocurre algo realmente triste"
+      }
+    ],
+    "questionName": "¿Te pasa a menudo que no puedes contener las lágrimas con escenas conmovedoras de la televisión o del cine?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Sí, me gusta una vida relajada"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Me gusta una vida desafiante; siempre me exijo metas altas"
+      }
+    ],
+    "questionName": "¿Te gusta una vida tranquila y sin prisas?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptivo",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Por muy cansado que esté, ordeno antes de descansar"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Suelto el bolso y me dejo caer en la cama directamente"
+      }
+    ],
+    "questionName": "Cuando llegas a casa cansado del trabajo, ¿cuál se parece más a ti?"
+  }
+]

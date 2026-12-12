@@ -2,34 +2,44 @@ import Seo from '../../components/Seo';
 import { BreadcrumbStructuredData } from '../../components/StructuredData';
 import Link from 'next/link';
 import { ArrowLeft, GitCompare, CheckCircle, XCircle, Brain, Briefcase, Heart, HelpCircle } from 'lucide-react';
-import { comparisonDatabase, allComparisonSlugs, type TypeComparison } from '../../data/comparisons';
-import { typeData } from '../../data/types';
+import { allComparisonSlugs } from '../../data/comparisons';
+import { getComparisonDatabase, getTypeData } from '../../data/localized';
+import { locales, normalizeLocale } from '../../i18n/config';
+import { useI18n } from '../../i18n';
+import { seoConfig } from '../../config/seo.config';
 import CognitiveFunctionStack from '../../components/charts/CognitiveFunctionStack';
+import type { TypeComparison } from '../../data/comparisons';
 
-export default function ComparisonPage({ comparison }: { comparison: TypeComparison }) {
-  const type1Data = typeData[comparison.type1];
-  const type2Data = typeData[comparison.type2];
+type ComparisonPageProps = {
+  comparison: TypeComparison;
+  typeNames: Record<string, string>;
+};
+
+export default function ComparisonPage({ comparison, typeNames }: ComparisonPageProps) {
+  const { t, localePath } = useI18n();
+  const type1Name = typeNames[comparison.type1] ?? comparison.type1;
+  const type2Name = typeNames[comparison.type2] ?? comparison.type2;
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-green-50 py-12">
-      <Seo 
-        title={`${comparison.type1} vs ${comparison.type2} の違い | MBTI詳細比較分析`}
-        description={`${comparison.type1}と${comparison.type2}の主要な違いを徹底解説。認知機能、性格特性、キャリア選択、恋愛スタイルの違いを詳しく分析します。`}
+      <Seo
+        title={t('compare.seoTitle', { type1: comparison.type1, type2: comparison.type2 })}
+        description={t('compare.seoDescription', { type1: comparison.type1, type2: comparison.type2 })}
       />
       <BreadcrumbStructuredData
         items={[
-          { name: 'ホーム', url: 'https://mbti-aisho.com/' },
-          { name: 'タイプ比較', url: 'https://mbti-aisho.com/types' },
-          { name: `${comparison.type1} vs ${comparison.type2}`, url: `https://mbti-aisho.com/compare/${comparison.slug}` }
+          { name: t('common.home'), url: `${seoConfig.siteUrl}${localePath('/')}` },
+          { name: t('types.comparisonsTitle'), url: `${seoConfig.siteUrl}${localePath('/types')}` },
+          { name: `${comparison.type1} vs ${comparison.type2}`, url: `${seoConfig.siteUrl}${localePath(`/compare/${comparison.slug}`)}` }
         ]}
       />
-      
+
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Navigation */}
         <div className="mb-8">
           <Link href="/types" className="flex items-center text-blue-600 hover:text-blue-700 transition-colors">
             <ArrowLeft className="w-4 h-4 mr-2" />
-            タイプ一覧に戻る
+            {t('common.backToTypes')}
           </Link>
         </div>
 
@@ -43,21 +53,21 @@ export default function ComparisonPage({ comparison }: { comparison: TypeCompari
               <div className="w-32 h-20 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center shadow-lg hover:scale-105 transition-transform">
                 <span className="text-3xl font-bold text-white">{comparison.type1}</span>
               </div>
-              <p className="text-sm text-gray-600 mt-2 text-center group-hover:text-blue-600">{type1Data?.name}</p>
+              <p className="text-sm text-gray-600 mt-2 text-center group-hover:text-blue-600">{type1Name}</p>
             </Link>
-            
+
             <div className="text-3xl font-bold text-gray-400">VS</div>
-            
+
             <Link href={`/type/${comparison.type2.toLowerCase()}`} className="group">
               <div className="w-32 h-20 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center shadow-lg hover:scale-105 transition-transform">
                 <span className="text-3xl font-bold text-white">{comparison.type2}</span>
               </div>
-              <p className="text-sm text-gray-600 mt-2 text-center group-hover:text-green-600">{type2Data?.name}</p>
+              <p className="text-sm text-gray-600 mt-2 text-center group-hover:text-green-600">{type2Name}</p>
             </Link>
           </div>
-          
+
           <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-            {comparison.type1} と {comparison.type2} の違い
+            {t('compare.title', { type1: comparison.type1, type2: comparison.type2 })}
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             {comparison.summary}
@@ -69,7 +79,7 @@ export default function ComparisonPage({ comparison }: { comparison: TypeCompari
           <div className="bg-gradient-to-r from-blue-600 to-green-600 p-6">
             <h2 className="text-2xl font-bold text-white flex items-center">
               <GitCompare className="w-6 h-6 mr-3" />
-              主要な違い一覧
+              {t('compare.mainDifferences')}
             </h2>
           </div>
           <div className="p-6">
@@ -97,21 +107,21 @@ export default function ComparisonPage({ comparison }: { comparison: TypeCompari
         <div className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-8 shadow-lg mb-8 border border-purple-100">
           <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center">
             <Brain className="w-6 h-6 mr-3 text-purple-600" />
-            認知機能の違い
+            {t('compare.cognitiveStack')}
           </h2>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             <div className="bg-white rounded-xl p-6">
               <CognitiveFunctionStack type={comparison.type1} functions={comparison.cognitiveFunctions.type1Stack} />
             </div>
-            
+
             <div className="bg-white rounded-xl p-6">
               <CognitiveFunctionStack type={comparison.type2} functions={comparison.cognitiveFunctions.type2Stack} />
             </div>
           </div>
-          
+
           <div className="bg-white rounded-xl p-6">
-            <h3 className="font-bold text-purple-900 mb-3">機能の違いによる影響</h3>
+            <h3 className="font-bold text-purple-900 mb-3">{t('compare.cognitiveAnalysis')}</h3>
             <p className="text-gray-700 leading-relaxed">{comparison.cognitiveFunctions.analysis}</p>
           </div>
         </div>
@@ -120,12 +130,12 @@ export default function ComparisonPage({ comparison }: { comparison: TypeCompari
         <div className="bg-white rounded-2xl p-8 shadow-lg mb-8 border border-gray-100">
           <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center">
             <Briefcase className="w-6 h-6 mr-3 text-blue-600" />
-            職業選択の違い
+            {t('compare.careerDifferences')}
           </h2>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             <div>
-              <h3 className="font-bold text-blue-900 mb-3">{comparison.type1} 向きの職業</h3>
+              <h3 className="font-bold text-blue-900 mb-3">{comparison.type1} · {t('typeDetail.careersTitle')}</h3>
               <ul className="space-y-2">
                 {comparison.careerDifferences.type1Careers.map((career, idx) => (
                   <li key={idx} className="flex items-start">
@@ -135,9 +145,9 @@ export default function ComparisonPage({ comparison }: { comparison: TypeCompari
                 ))}
               </ul>
             </div>
-            
+
             <div>
-              <h3 className="font-bold text-green-900 mb-3">{comparison.type2} 向きの職業</h3>
+              <h3 className="font-bold text-green-900 mb-3">{comparison.type2} · {t('typeDetail.careersTitle')}</h3>
               <ul className="space-y-2">
                 {comparison.careerDifferences.type2Careers.map((career, idx) => (
                   <li key={idx} className="flex items-start">
@@ -148,9 +158,9 @@ export default function ComparisonPage({ comparison }: { comparison: TypeCompari
               </ul>
             </div>
           </div>
-          
+
           <div className="bg-gray-50 rounded-xl p-6">
-            <h3 className="font-bold text-gray-900 mb-3">共通する適職分野</h3>
+            <h3 className="font-bold text-gray-900 mb-3">{t('compare.overlap')}</h3>
             <div className="flex flex-wrap gap-2 mb-4">
               {comparison.careerDifferences.overlap.map((career, idx) => (
                 <span key={idx} className="px-4 py-2 bg-white rounded-lg text-sm text-gray-700 border border-gray-200">
@@ -166,23 +176,23 @@ export default function ComparisonPage({ comparison }: { comparison: TypeCompari
         <div className="bg-gradient-to-br from-pink-50 to-red-50 rounded-2xl p-8 shadow-lg mb-8 border border-pink-100">
           <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center">
             <Heart className="w-6 h-6 mr-3 text-pink-600" />
-            恋愛スタイルの違い
+            {t('compare.relationshipStyle')}
           </h2>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             <div className="bg-white rounded-xl p-6">
-              <h3 className="font-bold text-blue-900 mb-3">{comparison.type1} の恋愛スタイル</h3>
+              <h3 className="font-bold text-blue-900 mb-3">{comparison.type1} · {t('pair.love')}</h3>
               <p className="text-sm text-gray-700 leading-relaxed">{comparison.relationshipStyle.type1Style}</p>
             </div>
-            
+
             <div className="bg-white rounded-xl p-6">
-              <h3 className="font-bold text-green-900 mb-3">{comparison.type2} の恋愛スタイル</h3>
+              <h3 className="font-bold text-green-900 mb-3">{comparison.type2} · {t('pair.love')}</h3>
               <p className="text-sm text-gray-700 leading-relaxed">{comparison.relationshipStyle.type2Style}</p>
             </div>
           </div>
-          
+
           <div className="bg-white rounded-xl p-6">
-            <h3 className="font-bold text-pink-900 mb-3">比較ポイント</h3>
+            <h3 className="font-bold text-pink-900 mb-3">{t('compare.mainDifferences')}</h3>
             <p className="text-sm text-gray-700 leading-relaxed">{comparison.relationshipStyle.comparison}</p>
           </div>
         </div>
@@ -191,7 +201,7 @@ export default function ComparisonPage({ comparison }: { comparison: TypeCompari
         <div className="bg-yellow-50 rounded-2xl p-8 shadow-lg mb-8 border border-yellow-200">
           <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center">
             <XCircle className="w-6 h-6 mr-3 text-yellow-600" />
-            よくある誤解
+            {t('compare.misconceptions')}
           </h2>
           <ul className="space-y-3">
             {comparison.commonMisconceptions.map((misconception, idx) => (
@@ -209,7 +219,7 @@ export default function ComparisonPage({ comparison }: { comparison: TypeCompari
         <div className="bg-white rounded-2xl p-8 shadow-lg mb-8 border border-gray-100">
           <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center">
             <HelpCircle className="w-6 h-6 mr-3 text-blue-600" />
-            自分がどちらのタイプか見分ける方法
+            {t('compare.howToDistinguish')}
           </h2>
           <div className="space-y-6">
             {comparison.howToDistinguish.map((item, idx) => (
@@ -230,41 +240,41 @@ export default function ComparisonPage({ comparison }: { comparison: TypeCompari
 
         {/* Related Links */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-          <Link 
+          <Link
             href={`/type/${comparison.type1.toLowerCase()}`}
             className="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-blue-100"
           >
-            <h3 className="font-bold text-blue-900 mb-2">{comparison.type1} タイプの詳細</h3>
-            <p className="text-sm text-gray-600">{type1Data?.name}の特徴、強み、適職などを詳しく見る</p>
+            <h3 className="font-bold text-blue-900 mb-2">{t('typeDetail.typeDetailLink', { type: comparison.type1 })}</h3>
+            <p className="text-sm text-gray-600">{type1Name}</p>
           </Link>
-          
-          <Link 
+
+          <Link
             href={`/type/${comparison.type2.toLowerCase()}`}
             className="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-green-100"
           >
-            <h3 className="font-bold text-green-900 mb-2">{comparison.type2} タイプの詳細</h3>
-            <p className="text-sm text-gray-600">{type2Data?.name}の特徴、強み、適職などを詳しく見る</p>
+            <h3 className="font-bold text-green-900 mb-2">{t('typeDetail.typeDetailLink', { type: comparison.type2 })}</h3>
+            <p className="text-sm text-gray-600">{type2Name}</p>
           </Link>
         </div>
 
         {/* CTA */}
         <div className="text-center bg-gradient-to-r from-blue-600 to-green-600 rounded-2xl p-8 text-white">
-          <h3 className="text-2xl font-bold mb-4">あなたのMBTIタイプを診断しましょう</h3>
+          <h3 className="text-2xl font-bold mb-4">{t('compare.ctaTitle')}</h3>
           <p className="text-blue-100 mb-6">
-            無料診断で自分の性格タイプを正確に知り、より深い自己理解を得ましょう
+            {t('compare.ctaSubtitle')}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/diagnostics"
               className="inline-block px-8 py-3 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-50 transition-colors"
             >
-              診断を始める
+              {t('compare.ctaButton')}
             </Link>
             <Link
               href="/types"
               className="inline-block px-8 py-3 bg-transparent border-2 border-white text-white font-semibold rounded-lg hover:bg-white/10 transition-colors"
             >
-              他のタイプを見る
+              {t('common.allTypes')}
             </Link>
           </div>
         </div>
@@ -274,24 +284,30 @@ export default function ComparisonPage({ comparison }: { comparison: TypeCompari
 }
 
 export async function getStaticPaths() {
-  const paths = allComparisonSlugs.map(slug => ({
-    params: { slug }
-  }));
-  
+  const paths = locales.flatMap((locale) =>
+    allComparisonSlugs.map((slug) => ({ params: { slug }, locale }))
+  );
   return { paths, fallback: false };
 }
 
-export async function getStaticProps({ params }: { params: { slug: string } }) {
-  const comparison = comparisonDatabase[params.slug];
-  
+export async function getStaticProps({ params, locale }: { params: { slug: string }; locale?: string }) {
+  const activeLocale = normalizeLocale(locale);
+  const comparison = getComparisonDatabase(activeLocale)[params.slug];
+
   if (!comparison) {
     return { notFound: true };
   }
-  
+
+  const typeData = getTypeData(activeLocale);
+  const typeNames: Record<string, string> = {};
+  for (const type of Object.keys(typeData)) {
+    typeNames[type] = typeData[type]?.name ?? type;
+  }
+
   return {
     props: {
-      comparison
-    }
+      comparison,
+      typeNames,
+    },
   };
 }
-

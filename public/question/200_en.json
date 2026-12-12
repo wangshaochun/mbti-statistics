@@ -1,0 +1,3402 @@
+[
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "A life with goals"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "A life open to infinite possibilities"
+      }
+    ],
+    "questionName": "Which do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Wonder why there is only this one, and whether a bird brought the seed from far away"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Observe and touch the rare tree closely, and take a photo for the record if possible"
+      }
+    ],
+    "questionName": "When you find a rare tree on a picnic, what do you do?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Follow logic first, then my feelings"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Follow my feelings first, then logic"
+      }
+    ],
+    "questionName": "How do you tend to make decisions?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Ghost"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "The documentary An Inconvenient Truth"
+      }
+    ],
+    "questionName": "Which movie do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Directly apply methods proven effective"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Analyze what the problem is and what unresolved difficulties remain"
+      }
+    ],
+    "questionName": "Do you have a habit of directly applying methods proven effective, or of analyzing what the problem is and what unresolved difficulties remain?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Feel bored and as if I am wasting my life"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Enjoy the free time"
+      }
+    ],
+    "questionName": "When you have nothing to do, what do you do?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Yes, I do not understand why people are so into them"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No, I like lively gatherings"
+      }
+    ],
+    "questionName": "Do you often feel that parties and other social activities are unnecessary?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "It feels very good"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "I prefer hearing opposing opinions because they are more beneficial to me"
+      }
+    ],
+    "questionName": "About being praised:"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "A harmonious, comfortable atmosphere"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "A competitive, challenging atmosphere"
+      }
+    ],
+    "questionName": "What kind of atmosphere do you like working in?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Creative problems"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Everyday problems"
+      }
+    ],
+    "questionName": "Which would you rather face?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "I will think about it when the time comes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "I have to be prepared"
+      }
+    ],
+    "questionName": "Which is closer to your catchphrase?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "An abstract, broad perspective"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "A concrete, realistic description"
+      }
+    ],
+    "questionName": "Relatively speaking, which do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "An intelligent, quick-witted person"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "A calm, grounded person"
+      }
+    ],
+    "questionName": "Which person is more attractive to you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Naturally start talking to the person next to me"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Not talking feels awkward, but I do not know what to say"
+      }
+    ],
+    "questionName": "At a banquet, what do you do?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "I. M. Pei (architect)"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Edison"
+      }
+    ],
+    "questionName": "Choose the person you like relatively more"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Full of passion, with many ideas and inspiration"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Meticulous, perfect, accurate, and reliable"
+      }
+    ],
+    "questionName": "At work, which side do you show more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Strategy and long-term benefits"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Common-sense results"
+      }
+    ],
+    "questionName": "Which do you value more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "With tradition, I follow the principle of discarding the bad parts and adopting the good parts"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "I have to admit that I am unconsciously bound by traditional thinking, but I also benefit from it"
+      }
+    ],
+    "questionName": "Which situation applies to you more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "What something is"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Why it happens"
+      }
+    ],
+    "questionName": "What do you have a habit of paying more attention to?"
+  },
+  {
+    "questionDescription": "",
+    "記述式": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "I would feel good. A packed schedule feels fulfilling."
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "I would feel bad. It feels like being constrained."
+      }
+    ],
+    "questionName": "If your life were full of schedules, what would you do?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "No, I prefer to look to the future"
+      }
+    ],
+    "questionName": "Do you think only those who grasp the present are wise?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Original, fresh ways of expression"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "The author explaining their intent clearly"
+      }
+    ],
+    "questionName": "When reading for leisure, which do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Go out as soon as the thought occurs to me"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Think about where to go, when to return, what to bring, and so on before setting out"
+      }
+    ],
+    "questionName": "When you want to go for a walk, what do you usually do?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Someone good at livening up the atmosphere"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Someone who does not talk much and participates more as an observer"
+      }
+    ],
+    "questionName": "Among many people, what kind of person are you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Improvising"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Following rules"
+      }
+    ],
+    "questionName": "Which are you better at?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "I like it"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "I am reluctant"
+      }
+    ],
+    "questionName": "Does the idea of listing things to do on the weekend suit you, or are you reluctant?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "They should think about the true meaning of life"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "They should steadily work and study"
+      }
+    ],
+    "questionName": "How do you think people should be?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "An imaginative person who is not satisfied with the status quo"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "A reality-focused, traditional, conservative person"
+      }
+    ],
+    "questionName": "What kind of person usually gets along well with you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "I often start in a panic at the last moment"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "I have basically completed the task. I have a habit of starting early"
+      }
+    ],
+    "questionName": "As the deadline approaches, what are you like?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Hawks (advocating a clear, strong stance in negotiations)"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Doves (advocating a flexible, gentle stance in negotiations)"
+      }
+    ],
+    "questionName": "If you had to choose between hawks and doves, which would you lean toward?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "I feel very uncomfortable"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "I do not mind. I never liked attending events anyway"
+      }
+    ],
+    "questionName": "How do you feel when you later learn that you were not invited to an event?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "A sharp-thinking, very intelligent person"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "A practical person with plenty of common sense"
+      }
+    ],
+    "questionName": "What kind of person attracts you more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "My intuition"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "My direct observations and existing experience"
+      }
+    ],
+    "questionName": "Which do you tend to trust?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Judge in light of laws and regulations"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Consider people's feelings and opinions"
+      }
+    ],
+    "questionName": "When making decisions, which do you consider more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "The analytical type: think through every possibility before problems arise"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "The optimistic type: enjoying everyday life is most important"
+      }
+    ],
+    "questionName": "In life, which are you closer to?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Let my thoughts wander and associate freely"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Like to observe things in detail"
+      }
+    ],
+    "questionName": "When you are free, what do you do?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Do it in a generally accepted way"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Do it in my own way"
+      }
+    ],
+    "questionName": "When doing something that many people do, which do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Thinking about tomorrow's schedule before bed helps me sleep peacefully"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Thinking about what to do tomorrow before bed makes me feel pressured and I sleep poorly"
+      }
+    ],
+    "questionName": "Which tendency do you have?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "I do not mind"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "I get very angry"
+      }
+    ],
+    "questionName": "How do you react when criticized as odd or not normal?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Handwork such as embroidery or carving"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Little inventions"
+      }
+    ],
+    "questionName": "Choose the hobby you prefer"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Rich and dynamic, disliking systems and constraints, preferring quick reactions"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Calm, steady in work, and able to cooperate with those around me"
+      }
+    ],
+    "questionName": "What do you think your basic traits are?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "When I am free and unrestrained"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "When I am following work instructions"
+      }
+    ],
+    "questionName": "In what situation is your work state better?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "So abstract that I can become unrealistic in the follow-up actions needed"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "So cautious that I can lose sight of the bigger picture"
+      }
+    ],
+    "questionName": "Which applies to you more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Inferring other things from one thing and applying it"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Seeing through details"
+      }
+    ],
+    "questionName": "Which ability do you value more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Things certain and tangible"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Inspiration and reasoning"
+      }
+    ],
+    "questionName": "Relatively speaking, which do you trust more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "As a practical person"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "As an intellectual person"
+      }
+    ],
+    "questionName": "How would you like to be seen?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "When people need emotional support"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "When people are being illogical"
+      }
+    ],
+    "questionName": "Which do you tend to notice more easily?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Spend time alone"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Spend time with someone"
+      }
+    ],
+    "questionName": "Most of the time, which are you usually?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Often sleep until noon and eat only two meals a day"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Get up early and keep a regular routine of three meals a day"
+      }
+    ],
+    "questionName": "How do you usually spend weekends and vacations?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "As a practical person"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "As a talented person"
+      }
+    ],
+    "questionName": "How would you like to be thought of?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "A well-regulated, unobtrusive person"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "A person who goes their own way"
+      }
+    ],
+    "questionName": "Which do you envy more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Second or third speaker (reacting quickly to the opposing side's arguments)"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "First speaker (building and presenting our case)"
+      }
+    ],
+    "questionName": "When participating in a debate competition, which role would you like?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Exploring the essence of things"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Fully understanding and controlling the current situation"
+      }
+    ],
+    "questionName": "Which description applies to you more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Take the initiative to introduce them to each other"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No, I usually wait to be introduced and rarely introduce people myself"
+      }
+    ],
+    "questionName": "While walking in town with a friend, another friend approaches. What do you do?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Sometimes I use socially adept strategies such as white lies"
+      }
+    ],
+    "questionName": "Do you have a habit of always facing every situation honestly?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Material wealth that brings practical utility and improves quality of life"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Spiritual wealth such as knowledge, culture, and a high state of life"
+      }
+    ],
+    "questionName": "If you had to choose one, which would you choose?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Someone who does not attend to small matters can never achieve great things"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "To succeed in the world, one must appear foolish while possessing great wisdom"
+      }
+    ],
+    "questionName": "Which proverb do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Most of the time I live in the present moment and rarely look back at the past or think about the distant future"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Most of the time I think about essential questions such as what the meaning of life is"
+      }
+    ],
+    "questionName": "Which is closer to you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Something persuasive"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Something moving"
+      }
+    ],
+    "questionName": "Which words resonate with you more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Someone who always has new ideas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "A grounded person"
+      }
+    ],
+    "questionName": "What kind of friend do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "A kind-hearted person"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "A resolute person who does not easily compromise"
+      }
+    ],
+    "questionName": "How would you like to be seen?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "One of the first people to try it"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Not very interested"
+      }
+    ],
+    "questionName": "When something starts to become popular, what are you usually like?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Value emotions over logic"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Value logic over emotions"
+      }
+    ],
+    "questionName": "Which tendency do you have?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Intellectual compatibility: sharing important ideas, objective discussion and debate"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Emotional compatibility"
+      }
+    ],
+    "questionName": "When socializing with friends, which do you tend to value more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Someone good at heart but often inconsistent in words and actions"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Someone sharp-tongued but always logical"
+      }
+    ],
+    "questionName": "What kind of person would you like to work with?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Being original"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Following convention"
+      }
+    ],
+    "questionName": "In your lifestyle, which do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Flexible"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Planned"
+      }
+    ],
+    "questionName": "At home and at work, how would you like things to be?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Rigorous investigation of details"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Understanding the past and future by observing the present"
+      }
+    ],
+    "questionName": "Which way of thinking do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Warren Buffett"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Steve Jobs"
+      }
+    ],
+    "questionName": "Choose the person you like more"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Freelancing, where I can allocate my time freely"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "A job with fixed working hours"
+      }
+    ],
+    "questionName": "Which do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Being enterprising and always taking on new challenges"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Being steady and advancing step by step"
+      }
+    ],
+    "questionName": "Which do you think is more important?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "I feel energized"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "I am often exhausted both mentally and physically"
+      }
+    ],
+    "questionName": "How do you feel when you are with many people?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Put my phone on silent and focus on the task at hand. I dislike being interrupted by calls"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Sometimes check social media and adjust myself moderately. I do not want to be too tense"
+      }
+    ],
+    "questionName": "When working, which are you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "New ideas constantly come to mind, and I think there must be better ways to solve things"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Focus on real people and things"
+      }
+    ],
+    "questionName": "What do you do?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Sharp and concise; my catchphrase is 'I think...'"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Emotional; 'I want...'"
+      }
+    ],
+    "questionName": "Which way of speaking is closer to you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "A person with rich common sense and experience"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "A person who reacts very quickly and is highly intelligent"
+      }
+    ],
+    "questionName": "Which do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "I want to take a leading role in relationships"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Go with the flow, reserved, and relatively passive"
+      }
+    ],
+    "questionName": "In interpersonal relationships, which are you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "No"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Yes"
+      }
+    ],
+    "questionName": "Do you need challenging, highly skilled work?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "A competitive, logical person"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "A gentle person"
+      }
+    ],
+    "questionName": "How do your colleagues see you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Value realism and common sense"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Value imagination and novelty"
+      }
+    ],
+    "questionName": "Usually, which are you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Plato"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Li Ka-shing (businessman)"
+      }
+    ],
+    "questionName": "Which person do you respect more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "I warm up to people quickly"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "I am quiet and reserved"
+      }
+    ],
+    "questionName": "Usually, which are you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Traditional and conservative; I dislike being eccentric"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "I pursue individuality in everything, follow my own interests completely, and have no fixed form"
+      }
+    ],
+    "questionName": "Which applies to you more?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "I feel negative pressure"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "The pressure helps me do better work"
+      }
+    ],
+    "questionName": "How is working according to a progress chart for you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "According to my experience..."
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "According to my reasoning..."
+      }
+    ],
+    "questionName": "When working with others, which way of speaking do you dislike?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "An extraordinary person with exceptional talent"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "A practical, grounded person"
+      }
+    ],
+    "questionName": "What kind of person would you like to be?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Foreseeing what is about to happen"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Dealing with real situations"
+      }
+    ],
+    "questionName": "Which are you better at?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Success depends on excellent time management"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Haste makes waste"
+      }
+    ],
+    "questionName": "Which proverb do you prefer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Suppose that..."
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Experience shows that..."
+      }
+    ],
+    "questionName": "Which catchphrase do you use often?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "descriptive",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "I remember them clearly"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "I tend to forget them, but I am never vague about important matters"
+      }
+    ],
+    "questionName": "In daily life, how do you usually handle the small things you need to do?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you often feel that other people's suffering is none of your business?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Are you someone who likes to plan for the future?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Are you someone with boundless passion and enthusiasm for life?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "In certain moods, do you often become confused, daydream, and neglect your work?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you think most people are basically well-intentioned?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you find it impossible to take an interest in things that have no form?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you have a habit of thoroughly investigating everything and taking a skeptical attitude?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you believe that loyalty is far more important than ability?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you often doubt the sincere motives of people who are unexpectedly kind to you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you value the process and method of solving a problem more than the result?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you like predicting trends?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "When you think about something, do you rarely think about how it will unfold afterward and instead focus more on the current situation?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Would you rather live in a lively downtown than a quiet suburb?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you like military-like order and norms?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you always use right and wrong as the principle for handling problems?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Are you poor at telling jokes or funny stories?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you feel very comfortable only when there are many people around?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Is silence very important to you, and are noisy environments unsuitable for you?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you like talking about macro topics such as situations and trends?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you inwardly think you are smarter than ordinary people and look down on them?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you think problems that cannot be solved by reason must sometimes be handled by relying on authority?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "In most cases, can you stay rational without being controlled by emotions?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Would you rather be a social scientist than a mechanical engineer?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you not care much when others are treated unfairly?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you often get emotional and become unable to pull yourself out of it?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Are you a person who is easy for others to see and understand?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Can you maintain mental vitality even in situations that are not going well?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you want to be different from others?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you sometimes become sentimental?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Are you a person with a strong sense of purpose (results-oriented)?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "When talking with a friend you have just met, do others around you sometimes think you have known each other for a long time?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Does your interest in people or things change easily?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you prefer statistical data and materials over speculation?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Because change is always faster than plans, do you tend not to make plans?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Can you concentrate on work even amid disharmony?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "In the eyes of close friends, are you a talkative person?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you sincerely feel that interpersonal relationships are mentally and physically exhausting?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you become uneasy when you suddenly become the center of attention in public?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you feel that visible, touchable things are more certain than theories and laws?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do friends often wonder why you are so full of energy?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you have a talent for seeing the essence of a problem at a glance?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you often encourage friends who are feeling down and give them positive energy?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you often feel bewildered by the complex situations you encounter in life?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "When your friends are not going out on the weekend, do you always coax them to do activities outside together?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you often volunteer compliments to others?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you like to verify things yourself?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do changes in the weather or environment often affect your mood?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you like working in a fact-based atmosphere and dislike ambiguous interpersonal relationships?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you have a habit of thoroughly investigating things? If there is something you do not understand, do you try to understand it somehow, otherwise an unresolved discomfort lingers?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you avoid sacrificing your own interests for the benefit of the group you belong to?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do emotional factors rarely influence your decisions?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Are you good at controlling your facial expressions?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you feel that most interpersonal relationships are very mentally and physically draining, and that you need to secure time to rest and recharge?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "If you had to stay at home alone all day, would you feel unbearably bored?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you prefer an orderly life to a free-spirited one?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you have a habit of drawing energy from your surroundings and absorbing other people's good vibes, so you need a lot of socializing?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do friends often call you to confide their troubles?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you long for a free life rather than being bound by set rules?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Are you a person who often goes to parties, dances, and other social occasions?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "yes/no",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Yes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "No"
+      }
+    ],
+    "questionName": "Do you want to be the center of everyone's attention?"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Reserved, respecting personal space"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Talkative, outspoken and open"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Conceptual matters"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Existing concrete matters"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Empathy, putting yourself in others' shoes"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Intellect and judgment"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Harsh criticism"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Encouragement"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Objective"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Kind"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Hard to focus on one thing"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Can focus on one thing and dislike being interrupted"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "People who know me usually know what is important to me"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "I do not tell people other than those close to me what is important to me"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Sociable"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Keeping distance"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Businesslike"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Approachable"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Inner world"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Outer world"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Strict and disciplined"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Enthusiastic"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Planning strategy"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Adapting to circumstances"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Strategy"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Execution"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Perfectly orderly"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Unfussy"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Orderly"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Free-spirited"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Enthusiastic"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Tranquil"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Full of passion and affinity, but sometimes emotional"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Rarely shows passion and seldom becomes emotional"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Listening to the sounds of nature"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Blending into the urban crowd"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Foresight"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Experience"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Fresh and adventurous"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Constant and steady"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Usually think while speaking"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Usually think before speaking"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Punctual but lacking novelty"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Full of inspiration but with no sense of time"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Moving"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Convincing"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Suddenly try something and see what happens"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Want to know what will happen before trying something"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "N",
+        "answerName": "Far-sighted"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "S",
+        "answerName": "Meticulous about details"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Maximizing utility"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Exploration and adventure"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Habit of pursuing ultimate perfection"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Focus on grasping the general direction"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "A quiet, reserved person"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "A sociable person"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Passion"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Calm"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Statement"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Concept"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Gentle and values friendship"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Steady and values the big picture"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Firmness"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Loyalty"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Often attend social occasions and behave actively"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Prefer a quiet, reserved lifestyle"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Known"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Unknown"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Planned"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Haphazard"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Consider other new ideas"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Want to proceed according to plan"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Execution"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Innovation"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "All sounds have fallen silent"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Busy traffic and lively crowds"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Value efficiency and results"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Value humanity"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "E",
+        "answerName": "Party"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "I",
+        "answerName": "Reading"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Literal"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Metaphorical"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Orderly"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Nimble and flexible"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "Diligent"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "Clever"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Good at seeking challenges amid change"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Has a habit of advancing step by step"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "Speak and act cautiously"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "Good at expressing myself and proactive in communication"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Capture the wonderful moments of life"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Explore the meaning and truth of life"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "Concrete"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "Abstract"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "P",
+        "answerName": "Want flexible work that brings passion"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "J",
+        "answerName": "Want orderly, structured work"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "T",
+        "answerName": "Wise"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "F",
+        "answerName": "Charming"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "word pair",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "F",
+        "answerName": "Human feelings"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "T",
+        "answerName": "Principles"
+      }
+    ],
+    "questionName": "Choose the word that better describes you"
+  }
+]
