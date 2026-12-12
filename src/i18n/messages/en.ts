@@ -7,6 +7,8 @@ export const en: Record<keyof JaMessages, string> = {
   // Common
   'common.siteName': 'MBTI Compatibility Guide',
   'common.siteTagline': '16-Type Personality Analysis & Compatibility',
+  'common.brandShort': 'MBTI Guide',
+  'common.headerTagline': '16 Types · Compatibility',
   'common.footerSiteName': 'MBTI Compatibility Guide',
   'common.home': 'Home',
   'common.backHome': 'Back to Home',
@@ -35,11 +37,11 @@ export const en: Record<keyof JaMessages, string> = {
   'common.no': 'No',
 
   // Navigation
-  'nav.types': 'MBTI Types',
+  'nav.types': 'Types',
   'nav.compatibility': 'Compatibility',
   'nav.statistics': 'Statistics',
-  'nav.characters': 'Character Analysis',
-  'nav.diagnostics': 'Personality Tests',
+  'nav.characters': 'Characters',
+  'nav.diagnostics': 'Tests',
   'nav.careers': 'Careers',
   'nav.faq': 'FAQ',
   'nav.blog': 'Blog',

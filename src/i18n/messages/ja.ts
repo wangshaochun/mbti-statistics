@@ -2,6 +2,8 @@ export const ja = {
   // Common
   'common.siteName': 'MBTI相性診断ガイド',
   'common.siteTagline': '16タイプ性格分析・相性',
+  'common.brandShort': 'MBTI診断ガイド',
+  'common.headerTagline': '16タイプ性格分析・相性',
   'common.footerSiteName': 'MBTI診断ガイド',
   'common.home': 'ホーム',
   'common.backHome': 'ホームに戻る',

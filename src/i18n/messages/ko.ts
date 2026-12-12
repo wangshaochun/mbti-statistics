@@ -4,6 +4,8 @@ export const ko: { [K in keyof JaMessages]: string } = {
   // Common
   'common.siteName': 'MBTI 궁합 가이드',
   'common.siteTagline': '16가지 성격 분석 · 궁합',
+  'common.brandShort': 'MBTI 궁합 가이드',
+  'common.headerTagline': '16유형 성격 분석 · 궁합',
   'common.footerSiteName': 'MBTI 궁합 가이드',
   'common.home': '홈',
   'common.backHome': '홈으로 돌아가기',

@@ -4,6 +4,8 @@ export const es: JaMessages = {
   // Common
   'common.siteName': 'Guía de Compatibilidad MBTI',
   'common.siteTagline': 'Análisis de personalidad y compatibilidad de los 16 tipos',
+  'common.brandShort': 'Guía MBTI',
+  'common.headerTagline': '16 tipos · Compatibilidad',
   'common.footerSiteName': 'Guía de Compatibilidad MBTI',
   'common.home': 'Inicio',
   'common.backHome': 'Volver al inicio',

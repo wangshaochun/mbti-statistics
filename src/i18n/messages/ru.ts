@@ -4,6 +4,8 @@ export const ru: JaMessages = {
   // Common
   'common.siteName': 'Гид по совместимости MBTI',
   'common.siteTagline': 'Анализ личности по 16 типам и совместимость',
+  'common.brandShort': 'MBTI Гид',
+  'common.headerTagline': '16 типов · Совместимость',
   'common.footerSiteName': 'Гид по совместимости MBTI',
   'common.home': 'Главная',
   'common.backHome': 'На главную',

@@ -4,6 +4,8 @@ export const zh: JaMessages = {
   // Common
   'common.siteName': 'MBTI 性格匹配指南',
   'common.siteTagline': '16 型人格分析与匹配',
+  'common.brandShort': 'MBTI 指南',
+  'common.headerTagline': '16型人格 · 性格匹配',
   'common.footerSiteName': 'MBTI 性格匹配指南',
   'common.home': '首页',
   'common.backHome': '返回首页',

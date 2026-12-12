@@ -12,7 +12,6 @@ import {
   TestTube,
   BookOpen,
   Briefcase,
-  HelpCircle,
   Globe,
   Check,
 } from 'lucide-react';
@@ -32,7 +31,6 @@ const Header = () => {
     { path: '/characters', label: t('nav.characters'), icon: Gamepad2 },
     { path: '/diagnostics', label: t('nav.diagnostics'), icon: TestTube },
     { path: '/careers', label: t('nav.careers'), icon: Briefcase },
-    { path: '/faq', label: t('nav.faq'), icon: HelpCircle },
     { path: '/blog', label: t('nav.blog'), icon: BookOpen },
   ];
 
@@ -89,28 +87,28 @@ const Header = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2 group">
+          <Link href="/" className="flex flex-shrink-0 items-center space-x-2 group">
             <div className="w-12 h-12 bg-[#4FC3F7] border-2 border-gray-900 rounded-xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] flex items-center justify-center group-hover:-translate-y-1 transition-transform">
               <Users className="w-7 h-7 text-gray-900" />
             </div>
             <div className="hidden sm:block">
-              <h4 className="text-xl font-bold text-gray-900">{t('common.siteName')}</h4>
-              <p className="text-xs text-gray-500">{t('common.siteTagline')}</p>
+              <h4 className="text-lg font-bold leading-tight text-gray-900 whitespace-nowrap">{t('common.brandShort')}</h4>
+              <p className="text-[11px] leading-tight text-gray-500 whitespace-nowrap">{t('common.headerTagline')}</p>
             </div>
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden xl:flex items-center space-x-1">
+          <nav className="hidden xl:flex items-center space-x-0.5">
             {navigationItems.map((item) => {
               const Icon = item.icon;
               return (
                 <Link
                   key={item.path}
                   href={item.path}
-                  className="flex items-center space-x-1 px-3 py-2 rounded-lg text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors"
+                  className="flex flex-shrink-0 items-center space-x-1 px-2.5 py-2 rounded-lg text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors"
                 >
-                  <Icon className="w-4 h-4" />
-                  <span className="text-sm font-medium">{item.label}</span>
+                  <Icon className="w-4 h-4 flex-shrink-0" />
+                  <span className="text-[13px] font-medium whitespace-nowrap">{item.label}</span>
                 </Link>
               );
             })}
@@ -120,7 +118,7 @@ const Header = () => {
               <button
                 type="button"
                 onClick={() => setIsLanguageOpen((open) => !open)}
-                className="flex items-center space-x-1 rounded-lg border border-gray-200 px-3 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50"
+                className="flex flex-shrink-0 items-center space-x-1 rounded-lg border border-gray-200 px-2.5 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50"
                 aria-label={t('common.switchLanguage')}
                 aria-expanded={isLanguageOpen}
               >
