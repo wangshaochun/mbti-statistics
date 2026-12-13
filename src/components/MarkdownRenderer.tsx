@@ -15,6 +15,27 @@ const isInternalLink = (href?: string) => {
   return false;
 };
 
+const MarkdownParagraph: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <p className="text-gray-800 leading-relaxed mb-4 text-base">{children}</p>
+);
+
+/**
+ * Raw HTML in imported articles frequently contains `<li><p>…</p></li>`.
+ * Unwrap those paragraphs so list items stay on one line instead of
+ * rendering the paragraph block and its bottom margin inside the bullet.
+ */
+function unwrapParagraphs(children: React.ReactNode): React.ReactNode {
+  return React.Children.map(children, (child) => {
+    if (
+      React.isValidElement<{ children?: React.ReactNode }>(child) &&
+      child.type === MarkdownParagraph
+    ) {
+      return child.props.children;
+    }
+    return child;
+  });
+}
+
 const MarkdownRenderer: React.FC<MarkdownRendererProps> = ({ content }) => {
   return (
     <div className="prose prose-lg max-w-none">
@@ -45,11 +66,7 @@ const MarkdownRenderer: React.FC<MarkdownRendererProps> = ({ content }) => {
           ),
           
           // 段落和文本样式
-          p: ({children}) => (
-            <p className="text-gray-800 leading-relaxed mb-4 text-base">
-              {children}
-            </p>
-          ),
+          p: MarkdownParagraph,
           
           // 列表样式
           ul: ({children}) => (
@@ -64,7 +81,7 @@ const MarkdownRenderer: React.FC<MarkdownRendererProps> = ({ content }) => {
           ),
           li: ({children}) => (
             <li className="text-gray-800 leading-relaxed">
-              {children}
+              {unwrapParagraphs(children)}
             </li>
           ),
           

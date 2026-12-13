@@ -27,3 +27,10 @@ body {
   font-family: "Segoe UI", "Noto Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
+/* Raw Markdown HTML sometimes nests <p> inside <li>; keep list text inline. */
+.prose li > p {
+  display: inline;
+  margin: 0;
+}
+
+
