@@ -1,0 +1,53 @@
+<svg width="800" height="450" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#eff6ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dbeafe;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="200%" height="200%">
+      <dropShadow dx="3" dy="3" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="450" fill="url(#bgGradient)" rx="20"/>
+  
+  
+  <rect x="40" y="30" width="720" height="80" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1e3a8a" text-anchor="middle">ENTP vs INTP: 사고 탐험가들의 차이</text>
+  
+  
+  
+  <rect x="40" y="130" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="60" y="165" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#2563eb">ENTP: 가능성의 확장가</text>
+  <text x="60" y="195" font-family="Arial, sans-serif" font-size="16" fill="#475569">• 외부 세계의 가능성을 탐구(Ne 주도)</text>
+  <text x="60" y="220" font-family="Arial, sans-serif" font-size="16" fill="#475569">• 토론을 통해 사고를 벼림</text>
+  <text x="60" y="245" font-family="Arial, sans-serif" font-size="16" fill="#475569">• 아이디어의 확장과 혁신을 중시</text>
+  
+  
+  <rect x="410" y="130" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="430" y="165" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#2563eb">INTP: 체계의 건축가</text>
+  <text x="430" y="195" font-family="Arial, sans-serif" font-size="16" fill="#475569">• 내면에서 치밀한 논리를 구축(Ti 주도)</text>
+  <text x="430" y="220" font-family="Arial, sans-serif" font-size="16" fill="#475569">• 독립적인 심층 분석과 연구를 즐김</text>
+  <text x="430" y="245" font-family="Arial, sans-serif" font-size="16" fill="#475569">• 논리적 정확성과 구조의 이해를 중시</text>
+  
+  
+  <rect x="40" y="280" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="60" y="315" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1e293b">의사결정과 사교 스타일</text>
+  <text x="60" y="345" font-family="Arial, sans-serif" font-size="16" fill="#475569">• ENTP: 외부 피드백과 유연성</text>
+  <text x="60" y="370" font-family="Arial, sans-serif" font-size="16" fill="#475569">• INTP: 자기 분석과 내면의 논리</text>
+  <text x="60" y="395" font-family="Arial, sans-serif" font-size="16" fill="#475569">• 활발한 교류 vs 조용한 관계</text>
+  
+  
+  <rect x="410" y="280" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="430" y="315" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1e293b">인지 과정의 방향성</text>
+  <text x="430" y="345" font-family="Arial, sans-serif" font-size="16" fill="#475569">• ENTP: 외부에서 내부로(Ne → Ti)</text>
+  <text x="430" y="370" font-family="Arial, sans-serif" font-size="16" fill="#475569">• INTP: 내부에서 외부로(Ti → Ne)</text>
+  <text x="430" y="395" font-family="Arial, sans-serif" font-size="16" fill="#475569">• 아이디어의 불꽃 vs 견고한 기반</text>
+  
+  
+  <rect x="580" y="40" width="80" height="40" rx="20" fill="#2563eb"/>
+  <text x="620" y="67" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">ENTP</text>
+  <rect x="670" y="40" width="80" height="40" rx="20" fill="#1e3a8a"/>
+  <text x="710" y="67" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">INTP</text>
+</svg>

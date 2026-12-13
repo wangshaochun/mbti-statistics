@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e7f5ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d0ebff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="200%" height="200%">
+      <feOffset result="offOut" in="SourceAlpha" dx="3" dy="3" />
+      <feGaussianBlur result="blurOut" in="offOut" stdDeviation="3" />
+      <feBlend in="SourceGraphic" in2="blurOut" mode="normal" />
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+
+  
+  <rect x="0" y="0" width="800" height="80" fill="#1971c2" />
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="bold">ESFJ: 5 Tips for Growth</text>
+
+  
+  
+  <rect x="50" y="110" width="220" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="50" y="110" width="220" height="40" rx="10" fill="#339af0" />
+  <text x="160" y="135" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1. Accept Criticism</text>
+  <text x="160" y="180" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">Turn objective feedback</text>
+  <text x="160" y="205" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">into fuel for growth</text>
+
+  
+  <rect x="290" y="110" width="220" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="290" y="110" width="220" height="40" rx="10" fill="#339af0" />
+  <text x="400" y="135" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">2. Self-Care</text>
+  <text x="400" y="180" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">Care for yourself</text>
+  <text x="400" y="205" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">as much as for others</text>
+
+  
+  <rect x="530" y="110" width="220" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="530" y="110" width="220" height="40" rx="10" fill="#339af0" />
+  <text x="640" y="135" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">3. Decide Independently</text>
+  <text x="640" y="180" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">Stop watching others' reactions</text>
+  <text x="640" y="205" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">and decide by your own will</text>
+
+  
+  <rect x="170" y="270" width="220" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="170" y="270" width="220" height="40" rx="10" fill="#339af0" />
+  <text x="280" y="295" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">4. Embrace Change</text>
+  <text x="280" y="340" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">Let go of the status quo</text>
+  <text x="280" y="365" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">and adapt to new surroundings</text>
+
+  
+  <rect x="410" y="270" width="220" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="410" y="270" width="220" height="40" rx="10" fill="#339af0" />
+  <text x="520" y="295" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">5. Objective Analysis</text>
+  <text x="520" y="340" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">Don't be swept away by emotion</text>
+  <text x="520" y="365" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">and judge with logic</text>
+
+  
+  <rect x="700" y="390" width="80" height="40" rx="20" fill="#1971c2" />
+  <text x="740" y="415" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">ESFJ</text>
+</svg>

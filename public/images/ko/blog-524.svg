@@ -1,0 +1,34 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f8f9fa"/>
+  
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#333">MBTI 유형별 “지뢰”와 10가지 금기</text>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">관계를 해치지 않는 소통 가이드</text>
+
+  <rect x="50" y="120" width="340" height="150" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="70" y="145" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0d47a1">논리·효율 중시 (T형)</text>
+  <text x="70" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333">1. 감정에 호소하며 밀어붙이기</text>
+  <text x="70" y="200" font-family="Arial, sans-serif" font-size="14" fill="#333">2. 무능함과 비효율의 노출</text>
+  <text x="70" y="225" font-family="Arial, sans-serif" font-size="14" fill="#333">3. 근거 없는 규칙 강요</text>
+
+  <rect x="410" y="120" width="340" height="150" rx="10" fill="#fce4ec" stroke="#f06292" stroke-width="2"/>
+  <text x="430" y="145" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#880e4f">감정·조화 중시 (F형)</text>
+  <text x="430" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333">4. 존재와 노력의 전면 부정</text>
+  <text x="430" y="200" font-family="Arial, sans-serif" font-size="14" fill="#333">5. 냉정하고 비판적인 정론</text>
+  <text x="430" y="225" font-family="Arial, sans-serif" font-size="14" fill="#333">6. 소중한 가치관을 가볍게 여기기</text>
+
+  <rect x="50" y="290" width="700" height="150" rx="10" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+  <text x="70" y="315" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#e65100">행동·계획 스타일 (J/P형)</text>
+  
+  <line x1="400" y1="330" x2="400" y2="420" stroke="#ffb74d" stroke-dasharray="4"/>
+  
+  <text x="70" y="345" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">[P형: 자유 중시]</text>
+  <text x="70" y="370" font-family="Arial, sans-serif" font-size="14" fill="#333">7. 과도한 마이크로매니지먼트</text>
+  <text x="70" y="395" font-family="Arial, sans-serif" font-size="14" fill="#333">8. 선택권을 빼앗는 단정적 태도</text>
+  
+  <text x="430" y="345" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">[J형: 규율 중시]</text>
+  <text x="430" y="370" font-family="Arial, sans-serif" font-size="14" fill="#333">9. 무책임한 계획 당일 취소</text>
+  <text x="430" y="395" font-family="Arial, sans-serif" font-size="14" fill="#333">10. 애매하게 결정을 피하는 태도</text>
+
+  <circle cx="400" cy="245" r="25" fill="#ff5252" />
+  <text x="400" y="255" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">!</text>
+</svg>

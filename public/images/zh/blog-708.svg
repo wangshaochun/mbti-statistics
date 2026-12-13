@@ -1,0 +1,28 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fff7ed"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#431407">MBTI中的「讨好型性格」</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#9a3412">讨好型人格（People Pleaser）的特征与克服</text>
+
+  
+  <rect x="50" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#fb923c" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#ea580c">常见特征</text>
+  <line x1="100" y1="190" x2="340" y2="190" stroke="#ffedd5" stroke-width="2"/>
+  <text x="80" y="225" font-family="Arial, sans-serif" font-size="15" fill="#333">• 无法说「NO」</text>
+  <text x="80" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• 为满足他人期待而勉强自己</text>
+  <text x="80" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• 把自己的感受放在最后</text>
+  <text x="80" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• 极度害怕被讨厌</text>
+  <text x="80" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• 典型类型: ISFJ, ESFJ, ENFJ</text>
+
+  
+  <rect x="410" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#22c55e" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#16a34a">保护自己的步骤</text>
+  <line x1="460" y1="190" x2="700" y2="190" stroke="#dcfce7" stroke-width="2"/>
+  <text x="440" y="225" font-family="Arial, sans-serif" font-size="15" fill="#333">• 了解自己的边界（Boundary）</text>
+  <text x="440" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• 从小事开始练习拒绝</text>
+  <text x="440" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• 优先「善待自己」</text>
+  <text x="440" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• 明白他人的情绪是他人自己的责任</text>
+  <text x="440" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• 不把自己的价值交给他人评判</text>
+
+  <text x="400" y="460" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">你本来的样子就有价值</text>
+</svg>

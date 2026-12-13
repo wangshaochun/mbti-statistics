@@ -1,0 +1,34 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f8f9fa"/>
+  
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#333">10 табу и «минное поле» каждого типа MBTI</text>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">Гид по общению без вреда для отношений</text>
+
+  <rect x="50" y="120" width="340" height="150" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="70" y="145" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0d47a1">Логика и эффективность (T)</text>
+  <text x="70" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333">1. Давление эмоциями</text>
+  <text x="70" y="200" font-family="Arial, sans-serif" font-size="14" fill="#333">2. Указание на некомпетентность и неэффективность</text>
+  <text x="70" y="225" font-family="Arial, sans-serif" font-size="14" fill="#333">3. Принуждение к правилам без оснований</text>
+
+  <rect x="410" y="120" width="340" height="150" rx="10" fill="#fce4ec" stroke="#f06292" stroke-width="2"/>
+  <text x="430" y="145" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#880e4f">Чувства и гармония (F)</text>
+  <text x="430" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333">4. Обесценивание человека и его усилий</text>
+  <text x="430" y="200" font-family="Arial, sans-serif" font-size="14" fill="#333">5. Холодная и критичная правота</text>
+  <text x="430" y="225" font-family="Arial, sans-serif" font-size="14" fill="#333">6. Пренебрежение важными ценностями</text>
+
+  <rect x="50" y="290" width="700" height="150" rx="10" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+  <text x="70" y="315" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#e65100">Стиль действий и планирования (J/P)</text>
+  
+  <line x1="400" y1="330" x2="400" y2="420" stroke="#ffb74d" stroke-dasharray="4"/>
+  
+  <text x="70" y="345" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">[P: свобода превыше всего]</text>
+  <text x="70" y="370" font-family="Arial, sans-serif" font-size="14" fill="#333">7. Чрезмерный микроменеджмент</text>
+  <text x="70" y="395" font-family="Arial, sans-serif" font-size="14" fill="#333">8. Категоричность, отнимающая выбор</text>
+  
+  <text x="430" y="345" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">[J: дисциплина превыше всего]</text>
+  <text x="430" y="370" font-family="Arial, sans-serif" font-size="14" fill="#333">9. Безответственная отмена планов</text>
+  <text x="430" y="395" font-family="Arial, sans-serif" font-size="14" fill="#333">10. Уклонение от решений и неопределённость</text>
+
+  <circle cx="400" cy="245" r="25" fill="#ff5252" />
+  <text x="400" y="255" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">!</text>
+</svg>

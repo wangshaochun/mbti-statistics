@@ -1,0 +1,27 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f8f9fa"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#333">MBTI 16유형 외모 랭킹</text>
+  <text x="400" y="95" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">각 유형만의 독특한 기질과 매력 분석</text>
+
+  
+  <rect x="50" y="140" width="220" height="280" rx="10" fill="#fff" stroke="#ffd700" stroke-width="3"/>
+  <text x="160" y="175" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#b8860b">1위: 화려한 매력</text>
+  <text x="160" y="220" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#333">ESFP / ENFP</text>
+  <text x="160" y="250" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">주변을 밝게 만드는</text>
+  <text x="160" y="270" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">압도적인 존재감</text>
+
+  <rect x="290" y="140" width="220" height="280" rx="10" fill="#fff" stroke="#c0c0c0" stroke-width="3"/>
+  <text x="400" y="175" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#708090">2위: 지적인 아름다움</text>
+  <text x="400" y="220" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#333">INTJ / INFJ</text>
+  <text x="400" y="250" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">미스터리한 분위기</text>
+  <text x="400" y="270" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">세련된 아우라</text>
+
+  <rect x="530" y="140" width="220" height="280" rx="10" fill="#fff" stroke="#cd7f32" stroke-width="3"/>
+  <text x="640" y="175" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#8b4513">3위: 청결함과 신뢰감</text>
+  <text x="640" y="220" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#333">ISFJ / ESFJ</text>
+  <text x="640" y="250" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">친근한 미소</text>
+  <text x="640" y="270" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">단정한 용모</text>
+
+  <text x="400" y="460" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#999">참고: 랭킹은 일반적 경향에 기반한 엔터테인먼트입니다</text>
+</svg>

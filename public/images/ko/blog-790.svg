@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#064e3b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#065f46;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="450" rx="20" fill="url(#grad)"/>
+  
+  
+  <text x="40" y="60" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#ecfdf5">그린 올드맨 (INFJ)</text>
+  <text x="40" y="100" font-family="Arial, sans-serif" font-size="20" fill="#a7f3d0">그림자에서 이끄는 고요한 현자</text>
+  
+  
+  <g transform="translate(40, 140)">
+    <rect width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="20" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#6ee7b7">깊은 내면 세계</text>
+    <text x="20" y="70" font-family="Arial, sans-serif" font-size="14" fill="#d1fae5">깊이 사고하며 독자적인 지혜와 통찰을 지님</text>
+    
+    <rect x="380" width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="400" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#6ee7b7">타인에 대한 공감</text>
+    <text x="400" y="70" font-family="Arial, sans-serif" font-size="14" fill="#d1fae5">예리한 통찰력으로 타인의 고통을 감지</text>
+    
+    <rect y="130" width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="20" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#6ee7b7">이상과 현실의 갈등</text>
+    <text x="20" y="200" font-family="Arial, sans-serif" font-size="14" fill="#d1fae5">강한 사명감과 현실의 벽 사이에서 흔들림</text>
+    
+    <rect x="380" y="130" width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="400" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#6ee7b7">고요한 인도자</text>
+    <text x="400" y="200" font-family="Arial, sans-serif" font-size="14" fill="#d1fae5">묵묵히 타인의 성장과 자기 발견을 지원</text>
+  </g>
+  
+  
+  <rect x="620" y="40" width="140" height="40" rx="20" fill="#059669"/>
+  <text x="690" y="67" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">INFJ</text>
+</svg>

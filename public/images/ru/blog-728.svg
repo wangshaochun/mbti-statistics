@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fffbeb"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#92400e">5 приёмов раскрытия потенциала ESFP</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#d97706">Гид: радоваться настоящему и строить будущее</text>
+
+  
+  <rect x="50" y="130" width="700" height="300" rx="10" fill="#fff" stroke="#fbbf24" stroke-width="2"/>
+  
+  <g transform="translate(80, 160)">
+    <circle cx="20" cy="20" r="15" fill="#fef3c7"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#92400e">1</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Ясные цели и списки</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">Избегать импульсивных решений и превращать истинные желания в план.</text>
+  </g>
+
+  <g transform="translate(80, 220)">
+    <circle cx="20" cy="20" r="15" fill="#fef3c7"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#92400e">2</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Долгосрочное мышление и расширение горизонта</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">Учиться балансу между текущими действиями и будущим видением.</text>
+  </g>
+
+  <g transform="translate(80, 280)">
+    <circle cx="20" cy="20" r="15" fill="#fef3c7"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#92400e">3</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Принятие критики и готовность к конфликту</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">Видеть в критике шанс для роста и смело решать неприятные темы.</text>
+  </g>
+
+  <g transform="translate(80, 340)">
+    <circle cx="20" cy="20" r="15" fill="#fef3c7"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#92400e">4</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Баланс удовольствия и ответственности</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">Наслаждаться жизнью и при этом выполнять важные задачи и обязанности.</text>
+  </g>
+</svg>

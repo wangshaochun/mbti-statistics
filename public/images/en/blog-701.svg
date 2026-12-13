@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f0f4f8"/>
+  
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#2c3e50">Meet the 16 MBTI Personality Types</text>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#546e7a">The Four Groups and Their Traits</text>
+
+  
+  <rect x="40" y="110" width="350" height="160" rx="10" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+  <text x="60" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#7b1fa2">Analysts</text>
+  <text x="60" y="170" font-family="Arial, sans-serif" font-size="14" fill="#4a148c">INTJ / INTP / ENTJ / ENTP</text>
+  <text x="60" y="200" font-family="Arial, sans-serif" font-size="13" fill="#333">• Value logic and knowledge • Great at solving complex problems</text>
+  <text x="60" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333">• Strategic thinking and innovation</text>
+
+  
+  <rect x="410" y="110" width="350" height="160" rx="10" fill="#e8f5e9" stroke="#4caf50" stroke-width="2"/>
+  <text x="430" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2e7d32">Diplomats</text>
+  <text x="430" y="170" font-family="Arial, sans-serif" font-size="14" fill="#1b5e20">INFJ / INFP / ENFJ / ENFP</text>
+  <text x="430" y="200" font-family="Arial, sans-serif" font-size="13" fill="#333">• Value empathy and harmony</text>
+  <text x="430" y="220" font-family="Arial, sans-serif" font-size="13" fill="#333">• Great at helping others grow</text>
+  <text x="430" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333">• Idealism and deep insight</text>
+
+  
+  <rect x="40" y="290" width="350" height="160" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="60" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565c0">Sentinels</text>
+  <text x="60" y="350" font-family="Arial, sans-serif" font-size="14" fill="#0d47a1">ISTJ / ISFJ / ESTJ / ESFJ</text>
+  <text x="60" y="380" font-family="Arial, sans-serif" font-size="13" fill="#333">• Value practicality and order</text>
+  <text x="60" y="400" font-family="Arial, sans-serif" font-size="13" fill="#333">• Strong sense of duty, steady follow-through</text>
+  <text x="60" y="420" font-family="Arial, sans-serif" font-size="13" fill="#333">• Protect tradition and stability</text>
+
+  
+  <rect x="410" y="290" width="350" height="160" rx="10" fill="#fffde7" stroke="#fbc02d" stroke-width="2"/>
+  <text x="430" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f57f17">Explorers</text>
+  <text x="430" y="350" font-family="Arial, sans-serif" font-size="14" fill="#e65100">ISTP / ISFP / ESTP / ESFP</text>
+  <text x="430" y="380" font-family="Arial, sans-serif" font-size="13" fill="#333">• Value flexibility and improvisation</text>
+  <text x="430" y="400" font-family="Arial, sans-serif" font-size="13" fill="#333">• Skilled with tools and expression</text>
+  <text x="430" y="420" font-family="Arial, sans-serif" font-size="13" fill="#333">• Savor the present moment</text>
+</svg>

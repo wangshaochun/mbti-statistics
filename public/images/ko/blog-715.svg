@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#eff6ff"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#1e40af">MBTI 블루 유형 (관리자)의 특징</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#3b82f6">질서와 책임, 안정을 뒷받침하는 사람들</text>
+
+  
+  <g transform="translate(100, 140)">
+    <rect width="280" height="120" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="140" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e40af">ISTJ / ISFJ</text>
+    <text x="140" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">헌신적인 수호자</text>
+    <text x="140" y="95" font-family="Arial, sans-serif" font-size="13.1" text-anchor="middle" fill="#444">정확성과 세부 사항에 대한 꼼꼼함</text>
+  </g>
+
+  <g transform="translate(420, 140)">
+    <rect width="280" height="120" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="140" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e40af">ESTJ / ESFJ</text>
+    <text x="140" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">유능한 관리자</text>
+    <text x="140" y="95" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">조직화와 커뮤니티 유지</text>
+  </g>
+
+  
+  <rect x="100" y="280" width="600" height="150" rx="10" fill="#fff" stroke="#3b82f6" stroke-dasharray="5 5"/>
+  <text x="400" y="315" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">공통된 강점</text>
+  
+  <circle cx="150" cy="360" r="5" fill="#3b82f6"/>
+  <text x="165" y="365" font-family="Arial, sans-serif" font-size="15" fill="#333">강한 책임감과 성실함</text>
+  
+  <circle cx="150" cy="390" r="5" fill="#3b82f6"/>
+  <text x="165" y="395" font-family="Arial, sans-serif" font-size="15" fill="#333">전통과 질서의 존중</text>
+  
+  <circle cx="450" cy="360" r="5" fill="#3b82f6"/>
+  <text x="465" y="365" font-family="Arial, sans-serif" font-size="15" fill="#333">실용적이고 현실적인 접근</text>
+  
+  <circle cx="450" cy="390" r="5" fill="#3b82f6"/>
+  <text x="465" y="395" font-family="Arial, sans-serif" font-size="15" fill="#333">계획성과 착실한 실행력</text>
+</svg>

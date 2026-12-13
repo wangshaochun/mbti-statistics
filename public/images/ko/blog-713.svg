@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f0fdf4"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#166534">MBTI 그린 유형 (외교관)의 특징</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#22c55e">공감과 조화, 이상을 추구하는 사람들</text>
+
+  
+  <g transform="translate(100, 140)">
+    <rect width="280" height="120" rx="10" fill="#fff" stroke="#22c55e" stroke-width="2"/>
+    <text x="140" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#166534">INFJ / INFP</text>
+    <text x="140" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">내향적 이상주의자</text>
+    <text x="140" y="95" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">깊은 통찰과 풍부한 상상력</text>
+  </g>
+
+  <g transform="translate(420, 140)">
+    <rect width="280" height="120" rx="10" fill="#fff" stroke="#22c55e" stroke-width="2"/>
+    <text x="140" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#166534">ENFJ / ENFP</text>
+    <text x="140" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">외향적 열정가</text>
+    <text x="140" y="95" font-family="Arial, sans-serif" font-size="13.4" text-anchor="middle" fill="#444">타인을 고무하고 변화를 이끌어냄</text>
+  </g>
+
+  
+  <rect x="100" y="280" width="600" height="150" rx="10" fill="#fff" stroke="#22c55e" stroke-dasharray="5 5"/>
+  <text x="400" y="315" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#166534">공통된 강점</text>
+  
+  <circle cx="150" cy="360" r="5" fill="#22c55e"/>
+  <text x="165" y="365" font-family="Arial, sans-serif" font-size="15" fill="#333">높은 공감 능력과 타인에 대한 이해</text>
+  
+  <circle cx="150" cy="390" r="5" fill="#22c55e"/>
+  <text x="165" y="395" font-family="Arial, sans-serif" font-size="15" fill="#333">의미와 목적을 중시하는 태도</text>
+  
+  <circle cx="450" cy="360" r="5" fill="#22c55e"/>
+  <text x="465" y="365" font-family="Arial, sans-serif" font-size="15" fill="#333">창의적 문제 해결</text>
+  
+  <circle cx="450" cy="390" r="5" fill="#22c55e"/>
+  <text x="465" y="395" font-family="Arial, sans-serif" font-size="15" fill="#333">평화와 조화를 사랑하는 마음</text>
+</svg>

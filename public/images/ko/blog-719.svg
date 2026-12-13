@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fffbeb"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#92400e">MBTI 옐로 유형 (탐험가)의 특징</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#d97706">자유와 자극, 지금 이 순간을 사는 사람들</text>
+
+  
+  <g transform="translate(100, 140)">
+    <rect width="280" height="120" rx="10" fill="#fff" stroke="#fbbf24" stroke-width="2"/>
+    <text x="140" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#92400e">ISTP / ISFP</text>
+    <text x="140" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">재주 있는 실무가와 예술가</text>
+    <text x="140" y="95" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">오감을 통한 경험과 기술의 추구</text>
+  </g>
+
+  <g transform="translate(420, 140)">
+    <rect width="280" height="120" rx="10" fill="#fff" stroke="#fbbf24" stroke-width="2"/>
+    <text x="140" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#92400e">ESTP / ESFP</text>
+    <text x="140" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">에너지 넘치는 행동가</text>
+    <text x="140" y="95" font-family="Arial, sans-serif" font-size="13.4" text-anchor="middle" fill="#444">주변을 끌어들이는 매력과 즉흥성</text>
+  </g>
+
+  
+  <rect x="100" y="280" width="600" height="150" rx="10" fill="#fff" stroke="#fbbf24" stroke-dasharray="5 5"/>
+  <text x="400" y="315" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#92400e">공통된 강점</text>
+  
+  <circle cx="150" cy="360" r="5" fill="#fbbf24"/>
+  <text x="165" y="365" font-family="Arial, sans-serif" font-size="15" fill="#333">뛰어난 상황 적응 능력</text>
+  
+  <circle cx="150" cy="390" r="5" fill="#fbbf24"/>
+  <text x="165" y="395" font-family="Arial, sans-serif" font-size="15" fill="#333">실천적이고 구체적인 해결책</text>
+  
+  <circle cx="450" cy="360" r="5" fill="#fbbf24"/>
+  <text x="465" y="365" font-family="Arial, sans-serif" font-size="15" fill="#333">호기심 많고 행동력 있는</text>
+  
+  <circle cx="450" cy="390" r="5" fill="#fbbf24"/>
+  <text x="465" y="395" font-family="Arial, sans-serif" font-size="15" fill="#333">현재를 즐기는 긍정적 태도</text>
+</svg>

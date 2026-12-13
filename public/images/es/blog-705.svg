@@ -1,0 +1,30 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f9f9f9"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#333">Juzgador (J) vs perceptivo (P)</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">Distintos estilos de afrontar el mundo exterior</text>
+
+  
+  <rect x="50" y="130" width="340" height="300" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0d47a1">Judging (juzgador)</text>
+  <text x="220" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#1565c0">«Estructura y orden»</text>
+  <line x1="100" y1="220" x2="340" y2="220" stroke="#bbdefb" stroke-width="2"/>
+  <text x="80" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• Planifican y ejecutan</text>
+  <text x="80" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• Quieren concluir pronto</text>
+  <text x="80" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• Cumplen plazos y son puntuales</text>
+  <text x="80" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• Prefieren un entorno ordenado</text>
+  <text x="80" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• Valoran la previsibilidad</text>
+
+  
+  <rect x="410" y="130" width="340" height="300" rx="10" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#e65100">Perceiving (perceptivo)</text>
+  <text x="580" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#ef6c00">«Flexibilidad y posibilidades»</text>
+  <line x1="460" y1="220" x2="700" y2="220" stroke="#ffe0b2" stroke-width="2"/>
+  <text x="440" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• Se adaptan a cada situación</text>
+  <text x="440" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• Prefieren mantener opciones abiertas</text>
+  <text x="440" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• Se concentran al límite del plazo</text>
+  <text x="440" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• Prefieren entornos cambiantes</text>
+  <text x="440" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• Valoran la espontaneidad y la improvisación</text>
+
+  <text x="400" y="470" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">No hay uno mejor: son estilos distintos</text>
+</svg>

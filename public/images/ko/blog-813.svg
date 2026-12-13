@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fce7f3;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgGradient)"/>
+
+  
+  <rect x="40" y="30" width="720" height="70" rx="20" fill="white" fill-opacity="0.85" filter="url(#shadow)"/>
+  <text x="400" y="72" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#4b5563" text-anchor="middle">M!LK 멤버의 MBTI｜5인의 성격 차이</text>
+
+  
+  <rect x="40" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="40" y="120" width="140" height="32" rx="15" fill="#f59e0b"/>
+  <rect x="40" y="140" width="140" height="12" fill="#f59e0b"/>
+  <text x="110" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">ENFJ</text>
+  <text x="110" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#4b5563" text-anchor="middle">사노 하야토</text>
+  <text x="110" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">주인공형</text>
+  <text x="110" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">모두를 연결</text>
+  <text x="110" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">분위기를 활기차게</text>
+
+  
+  <rect x="195" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="195" y="120" width="140" height="32" rx="15" fill="#6366f1"/>
+  <rect x="195" y="140" width="140" height="12" fill="#6366f1"/>
+  <text x="265" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">INTP</text>
+  <text x="265" y="180" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563" text-anchor="middle">요시다 진토</text>
+  <text x="265" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">논리학자형</text>
+  <text x="265" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">이성 담당</text>
+  <text x="265" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">냉정하게 판단</text>
+
+  
+  <rect x="350" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="350" y="120" width="140" height="32" rx="15" fill="#10b981"/>
+  <rect x="350" y="140" width="140" height="12" fill="#10b981"/>
+  <text x="420" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">ENTJ</text>
+  <text x="420" y="180" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563" text-anchor="middle">시오자키 다이치</text>
+  <text x="420" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">지휘관형</text>
+  <text x="420" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">행동파</text>
+  <text x="420" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">앞으로 나아가게</text>
+
+  
+  <rect x="505" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="505" y="120" width="140" height="32" rx="15" fill="#14b8a6"/>
+  <rect x="505" y="140" width="140" height="12" fill="#14b8a6"/>
+  <text x="575" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">ISFJ</text>
+  <text x="575" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#4b5563" text-anchor="middle">야마나카 주타로</text>
+  <text x="575" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">수호자형</text>
+  <text x="575" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">안정 장치</text>
+  <text x="575" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">세부를 포착</text>
+
+  
+  <rect x="660" y="120" width="100" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="660" y="120" width="100" height="32" rx="15" fill="#10b981"/>
+  <rect x="660" y="140" width="100" height="12" fill="#10b981"/>
+  <text x="710" y="142" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">ENTJ</text>
+  <text x="710" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#4b5563" text-anchor="middle">소노 슌타</text>
+  <text x="710" y="215" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">지휘관형</text>
+  <text x="710" y="240" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">실행·추진</text>
+
+  
+  <rect x="40" y="290" width="720" height="60" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="60" y="320" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#4b5563">팀 방정식</text>
+  <text x="60" y="340" font-family="Arial, sans-serif" font-size="14" fill="#6b7280">ENFJ(연결) + INTP(판단) + ENTJ(행동) + ISFJ(안정) + ENTJ(추진) = 절묘한 균형</text>
+
+  
+  <rect x="40" y="370" width="720" height="55" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="400" y="402" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#9333ea" text-anchor="middle">다르기에 생겨나는 화학 반응</text>
+</svg>

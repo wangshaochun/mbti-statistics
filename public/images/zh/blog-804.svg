@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dcfce7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0fdf4;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgGradient)"/>
+
+  
+  <rect x="40" y="40" width="720" height="80" rx="20" fill="white" fill-opacity="0.8" filter="url(#shadow)"/>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#166534" text-anchor="middle">INFJ（提倡者）：安静的理想主义者</text>
+
+  
+  
+  <rect x="40" y="140" width="350" height="130" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="60" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#15803d">神秘的洞察力</text>
+  <text x="60" y="210" font-family="Arial, sans-serif" font-size="16" fill="#166534">敏锐洞察他人的情感与本质</text>
+  <text x="60" y="240" font-family="Arial, sans-serif" font-size="16" fill="#166534">如同「读心术」般的共情力</text>
+
+  
+  <rect x="410" y="140" width="350" height="130" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="430" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#15803d">完美主义与深度思考</text>
+  <text x="430" y="210" font-family="Arial, sans-serif" font-size="16" fill="#166534">深入探寻人生的意义与哲学</text>
+  <text x="430" y="240" font-family="Arial, sans-serif" font-size="16" fill="#166534">严于律己，追求理想</text>
+
+  
+  <rect x="40" y="290" width="350" height="120" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="60" y="325" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563">人际交往风格</text>
+  <text x="60" y="355" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">珍视少数「真正的朋友」</text>
+  <text x="60" y="385" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">重视灵魂层面的联结</text>
+
+  
+  <rect x="410" y="290" width="350" height="120" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="430" y="325" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563">成长建议</text>
+  <text x="430" y="355" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">学会划定情感的边界</text>
+  <text x="430" y="385" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">接纳不完美的自己</text>
+</svg>

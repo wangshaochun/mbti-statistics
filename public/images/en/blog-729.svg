@@ -1,0 +1,35 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fffbeb"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#92400e">Growth Strategy for the ISFP Explorer</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#d97706">5 Ways to Build Confidence and Achieve Your Goals</text>
+
+  
+  <g transform="translate(50, 140)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#fbbf24" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#92400e">Honest self-expression</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">Don't seek only harmony;</text>
+    <text x="170" y="95" font-family="Arial, sans-serif" font-size="13.5" text-anchor="middle" fill="#444">express your true feelings and needs.</text>
+  </g>
+
+  <g transform="translate(410, 140)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#fbbf24" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#92400e">Courageous adventure</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">Step outside your comfort zone</text>
+    <text x="170" y="95" font-family="Arial, sans-serif" font-size="10.3" text-anchor="middle" fill="#444" textLength="260" lengthAdjust="spacingAndGlyphs">and take on challenging tasks and unknown fields.</text>
+  </g>
+
+  <g transform="translate(50, 300)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#fbbf24" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="12.3" font-weight="bold" text-anchor="middle" fill="#92400e">Broaden your horizons through connection</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="12.4" text-anchor="middle" fill="#444">Spend time with dreamers and visionaries</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="10.1" text-anchor="middle" fill="#444">and learn to see the future from different angles.</text>
+  </g>
+
+  <g transform="translate(410, 300)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#fbbf24" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#92400e">Plan for the future</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">Set concrete long-term goals</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#444">to sustain motivation and possibility.</text>
+  </g>
+</svg>

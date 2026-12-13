@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f0f4f8"/>
+  
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#2c3e50">Los 16 tipos de personalidad MBTI</text>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#546e7a">Los 4 grupos y sus características</text>
+
+  
+  <rect x="40" y="110" width="350" height="160" rx="10" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+  <text x="60" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#7b1fa2">Analistas (Analysts)</text>
+  <text x="60" y="170" font-family="Arial, sans-serif" font-size="14" fill="#4a148c">INTJ / INTP / ENTJ / ENTP</text>
+  <text x="60" y="200" font-family="Arial, sans-serif" font-size="13" fill="#333">• Valoran la razón y el conocimiento • Hábiles resolviendo problemas complejos</text>
+  <text x="60" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333">• Pensamiento estratégico e innovación</text>
+
+  
+  <rect x="410" y="110" width="350" height="160" rx="10" fill="#e8f5e9" stroke="#4caf50" stroke-width="2"/>
+  <text x="430" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2e7d32">Diplomáticos (Diplomats)</text>
+  <text x="430" y="170" font-family="Arial, sans-serif" font-size="14" fill="#1b5e20">INFJ / INFP / ENFJ / ENFP</text>
+  <text x="430" y="200" font-family="Arial, sans-serif" font-size="13" fill="#333">• Valoran la empatía y la armonía</text>
+  <text x="430" y="220" font-family="Arial, sans-serif" font-size="13" fill="#333">• Impulsan el crecimiento de los demás</text>
+  <text x="430" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333">• Idealismo y visión profunda</text>
+
+  
+  <rect x="40" y="290" width="350" height="160" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="60" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565c0">Centinelas (Sentinels)</text>
+  <text x="60" y="350" font-family="Arial, sans-serif" font-size="14" fill="#0d47a1">ISTJ / ISFJ / ESTJ / ESFJ</text>
+  <text x="60" y="380" font-family="Arial, sans-serif" font-size="13" fill="#333">• Valoran la practicidad y el orden</text>
+  <text x="60" y="400" font-family="Arial, sans-serif" font-size="13" fill="#333">• Gran sentido del deber y ejecución constante</text>
+  <text x="60" y="420" font-family="Arial, sans-serif" font-size="13" fill="#333">• Defienden la tradición y la estabilidad</text>
+
+  
+  <rect x="410" y="290" width="350" height="160" rx="10" fill="#fffde7" stroke="#fbc02d" stroke-width="2"/>
+  <text x="430" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f57f17">Exploradores (Explorers)</text>
+  <text x="430" y="350" font-family="Arial, sans-serif" font-size="14" fill="#e65100">ISTP / ISFP / ESTP / ESFP</text>
+  <text x="430" y="380" font-family="Arial, sans-serif" font-size="13" fill="#333">• Valoran la flexibilidad y la espontaneidad</text>
+  <text x="430" y="400" font-family="Arial, sans-serif" font-size="13" fill="#333">• Hábiles con herramientas y la expresión</text>
+  <text x="430" y="420" font-family="Arial, sans-serif" font-size="13" fill="#333">• Disfrutan el aquí y ahora</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f5f3ff"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#5b21b6">ENTP의 가능성을 최대한 끌어내는 5가지 조언</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#8b5cf6">혁신성과 효율성을 함께 갖추는 실천적 접근</text>
+
+  
+  <g transform="translate(50, 140)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#5b21b6">지속성과 규칙 활용</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">계획을 세우고 끝까지 해냅니다.</text>
+    <text x="170" y="95" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">규칙을 「성과를 돕는 것」으로 여깁니다.</text>
+  </g>
+
+  <g transform="translate(410, 140)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#5b21b6">철저한 조사와 분석</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="13.6" text-anchor="middle" fill="#444">무작정 시작하지 않고 사전 준비를 합니다.</text>
+    <text x="170" y="95" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#444">가능성뿐 아니라 「실현 확률」을 고려합니다.</text>
+  </g>
+
+  <g transform="translate(50, 300)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#5b21b6">세부 사항에 대한 주의</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="11.2" text-anchor="middle" fill="#444">큰 그림을 유지하면서 세부에도 시간을 투자합니다.</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">「작은 일」이 전체의 질을 높입니다.</text>
+  </g>
+
+  <g transform="translate(410, 300)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#5b21b6">전략적 호기심과 공동 창조</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">관심을 특정 분야로 모읍니다.</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="10.6" text-anchor="middle" fill="#444">약점을 보완하는 동료와 「공동 창조의 장」을 만듭니다.</text>
+  </g>
+</svg>

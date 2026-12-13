@@ -1,0 +1,52 @@
+<svg width="800" height="450" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fff4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dcfce7;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="200%" height="200%">
+      <dropShadow dx="3" dy="3" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="450" fill="url(#bgGradient)" rx="20"/>
+  
+  
+  <rect x="40" y="30" width="720" height="80" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#2b8a3e" text-anchor="middle">INFJ vs ENFJ: 이상주의자의 대비</text>
+  
+  
+  <rect x="40" y="130" width="720" height="280" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  
+  
+  <text x="240" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#2b8a3e" text-anchor="middle">INFJ (옹호자)</text>
+  <text x="560" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#2b8a3e" text-anchor="middle">ENFJ (주인공)</text>
+  
+  
+  <line x1="60" y1="190" x2="740" y2="190" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="60" y="220" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#64748b">역할</text>
+  <text x="240" y="220" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">내성적인 “철학자”</text>
+  <text x="560" y="220" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">사교적인 “교육자”</text>
+  
+  
+  <line x1="60" y1="240" x2="740" y2="240" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="60" y="270" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#64748b">원천</text>
+  <text x="240" y="270" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">내면에서 우러나는 비전</text>
+  <text x="560" y="270" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">타인과의 활발한 교류</text>
+  
+  
+  <line x1="60" y1="290" x2="740" y2="290" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="60" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#64748b">사교</text>
+  <text x="240" y="320" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">소수의 깊은 유대를 중시</text>
+  <text x="560" y="320" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">폭넓은 인간관계 구축</text>
+  
+  
+  <line x1="60" y1="340" x2="740" y2="340" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="60" y="370" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#64748b">초점</text>
+  <text x="240" y="370" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">내면의 목소리를 따름</text>
+  <text x="560" y="370" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">타인의 목소리에 귀 기울임</text>
+  
+  
+  <line x1="400" y1="140" x2="400" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+</svg>

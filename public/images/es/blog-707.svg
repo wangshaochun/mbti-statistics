@@ -1,0 +1,22 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f1f5f9"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#1e293b">Cómo poner el MBTI en el currículum</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#475569">Uso estratégico para reforzar tu presentación personal</text>
+
+  
+  <rect x="100" y="130" width="600" height="300" rx="5" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="120" y="150" width="150" height="20" rx="2" fill="#e2e8f0"/>
+  <rect x="120" y="180" width="400" height="10" rx="2" fill="#f1f5f9"/>
+  <rect x="120" y="200" width="350" height="10" rx="2" fill="#f1f5f9"/>
+  
+  
+  <rect x="120" y="240" width="560" height="160" rx="5" fill="#f8fafc" stroke="#3b82f6" stroke-width="2" stroke-dasharray="4"/>
+  <text x="140" y="270" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2563eb">[Presentación personal / fortalezas]</text>
+  <text x="140" y="300" font-family="Arial, sans-serif" font-size="15" fill="#333">Mi tipo MBTI es «ENTJ (Comandante)».</text>
+  <text x="140" y="330" font-family="Arial, sans-serif" font-size="14" fill="#475569">• Tomo decisiones rápidas basadas en análisis lógicos.</text>
+  <text x="140" y="355" font-family="Arial, sans-serif" font-size="14" fill="#475569">• Diseño y ejecuto planes estratégicos para alcanzar las metas del equipo.</text>
+  <text x="140" y="380" font-family="Arial, sans-serif" font-size="14" fill="#475569">• Busco la eficiencia y lidero los proyectos hacia el éxito.</text>
+
+  <text x="400" y="460" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ef4444">¡Clave: no pongas solo el tipo, vincula fortalezas concretas!</text>
+</svg>

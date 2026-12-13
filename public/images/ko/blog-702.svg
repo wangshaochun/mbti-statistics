@@ -1,0 +1,42 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fff9f0"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#d35400">MBTI 최강의 성격은?</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#e67e22">환경과 목적에 따라 달라지는 “강함”의 정의</text>
+
+  
+  <g transform="translate(50, 130)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#e74c3c" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#c0392b">리더십의 강점</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ENTJ / ESTJ</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• 목표 달성을 향한 강한 의지</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• 조직을 움직이는 결단력</text>
+  </g>
+
+  <g transform="translate(410, 130)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3498db" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2980b9">전략·분석의 강점</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">INTJ / INTP</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• 복잡한 시스템의 이해</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• 장기 비전 수립</text>
+  </g>
+
+  <g transform="translate(50, 290)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#2ecc71" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#27ae60">대인·공감의 강점</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ENFJ / INFJ</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• 타인의 마음을 움직이는 영향력</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• 팀의 결속을 높이는 힘</text>
+  </g>
+
+  <g transform="translate(410, 290)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#f1c40f" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f39c12">적응·실행의 강점</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ESTP / ISTP</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• 위기 상황에서의 순발력</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• 실천적 문제 해결 능력</text>
+  </g>
+
+  <circle cx="400" cy="250" r="30" fill="#fff" stroke="#d35400" stroke-width="2"/>
+  <text x="400" y="260" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#d35400">★</text>
+</svg>

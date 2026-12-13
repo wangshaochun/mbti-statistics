@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#581c87;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="450" rx="20" fill="url(#grad)"/>
+  
+  
+  <text x="40" y="60" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#f8fafc">ISTJ에서 INTJ로</text>
+  <text x="40" y="100" font-family="Arial, sans-serif" font-size="20" fill="#cbd5e1">실천가에서 전략가로의 심리적 변모</text>
+  
+  
+  <g transform="translate(40, 140)">
+    <rect width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="20" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#93c5fd">성격 특성 비교</text>
+    <text x="20" y="70" font-family="Arial, sans-serif" font-size="14" fill="#f1f5f9">현실적인 검사관과 미래지향적 전략가의 대비</text>
+    
+    <rect x="380" width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="400" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#93c5fd">인지 기능의 발달</text>
+    <text x="400" y="70" font-family="Arial, sans-serif" font-size="14" fill="#f1f5f9">내적 직관(Ni)을 의식적으로 단련하고 활용하기</text>
+    
+    <rect y="130" width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="20" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#93c5fd">변모의 단계</text>
+    <text x="20" y="200" font-family="Arial, sans-serif" font-size="14" fill="#f1f5f9">세부에서 전체로, 과거에서 미래로 시점 옮기기</text>
+    
+    <rect x="380" y="130" width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="400" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#93c5fd">통합된 성장</text>
+    <text x="400" y="200" font-family="Arial, sans-serif" font-size="14" fill="#f1f5f9">실무적 기반을 유지하며 전략적 시야 확보하기</text>
+  </g>
+  
+  
+  <rect x="540" y="40" width="100" height="30" rx="15" fill="#3b82f6"/>
+  <text x="590" y="60" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">ISTJ</text>
+  
+  <rect x="650" y="40" width="100" height="30" rx="15" fill="#a855f7"/>
+  <text x="700" y="60" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">INTJ</text>
+</svg>

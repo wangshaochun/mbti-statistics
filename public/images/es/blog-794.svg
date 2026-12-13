@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fdf4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dcfce7;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="450" rx="20" fill="url(#grad)"/>
+  
+  
+  <text x="40" y="60" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#166534">INFP y la salud mental</text>
+  <text x="40" y="100" font-family="Arial, sans-serif" font-size="20" fill="#15803d">Un corazón que oscila entre ideal y realidad</text>
+  
+  
+  <g transform="translate(40, 140)">
+    <rect width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="20" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534">Profundidad emocional y sensibilidad</text>
+    <text x="20" y="70" font-family="Arial, sans-serif" font-size="14" fill="#3f6212">Con un mundo interior rico y una gran empatía</text>
+    
+    <rect x="380" width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="400" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534">El choque entre ideal y realidad</text>
+    <text x="400" y="70" font-family="Arial, sans-serif" font-size="14" fill="#3f6212">Las grandes expectativas generan decepción e inseguridad</text>
+    
+    <rect y="130" width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="20" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534">Rasgos introvertidos</text>
+    <text x="20" y="200" font-family="Arial, sans-serif" font-size="14" fill="#3f6212">Tiende a guardar sus preocupaciones para sí</text>
+    
+    <rect x="380" y="130" width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="400" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534">Cómo reducir los riesgos</text>
+    <text x="400" y="200" font-family="Arial, sans-serif" font-size="14" fill="#3f6212">El apoyo social y las metas realistas son la clave</text>
+  </g>
+  
+  
+  <rect x="620" y="40" width="140" height="40" rx="20" fill="#166534"/>
+  <text x="690" y="67" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">INFP</text>
+</svg>

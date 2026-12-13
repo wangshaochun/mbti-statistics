@@ -1,0 +1,35 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#eff6ff"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#1e40af">ISTJ(논리주의자) 성장 가이드</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#3b82f6">전통을 살리면서 유연성과 자기 표현을 높이기</text>
+
+  
+  <g transform="translate(50, 140)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">혁신과 유연성</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">기존 절차에 의문을 품고,</text>
+    <text x="170" y="95" font-family="Arial, sans-serif" font-size="12.9" text-anchor="middle" fill="#444">상황에 맞게 규칙을 조정하는 법을 배웁니다.</text>
+  </g>
+
+  <g transform="translate(410, 140)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">감정의 해방과 표현</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="13.7" text-anchor="middle" fill="#444">자신의 감정을 「중요한 데이터」로 여기고,</text>
+    <text x="170" y="95" font-family="Arial, sans-serif" font-size="11.7" text-anchor="middle" fill="#444">주변에 전함으로써 인간관계를 더 깊게 만듭니다.</text>
+  </g>
+
+  <g transform="translate(50, 300)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">휴식과 여백</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">계획에 없는 「빈 시간」을 만들고,</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="11.9" text-anchor="middle" fill="#444" textLength="260" lengthAdjust="spacingAndGlyphs">자연스러운 모습으로 지내며 창의성을 기릅니다.</text>
+  </g>
+
+  <g transform="translate(410, 300)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">자기 투자의 중요성</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">취미와 휴식을 「책임」의 일부로 여기고,</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">장기적인 성과를 유지합니다.</text>
+  </g>
+</svg>

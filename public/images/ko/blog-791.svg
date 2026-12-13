@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0f2fe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dcfce7;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="450" rx="20" fill="url(#grad)"/>
+  
+  
+  <text x="40" y="60" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#0369a1">ESFJ vs ENFJ</text>
+  <text x="40" y="100" font-family="Arial, sans-serif" font-size="20" fill="#15803d">비슷하면서도 다른 두 「외교관」 유형</text>
+  
+  
+  <g transform="translate(40, 140)">
+    <rect width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="20" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0369a1">정보 처리의 차이</text>
+    <text x="20" y="70" font-family="Arial, sans-serif" font-size="14" fill="#1e40af">ESFJ: 현실(S) 중시 / ENFJ: 미래(N) 중시</text>
+    
+    <rect x="380" width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="400" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0369a1">사교 스타일</text>
+    <text x="400" y="70" font-family="Arial, sans-serif" font-size="14" fill="#1e40af">ESFJ: 구체적 지원 / ENFJ: 가치관 공유</text>
+    
+    <rect y="130" width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="20" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0369a1">의사결정 기준</text>
+    <text x="20" y="200" font-family="Arial, sans-serif" font-size="14" fill="#1e40af">ESFJ: 전통과 조화 / ENFJ: 장기 비전</text>
+    
+    <rect x="380" y="130" width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="400" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0369a1">갈등 대응</text>
+    <text x="400" y="200" font-family="Arial, sans-serif" font-size="14" fill="#1e40af">ESFJ: 회피와 안정 / ENFJ: 해결과 성장</text>
+  </g>
+  
+  
+  <rect x="540" y="40" width="100" height="30" rx="15" fill="#0ea5e9"/>
+  <text x="590" y="60" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">ESFJ</text>
+  
+  <rect x="650" y="40" width="100" height="30" rx="15" fill="#22c55e"/>
+  <text x="700" y="60" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">ENFJ</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fffbeb"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#92400e">MBTI黄色组（探险家）</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#b45309">追求自由与刺激的SP类型特征</text>
+
+  
+  <g transform="translate(50, 130)">
+    <rect width="340" height="130" rx="10" fill="#fff" stroke="#f59e0b" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#d97706">ISTP / ESTP</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">“务实的问题解决者”</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#666">热衷使用工具与追求刺激的行动派</text>
+  </g>
+
+  <g transform="translate(410, 130)">
+    <rect width="340" height="130" rx="10" fill="#fff" stroke="#f59e0b" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#d97706">ISFP / ESFP</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">“情感丰富的表达者”</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#666">艺术品位与享受当下的社交力</text>
+  </g>
+
+  
+  <rect x="50" y="280" width="700" height="150" rx="10" fill="#fef3c7" stroke="#fbbf24" stroke-width="1"/>
+  <text x="400" y="315" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#92400e">黄色组的共同点</text>
+  <text x="100" y="355" font-family="Arial, sans-serif" font-size="14" fill="#333">• 出色的适应力与灵活性</text>
+  <text x="100" y="385" font-family="Arial, sans-serif" font-size="14" fill="#333">• 重视“此时此刻”</text>
+  <text x="450" y="355" font-family="Arial, sans-serif" font-size="14" fill="#333">• 从实践经验中学习</text>
+  <text x="450" y="385" font-family="Arial, sans-serif" font-size="14" fill="#333">• 厌恶束缚，热爱自由</text>
+</svg>

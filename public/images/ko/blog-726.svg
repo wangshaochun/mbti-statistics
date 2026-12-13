@@ -1,0 +1,35 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#eff6ff"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#1e40af">ISFJ(수호자)의 성장 조언</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#3b82f6">한계를 돌파하고 잠재력을 펼치기 위해</text>
+
+  
+  <g transform="translate(50, 140)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">자기 표현과 니즈 전달</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">타인을 위해 자신을 억누르지 않고,</text>
+    <text x="170" y="95" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">자신의 의견과 감정을 분명히 전합니다.</text>
+  </g>
+
+  <g transform="translate(410, 140)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">컴포트존 탈출</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">다른 유형의 사람들과 교류하고,</text>
+    <text x="170" y="95" font-family="Arial, sans-serif" font-size="13.8" text-anchor="middle" fill="#444" textLength="260" lengthAdjust="spacingAndGlyphs">새로운 기술과 미지의 분야에 도전합니다.</text>
+  </g>
+
+  <g transform="translate(50, 300)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">책임의 재정의</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">「자신을 성장시키는 책임」을</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="12.9" text-anchor="middle" fill="#444">타인에 대한 책임과 똑같이 소중히 여깁니다.</text>
+  </g>
+
+  <g transform="translate(410, 300)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">불확실성의 수용</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">완벽함에 대한 요구를 누그러뜨리고,</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="12.5" text-anchor="middle" fill="#444" textLength="260" lengthAdjust="spacingAndGlyphs">변화와 미지의 상황을 유연하게 받아들입니다.</text>
+  </g>
+</svg>

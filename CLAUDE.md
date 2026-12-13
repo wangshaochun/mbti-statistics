@@ -139,6 +139,7 @@ The site uses Next.js built-in i18n routing:
 - SEO helpers (`src/components/Seo.tsx`) output canonical URLs, hreflang alternates and localized OG tags.
 - Localized data is stored in `src/data/locales/*.{locale}.ts` and merged over the Japanese source in `src/data/localized.ts`. Missing fields fall back to Japanese, so new core content must add all locale overrides.
 - Blog content is under `src/content/blog/{locale}/*.md`; `src/lib/blog.ts` only lists posts for the requested locale. Japanese posts live directly in `src/content/blog/*.md`.
+- Blog header SVGs are localized under `public/images/{locale}/blog-{id}.svg`. `src/lib/blog.ts` rewrites frontmatter image paths automatically when a localized file exists. Regenerate them with `node scripts/i18n-svg-extract.mjs && node scripts/i18n-svg-generate.mjs` after changing SVG source text or translations (`scripts/svg-i18n/translations/`).
 - Diagnostic question banks are `public/question/{93,145,200}_{jp,en,ko,es,cn,ru}.json`. The UI only offers a test version when the bank for the active locale exists.
 - Language preference is stored in the `NEXT_LOCALE` cookie by the header switcher.
 

@@ -1,0 +1,28 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f4f7f6"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="26.6" font-weight="bold" text-anchor="middle" fill="#2c3e50" textLength="720" lengthAdjust="spacingAndGlyphs">MBTI vs teoría de intereses vocacionales de Holland</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#7f8c8d">Dos perspectivas para conocerte y elegir carrera</text>
+
+  
+  <rect x="50" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#3498db" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#2980b9">MBTI</text>
+  <text x="220" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#34495e">«Cómo» (How)</text>
+  <line x1="100" y1="220" x2="340" y2="220" stroke="#ecf0f1" stroke-width="2"/>
+  <text x="80" y="250" font-family="Arial, sans-serif" font-size="14" fill="#333">• Rasgos de personalidad y estilo cognitivo</text>
+  <text x="80" y="280" font-family="Arial, sans-serif" font-size="14" fill="#333">• Clasificación en 16 tipos</text>
+  <text x="80" y="310" font-family="Arial, sans-serif" font-size="14" fill="#333">• Decisiones y dirección de la energía</text>
+  <text x="80" y="340" font-family="Arial, sans-serif" font-size="14" fill="#333">• Ideal para crear equipo</text>
+
+  
+  <rect x="410" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#e67e22" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#d35400">Holland (RIASEC)</text>
+  <text x="580" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#34495e">«Qué» (What)</text>
+  <line x1="460" y1="220" x2="700" y2="220" stroke="#ecf0f1" stroke-width="2"/>
+  <text x="440" y="250" font-family="Arial, sans-serif" font-size="14" fill="#333">• Intereses vocacionales y entorno</text>
+  <text x="440" y="280" font-family="Arial, sans-serif" font-size="14" fill="#333">• 6 tipos de interés</text>
+  <text x="440" y="310" font-family="Arial, sans-serif" font-size="14" fill="#333">• Actividades y tareas que te gustan</text>
+  <text x="440" y="340" font-family="Arial, sans-serif" font-size="14" fill="#333">• Ideal para planificar tu carrera</text>
+
+  <text x="400" y="460" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#2c3e50">Combinar ambos permite un análisis personal más profundo</text>
+</svg>

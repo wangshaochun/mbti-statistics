@@ -1,0 +1,42 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fff9f0"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#d35400">谁是MBTI最强人格？</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#e67e22">「强」的定义随环境与目的而变</text>
+
+  
+  <g transform="translate(50, 130)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#e74c3c" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#c0392b">领导力之强</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ENTJ / ESTJ</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• 达成目标的坚定意志</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• 推动组织的决断力</text>
+  </g>
+
+  <g transform="translate(410, 130)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3498db" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2980b9">战略与分析之强</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">INTJ / INTP</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• 理解复杂系统</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• 构建长期愿景</text>
+  </g>
+
+  <g transform="translate(50, 290)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#2ecc71" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#27ae60">人际与共情之强</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ENFJ / INFJ</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• 打动人心的影响力</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• 凝聚团队的力量</text>
+  </g>
+
+  <g transform="translate(410, 290)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#f1c40f" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f39c12">适应与执行之强</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ESTP / ISTP</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• 危机中的快速反应力</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• 实际问题解决能力</text>
+  </g>
+
+  <circle cx="400" cy="250" r="30" fill="#fff" stroke="#d35400" stroke-width="2"/>
+  <text x="400" y="260" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#d35400">★</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dcfce7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0f2fe;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgGradient)"/>
+
+  
+  <rect x="40" y="40" width="720" height="80" rx="20" fill="white" fill-opacity="0.8" filter="url(#shadow)"/>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#166534" text-anchor="middle">The INFJ Man: A Rare “Visionary”</text>
+
+  
+  
+  <rect x="40" y="140" width="350" height="130" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="60" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#15803d">Astonishingly Rare</text>
+  <text x="60" y="210" font-family="Arial, sans-serif" font-size="16" fill="#166534">Only 0.5–1% of the Male Population</text>
+  <text x="60" y="240" font-family="Arial, sans-serif" font-size="16" fill="#166534">One of the Rarest Groups of All Types</text>
+
+  
+  <rect x="410" y="140" width="350" height="130" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="430" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#15803d">Core Strengths</text>
+  <text x="430" y="210" font-family="Arial, sans-serif" font-size="16" fill="#166534">Sharp Insight (Ni) and Deep Empathy (Fe)</text>
+  <text x="430" y="240" font-family="Arial, sans-serif" font-size="16" fill="#166534">Strategic Thinking That Sees the Essence of Things</text>
+
+  
+  <rect x="40" y="290" width="350" height="120" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="60" y="325" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563">Challenges</text>
+  <text x="60" y="355" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">A Gap with Traditional Masculinity</text>
+  <text x="60" y="385" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">Loneliness and Identity Struggles</text>
+
+  
+  <rect x="410" y="290" width="350" height="120" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="430" y="325" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563">Leadership</text>
+  <text x="430" y="355" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">Guidance Rooted in Vision and Morality</text>
+  <text x="430" y="385" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">The Power to Inspire Others and Drive Change</text>
+</svg>

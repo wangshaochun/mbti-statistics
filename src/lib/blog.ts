@@ -37,6 +37,20 @@ function normalizeIdFromFilename(filename: string) {
   return filename.replace(/\.md$/i, '');
 }
 
+function localizeImage(image: string | undefined, locale: Locale): string | undefined {
+  if (!image || locale === defaultLocale) return image;
+  if (!image.startsWith('/images/')) return image;
+
+  const localized = image.replace('/images/', `/images/${locale}/`);
+  const publicPath = path.join(process.cwd(), 'public', localized.replace(/^\//, ''));
+  return fs.existsSync(publicPath) ? localized : image;
+}
+
+function localizeMeta(meta: BlogPostMeta, locale: Locale): BlogPostMeta {
+  const localizedImage = localizeImage(meta.image, locale);
+  return localizedImage === meta.image ? meta : { ...meta, image: localizedImage };
+}
+
 function parseFrontmatter(data: unknown, fallbackId: string): BlogPostMeta {
   if (!data || typeof data !== 'object') {
     throw new Error(`Invalid frontmatter for blog ${fallbackId}`);
@@ -80,7 +94,7 @@ export function getAllBlogMetas(locale: Locale = defaultLocale): BlogPostMeta[] 
     const fullPath = path.join(dir, filename);
     const raw = fs.readFileSync(fullPath, 'utf8');
     const parsed = matter(raw);
-    return parseFrontmatter(parsed.data, id);
+    return localizeMeta(parseFrontmatter(parsed.data, id), locale);
   });
 
   return metas.sort((a, b) => new Date(b.publishDate).getTime() - new Date(a.publishDate).getTime());
@@ -93,7 +107,7 @@ export function getBlogById(id: string, locale: Locale = defaultLocale): BlogPos
   }
   const raw = fs.readFileSync(fullPath, 'utf8');
   const parsed = matter(raw);
-  const meta = parseFrontmatter(parsed.data, id);
+  const meta = localizeMeta(parseFrontmatter(parsed.data, id), locale);
 
   return {
     ...meta,

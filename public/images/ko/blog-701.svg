@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f0f4f8"/>
+  
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#2c3e50">MBTI 16가지 성격 유형 소개</text>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#546e7a">4가지 그룹과 각각의 특징</text>
+
+  
+  <rect x="40" y="110" width="350" height="160" rx="10" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+  <text x="60" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#7b1fa2">분석가 (Analysts)</text>
+  <text x="60" y="170" font-family="Arial, sans-serif" font-size="14" fill="#4a148c">INTJ / INTP / ENTJ / ENTP</text>
+  <text x="60" y="200" font-family="Arial, sans-serif" font-size="13" fill="#333">• 합리성과 지식을 중시 • 복잡한 문제 해결에 능함</text>
+  <text x="60" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333">• 전략적 사고와 혁신성</text>
+
+  
+  <rect x="410" y="110" width="350" height="160" rx="10" fill="#e8f5e9" stroke="#4caf50" stroke-width="2"/>
+  <text x="430" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2e7d32">외교관 (Diplomats)</text>
+  <text x="430" y="170" font-family="Arial, sans-serif" font-size="14" fill="#1b5e20">INFJ / INFP / ENFJ / ENFP</text>
+  <text x="430" y="200" font-family="Arial, sans-serif" font-size="13" fill="#333">• 공감과 조화를 중시</text>
+  <text x="430" y="220" font-family="Arial, sans-serif" font-size="13" fill="#333">• 타인의 성장을 이끄는 데 능함</text>
+  <text x="430" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333">• 이상주의와 깊은 통찰</text>
+
+  
+  <rect x="40" y="290" width="350" height="160" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="60" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565c0">수호자 (Sentinels)</text>
+  <text x="60" y="350" font-family="Arial, sans-serif" font-size="14" fill="#0d47a1">ISTJ / ISFJ / ESTJ / ESFJ</text>
+  <text x="60" y="380" font-family="Arial, sans-serif" font-size="13" fill="#333">• 실용성과 질서를 중시</text>
+  <text x="60" y="400" font-family="Arial, sans-serif" font-size="13" fill="#333">• 책임감이 강하고 착실한 실행력</text>
+  <text x="60" y="420" font-family="Arial, sans-serif" font-size="13" fill="#333">• 전통과 안정을 지킴</text>
+
+  
+  <rect x="410" y="290" width="350" height="160" rx="10" fill="#fffde7" stroke="#fbc02d" stroke-width="2"/>
+  <text x="430" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f57f17">탐험가 (Explorers)</text>
+  <text x="430" y="350" font-family="Arial, sans-serif" font-size="14" fill="#e65100">ISTP / ISFP / ESTP / ESFP</text>
+  <text x="430" y="380" font-family="Arial, sans-serif" font-size="13" fill="#333">• 유연성과 즉흥성을 중시</text>
+  <text x="430" y="400" font-family="Arial, sans-serif" font-size="13" fill="#333">• 도구 활용과 표현에 능함</text>
+  <text x="430" y="420" font-family="Arial, sans-serif" font-size="13" fill="#333">• 지금 이 순간을 즐김</text>
+</svg>

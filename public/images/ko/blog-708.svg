@@ -1,0 +1,28 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fff7ed"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#431407">MBTI에서의 “호감을 얻으려는 성격”</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#9a3412">피플 플리저(People Pleaser)의 특징과 극복법</text>
+
+  
+  <rect x="50" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#fb923c" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#ea580c">흔한 특징</text>
+  <line x1="100" y1="190" x2="340" y2="190" stroke="#ffedd5" stroke-width="2"/>
+  <text x="80" y="225" font-family="Arial, sans-serif" font-size="15" fill="#333">• “NO”라고 말하지 못한다</text>
+  <text x="80" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• 타인의 기대에 부응하려 무리한다</text>
+  <text x="80" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• 자신의 감정을 뒷전으로 미룬다</text>
+  <text x="80" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• 미움받는 것을 극도로 두려워한다</text>
+  <text x="80" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• 대표 유형: ISFJ, ESFJ, ENFJ</text>
+
+  
+  <rect x="410" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#22c55e" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#16a34a">자신을 지키기 위한 단계</text>
+  <line x1="460" y1="190" x2="700" y2="190" stroke="#dcfce7" stroke-width="2"/>
+  <text x="440" y="225" font-family="Arial, sans-serif" font-size="15" fill="#333">• 자신의 경계선(바운더리)을 안다</text>
+  <text x="440" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• 작은 일부터 거절을 연습한다</text>
+  <text x="440" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• “나를 소중히 여기기”를 우선한다</text>
+  <text x="440" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• 타인의 감정은 타인의 책임이라 여긴다</text>
+  <text x="440" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• 자신의 가치를 타인의 평가에 맡기지 않는다</text>
+
+  <text x="400" y="460" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">당신은 그대로 가치 있는 사람입니다</text>
+</svg>

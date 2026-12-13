@@ -1,0 +1,35 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#eff6ff"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#1e40af">Советы по росту ISFJ (Защитники)</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#3b82f6">Как преодолеть пределы и раскрыть потенциал</text>
+
+  
+  <g transform="translate(50, 140)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="13.2" font-weight="bold" text-anchor="middle" fill="#1e40af">Самовыражение и передача потребностей</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">Не подавлять себя ради других</text>
+    <text x="170" y="95" font-family="Arial, sans-serif" font-size="13.7" text-anchor="middle" fill="#444">и ясно выражать свои мысли и чувства.</text>
+  </g>
+
+  <g transform="translate(410, 140)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">Выход из зоны комфорта</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">Общаться с людьми других типов</text>
+    <text x="170" y="95" font-family="Arial, sans-serif" font-size="10.4" text-anchor="middle" fill="#444">и пробовать новые навыки и неизведанные области.</text>
+  </g>
+
+  <g transform="translate(50, 300)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e40af">Переосмысление ответственности</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="13.2" text-anchor="middle" fill="#444">«Ответственность за собственный рост»</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="10.3" text-anchor="middle" fill="#444">ценить наравне с ответственностью перед другими.</text>
+  </g>
+
+  <g transform="translate(410, 300)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">Принятие неопределённости</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">Ослабить требования к совершенству</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="11.6" text-anchor="middle" fill="#444">и гибко принимать перемены и неизвестность.</text>
+  </g>
+</svg>

@@ -74,6 +74,15 @@ for (const locale of locales) {
   console.log(`  ${locale}: ${count}${missing ? ` (missing ${missing} of ja)` : ''}`);
 }
 
+console.log('\nBlog SVG images');
+for (const locale of locales) {
+  const dir = path.join(root, 'public', 'images', locale === 'ja' ? '' : locale);
+  const count = fs.existsSync(dir)
+    ? fs.readdirSync(dir).filter((file) => /^blog-\d+\.svg$/.test(file)).length
+    : 0;
+  console.log(`  ${locale}: ${count}`);
+}
+
 console.log('\nQuestion banks');
 for (const locale of targetLocales) {
   const bank = locale === 'zh' ? 'cn' : locale;

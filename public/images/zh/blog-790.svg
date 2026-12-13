@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#064e3b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#065f46;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="450" rx="20" fill="url(#grad)"/>
+  
+  
+  <text x="40" y="60" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#ecfdf5">绿老头（INFJ）</text>
+  <text x="40" y="100" font-family="Arial, sans-serif" font-size="20" fill="#a7f3d0">于暗影中指引的静谧智者</text>
+  
+  
+  <g transform="translate(40, 140)">
+    <rect width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="20" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#6ee7b7">深邃的内心世界</text>
+    <text x="20" y="70" font-family="Arial, sans-serif" font-size="14" fill="#d1fae5">深思熟虑，拥有独特智慧与洞察</text>
+    
+    <rect x="380" width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="400" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#6ee7b7">对他人的共情</text>
+    <text x="400" y="70" font-family="Arial, sans-serif" font-size="14" fill="#d1fae5">以敏锐洞察力察觉他人的痛苦</text>
+    
+    <rect y="130" width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="20" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#6ee7b7">理想与现实的冲突</text>
+    <text x="20" y="200" font-family="Arial, sans-serif" font-size="14" fill="#d1fae5">在强烈使命感与现实壁垒间摇摆</text>
+    
+    <rect x="380" y="130" width="340" height="100" rx="15" fill="rgba(255,255,255,0.1)" filter="url(#shadow)"/>
+    <text x="400" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#6ee7b7">静默的引导者</text>
+    <text x="400" y="200" font-family="Arial, sans-serif" font-size="14" fill="#d1fae5">默默支持他人的成长与自我发现</text>
+  </g>
+  
+  
+  <rect x="620" y="40" width="140" height="40" rx="20" fill="#059669"/>
+  <text x="690" y="67" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">INFJ</text>
+</svg>

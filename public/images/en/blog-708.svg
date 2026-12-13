@@ -1,0 +1,28 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fff7ed"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#431407">The MBTI “People-Pleasing” Personality</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#9a3412">People Pleasers: Traits and How to Overcome Them</text>
+
+  
+  <rect x="50" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#fb923c" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#ea580c">Common Traits</text>
+  <line x1="100" y1="190" x2="340" y2="190" stroke="#ffedd5" stroke-width="2"/>
+  <text x="80" y="225" font-family="Arial, sans-serif" font-size="15" fill="#333">• Can't say “No”</text>
+  <text x="80" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• Push themselves to meet others' expectations</text>
+  <text x="80" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• Put their own feelings last</text>
+  <text x="80" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• Deeply fear being disliked</text>
+  <text x="80" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• Typical types: ISFJ, ESFJ, ENFJ</text>
+
+  
+  <rect x="410" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#22c55e" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#16a34a">Steps to Protect Yourself</text>
+  <line x1="460" y1="190" x2="700" y2="190" stroke="#dcfce7" stroke-width="2"/>
+  <text x="440" y="225" font-family="Arial, sans-serif" font-size="15" fill="#333">• Know your boundaries</text>
+  <text x="440" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• Practice saying no to small things</text>
+  <text x="440" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• Put caring for yourself first</text>
+  <text x="440" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• Accept that others' feelings are their responsibility</text>
+  <text x="440" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• Don't let others' opinions define your worth</text>
+
+  <text x="400" y="460" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">You are worthy exactly as you are</text>
+</svg>

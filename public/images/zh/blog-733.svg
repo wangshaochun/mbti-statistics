@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e7f5ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d0ebff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="200%" height="200%">
+      <feOffset result="offOut" in="SourceAlpha" dx="3" dy="3" />
+      <feGaussianBlur result="blurOut" in="offOut" stdDeviation="3" />
+      <feBlend in="SourceGraphic" in2="blurOut" mode="normal" />
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+
+  
+  <rect x="0" y="0" width="800" height="80" fill="#1971c2" />
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="bold">ESFJ 成长的五条建议</text>
+
+  
+  
+  <rect x="50" y="110" width="220" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="50" y="110" width="220" height="40" rx="10" fill="#339af0" />
+  <text x="160" y="135" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1. 接受批评</text>
+  <text x="160" y="180" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">把客观的意见</text>
+  <text x="160" y="205" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">化为成长的养分</text>
+
+  
+  <rect x="290" y="110" width="220" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="290" y="110" width="220" height="40" rx="10" fill="#339af0" />
+  <text x="400" y="135" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">2. 自我关怀</text>
+  <text x="400" y="180" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">不只照顾他人</text>
+  <text x="400" y="205" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">也要珍视自己</text>
+
+  
+  <rect x="530" y="110" width="220" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="530" y="110" width="220" height="40" rx="10" fill="#339af0" />
+  <text x="640" y="135" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">3. 独立做决定</text>
+  <text x="640" y="180" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">不必察言观色</text>
+  <text x="640" y="205" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">按自己的意愿决定</text>
+
+  
+  <rect x="170" y="270" width="220" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="170" y="270" width="220" height="40" rx="10" fill="#339af0" />
+  <text x="280" y="295" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">4. 拥抱变化</text>
+  <text x="280" y="340" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">不固守现状</text>
+  <text x="280" y="365" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">融入新环境</text>
+
+  
+  <rect x="410" y="270" width="220" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="410" y="270" width="220" height="40" rx="10" fill="#339af0" />
+  <text x="520" y="295" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">5. 客观分析</text>
+  <text x="520" y="340" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">不被情绪左右</text>
+  <text x="520" y="365" font-family="Arial, sans-serif" font-size="14" fill="#0b7285" text-anchor="middle">理性判断</text>
+
+  
+  <rect x="700" y="390" width="80" height="40" rx="20" fill="#1971c2" />
+  <text x="740" y="415" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">ESFJ</text>
+</svg>

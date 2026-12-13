@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#eff6ff"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#1e40af">Rasgos del grupo azul del MBTI (guardianes)</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#3b82f6">Personas que sostienen el orden, la responsabilidad y la estabilidad</text>
+
+  
+  <g transform="translate(100, 140)">
+    <rect width="280" height="120" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="140" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e40af">ISTJ / ISFJ</text>
+    <text x="140" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">Guardianes entregados</text>
+    <text x="140" y="95" font-family="Arial, sans-serif" font-size="12.3" text-anchor="middle" fill="#444">Precisión y atención al detalle</text>
+  </g>
+
+  <g transform="translate(420, 140)">
+    <rect width="280" height="120" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="140" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e40af">ESTJ / ESFJ</text>
+    <text x="140" y="75" font-family="Arial, sans-serif" font-size="13.6" text-anchor="middle" fill="#444">Administradores competentes</text>
+    <text x="140" y="95" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#444">Organización y mantenimiento de la comunidad</text>
+  </g>
+
+  
+  <rect x="100" y="280" width="600" height="150" rx="10" fill="#fff" stroke="#3b82f6" stroke-dasharray="5 5"/>
+  <text x="400" y="315" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e40af">Fortalezas compartidas</text>
+  
+  <circle cx="150" cy="360" r="5" fill="#3b82f6"/>
+  <text x="165" y="365" font-family="Arial, sans-serif" font-size="15" fill="#333">Fuerte sentido de la responsabilidad y honestidad</text>
+  
+  <circle cx="150" cy="390" r="5" fill="#3b82f6"/>
+  <text x="165" y="395" font-family="Arial, sans-serif" font-size="15" fill="#333">Respeto por la tradición y el orden</text>
+  
+  <circle cx="450" cy="360" r="5" fill="#3b82f6"/>
+  <text x="465" y="365" font-family="Arial, sans-serif" font-size="15" fill="#333">Enfoque práctico y realista</text>
+  
+  <circle cx="450" cy="390" r="5" fill="#3b82f6"/>
+  <text x="465" y="395" font-family="Arial, sans-serif" font-size="15" fill="#333">Planificación y ejecución constante</text>
+</svg>

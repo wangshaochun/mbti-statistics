@@ -1,0 +1,28 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f4f7f6"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#2c3e50">MBTI vs 霍兰德职业兴趣理论</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#7f8c8d">自我认知与职业选择的两种视角</text>
+
+  
+  <rect x="50" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#3498db" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#2980b9">MBTI</text>
+  <text x="220" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#34495e">「如何 (How)」</text>
+  <line x1="100" y1="220" x2="340" y2="220" stroke="#ecf0f1" stroke-width="2"/>
+  <text x="80" y="250" font-family="Arial, sans-serif" font-size="14" fill="#333">• 性格特质与认知方式</text>
+  <text x="80" y="280" font-family="Arial, sans-serif" font-size="14" fill="#333">• 16种类型分类</text>
+  <text x="80" y="310" font-family="Arial, sans-serif" font-size="14" fill="#333">• 决策与能量方向</text>
+  <text x="80" y="340" font-family="Arial, sans-serif" font-size="14" fill="#333">• 最适合团队建设</text>
+
+  
+  <rect x="410" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#e67e22" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#d35400">霍兰德 (RIASEC)</text>
+  <text x="580" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#34495e">「做什么 (What)」</text>
+  <line x1="460" y1="220" x2="700" y2="220" stroke="#ecf0f1" stroke-width="2"/>
+  <text x="440" y="250" font-family="Arial, sans-serif" font-size="14" fill="#333">• 职业兴趣与环境匹配</text>
+  <text x="440" y="280" font-family="Arial, sans-serif" font-size="14" fill="#333">• 6种兴趣类型</text>
+  <text x="440" y="310" font-family="Arial, sans-serif" font-size="14" fill="#333">• 喜欢的活动与工作内容</text>
+  <text x="440" y="340" font-family="Arial, sans-serif" font-size="14" fill="#333">• 最适合职业规划</text>
+
+  <text x="400" y="460" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#2c3e50">两者结合，可实现更深入的自我分析</text>
+</svg>

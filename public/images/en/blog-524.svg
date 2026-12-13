@@ -1,0 +1,34 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f8f9fa"/>
+  
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#333">Each MBTI Type's Landmines: 10 Things to Avoid</text>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">A Communication Guide That Protects Relationships</text>
+
+  <rect x="50" y="120" width="340" height="150" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="70" y="145" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0d47a1">Logic &amp; Efficiency (T Types)</text>
+  <text x="70" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333">1. Pushing a Point with Emotion</text>
+  <text x="70" y="200" font-family="Arial, sans-serif" font-size="14" fill="#333">2. Exposing Incompetence or Inefficiency</text>
+  <text x="70" y="225" font-family="Arial, sans-serif" font-size="14" fill="#333">3. Enforcing Rules With No Basis</text>
+
+  <rect x="410" y="120" width="340" height="150" rx="10" fill="#fce4ec" stroke="#f06292" stroke-width="2"/>
+  <text x="430" y="145" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#880e4f">Feelings &amp; Harmony (F Types)</text>
+  <text x="430" y="175" font-family="Arial, sans-serif" font-size="14" fill="#333">4. Denying Their Effort or Existence</text>
+  <text x="430" y="200" font-family="Arial, sans-serif" font-size="14" fill="#333">5. Cold, Critical Lectures</text>
+  <text x="430" y="225" font-family="Arial, sans-serif" font-size="14" fill="#333">6. Belittling What They Value</text>
+
+  <rect x="50" y="290" width="700" height="150" rx="10" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+  <text x="70" y="315" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#e65100">Action &amp; Planning Style (J/P Types)</text>
+  
+  <line x1="400" y1="330" x2="400" y2="420" stroke="#ffb74d" stroke-dasharray="4"/>
+  
+  <text x="70" y="345" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">[P Types: Freedom First]</text>
+  <text x="70" y="370" font-family="Arial, sans-serif" font-size="14" fill="#333">7. Excessive Micromanagement</text>
+  <text x="70" y="395" font-family="Arial, sans-serif" font-size="14" fill="#333">8. Cutting Off Their Options</text>
+  
+  <text x="430" y="345" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">[J Types: Discipline First]</text>
+  <text x="430" y="370" font-family="Arial, sans-serif" font-size="14" fill="#333">9. Irresponsible Last-Minute Cancellations</text>
+  <text x="430" y="395" font-family="Arial, sans-serif" font-size="14" fill="#333">10. Vague, Indecisive Attitudes</text>
+
+  <circle cx="400" cy="245" r="25" fill="#ff5252" />
+  <text x="400" y="255" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="white">!</text>
+</svg>

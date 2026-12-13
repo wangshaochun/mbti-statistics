@@ -1,0 +1,53 @@
+<svg width="800" height="450" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f1f5f9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#cbd5e1;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="200%" height="200%">
+      <dropShadow dx="3" dy="3" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="450" fill="url(#bgGradient)" rx="20"/>
+  
+  
+  <rect x="40" y="30" width="720" height="80" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="27.6" font-weight="bold" fill="#1e293b" text-anchor="middle">INTJ vs ISTJ: различия стратега и администратора</text>
+  
+  
+  
+  <rect x="40" y="130" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="60" y="165" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#4f46e5">INTJ: независимый стратег</text>
+  <text x="60" y="195" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Ориентация на будущее и абстрактное мышление (Ni)</text>
+  <text x="60" y="220" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Стремление к инновациям и эффективности</text>
+  <text x="60" y="245" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Умеет планировать сложные системы</text>
+  
+  
+  <rect x="410" y="130" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="430" y="165" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#0891b2">ISTJ: практичный исполнитель</text>
+  <text x="430" y="195" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Ориентация на реальность и конкретное мышление (Si)</text>
+  <text x="430" y="220" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Ценит детали, факты и традиции</text>
+  <text x="430" y="245" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Соблюдает известные правила и процедуры</text>
+  
+  
+  <rect x="40" y="280" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="60" y="315" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1e293b">Процесс принятия решений</text>
+  <text x="60" y="345" font-family="Arial, sans-serif" font-size="16" fill="#475569">• INTJ: долгосрочные последствия и возможности</text>
+  <text x="60" y="370" font-family="Arial, sans-serif" font-size="16" fill="#475569">• ISTJ: прошлый опыт и достижения</text>
+  <text x="60" y="395" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Теория против практики</text>
+  
+  
+  <rect x="410" y="280" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="430" y="315" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1e293b">Реакция на перемены</text>
+  <text x="430" y="345" font-family="Arial, sans-serif" font-size="16" fill="#475569">• INTJ: приветствует перемены и стремится к инновациям</text>
+  <text x="430" y="370" font-family="Arial, sans-serif" font-size="16" fill="#475569">• ISTJ: предпочитает стабильность и поддерживает порядок</text>
+  <text x="430" y="395" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Разница между гибкостью и основательностью</text>
+  
+  
+  <rect x="580" y="40" width="80" height="40" rx="20" fill="#4f46e5"/>
+  <text x="620" y="67" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">INTJ</text>
+  <rect x="670" y="40" width="80" height="40" rx="20" fill="#0891b2"/>
+  <text x="710" y="67" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">ISTJ</text>
+</svg>

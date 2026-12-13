@@ -1,0 +1,33 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fdfcf0"/>
+  
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#444">The Four Dimensions of MBTI Theory</text>
+  
+  
+  <rect x="50" y="100" width="340" height="80" rx="10" fill="#fff" stroke="#3498db" stroke-width="2"/>
+  <text x="70" y="130" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2980b9">Energy: E vs I</text>
+  <text x="70" y="160" font-family="Arial, sans-serif" font-size="14" fill="#333">Extraverted (social) vs Introverted (reflective)</text>
+
+  
+  <rect x="410" y="100" width="340" height="80" rx="10" fill="#fff" stroke="#2ecc71" stroke-width="2"/>
+  <text x="430" y="130" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#27ae60">Information: S vs N</text>
+  <text x="430" y="160" font-family="Arial, sans-serif" font-size="14" fill="#333">Sensing (concrete) vs Intuitive (conceptual)</text>
+
+  
+  <rect x="50" y="200" width="340" height="80" rx="10" fill="#fff" stroke="#e74c3c" stroke-width="2"/>
+  <text x="70" y="230" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#c0392b">Decisions: T vs F</text>
+  <text x="70" y="260" font-family="Arial, sans-serif" font-size="14" fill="#333">Thinking (logical) vs Feeling (values-driven)</text>
+
+  
+  <rect x="410" y="200" width="340" height="80" rx="10" fill="#fff" stroke="#f1c40f" stroke-width="2"/>
+  <text x="430" y="230" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#f39c12">Lifestyle: J vs P</text>
+  <text x="430" y="260" font-family="Arial, sans-serif" font-size="14" fill="#333">Judging (planned) vs Perceiving (flexible)</text>
+
+  
+  <rect x="50" y="310" width="700" height="140" rx="10" fill="#f0f7ff" stroke="#3498db" stroke-width="1"/>
+  <text x="400" y="340" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#2c3e50">The Practical Value of MBTI</text>
+  <text x="100" y="380" font-family="Arial, sans-serif" font-size="14" fill="#333">• Career growth: finding your fit</text>
+  <text x="100" y="410" font-family="Arial, sans-serif" font-size="14" fill="#333">• Team building: mutual understanding</text>
+  <text x="450" y="380" font-family="Arial, sans-serif" font-size="14" fill="#333">• Relationships: better communication</text>
+  <text x="450" y="410" font-family="Arial, sans-serif" font-size="14" fill="#333">• Self-growth: know your strengths and weaknesses</text>
+</svg>

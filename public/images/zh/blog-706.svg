@@ -1,0 +1,28 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fdf2f8"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#333">Fe (外向情感) vs Fi (内向情感)</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">情感处理的两种不同方式</text>
+
+  
+  <rect x="50" y="130" width="340" height="300" rx="10" fill="#fff" stroke="#ec4899" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#be185d">Fe (Extraverted Feeling)</text>
+  <text x="220" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#333">「客观的和谐」</text>
+  <line x1="100" y1="220" x2="340" y2="220" stroke="#fbcfe8" stroke-width="2"/>
+  <text x="80" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• 对他人情绪与氛围敏感</text>
+  <text x="80" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• 重视社会规范与和谐</text>
+  <text x="80" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• 倾向于优先满足他人需求</text>
+  <text x="80" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• 情感外放并与人分享</text>
+  <text x="80" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• 典型类型: ENFJ, ESFJ</text>
+
+  
+  <rect x="410" y="130" width="340" height="300" rx="10" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#6d28d9">Fi (Introverted Feeling)</text>
+  <text x="580" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#333">「主观的价值」</text>
+  <line x1="460" y1="220" x2="700" y2="220" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="440" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• 忠于内心的价值观</text>
+  <text x="440" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• 重视自身情感的真实</text>
+  <text x="440" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• 拥有独特的道德标准</text>
+  <text x="440" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• 情感内敛，细细品味</text>
+  <text x="440" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• 典型类型: INFP, ISFP</text>
+</svg>

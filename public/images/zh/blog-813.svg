@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fce7f3;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgGradient)"/>
+
+  
+  <rect x="40" y="30" width="720" height="70" rx="20" fill="white" fill-opacity="0.85" filter="url(#shadow)"/>
+  <text x="400" y="72" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#4b5563" text-anchor="middle">M!LK成员的MBTI｜5人的性格差异</text>
+
+  
+  <rect x="40" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="40" y="120" width="140" height="32" rx="15" fill="#f59e0b"/>
+  <rect x="40" y="140" width="140" height="12" fill="#f59e0b"/>
+  <text x="110" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">ENFJ</text>
+  <text x="110" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#4b5563" text-anchor="middle">佐野勇斗</text>
+  <text x="110" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">主人公型</text>
+  <text x="110" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">联结众人</text>
+  <text x="110" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">活跃气氛</text>
+
+  
+  <rect x="195" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="195" y="120" width="140" height="32" rx="15" fill="#6366f1"/>
+  <rect x="195" y="140" width="140" height="12" fill="#6366f1"/>
+  <text x="265" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">INTP</text>
+  <text x="265" y="180" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563" text-anchor="middle">吉田仁人</text>
+  <text x="265" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">逻辑学家型</text>
+  <text x="265" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">理性担当</text>
+  <text x="265" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">冷静判断</text>
+
+  
+  <rect x="350" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="350" y="120" width="140" height="32" rx="15" fill="#10b981"/>
+  <rect x="350" y="140" width="140" height="12" fill="#10b981"/>
+  <text x="420" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">ENTJ</text>
+  <text x="420" y="180" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563" text-anchor="middle">塩﨑太智</text>
+  <text x="420" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">指挥官型</text>
+  <text x="420" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">行动派</text>
+  <text x="420" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">推动团队前行</text>
+
+  
+  <rect x="505" y="120" width="140" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="505" y="120" width="140" height="32" rx="15" fill="#14b8a6"/>
+  <rect x="505" y="140" width="140" height="12" fill="#14b8a6"/>
+  <text x="575" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">ISFJ</text>
+  <text x="575" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#4b5563" text-anchor="middle">山中柔太朗</text>
+  <text x="575" y="215" font-family="Arial, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">守卫者型</text>
+  <text x="575" y="240" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">稳定器</text>
+  <text x="575" y="258" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">洞察细节</text>
+
+  
+  <rect x="660" y="120" width="100" height="150" rx="15" fill="white" fill-opacity="0.92" filter="url(#shadow)"/>
+  <rect x="660" y="120" width="100" height="32" rx="15" fill="#10b981"/>
+  <rect x="660" y="140" width="100" height="12" fill="#10b981"/>
+  <text x="710" y="142" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">ENTJ</text>
+  <text x="710" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#4b5563" text-anchor="middle">曽野舜太</text>
+  <text x="710" y="215" font-family="Arial, sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">指挥官型</text>
+  <text x="710" y="240" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">执行·推进</text>
+
+  
+  <rect x="40" y="290" width="720" height="60" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="60" y="320" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#4b5563">团队方程式</text>
+  <text x="60" y="340" font-family="Arial, sans-serif" font-size="14" fill="#6b7280">ENFJ（联结）+ INTP（判断）+ ENTJ（行动）+ ISFJ（稳定）+ ENTJ（推进）= 绝妙平衡</text>
+
+  
+  <rect x="40" y="370" width="720" height="55" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="400" y="402" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#9333ea" text-anchor="middle">因不同而生的化学反应</text>
+</svg>

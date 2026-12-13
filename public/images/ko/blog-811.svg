@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dcfce7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0f2fe;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgGradient)"/>
+
+  
+  <rect x="40" y="40" width="720" height="80" rx="20" fill="white" fill-opacity="0.8" filter="url(#shadow)"/>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#166534" text-anchor="middle">INFJ 남성: 희귀한 “비저너리”</text>
+
+  
+  
+  <rect x="40" y="140" width="350" height="130" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="60" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#15803d">놀라운 희귀성</text>
+  <text x="60" y="210" font-family="Arial, sans-serif" font-size="16" fill="#166534">남성 인구의 단 0.5~1%</text>
+  <text x="60" y="240" font-family="Arial, sans-serif" font-size="16" fill="#166534">전체 유형 중 가장 희귀한 그룹 중 하나</text>
+
+  
+  <rect x="410" y="140" width="350" height="130" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="430" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#15803d">핵심 강점</text>
+  <text x="430" y="210" font-family="Arial, sans-serif" font-size="16" fill="#166534">예리한 통찰력(Ni)과 깊은 공감력(Fe)</text>
+  <text x="430" y="240" font-family="Arial, sans-serif" font-size="16" fill="#166534">사물의 본질을 꿰뚫는 전략적 사고</text>
+
+  
+  <rect x="40" y="290" width="350" height="120" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="60" y="325" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563">직면한 과제</text>
+  <text x="60" y="355" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">전통적 남성상과의 괴리</text>
+  <text x="60" y="385" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">고독감과 정체성 갈등</text>
+
+  
+  <rect x="410" y="290" width="350" height="120" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="430" y="325" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563">리더십</text>
+  <text x="430" y="355" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">비전과 도덕에 기반한 인도</text>
+  <text x="430" y="385" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">타인을 일깨우고 변혁을 추진하는 힘</text>
+</svg>

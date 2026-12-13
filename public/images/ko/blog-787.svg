@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fdf4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dcfce7;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="450" rx="20" fill="url(#grad)"/>
+  
+  
+  <text x="40" y="60" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#166534">ENFJ-A 성격 분석</text>
+  <text x="40" y="100" font-family="Arial, sans-serif" font-size="20" fill="#15803d">열정적인 주인공의 마음 세계</text>
+  
+  
+  <g transform="translate(40, 140)">
+    <rect width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="20" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534">강력한 리더십</text>
+    <text x="20" y="70" font-family="Arial, sans-serif" font-size="14" fill="#3f6212">팀을 고무하고 잠재력을 끌어내기</text>
+    
+    <rect x="380" width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="400" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534">높은 공감력과 EQ</text>
+    <text x="400" y="70" font-family="Arial, sans-serif" font-size="14" fill="#3f6212">타인의 감정을 예리하게 읽고 다가가기</text>
+    
+    <rect y="130" width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="20" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534">뛰어난 사교·전달 능력</text>
+    <text x="20" y="200" font-family="Arial, sans-serif" font-size="14" fill="#3f6212">열린 진솔한 대화로 신뢰 쌓기</text>
+    
+    <rect x="380" y="130" width="340" height="100" rx="15" fill="white" filter="url(#shadow)"/>
+    <text x="400" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534">자신감 넘치는 행동력</text>
+    <text x="400" y="200" font-family="Arial, sans-serif" font-size="14" fill="#3f6212">어려움 앞에서도 목표를 확고히 달성</text>
+  </g>
+  
+  
+  <rect x="620" y="40" width="140" height="40" rx="20" fill="#166534"/>
+  <text x="690" y="67" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">ENFJ-A</text>
+</svg>

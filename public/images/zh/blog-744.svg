@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e1e7ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c3dafe;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="200%" height="200%">
+      <feOffset result="offOut" in="SourceAlpha" dx="3" dy="3" />
+      <feGaussianBlur result="blurOut" in="offOut" stdDeviation="3" />
+      <feBlend in="SourceGraphic" in2="blurOut" mode="normal" />
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+
+  
+  <rect x="0" y="0" width="800" height="80" fill="#243b53" />
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="bold">ISTJ 信任与秩序的守护者</text>
+
+  
+  
+  <rect x="50" y="110" width="340" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="50" y="110" width="340" height="40" rx="10" fill="#486581" />
+  <text x="220" y="135" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">核心优势</text>
+  <text x="220" y="180" font-family="Arial, sans-serif" font-size="14" fill="#102a43" text-anchor="middle">·惊人的责任感与执行力</text>
+  <text x="220" y="205" font-family="Arial, sans-serif" font-size="14" fill="#102a43" text-anchor="middle">·注重细节与逻辑思考</text>
+
+  
+  <rect x="410" y="110" width="340" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="410" y="110" width="340" height="40" rx="10" fill="#486581" />
+  <text x="580" y="135" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">面临的课题</text>
+  <text x="580" y="180" font-family="Arial, sans-serif" font-size="14" fill="#102a43" text-anchor="middle">·抗拒变化与固执</text>
+  <text x="580" y="205" font-family="Arial, sans-serif" font-size="14" fill="#102a43" text-anchor="middle">·不擅长表达情感</text>
+
+  
+  <rect x="50" y="270" width="340" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="50" y="270" width="340" height="40" rx="10" fill="#486581" />
+  <text x="220" y="295" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">成长提示</text>
+  <text x="220" y="340" font-family="Arial, sans-serif" font-size="14" fill="#102a43" text-anchor="middle">不只看「正确」</text>
+  <text x="220" y="365" font-family="Arial, sans-serif" font-size="14" fill="#102a43" text-anchor="middle">也融入「灵活」与「共情」</text>
+
+  
+  <rect x="410" y="270" width="340" height="140" rx="10" fill="#ffffff" filter="url(#shadow)" />
+  <rect x="410" y="270" width="340" height="40" rx="10" fill="#486581" />
+  <text x="580" y="295" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">成功的关键</text>
+  <text x="580" y="340" font-family="Arial, sans-serif" font-size="14" fill="#102a43" text-anchor="middle">在有明确规则与目标的地方</text>
+  <text x="580" y="365" font-family="Arial, sans-serif" font-size="14" fill="#102a43" text-anchor="middle">作为组织的「脊梁」发挥作用</text>
+
+  
+  <rect x="700" y="390" width="80" height="40" rx="20" fill="#243b53" />
+  <text x="740" y="415" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">ISTJ</text>
+</svg>

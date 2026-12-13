@@ -1,0 +1,35 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f0fdfa"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#0f172a">Значение букв MBTI</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#334155">Черты характера в четырёх шкалах</text>
+
+  
+  <g transform="translate(50, 130)">
+    <rect width="340" height="130" rx="10" fill="#fff" stroke="#0d9488" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f766e">E (экстраверсия) vs I (интроверсия)</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">Направление энергии</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="10.4" text-anchor="middle" fill="#666">Общительный и активный vs задумчивый и спокойный</text>
+  </g>
+
+  <g transform="translate(410, 130)">
+    <rect width="340" height="130" rx="10" fill="#fff" stroke="#0d9488" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="17.6" font-weight="bold" text-anchor="middle" fill="#0f766e">S (ощущение) vs N (интуиция)</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">Способ восприятия информации</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#666" textLength="260" lengthAdjust="spacingAndGlyphs">Практичный и конкретный vs концептуальный и абстрактный</text>
+  </g>
+
+  <g transform="translate(50, 280)">
+    <rect width="340" height="130" rx="10" fill="#fff" stroke="#0d9488" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f766e">T (мышление) vs F (чувство)</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">Критерий решений</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#666">Логичный и объективный vs эмпатичный и субъективный</text>
+  </g>
+
+  <g transform="translate(410, 280)">
+    <rect width="340" height="130" rx="10" fill="#fff" stroke="#0d9488" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="16.4" font-weight="bold" text-anchor="middle" fill="#0f766e">J (суждение) vs P (восприятие)</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">Отношение к внешнему миру</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="10.9" text-anchor="middle" fill="#666">Планомерный и решительный vs гибкий и открытый</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fdf2f8"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="24.7" font-weight="bold" text-anchor="middle" fill="#333">Fe (экстравертное чувство) vs Fi (интровертное чувство)</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">Два подхода к работе с чувствами</text>
+
+  
+  <rect x="50" y="130" width="340" height="300" rx="10" fill="#fff" stroke="#ec4899" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#be185d">Fe (Extraverted Feeling)</text>
+  <text x="220" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#333">«Объективная гармония»</text>
+  <line x1="100" y1="220" x2="340" y2="220" stroke="#fbcfe8" stroke-width="2"/>
+  <text x="80" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• Чутки к чувствам и атмосфере вокруг</text>
+  <text x="80" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• Ценят социальные нормы и согласие</text>
+  <text x="80" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• Склонны ставить чужие потребности выше своих</text>
+  <text x="80" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• Открыто делятся чувствами</text>
+  <text x="80" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• Типичные представители: ENFJ, ESFJ</text>
+
+  
+  <rect x="410" y="130" width="340" height="300" rx="10" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#6d28d9">Fi (Introverted Feeling)</text>
+  <text x="580" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#333">«Субъективные ценности»</text>
+  <line x1="460" y1="220" x2="700" y2="220" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="440" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• Верны своим внутренним ценностям</text>
+  <text x="440" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• Ценят искренность собственных чувств</text>
+  <text x="440" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• Имеют собственные моральные ориентиры</text>
+  <text x="440" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• Держат чувства внутри и глубоко их переживают</text>
+  <text x="440" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• Типичные представители: INFP, ISFP</text>
+</svg>

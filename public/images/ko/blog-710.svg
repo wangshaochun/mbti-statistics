@@ -1,0 +1,35 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f0fdfa"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#0f172a">MBTI 알파벳의 의미</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#334155">4가지 지표가 나타내는 성격 성향</text>
+
+  
+  <g transform="translate(50, 130)">
+    <rect width="340" height="130" rx="10" fill="#fff" stroke="#0d9488" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f766e">E (외향) vs I (내향)</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">에너지의 방향</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#666">사교적·활동적 vs 내성적·조용함</text>
+  </g>
+
+  <g transform="translate(410, 130)">
+    <rect width="340" height="130" rx="10" fill="#fff" stroke="#0d9488" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f766e">S (감각) vs N (직관)</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">정보를 받아들이는 방식</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#666">현실적·구체적 vs 개념적·추상적</text>
+  </g>
+
+  <g transform="translate(50, 280)">
+    <rect width="340" height="130" rx="10" fill="#fff" stroke="#0d9488" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f766e">T (사고) vs F (감정)</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">판단의 기준</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#666">논리적·객관적 vs 공감적·주관적</text>
+  </g>
+
+  <g transform="translate(410, 280)">
+    <rect width="340" height="130" rx="10" fill="#fff" stroke="#0d9488" stroke-width="2"/>
+    <text x="170" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f766e">J (판단) vs P (인식)</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333">외부와의 관계 방식</text>
+    <text x="170" y="100" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#666">계획적·결단적 vs 유연함·개방적</text>
+  </g>
+</svg>

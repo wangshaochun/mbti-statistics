@@ -1,0 +1,53 @@
+<svg width="800" height="450" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f1f5f9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#cbd5e1;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="200%" height="200%">
+      <dropShadow dx="3" dy="3" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="450" fill="url(#bgGradient)" rx="20"/>
+  
+  
+  <rect x="40" y="30" width="720" height="80" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="31.7" font-weight="bold" fill="#1e293b" text-anchor="middle">INTJ vs ISTJ: Strategist vs Administrator</text>
+  
+  
+  
+  <rect x="40" y="130" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="60" y="165" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#4f46e5">INTJ: The Independent Strategist</text>
+  <text x="60" y="195" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Future-focused, abstract thinking (Ni)</text>
+  <text x="60" y="220" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Pursue innovation and efficiency</text>
+  <text x="60" y="245" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Skilled at planning complex systems</text>
+  
+  
+  <rect x="410" y="130" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="430" y="165" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#0891b2">ISTJ: The Practical Executor</text>
+  <text x="430" y="195" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Reality-focused, concrete thinking (Si)</text>
+  <text x="430" y="220" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Value details, facts, and tradition</text>
+  <text x="430" y="245" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Follow known rules and procedures</text>
+  
+  
+  <rect x="40" y="280" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="60" y="315" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1e293b">The Decision-Making Process</text>
+  <text x="60" y="345" font-family="Arial, sans-serif" font-size="16" fill="#475569">• INTJ: Long-term impact and possibilities</text>
+  <text x="60" y="370" font-family="Arial, sans-serif" font-size="16" fill="#475569">• ISTJ: Past experience and track record</text>
+  <text x="60" y="395" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Theory vs practice</text>
+  
+  
+  <rect x="410" y="280" width="350" height="130" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="430" y="315" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1e293b">Responding to Change</text>
+  <text x="430" y="345" font-family="Arial, sans-serif" font-size="16" fill="#475569">• INTJ: Welcomes change and seeks innovation</text>
+  <text x="430" y="370" font-family="Arial, sans-serif" font-size="16" fill="#475569">• ISTJ: Prefers stability and maintains order</text>
+  <text x="430" y="395" font-family="Arial, sans-serif" font-size="16" fill="#475569">• Flexibility vs steadiness</text>
+  
+  
+  <rect x="580" y="40" width="80" height="40" rx="20" fill="#4f46e5"/>
+  <text x="620" y="67" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">INTJ</text>
+  <rect x="670" y="40" width="80" height="40" rx="20" fill="#0891b2"/>
+  <text x="710" y="67" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">ISTJ</text>
+</svg>

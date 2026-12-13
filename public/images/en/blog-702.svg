@@ -1,0 +1,42 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fff9f0"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#d35400">Which MBTI Type Is the Strongest?</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#e67e22">Why “Strength” Depends on Context and Purpose</text>
+
+  
+  <g transform="translate(50, 130)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#e74c3c" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#c0392b">Strength in Leadership</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ENTJ / ESTJ</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• Strong drive to hit goals</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• Decisiveness that moves teams</text>
+  </g>
+
+  <g transform="translate(410, 130)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3498db" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2980b9">Strength in Strategy and Analysis</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">INTJ / INTP</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• Grasping complex systems</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• Building long-term vision</text>
+  </g>
+
+  <g transform="translate(50, 290)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#2ecc71" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#27ae60">Strength in Empathy and Connection</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ENFJ / INFJ</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• Moving people's hearts</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• Bringing teams together</text>
+  </g>
+
+  <g transform="translate(410, 290)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#f1c40f" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f39c12">Strength in Adaptability and Action</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ESTP / ISTP</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• Quick response in a crisis</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• Practical problem-solving</text>
+  </g>
+
+  <circle cx="400" cy="250" r="30" fill="#fff" stroke="#d35400" stroke-width="2"/>
+  <text x="400" y="260" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#d35400">★</text>
+</svg>

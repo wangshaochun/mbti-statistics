@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f0f4f8"/>
+  
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#2c3e50">MBTI 16种性格类型介绍</text>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#546e7a">四大组别及各自特点</text>
+
+  
+  <rect x="40" y="110" width="350" height="160" rx="10" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+  <text x="60" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#7b1fa2">分析家 (Analysts)</text>
+  <text x="60" y="170" font-family="Arial, sans-serif" font-size="14" fill="#4a148c">INTJ / INTP / ENTJ / ENTP</text>
+  <text x="60" y="200" font-family="Arial, sans-serif" font-size="13" fill="#333">• 重视理性与知识• 擅长解决复杂问题</text>
+  <text x="60" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333">• 战略性思维与创新力</text>
+
+  
+  <rect x="410" y="110" width="350" height="160" rx="10" fill="#e8f5e9" stroke="#4caf50" stroke-width="2"/>
+  <text x="430" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2e7d32">外交家 (Diplomats)</text>
+  <text x="430" y="170" font-family="Arial, sans-serif" font-size="14" fill="#1b5e20">INFJ / INFP / ENFJ / ENFP</text>
+  <text x="430" y="200" font-family="Arial, sans-serif" font-size="13" fill="#333">• 重视共情与和谐</text>
+  <text x="430" y="220" font-family="Arial, sans-serif" font-size="13" fill="#333">• 擅长推动他人成长</text>
+  <text x="430" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333">• 理想主义与深刻洞察</text>
+
+  
+  <rect x="40" y="290" width="350" height="160" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="60" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565c0">守护者 (Sentinels)</text>
+  <text x="60" y="350" font-family="Arial, sans-serif" font-size="14" fill="#0d47a1">ISTJ / ISFJ / ESTJ / ESFJ</text>
+  <text x="60" y="380" font-family="Arial, sans-serif" font-size="13" fill="#333">• 重视实用与秩序</text>
+  <text x="60" y="400" font-family="Arial, sans-serif" font-size="13" fill="#333">• 责任感强，执行稳健</text>
+  <text x="60" y="420" font-family="Arial, sans-serif" font-size="13" fill="#333">• 守护传统与稳定</text>
+
+  
+  <rect x="410" y="290" width="350" height="160" rx="10" fill="#fffde7" stroke="#fbc02d" stroke-width="2"/>
+  <text x="430" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f57f17">探险家 (Explorers)</text>
+  <text x="430" y="350" font-family="Arial, sans-serif" font-size="14" fill="#e65100">ISTP / ISFP / ESTP / ESFP</text>
+  <text x="430" y="380" font-family="Arial, sans-serif" font-size="13" fill="#333">• 重视灵活与即兴</text>
+  <text x="430" y="400" font-family="Arial, sans-serif" font-size="13" fill="#333">• 擅长操作工具与表达</text>
+  <text x="430" y="420" font-family="Arial, sans-serif" font-size="13" fill="#333">• 享受当下每一刻</text>
+</svg>

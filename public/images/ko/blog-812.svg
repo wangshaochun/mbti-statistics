@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f3e8ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0f2fe;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgGradient)"/>
+
+  
+  <rect x="40" y="40" width="720" height="80" rx="20" fill="white" fill-opacity="0.8" filter="url(#shadow)"/>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#4b5563" text-anchor="middle">INTJ: 감정의 “빠른 놓아주기”의 진실</text>
+
+  
+  
+  <rect x="40" y="140" width="350" height="130" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="60" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#6b21a8">이성적 의사결정</text>
+  <text x="60" y="210" font-family="Arial, sans-serif" font-size="16" fill="#7c3aed">관계의 실현 가능성을 객관적으로 평가</text>
+  <text x="60" y="240" font-family="Arial, sans-serif" font-size="16" fill="#7c3aed">“복구 불가능”하다면 과감히 결단</text>
+
+  
+  <rect x="410" y="140" width="350" height="130" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="430" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#6b21a8">내면에서의 깊은 소화</text>
+  <text x="430" y="210" font-family="Arial, sans-serif" font-size="16" fill="#7c3aed">감정은 혼자 조용히 처리</text>
+  <text x="430" y="240" font-family="Arial, sans-serif" font-size="16" fill="#7c3aed">겉의 냉정함과 내면의 폭풍 사이의 간극</text>
+
+  
+  <rect x="40" y="290" width="350" height="120" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="60" y="325" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563">심리적 준비</text>
+  <text x="60" y="355" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">직관(Ni)에 의한 미래 예견</text>
+  <text x="60" y="385" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">이별을 미리 “예행연습”하고 있음</text>
+
+  
+  <rect x="410" y="290" width="350" height="120" rx="15" fill="white" fill-opacity="0.9" filter="url(#shadow)"/>
+  <text x="430" y="325" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b5563">독립성과 성장</text>
+  <text x="430" y="355" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">강한 자기 동일성 덕분에 빠른 회복</text>
+  <text x="430" y="385" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">실패를 성장의 기회로 삼기</text>
+</svg>

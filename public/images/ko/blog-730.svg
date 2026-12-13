@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f5f3ff"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#5b21b6">ENTJ의 가능성을 최대화하는 5가지 조언</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#8b5cf6">「완벽한 지휘관」으로 진화하기 위한 성장 전략</text>
+
+  
+  <rect x="50" y="130" width="700" height="300" rx="10" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+  
+  <g transform="translate(80, 160)">
+    <circle cx="20" cy="20" r="15" fill="#ede9fe"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#5b21b6">1</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">감정 배려와 인간 중심 설계</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">공감을 리더십의 증폭기로 삼아 타인의 가능성을 끌어냅니다.</text>
+  </g>
+
+  <g transform="translate(80, 220)">
+    <circle cx="20" cy="20" r="15" fill="#ede9fe"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#5b21b6">2</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">자제력과 경청의 습관</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">침묵의 전략적 가치를 인식하고 타인의 의견을 깊이 이해합니다.</text>
+  </g>
+
+  <g transform="translate(80, 280)">
+    <circle cx="20" cy="20" r="15" fill="#ede9fe"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#5b21b6">3</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">다양성 포트폴리오와 메타인지</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">다양한 인지 스타일을 팀에 들이고 자신의 행동을 객관적으로 돌아봅니다.</text>
+  </g>
+
+  <g transform="translate(80, 340)">
+    <circle cx="20" cy="20" r="15" fill="#ede9fe"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#5b21b6">4</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">전략적 회복의 계획화</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">휴식을 「지속 가능한 고성과」를 위한 필수 활동으로 일정에 넣습니다.</text>
+  </g>
+</svg>

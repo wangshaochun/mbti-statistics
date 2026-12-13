@@ -1,0 +1,28 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f4f7f6"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="26.8" font-weight="bold" text-anchor="middle" fill="#2c3e50">MBTI vs теория профессиональных интересов Холланда</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#7f8c8d">Два взгляда на самопознание и выбор карьеры</text>
+
+  
+  <rect x="50" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#3498db" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#2980b9">MBTI</text>
+  <text x="220" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#34495e">«Как (How)»</text>
+  <line x1="100" y1="220" x2="340" y2="220" stroke="#ecf0f1" stroke-width="2"/>
+  <text x="80" y="250" font-family="Arial, sans-serif" font-size="14" fill="#333">• Черты характера и стиль мышления</text>
+  <text x="80" y="280" font-family="Arial, sans-serif" font-size="14" fill="#333">• 16 типов личности</text>
+  <text x="80" y="310" font-family="Arial, sans-serif" font-size="14" fill="#333">• Принятие решений и направление энергии</text>
+  <text x="80" y="340" font-family="Arial, sans-serif" font-size="14" fill="#333">• Идеально для командообразования</text>
+
+  
+  <rect x="410" y="130" width="340" height="280" rx="10" fill="#fff" stroke="#e67e22" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#d35400">Холланд (RIASEC)</text>
+  <text x="580" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#34495e">«Что (What)»</text>
+  <line x1="460" y1="220" x2="700" y2="220" stroke="#ecf0f1" stroke-width="2"/>
+  <text x="440" y="250" font-family="Arial, sans-serif" font-size="14" fill="#333">• Соответствие интересов и среды</text>
+  <text x="440" y="280" font-family="Arial, sans-serif" font-size="14" fill="#333">• 6 типов интересов</text>
+  <text x="440" y="310" font-family="Arial, sans-serif" font-size="14" fill="#333">• Любимые занятия и содержание работы</text>
+  <text x="440" y="340" font-family="Arial, sans-serif" font-size="14" fill="#333">• Идеально для планирования карьеры</text>
+
+  <text x="400" y="460" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#2c3e50">Вместе они дают более глубокий самоанализ</text>
+</svg>

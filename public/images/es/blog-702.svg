@@ -1,0 +1,42 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fff9f0"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#d35400">¿Cuál es la personalidad más fuerte del MBTI?</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#e67e22">La «fuerza» depende del entorno y del objetivo</text>
+
+  
+  <g transform="translate(50, 130)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#e74c3c" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#c0392b">Fortaleza de liderazgo</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ENTJ / ESTJ</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• Firme voluntad de alcanzar metas</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• Determinación para mover a un equipo</text>
+  </g>
+
+  <g transform="translate(410, 130)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#3498db" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2980b9">Fortaleza estratégica y analítica</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">INTJ / INTP</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• Comprensión de sistemas complejos</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• Construcción de una visión a largo plazo</text>
+  </g>
+
+  <g transform="translate(50, 290)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#2ecc71" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#27ae60">Fortaleza interpersonal y empática</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ENFJ / INFJ</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• Capacidad de inspirar a otros</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• Capacidad de unir al equipo</text>
+  </g>
+
+  <g transform="translate(410, 290)">
+    <rect width="340" height="140" rx="10" fill="#fff" stroke="#f1c40f" stroke-width="2"/>
+    <text x="20" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f39c12">Fortaleza de adaptación y ejecución</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="15" fill="#333">ESTP / ISTP</text>
+    <text x="20" y="95" font-family="Arial, sans-serif" font-size="13" fill="#666">• Respuesta rápida ante crisis</text>
+    <text x="20" y="115" font-family="Arial, sans-serif" font-size="13" fill="#666">• Resolución práctica de problemas</text>
+  </g>
+
+  <circle cx="400" cy="250" r="30" fill="#fff" stroke="#d35400" stroke-width="2"/>
+  <text x="400" y="260" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#d35400">★</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f9f9f9"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#333">판단형 (J) vs 지각형 (P)</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">외부 세계에 대처하는 스타일 차이</text>
+
+  
+  <rect x="50" y="130" width="340" height="300" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#0d47a1">Judging (판단형)</text>
+  <text x="220" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#1565c0">“구조와 질서”</text>
+  <line x1="100" y1="220" x2="340" y2="220" stroke="#bbdefb" stroke-width="2"/>
+  <text x="80" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• 계획을 세워 실행한다</text>
+  <text x="80" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• 빨리 결론을 내고 싶다</text>
+  <text x="80" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• 마감을 지키고 시간을 엄수한다</text>
+  <text x="80" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• 정리정돈된 환경을 좋아한다</text>
+  <text x="80" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• 예측 가능성을 중시한다</text>
+
+  
+  <rect x="410" y="130" width="340" height="300" rx="10" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#e65100">Perceiving (지각형)</text>
+  <text x="580" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#ef6c00">“유연성과 가능성”</text>
+  <line x1="460" y1="220" x2="700" y2="220" stroke="#ffe0b2" stroke-width="2"/>
+  <text x="440" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• 임기응변으로 대처한다</text>
+  <text x="440" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• 선택지를 넓혀두고 싶다</text>
+  <text x="440" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• 마감 직전에 집중력을 발휘한다</text>
+  <text x="440" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• 변화가 많은 환경을 좋아한다</text>
+  <text x="440" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• 자발성과 즉흥성을 중시한다</text>
+
+  <text x="400" y="470" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">어느 쪽이 좋고 나쁜 게 아니라 스타일 차이입니다</text>
+</svg>

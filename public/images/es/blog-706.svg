@@ -1,0 +1,28 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fdf2f8"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="21.8" font-weight="bold" text-anchor="middle" fill="#333">Fe (sentimiento extravertido) vs Fi (sentimiento introvertido)</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">Dos formas distintas de procesar las emociones</text>
+
+  
+  <rect x="50" y="130" width="340" height="300" rx="10" fill="#fff" stroke="#ec4899" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#be185d">Fe (Extraverted Feeling)</text>
+  <text x="220" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#333">«Armonía objetiva»</text>
+  <line x1="100" y1="220" x2="340" y2="220" stroke="#fbcfe8" stroke-width="2"/>
+  <text x="80" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• Sensibles a las emociones y al ambiente</text>
+  <text x="80" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• Valoran las normas sociales y la armonía</text>
+  <text x="80" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• Tienden a priorizar las necesidades ajenas</text>
+  <text x="80" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• Expresan y comparten sus emociones</text>
+  <text x="80" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• Tipos típicos: ENFJ, ESFJ</text>
+
+  
+  <rect x="410" y="130" width="340" height="300" rx="10" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#6d28d9">Fi (Introverted Feeling)</text>
+  <text x="580" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#333">«Valores subjetivos»</text>
+  <line x1="460" y1="220" x2="700" y2="220" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="440" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• Fieles a sus valores internos</text>
+  <text x="440" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• Valoran la autenticidad de sus emociones</text>
+  <text x="440" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• Tienen su propio código moral</text>
+  <text x="440" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• Guardan sus emociones y las sienten a fondo</text>
+  <text x="440" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• Tipos típicos: INFP, ISFP</text>
+</svg>

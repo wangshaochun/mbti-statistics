@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f5f3ff"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#5b21b6">4 pasos para que los ENTJ recuperen el control</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#8b5cf6">Para mantener la iniciativa en entornos inciertos</text>
+
+  
+  <rect x="50" y="130" width="700" height="300" rx="10" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+  
+  <g transform="translate(80, 170)">
+    <circle cx="20" cy="20" r="15" fill="#ede9fe"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#5b21b6">1</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">No temer empezar de nuevo</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">Verlo no como un fracaso, sino como un «nuevo comienzo», y reconstruir el plan.</text>
+  </g>
+
+  <g transform="translate(80, 230)">
+    <circle cx="20" cy="20" r="15" fill="#ede9fe"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#5b21b6">2</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Dividir las metas</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">Fragmentar las grandes metas en pasos pequeños y dominarlos uno a uno.</text>
+  </g>
+
+  <g transform="translate(80, 290)">
+    <circle cx="20" cy="20" r="15" fill="#ede9fe"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#5b21b6">3</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Convertir ideas en acción</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">Dejar el análisis excesivo y volcar la energía en la ejecución concreta.</text>
+  </g>
+
+  <g transform="translate(80, 350)">
+    <circle cx="20" cy="20" r="15" fill="#ede9fe"/>
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#5b21b6">4</text>
+    <text x="50" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Centrarse en el control interno</text>
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666">Gestionar las propias reacciones y decisiones, no el entorno externo.</text>
+  </g>
+</svg>

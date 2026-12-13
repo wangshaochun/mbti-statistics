@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fffbeb"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#92400e">Особенности жёлтых типов MBTI (Искатели)</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#d97706">Люди, живущие свободой, впечатлениями и настоящим моментом</text>
+
+  
+  <g transform="translate(100, 140)">
+    <rect width="280" height="120" rx="10" fill="#fff" stroke="#fbbf24" stroke-width="2"/>
+    <text x="140" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#92400e">ISTP / ISFP</text>
+    <text x="140" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">Ловкие практики и художники</text>
+    <text x="140" y="95" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#444">Опыт через пять чувств и оттачивание навыков</text>
+  </g>
+
+  <g transform="translate(420, 140)">
+    <rect width="280" height="120" rx="10" fill="#fff" stroke="#fbbf24" stroke-width="2"/>
+    <text x="140" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#92400e">ESTP / ESFP</text>
+    <text x="140" y="75" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#444">Энергичные деятели</text>
+    <text x="140" y="95" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#444">Обаяние и импровизация, увлекающие окружающих</text>
+  </g>
+
+  
+  <rect x="100" y="280" width="600" height="150" rx="10" fill="#fff" stroke="#fbbf24" stroke-dasharray="5 5"/>
+  <text x="400" y="315" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#92400e">Общие сильные стороны</text>
+  
+  <circle cx="150" cy="360" r="5" fill="#fbbf24"/>
+  <text x="165" y="365" font-family="Arial, sans-serif" font-size="15" fill="#333">Отличная адаптация к ситуациям</text>
+  
+  <circle cx="150" cy="390" r="5" fill="#fbbf24"/>
+  <text x="165" y="395" font-family="Arial, sans-serif" font-size="15" fill="#333">Практичные и конкретные решения</text>
+  
+  <circle cx="450" cy="360" r="5" fill="#fbbf24"/>
+  <text x="465" y="365" font-family="Arial, sans-serif" font-size="15" fill="#333">Любознательные и деятельные</text>
+  
+  <circle cx="450" cy="390" r="5" fill="#fbbf24"/>
+  <text x="465" y="395" font-family="Arial, sans-serif" font-size="15" fill="#333">Позитивный настрой и радость от настоящего</text>
+</svg>

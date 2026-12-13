@@ -1,0 +1,50 @@
+<svg width="800" height="450" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fff4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fffbeb;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="200%" height="200%">
+      <dropShadow dx="3" dy="3" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="450" fill="url(#bgGradient)" rx="20"/>
+  
+  
+  <rect x="40" y="30" width="720" height="80" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#2b8a3e" text-anchor="middle">从INFP到ISFP：认知的转变</text>
+  
+  
+  <rect x="40" y="130" width="720" height="280" rx="15" fill="#ffffff" filter="url(#shadow)"/>
+  
+  
+  <text x="240" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#2b8a3e" text-anchor="middle">INFP (调停者)</text>
+  <text x="560" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#f08c00" text-anchor="middle">ISFP (探险家)</text>
+  
+  
+  <line x1="60" y1="190" x2="740" y2="190" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="60" y="220" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#64748b">辅助功能</text>
+  <text x="240" y="220" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">外向直觉 (Ne)</text>
+  <text x="560" y="220" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">外向感觉 (Se)</text>
+  
+  
+  <line x1="60" y1="240" x2="740" y2="240" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="60" y="270" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#64748b">关注点</text>
+  <text x="240" y="270" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">未来的可能性与抽象理念</text>
+  <text x="560" y="270" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">当下的体验与具体现实</text>
+  
+  
+  <line x1="60" y1="290" x2="740" y2="290" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="60" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#64748b">变化的原因</text>
+  <text x="400" y="320" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">环境适应、情感与理性的平衡、自我认知的深化</text>
+  
+  
+  <line x1="60" y1="340" x2="740" y2="340" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="60" y="370" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#64748b">意义</text>
+  <text x="400" y="370" font-family="Arial, sans-serif" font-size="16" fill="#4a5568" text-anchor="middle">人格的流动性与适应性，也是内在成长的体现</text>
+  
+  
+  <line x1="400" y1="140" x2="400" y2="290" stroke="#e2e8f0" stroke-width="1"/>
+</svg>

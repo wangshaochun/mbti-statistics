@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f0f4f8"/>
+  
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#2c3e50">16 типов личности MBTI: знакомство</text>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#546e7a">Четыре группы и их особенности</text>
+
+  
+  <rect x="40" y="110" width="350" height="160" rx="10" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+  <text x="60" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#7b1fa2">Аналитики (Analysts)</text>
+  <text x="60" y="170" font-family="Arial, sans-serif" font-size="14" fill="#4a148c">INTJ / INTP / ENTJ / ENTP</text>
+  <text x="60" y="200" font-family="Arial, sans-serif" font-size="13" fill="#333">• Рациональность и знания • Умение решать сложные задачи</text>
+  <text x="60" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333">• Стратегическое мышление и инновации</text>
+
+  
+  <rect x="410" y="110" width="350" height="160" rx="10" fill="#e8f5e9" stroke="#4caf50" stroke-width="2"/>
+  <text x="430" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2e7d32">Дипломаты (Diplomats)</text>
+  <text x="430" y="170" font-family="Arial, sans-serif" font-size="14" fill="#1b5e20">INFJ / INFP / ENFJ / ENFP</text>
+  <text x="430" y="200" font-family="Arial, sans-serif" font-size="13" fill="#333">• Ценят эмпатию и гармонию</text>
+  <text x="430" y="220" font-family="Arial, sans-serif" font-size="13" fill="#333">• Помогают другим расти</text>
+  <text x="430" y="240" font-family="Arial, sans-serif" font-size="13" fill="#333">• Идеализм и глубокая проницательность</text>
+
+  
+  <rect x="40" y="290" width="350" height="160" rx="10" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="60" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1565c0">Хранители (Sentinels)</text>
+  <text x="60" y="350" font-family="Arial, sans-serif" font-size="14" fill="#0d47a1">ISTJ / ISFJ / ESTJ / ESFJ</text>
+  <text x="60" y="380" font-family="Arial, sans-serif" font-size="13" fill="#333">• Ценят практичность и порядок</text>
+  <text x="60" y="400" font-family="Arial, sans-serif" font-size="13" fill="#333">• Ответственны и надёжны в деле</text>
+  <text x="60" y="420" font-family="Arial, sans-serif" font-size="13" fill="#333">• Берегут традиции и стабильность</text>
+
+  
+  <rect x="410" y="290" width="350" height="160" rx="10" fill="#fffde7" stroke="#fbc02d" stroke-width="2"/>
+  <text x="430" y="320" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f57f17">Исследователи (Explorers)</text>
+  <text x="430" y="350" font-family="Arial, sans-serif" font-size="14" fill="#e65100">ISTP / ISFP / ESTP / ESFP</text>
+  <text x="430" y="380" font-family="Arial, sans-serif" font-size="13" fill="#333">• Ценят гибкость и импровизацию</text>
+  <text x="430" y="400" font-family="Arial, sans-serif" font-size="13" fill="#333">• Ловко обращаются с инструментами и выражают себя</text>
+  <text x="430" y="420" font-family="Arial, sans-serif" font-size="13" fill="#333">• Наслаждаются моментом</text>
+</svg>

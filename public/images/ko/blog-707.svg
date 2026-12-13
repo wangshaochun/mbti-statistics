@@ -1,0 +1,22 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#f1f5f9"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#1e293b">MBTI를 이력서에 적는 법</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#475569">자기 PR을 강화하는 전략적 활용법</text>
+
+  
+  <rect x="100" y="130" width="600" height="300" rx="5" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="120" y="150" width="150" height="20" rx="2" fill="#e2e8f0"/>
+  <rect x="120" y="180" width="400" height="10" rx="2" fill="#f1f5f9"/>
+  <rect x="120" y="200" width="350" height="10" rx="2" fill="#f1f5f9"/>
+  
+  
+  <rect x="120" y="240" width="560" height="160" rx="5" fill="#f8fafc" stroke="#3b82f6" stroke-width="2" stroke-dasharray="4"/>
+  <text x="140" y="270" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2563eb">[자기 PR / 강점]</text>
+  <text x="140" y="300" font-family="Arial, sans-serif" font-size="15" fill="#333">제 MBTI 유형은 “ENTJ(지휘관형)”입니다.</text>
+  <text x="140" y="330" font-family="Arial, sans-serif" font-size="14" fill="#475569">· 논리적 분석에 기반한 신속한 의사 결정이 강점입니다.</text>
+  <text x="140" y="355" font-family="Arial, sans-serif" font-size="14" fill="#475569">· 팀의 목표 달성을 위해 전략적 계획을 수립·실행할 수 있습니다.</text>
+  <text x="140" y="380" font-family="Arial, sans-serif" font-size="14" fill="#475569">· 효율성을 추구하며 프로젝트를 성공으로 이끄는 리더십을 발휘합니다.</text>
+
+  <text x="400" y="460" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ef4444">참고: 유형명만 쓰지 말고 구체적인 강점과 연결하는 게 포인트!</text>
+</svg>

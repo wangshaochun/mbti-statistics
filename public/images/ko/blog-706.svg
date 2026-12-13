@@ -1,0 +1,28 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" rx="15" fill="#fdf2f8"/>
+  
+  <text x="400" y="60" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#333">Fe (외향적 감정) vs Fi (내향적 감정)</text>
+  <text x="400" y="90" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">감정 처리의 두 가지 접근법</text>
+
+  
+  <rect x="50" y="130" width="340" height="300" rx="10" fill="#fff" stroke="#ec4899" stroke-width="2"/>
+  <text x="220" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#be185d">Fe (Extraverted Feeling)</text>
+  <text x="220" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#333">“객관적 조화”</text>
+  <line x1="100" y1="220" x2="340" y2="220" stroke="#fbcfe8" stroke-width="2"/>
+  <text x="80" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• 주변의 감정과 분위기에 민감하다</text>
+  <text x="80" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• 사회적 규범과 조화를 중시한다</text>
+  <text x="80" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• 타인의 니즈를 우선하는 경향이 있다</text>
+  <text x="80" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• 감정을 밖으로 꺼내 공유한다</text>
+  <text x="80" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• 대표 유형: ENFJ, ESFJ</text>
+
+  
+  <rect x="410" y="130" width="340" height="300" rx="10" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="580" y="170" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#6d28d9">Fi (Introverted Feeling)</text>
+  <text x="580" y="200" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#333">“주관적 가치”</text>
+  <line x1="460" y1="220" x2="700" y2="220" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="440" y="255" font-family="Arial, sans-serif" font-size="15" fill="#333">• 자신의 내면 가치관에 충실하다</text>
+  <text x="440" y="285" font-family="Arial, sans-serif" font-size="15" fill="#333">• 자신의 감정의 진실성을 중시한다</text>
+  <text x="440" y="315" font-family="Arial, sans-serif" font-size="15" fill="#333">• 독자적인 도덕 기준을 가진다</text>
+  <text x="440" y="345" font-family="Arial, sans-serif" font-size="15" fill="#333">• 감정을 속에 담아 깊이 음미한다</text>
+  <text x="440" y="375" font-family="Arial, sans-serif" font-size="15" fill="#333">• 대표 유형: INFP, ISFP</text>
+</svg>
