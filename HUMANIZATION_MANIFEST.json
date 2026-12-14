@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:31:45.401Z",
+  "generatedAt": "2026-12-14T03:52:52.365Z",
   "summary": {
     "ja": {
       "done": 0,
@@ -9,37 +9,37 @@
       "total": 328
     },
     "en": {
-      "done": 129,
+      "done": 137,
       "partial": 0,
-      "untouched": 199,
+      "untouched": 191,
       "artifact": 0,
       "total": 328
     },
     "es": {
-      "done": 127,
+      "done": 135,
       "partial": 0,
-      "untouched": 201,
+      "untouched": 193,
       "artifact": 0,
       "total": 328
     },
     "ko": {
-      "done": 127,
+      "done": 135,
       "partial": 0,
-      "untouched": 201,
+      "untouched": 193,
       "artifact": 0,
       "total": 328
     },
     "ru": {
-      "done": 125,
+      "done": 133,
       "partial": 0,
-      "untouched": 203,
+      "untouched": 195,
       "artifact": 0,
       "total": 328
     },
     "zh": {
-      "done": 129,
+      "done": 137,
       "partial": 0,
-      "untouched": 199,
+      "untouched": 191,
       "artifact": 0,
       "total": 328
     }
@@ -2023,7 +2023,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "687.md",
@@ -2033,7 +2033,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "688.md",
@@ -2043,7 +2043,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "689.md",
@@ -2053,7 +2053,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "690.md",
@@ -5168,8 +5168,8 @@
     {
       "path": "en/675.md",
       "language": "en",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -5178,8 +5178,8 @@
     {
       "path": "en/676.md",
       "language": "en",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -5188,8 +5188,8 @@
     {
       "path": "en/677.md",
       "language": "en",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -5198,8 +5198,8 @@
     {
       "path": "en/678.md",
       "language": "en",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -5208,8 +5208,8 @@
     {
       "path": "en/679.md",
       "language": "en",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -5218,8 +5218,8 @@
     {
       "path": "en/680.md",
       "language": "en",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -5228,8 +5228,8 @@
     {
       "path": "en/681.md",
       "language": "en",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -5238,8 +5238,8 @@
     {
       "path": "en/682.md",
       "language": "en",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -5283,7 +5283,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "en/687.md",
@@ -5293,7 +5293,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "en/688.md",
@@ -5303,7 +5303,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "en/689.md",
@@ -5313,7 +5313,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "en/690.md",
@@ -8448,8 +8448,8 @@
     {
       "path": "es/675.md",
       "language": "es",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -8458,8 +8458,8 @@
     {
       "path": "es/676.md",
       "language": "es",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -8468,8 +8468,8 @@
     {
       "path": "es/677.md",
       "language": "es",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -8478,8 +8478,8 @@
     {
       "path": "es/678.md",
       "language": "es",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -8488,8 +8488,8 @@
     {
       "path": "es/679.md",
       "language": "es",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -8498,8 +8498,8 @@
     {
       "path": "es/680.md",
       "language": "es",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -8508,8 +8508,8 @@
     {
       "path": "es/681.md",
       "language": "es",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -8518,8 +8518,8 @@
     {
       "path": "es/682.md",
       "language": "es",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -8563,7 +8563,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "es/687.md",
@@ -8573,7 +8573,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "es/688.md",
@@ -8583,7 +8583,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "es/689.md",
@@ -8593,7 +8593,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "es/690.md",
@@ -11748,8 +11748,8 @@
     {
       "path": "ko/675.md",
       "language": "ko",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -11758,8 +11758,8 @@
     {
       "path": "ko/676.md",
       "language": "ko",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -11768,8 +11768,8 @@
     {
       "path": "ko/677.md",
       "language": "ko",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -11778,8 +11778,8 @@
     {
       "path": "ko/678.md",
       "language": "ko",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -11788,8 +11788,8 @@
     {
       "path": "ko/679.md",
       "language": "ko",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -11798,8 +11798,8 @@
     {
       "path": "ko/680.md",
       "language": "ko",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -11808,8 +11808,8 @@
     {
       "path": "ko/681.md",
       "language": "ko",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -11818,8 +11818,8 @@
     {
       "path": "ko/682.md",
       "language": "ko",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -11863,7 +11863,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "ko/687.md",
@@ -11873,7 +11873,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "ko/688.md",
@@ -11883,7 +11883,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "ko/689.md",
@@ -11893,7 +11893,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "ko/690.md",
@@ -15028,8 +15028,8 @@
     {
       "path": "ru/675.md",
       "language": "ru",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -15038,8 +15038,8 @@
     {
       "path": "ru/676.md",
       "language": "ru",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -15048,8 +15048,8 @@
     {
       "path": "ru/677.md",
       "language": "ru",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -15058,8 +15058,8 @@
     {
       "path": "ru/678.md",
       "language": "ru",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -15068,8 +15068,8 @@
     {
       "path": "ru/679.md",
       "language": "ru",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -15078,8 +15078,8 @@
     {
       "path": "ru/680.md",
       "language": "ru",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -15088,8 +15088,8 @@
     {
       "path": "ru/681.md",
       "language": "ru",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -15098,8 +15098,8 @@
     {
       "path": "ru/682.md",
       "language": "ru",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -15143,7 +15143,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "ru/687.md",
@@ -15153,7 +15153,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "ru/688.md",
@@ -15163,7 +15163,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "ru/689.md",
@@ -15173,7 +15173,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "ru/690.md",
@@ -18308,8 +18308,8 @@
     {
       "path": "zh/675.md",
       "language": "zh",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -18318,8 +18318,8 @@
     {
       "path": "zh/676.md",
       "language": "zh",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -18328,8 +18328,8 @@
     {
       "path": "zh/677.md",
       "language": "zh",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -18338,8 +18338,8 @@
     {
       "path": "zh/678.md",
       "language": "zh",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -18348,8 +18348,8 @@
     {
       "path": "zh/679.md",
       "language": "zh",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -18358,8 +18358,8 @@
     {
       "path": "zh/680.md",
       "language": "zh",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -18368,8 +18368,8 @@
     {
       "path": "zh/681.md",
       "language": "zh",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -18378,8 +18378,8 @@
     {
       "path": "zh/682.md",
       "language": "zh",
-      "status": "untouched",
-      "proseChanged": false,
+      "status": "done",
+      "proseChanged": true,
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
@@ -18423,7 +18423,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "zh/687.md",
@@ -18433,7 +18433,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "zh/688.md",
@@ -18443,7 +18443,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "zh/689.md",
@@ -18453,7 +18453,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": ""
+      "note": "已统一修复源文件目录列表/节容器嵌套问题"
     },
     {
       "path": "zh/690.md",
@@ -19613,7 +19613,7 @@
       "frontmatterOk": true,
       "headingsOk": true,
       "artifacts": [],
-      "note": "正文已润色；check 报 LIST/NUMBERS 为已知误报（提交版本原文重复两遍）"
+      "note": "已去重为单份，提交后 check 通过"
     },
     {
       "path": "zh/806.md",

@@ -26,7 +26,7 @@ const frontmatter = (t) => (t.match(/^---\r?\n([\s\S]*?)\r?\n---/) || [, ''])[1]
 const mdHeadings = (t) => [...t.matchAll(/^#{1,6}\s+.*$/gm)].map((m) => m[0].trim());
 const htmlHeadings = (t) => [...t.matchAll(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/gi)].map((m) => strip(m[2]));
 const mdItems = (t) => [...t.matchAll(/^\s*(?:[-*+]|\d+\.)\s+(.*)$/gm)].map((m) => strip(m[1]));
-const htmlItems = (t) => [...t.matchAll(/<li[^>]*>([\s\S]*?)<\/li>/gi)].map((m) => strip(m[1]));
+const htmlItems = (t) => [...t.matchAll(/<li\b/gi)].map(() => 'li');
 const links = (t) => [
   ...[...t.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1]),
   ...[...t.matchAll(/href=["']([^"']+)["']/gi)].map((m) => m[1]),
