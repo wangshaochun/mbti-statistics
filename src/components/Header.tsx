@@ -1,20 +1,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
-import {
-  Menu,
-  X,
-  Brain,
-  Heart,
-  Users,
-  BarChart3,
-  Gamepad2,
-  TestTube,
-  BookOpen,
-  Briefcase,
-  Globe,
-  Check,
-} from 'lucide-react';
+import { Menu, X, Globe, Check, ChevronDown } from 'lucide-react';
 import { useI18n } from '../i18n';
 import { localeMeta, type Locale } from '../i18n/config';
 
@@ -25,14 +12,21 @@ const Header = () => {
   const { t, locale, locales } = useI18n();
 
   const navigationItems = [
-    { path: '/types', label: t('nav.types'), icon: Brain },
-    { path: '/compatibility', label: t('nav.compatibility'), icon: Heart },
-    { path: '/statistics', label: t('nav.statistics'), icon: BarChart3 },
-    { path: '/characters', label: t('nav.characters'), icon: Gamepad2 },
-    { path: '/diagnostics', label: t('nav.diagnostics'), icon: TestTube },
-    { path: '/careers', label: t('nav.careers'), icon: Briefcase },
-    { path: '/blog', label: t('nav.blog'), icon: BookOpen },
+    { path: '/types', label: t('nav.types') },
+    { path: '/compatibility', label: t('nav.compatibility') },
+    { path: '/statistics', label: t('nav.statistics') },
+    { path: '/characters', label: t('nav.characters') },
+    { path: '/diagnostics', label: t('nav.diagnostics') },
+    { path: '/careers', label: t('nav.careers') },
+    { path: '/blog', label: t('nav.blog') },
   ];
+
+  const isActivePath = (path: string) => {
+    if (path === '/types') {
+      return router.pathname === '/types' || router.pathname.startsWith('/type/');
+    }
+    return router.pathname === path || router.pathname.startsWith(`${path}/`);
+  };
 
   const changeLocale = (nextLocale: Locale) => {
     setIsLanguageOpen(false);
@@ -62,68 +56,81 @@ const Header = () => {
     void router.push({ pathname, query }, asPath, { locale: nextLocale });
   };
 
+  const BrandMark = () => (
+    <Link href="/" className="group flex shrink-0 items-center gap-3">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[var(--ink)]/65 font-display text-[15px] leading-none tracking-[-0.03em] text-[var(--ink)] transition-colors duration-200 group-hover:border-[var(--accent)] group-hover:text-[var(--accent)]">
+        16
+      </span>
+      <span className="flex flex-col">
+        <span className="font-display text-[1.3rem] leading-none tracking-[-0.01em] text-[var(--ink)]">
+          {t('common.brandShort')}
+        </span>
+        <span className="mt-1.5 hidden text-[10px] leading-none tracking-[0.08em] text-[var(--muted)] sm:block">
+          {t('common.headerTagline')}
+        </span>
+      </span>
+    </Link>
+  );
+
   const LanguageMenu = ({ mobile = false }: { mobile?: boolean }) => (
-    <div className={mobile ? 'mt-3 space-y-1 border-t border-gray-100 pt-3' : 'py-2'}>
+    <div className={mobile ? 'mt-4 space-y-0.5 border-t border-[var(--line)] pt-4' : 'p-2'}>
       {locales.map((item) => (
         <button
           key={item}
           type="button"
           onClick={() => changeLocale(item)}
-          className={`flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-sm transition-colors ${
+          className={`flex w-full items-center justify-between rounded-[2px] px-3 py-2 text-left text-sm transition-colors ${
             item === locale
-              ? 'bg-blue-50 font-semibold text-blue-700'
-              : 'text-gray-700 hover:bg-gray-50'
+              ? 'bg-[var(--paper-band)] font-medium text-[var(--accent)]'
+              : 'text-[var(--ink)]/80 hover:bg-[var(--paper-band)] hover:text-[var(--accent)]'
           }`}
         >
           <span>{localeMeta[item].label}</span>
-          {item === locale ? <Check className="h-4 w-4" /> : null}
+          {item === locale ? <Check className="h-3.5 w-3.5" /> : null}
         </button>
       ))}
     </div>
   );
 
   return (
-    <header className="bg-white shadow-md sticky top-0 z-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          {/* Logo */}
-          <Link href="/" className="flex flex-shrink-0 items-center space-x-2 group">
-            <div className="w-12 h-12 bg-[#4FC3F7] border-2 border-gray-900 rounded-xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] flex items-center justify-center group-hover:-translate-y-1 transition-transform">
-              <Users className="w-7 h-7 text-gray-900" />
-            </div>
-            <div className="hidden sm:block">
-              <h4 className="text-lg font-bold leading-tight text-gray-900 whitespace-nowrap">{t('common.brandShort')}</h4>
-              <p className="text-[11px] leading-tight text-gray-500 whitespace-nowrap">{t('common.headerTagline')}</p>
-            </div>
-          </Link>
+    <header className="sticky top-[var(--frame-y)] z-50 border-b border-[var(--line)] bg-[rgba(247,243,232,0.94)] font-sans backdrop-blur-md">
+      <div className="shell">
+        <div className="flex h-[4.5rem] items-center justify-between gap-5 lg:h-20">
+          <BrandMark />
 
-          {/* Desktop Navigation */}
-          <nav className="hidden xl:flex items-center space-x-0.5">
+          {/* Desktop navigation */}
+          <nav className="hidden items-center gap-5 lg:flex xl:gap-7">
             {navigationItems.map((item) => {
-              const Icon = item.icon;
+              const active = isActivePath(item.path);
               return (
                 <Link
                   key={item.path}
                   href={item.path}
-                  className="flex flex-shrink-0 items-center space-x-1 px-2.5 py-2 rounded-lg text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors"
+                  className={`relative whitespace-nowrap py-2 text-[13px] tracking-[0.01em] transition-colors duration-200 after:absolute after:-bottom-0.5 after:left-0 after:h-px after:bg-current after:transition-all after:duration-200 ${
+                    active
+                      ? 'text-[var(--accent)] after:w-full'
+                      : 'text-[var(--ink)]/75 after:w-0 hover:text-[var(--accent)] hover:after:w-full'
+                  }`}
                 >
-                  <Icon className="w-4 h-4 flex-shrink-0" />
-                  <span className="text-[13px] font-medium whitespace-nowrap">{item.label}</span>
+                  {item.label}
                 </Link>
               );
             })}
 
             {/* Language dropdown */}
-            <div className="relative ml-2">
+            <div className="relative ml-1">
               <button
                 type="button"
                 onClick={() => setIsLanguageOpen((open) => !open)}
-                className="flex flex-shrink-0 items-center space-x-1 rounded-lg border border-gray-200 px-2.5 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50"
+                className="flex shrink-0 items-center gap-1.5 rounded-full border border-[var(--line-strong)] py-1.5 pl-3 pr-2.5 text-xs font-medium tracking-[0.04em] text-[var(--ink)]/80 transition-colors hover:border-[var(--ink)]/55 hover:text-[var(--accent)]"
                 aria-label={t('common.switchLanguage')}
                 aria-expanded={isLanguageOpen}
               >
-                <Globe className="h-4 w-4" />
+                <Globe className="h-3.5 w-3.5" />
                 <span>{localeMeta[locale].shortLabel}</span>
+                <ChevronDown
+                  className={`h-3 w-3 transition-transform duration-200 ${isLanguageOpen ? 'rotate-180' : ''}`}
+                />
               </button>
               {isLanguageOpen && (
                 <>
@@ -133,7 +140,7 @@ const Header = () => {
                     className="fixed inset-0 z-40 cursor-default"
                     onClick={() => setIsLanguageOpen(false)}
                   />
-                  <div className="absolute right-0 z-50 mt-2 w-48 rounded-xl border border-gray-100 bg-white p-2 shadow-xl">
+                  <div className="absolute right-0 z-50 mt-3 w-52 rounded-[3px] border border-[var(--line-strong)] bg-[var(--paper-soft)] shadow-[0_18px_40px_-24px_rgba(45,35,20,0.5)]">
                     <LanguageMenu />
                   </div>
                 </>
@@ -143,29 +150,32 @@ const Header = () => {
 
           {/* Mobile menu button */}
           <button
+            type="button"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="xl:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100 transition-colors"
+            className="-mr-2 rounded-full p-2 text-[var(--ink)] transition-colors hover:bg-[var(--paper-band)] lg:hidden"
             aria-label="toggle menu"
+            aria-expanded={isMenuOpen}
           >
-            {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
 
-        {/* Mobile Navigation */}
+        {/* Mobile navigation */}
         {isMenuOpen && (
-          <div className="xl:hidden py-4 border-t border-gray-100">
-            <nav className="space-y-2">
+          <div className="border-t border-[var(--line)] py-5 lg:hidden">
+            <nav className="grid grid-cols-2 gap-x-5">
               {navigationItems.map((item) => {
-                const Icon = item.icon;
+                const active = isActivePath(item.path);
                 return (
                   <Link
                     key={item.path}
                     href={item.path}
                     onClick={() => setIsMenuOpen(false)}
-                    className="flex items-center space-x-3 px-3 py-2 rounded-lg text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors"
+                    className={`border-b border-[var(--line)] py-3 text-sm ${
+                      active ? 'text-[var(--accent)]' : 'text-[var(--ink)]/80'
+                    }`}
                   >
-                    <Icon className="w-5 h-5" />
-                    <span className="font-medium">{item.label}</span>
+                    {item.label}
                   </Link>
                 );
               })}

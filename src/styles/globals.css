@@ -2,29 +2,157 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --font-display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Songti SC", STSong, SimSun,
+    "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif SC", "Noto Serif JP", "Nanum Myeongjo", Batang,
+    "Times New Roman", serif;
+  --font-body: "Avenir Next", "Segoe UI", "Helvetica Neue", "Noto Sans SC", "Noto Sans JP", "PingFang SC",
+    "Hiragino Sans", "Yu Gothic", "Microsoft YaHei", "Malgun Gothic", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --paper: #f7f3e8;
+  --paper-soft: #fbf7ee;
+  --paper-band: #eee7d8;
+  --paper-deep: #e7ddcb;
+  --ink: #1d1b17;
+  --ink-soft: #2a2721;
+  --muted: #6e6659;
+  --faint: #948a7b;
+  --line: rgba(61, 48, 30, 0.16);
+  --line-strong: rgba(61, 48, 30, 0.34);
+  --accent: #974621;
+  --accent-deep: #7a3416;
+  --accent-soft: #ecd9c9;
+  --sage: #67735d;
+  --ochre: #ad8143;
+  --slate: #4e6070;
+  --frame-x: clamp(14px, 4vw, 64px);
+  --frame-y: clamp(14px, 2.2vw, 40px);
+}
+
 html {
   -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
 }
 
 body {
+  background-color: var(--paper);
+  color: var(--ink);
   text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-.lang-ja {
-  font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans JP", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+::selection {
+  color: #fffaf0;
+  background: var(--accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.shell {
+  width: 100%;
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .shell {
+    padding-inline: 2.5rem;
+  }
+}
+
+/* Site-wide painted backdrop and the paper sheet that sits on top of it. */
+.site-stage {
+  position: relative;
+  min-height: 100vh;
+  padding: var(--frame-y) var(--frame-x);
+  background-color: #d8b183;
+}
+
+.site-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background-color: #d8b183;
+  background-image: url("/images/site-backdrop.svg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  pointer-events: none;
+}
+
+.site-frame {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1480px;
+  min-height: calc(100vh - 2 * var(--frame-y));
+  margin-inline: auto;
+  border: 1px solid rgba(48, 34, 20, 0.42);
+  box-shadow:
+    0 30px 90px rgba(36, 24, 12, 0.42),
+    0 2px 10px rgba(36, 24, 12, 0.22);
+}
+
+.site-frame > main {
+  flex: 1 0 auto;
+}
+
+.paper-grain {
+  background-color: var(--paper);
+  background-image: url("/images/paper-grain.svg");
+  background-size: 220px 220px;
+}
+
+.paper-band {
+  background-color: var(--paper-band);
+  background-image: url("/images/paper-grain.svg");
+  background-size: 220px 220px;
+}
+
+.paper-card {
+  background-color: var(--paper-soft);
+  background-image: url("/images/paper-grain.svg");
+  background-size: 220px 220px;
+}
+
+.ink-band {
+  background-color: #201d18;
+  background-image: url("/images/paper-grain.svg");
+  background-size: 220px 220px;
+}
+
+@layer components {
+  /* Small editorial labels used for section eyebrows. */
+  .eyebrow {
+    font-family: var(--font-body);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    line-height: 1.4;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+}
+
+.lang-ja,
+.lang-zh,
+.lang-ko,
+.lang-es,
+.lang-en,
+.lang-ru {
+  font-family: var(--font-body);
 }
 
 .lang-ko {
-  font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   word-break: keep-all;
-}
-
-.lang-zh {
-  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-}
-
-.lang-ru {
-  font-family: "Segoe UI", "Noto Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 /* Raw Markdown HTML sometimes nests <p> inside <li>; keep list text inline. */
@@ -33,4 +161,17 @@ body {
   margin: 0;
 }
 
+/* The new editorial homepage is intentionally still; remove motion for those who ask for it. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -9,6 +9,7 @@ export interface BlogPostMeta {
   excerpt: string;
   author: string;
   publishDate: string; // ISO date string
+  updatedDate?: string; // ISO date string, optional
   tags: string[];
   readTime: number;
   image?: string;
@@ -63,6 +64,7 @@ function parseFrontmatter(data: unknown, fallbackId: string): BlogPostMeta {
   const excerpt = typeof fm.excerpt === 'string' ? fm.excerpt : '';
   const author = typeof fm.author === 'string' ? fm.author : '';
   const publishDate = typeof fm.publishDate === 'string' ? fm.publishDate : '';
+  const updatedDate = typeof fm.updatedDate === 'string' ? fm.updatedDate : undefined;
   const readTime = typeof fm.readTime === 'number' ? fm.readTime : Number(fm.readTime);
   const image = typeof fm.image === 'string' ? fm.image : undefined;
 
@@ -76,7 +78,8 @@ function parseFrontmatter(data: unknown, fallbackId: string): BlogPostMeta {
   }
 
   const base: BlogPostMeta = { id, title, excerpt, author, publishDate, tags, readTime };
-  return image ? { ...base, image } : base;
+  const withUpdated: BlogPostMeta = updatedDate ? { ...base, updatedDate } : base;
+  return image ? { ...withUpdated, image } : withUpdated;
 }
 
 export function getAllBlogIds(locale: Locale = defaultLocale): string[] {

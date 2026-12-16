@@ -37,6 +37,7 @@ type ArticleStructuredDataProps = {
   description: string;
   author: string;
   publishDate: string;
+  updatedDate?: string;
   image?: string;
   url: string;
 };
@@ -46,6 +47,7 @@ export function ArticleStructuredData({
   description,
   author,
   publishDate,
+  updatedDate,
   image,
   url
 }: ArticleStructuredDataProps) {
@@ -60,6 +62,7 @@ export function ArticleStructuredData({
       name: author
     },
     datePublished: publishDate,
+    dateModified: updatedDate || publishDate,
     ...(image && { image: image }),
     publisher: {
       '@type': 'Organization',
@@ -153,9 +156,10 @@ type WebPageStructuredDataProps = {
   name: string;
   description: string;
   url: string;
+  dateModified?: string;
 };
 
-export function WebPageStructuredData({ name, description, url }: WebPageStructuredDataProps) {
+export function WebPageStructuredData({ name, description, url, dateModified }: WebPageStructuredDataProps) {
   const { t } = useI18n();
   const schema = {
     '@context': 'https://schema.org',
@@ -163,6 +167,7 @@ export function WebPageStructuredData({ name, description, url }: WebPageStructu
     name: name,
     description: description,
     url: url,
+    ...(dateModified && { dateModified }),
     isPartOf: {
       '@type': 'WebSite',
       name: t('common.siteName'),

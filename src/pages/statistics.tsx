@@ -3,6 +3,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { BarChart3, Users, TrendingUp, Globe, Target, Award, Sparkles } from 'lucide-react';
 import Seo from '../components/Seo';
+import TrustNotice from '../components/TrustNotice';
 import { useI18n } from '../i18n';
 import { getCareerStats, getTypeData } from '../data/localized';
 import { normalizeLocale } from '../i18n/config';
@@ -70,7 +71,7 @@ const Statistics = ({ typeNames, careerStats }: StatisticsProps) => {
   ];
 
   return (
-    <div className="min-h-screen bg-[#F0F7F4] py-12 font-sans">
+    <div className="min-h-screen py-12 font-sans">
       <Seo title={t('stats.seoTitle')} description={t('stats.seoDescription')} />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -84,6 +85,8 @@ const Statistics = ({ typeNames, careerStats }: StatisticsProps) => {
             {t('stats.subtitle2')}
           </p>
         </div>
+
+        <TrustNotice kind="statistics" className="mb-12" />
 
         {/* View Selection */}
         <div className="mb-12">

@@ -53,7 +53,7 @@ export default function FAQPage({ faqs }: FAQPageProps) {
   });
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-purple-50 py-12">
+    <div className="min-h-screen py-12">
       <Seo
         title={t('faq.seoTitle')}
         description={t('faq.seoDescription')}

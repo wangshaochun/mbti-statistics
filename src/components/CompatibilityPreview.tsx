@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Heart, Users, Briefcase } from 'lucide-react';
+import { Heart, Users, Briefcase, ChevronDown } from 'lucide-react';
 import { useI18n } from '../i18n';
 
 const compatibilityMatrix: Record<'love' | 'friendship' | 'work', Record<string, { excellent: string[]; good: string[]; challenging: string[] }>> = {
@@ -60,28 +60,33 @@ const compatibilityMatrix: Record<'love' | 'friendship' | 'work', Record<string,
   } as const;
 
 const contextMeta = [
-    { key: 'love' as const, labelKey: 'compat.love', icon: Heart, color: 'bg-rose-500' },
-    { key: 'friendship' as const, labelKey: 'compat.friendship', icon: Users, color: 'bg-blue-500' },
-    { key: 'work' as const, labelKey: 'compat.work', icon: Briefcase, color: 'bg-green-500' }
-  ] as const;
+  { key: 'love' as const, labelKey: 'compat.love', icon: Heart },
+  { key: 'friendship' as const, labelKey: 'compat.friendship', icon: Users },
+  { key: 'work' as const, labelKey: 'compat.work', icon: Briefcase },
+] as const;
 
 type Level = 'excellent' | 'good' | 'challenging';
 
 const allTypes = Object.keys(compatibilityMatrix.love) as string[];
+
+const tileStyles: Record<Level | 'neutral', string> = {
+  excellent: 'border-[#b6c1a6] bg-[#e2e8d8] text-[#3c4a33]',
+  good: 'border-[#d8c092] bg-[#f1e4c9] text-[#6b4f20]',
+  challenging: 'border-[#ddb39f] bg-[#f2dcd1] text-[#7a3920]',
+  neutral: 'border-[var(--line)] bg-transparent text-[var(--ink)]/70',
+};
+
+const legend = [
+  { key: 'excellent', labelKey: 'preview.excellent', descKey: 'preview.excellentDesc', dot: '#67735d' },
+  { key: 'good', labelKey: 'preview.good', descKey: 'preview.goodDesc', dot: '#ad8143' },
+  { key: 'challenging', labelKey: 'preview.challenging', descKey: 'preview.challengingDesc', dot: '#a4512d' },
+] as const;
 
 const CompatibilityPreview: React.FC = () => {
   const { t } = useI18n();
   const [selectedContext, setSelectedContext] = useState<'love' | 'friendship' | 'work'>('love');
   const [selectedType, setSelectedType] = useState<string>('ENFJ');
   const contexts = contextMeta.map((item) => ({ ...item, label: t(item.labelKey) }));
-  const getCompatibilityColor = (level: Level | 'neutral'): string => {
-    switch (level) {
-      case 'excellent': return 'bg-green-100 border-green-300 text-green-800';
-      case 'good': return 'bg-blue-100 border-blue-300 text-blue-800';
-      case 'challenging': return 'bg-red-100 border-red-300 text-red-800';
-      default: return 'bg-gray-100 border-gray-200 text-gray-700';
-    }
-  };
 
   const getCompatibilityLevelFor = (base: string, other: string): Level | 'neutral' => {
     const data = compatibilityMatrix[selectedContext][base];
@@ -93,72 +98,103 @@ const CompatibilityPreview: React.FC = () => {
   };
 
   return (
-    <div className="max-w-4xl mx-auto">
-      <div className="bg-white rounded-2xl shadow-lg p-6">
-        <div className="mb-6">
-          <label className="block text-lg font-semibold text-gray-900 mb-3">{t('preview.relationship')}</label>
-          <div className="flex gap-3">
+    <div className="paper-card mx-auto max-w-5xl rounded-[3px] border border-[var(--line-strong)] p-5 shadow-[0_22px_45px_-34px_rgba(45,35,20,0.5)] sm:p-8 lg:p-10">
+      <div className="grid gap-6 border-b border-[var(--line)] pb-7 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div>
+          <p className="eyebrow">Match Desk</p>
+          <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label={t('preview.relationship')}>
             {contexts.map((c) => {
               const Icon = c.icon;
+              const active = selectedContext === c.key;
               return (
                 <button
                   key={c.key}
+                  type="button"
+                  aria-pressed={active}
                   onClick={() => setSelectedContext(c.key)}
-                  className={`flex items-center space-x-2 px-4 py-2 rounded-lg font-semibold transition-all ${selectedContext === c.key ? `${c.color} text-white shadow` : 'bg-gray-100 text-gray-700 hover:bg-gray-200'}`}
+                  className={`flex items-center gap-2 rounded-full border px-4 py-2 text-[13px] transition-colors duration-200 ${
+                    active
+                      ? 'border-[var(--ink)] bg-[var(--ink)] text-[var(--paper)]'
+                      : 'border-[var(--line-strong)] bg-transparent text-[var(--ink)]/75 hover:border-[var(--ink)]/55 hover:text-[var(--ink)]'
+                  }`}
                 >
-                  <Icon className="w-4 h-4" />
-                  <span className="text-sm">{c.label}</span>
+                  <Icon className="h-3.5 w-3.5" />
+                  <span>{c.label}</span>
                 </button>
               );
             })}
           </div>
         </div>
 
-        <div className="mb-6">
-          <label htmlFor="type-select" className="block text-lg font-semibold text-gray-900 mb-3">{t('preview.selectType')}</label>
-          <select
-            id="type-select"
-            value={selectedType}
-            onChange={(e) => setSelectedType(e.target.value)}
-            className="w-full sm:w-1/3 px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-lg"
-          >
-            {allTypes.map((t) => (
-              <option key={t} value={t}>{t}</option>
-            ))}
-          </select>
+        <div>
+          <label htmlFor="type-select" className="eyebrow mb-2 block">
+            {t('preview.selectType')}
+          </label>
+          <div className="relative">
+            <select
+              id="type-select"
+              value={selectedType}
+              onChange={(e) => setSelectedType(e.target.value)}
+              className="w-full cursor-pointer appearance-none border-b border-[var(--ink)]/40 bg-transparent py-2 pl-0 pr-9 font-display text-[1.65rem] leading-none text-[var(--ink)] transition-colors focus:border-[var(--accent)] focus:outline-none sm:w-44"
+            >
+              {allTypes.map((type) => (
+                <option key={type} value={type}>{type}</option>
+              ))}
+            </select>
+            <ChevronDown
+              aria-hidden="true"
+              className="pointer-events-none absolute right-1 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--accent)]"
+            />
+          </div>
         </div>
+      </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 mb-6">
-          {allTypes.map((type) => {
-            const level = getCompatibilityLevelFor(type, selectedType);
-            return (
-              <div key={type} className={`p-3 rounded-lg text-center border ${getCompatibilityColor(level as Level | 'neutral')}`}>
-                <div className="font-semibold text-sm">{type}</div>
-                <div className="text-xs mt-1">
-                  {level === 'excellent' ? '★★★' : level === 'good' ? '★★☆' : level === 'challenging' ? '★☆☆' : '---'}
-                </div>
-              </div>
-            );
-          })}
-        </div>
+      <div className="mt-7 grid grid-cols-4 gap-2 sm:gap-2.5 lg:grid-cols-8">
+        {allTypes.map((type) => {
+          const level = getCompatibilityLevelFor(type, selectedType);
+          const filled = level === 'excellent' ? 3 : level === 'good' ? 2 : level === 'challenging' ? 1 : 0;
+          return (
+            <div
+              key={type}
+              className={`flex flex-col items-center justify-center gap-2.5 rounded-[3px] border px-2 py-3.5 ${tileStyles[level]}`}
+            >
+              <span className="font-display text-[1.15rem] leading-none tracking-[-0.01em]">{type}</span>
+              <span className="flex items-center gap-1" aria-hidden="true">
+                {[0, 1, 2].map((dot) => (
+                  <span
+                    key={dot}
+                    className={`h-1.5 w-1.5 rounded-full bg-current ${dot < filled ? 'opacity-100' : 'opacity-20'}`}
+                  />
+                ))}
+              </span>
+              <span className="sr-only">
+                {level === 'excellent'
+                  ? t('preview.excellent')
+                  : level === 'good'
+                    ? t('preview.good')
+                    : level === 'challenging'
+                      ? t('preview.challenging')
+                      : t('common.dataUnavailable')}
+              </span>
+            </div>
+          );
+        })}
+      </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
-          <div className="text-center">
-            <div className="w-4 h-4 bg-green-500 rounded-full mx-auto mb-2"></div>
-            <div className="font-semibold">{t('preview.excellent')}</div>
-            <div className="text-gray-600">{t('preview.excellentDesc')}</div>
+      <div className="mt-7 grid grid-cols-1 gap-4 border-t border-[var(--line)] pt-6 sm:grid-cols-3">
+        {legend.map((item) => (
+          <div key={item.key} className="flex items-start gap-3">
+            <span
+              aria-hidden="true"
+              className="mt-1.5 h-2 w-2 shrink-0 rounded-full"
+              style={{ backgroundColor: item.dot }}
+            />
+            <div>
+              <div className="text-sm text-[var(--ink)]">{t(item.labelKey)}</div>
+              <div className="mt-1 text-xs leading-5 text-[var(--muted)]">{t(item.descKey)}</div>
+            </div>
           </div>
-          <div className="text-center">
-            <div className="w-4 h-4 bg-blue-500 rounded-full mx-auto mb-2"></div>
-            <div className="font-semibold">{t('preview.good')}</div>
-            <div className="text-gray-600">{t('preview.goodDesc')}</div>
-          </div>
-          <div className="text-center">
-            <div className="w-4 h-4 bg-red-500 rounded-full mx-auto mb-2"></div>
-            <div className="font-semibold">{t('preview.challenging')}</div>
-            <div className="text-gray-600">{t('preview.challengingDesc')}</div>
-          </div>
-        </div>
+        ))}
       </div>
     </div>
   );

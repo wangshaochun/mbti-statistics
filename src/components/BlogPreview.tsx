@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { Calendar, Clock, User, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import type { BlogPostMeta } from '../lib/blog';
 import { useI18n } from '../i18n';
 
@@ -13,7 +13,7 @@ interface BlogPreviewProps {
 const BlogPreview: React.FC<BlogPreviewProps> = ({
   limit = 3,
   showTitle = true,
-  posts = []
+  posts = [],
 }) => {
   const { t, formatDate } = useI18n();
   const latestPosts = posts
@@ -22,107 +22,82 @@ const BlogPreview: React.FC<BlogPreviewProps> = ({
     .slice(0, limit);
 
   return (
-    <section className="py-16 bg-gray-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-20 lg:py-28">
+      <div className="shell">
         {showTitle && (
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              {t('blog.latestTitle')}
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <div className="mb-12 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <p className="eyebrow">Journal</p>
+              <h2 className="mt-3 font-display text-[clamp(2rem,3.4vw,3rem)] leading-tight tracking-[-0.02em] text-[var(--ink)]">
+                {t('blog.latestTitle')}
+              </h2>
+            </div>
+            <p className="max-w-xl text-[15px] leading-7 text-[var(--muted)]">
               {t('blog.latestSubtitle')}
             </p>
           </div>
         )}
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {latestPosts.map((post) => (
+        <div className="grid grid-cols-1 border-t border-[var(--line)] md:grid-cols-3">
+          {latestPosts.map((post, index) => (
             <article
               key={post.id}
-              className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow group"
+              className="group flex flex-col border-b border-[var(--line)] py-8 md:border-b-0 md:border-r md:px-7 md:first:pl-0 md:last:border-r-0 md:last:pr-0 lg:px-9"
             >
-              {/* 記事画像 */}
-              <div className="h-48 bg-gradient-to-br from-blue-500 to-purple-600 relative overflow-hidden">
-                <div className="absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-30 transition-all flex items-center justify-center">
-                  <h3 className="text-white text-lg font-semibold text-center px-4 line-clamp-3">
-                    {post.title}
-                  </h3>
-                </div>
+              <div className="flex items-center justify-between gap-4 text-[11px] text-[var(--muted)]">
+                <span className="font-display text-sm leading-none text-[var(--accent)]">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                <time dateTime={post.publishDate} className="tracking-[0.08em]">
+                  {formatDate(post.publishDate)}
+                </time>
               </div>
 
-              <div className="p-6">
-                {/* タイトル */}
-                <h3 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
-                  <Link
-                    href={`/blog/${post.id}`}
-                    className="hover:text-blue-600 transition-colors"
-                  >
-                    {post.title}
-                  </Link>
-                </h3>
+              <div className="mt-6 flex flex-wrap gap-x-2.5 gap-y-1 text-[11px] tracking-[0.04em] text-[var(--muted)]">
+                {post.tags.slice(0, 3).map((tag: string) => (
+                  <span key={tag}>#{tag}</span>
+                ))}
+              </div>
 
-                {/* 概要 */}
-                <p className="text-gray-600 mb-4 line-clamp-3">
-                  {post.excerpt}
-                </p>
-
-                {/* メタ情報 */}
-                <div className="flex items-center justify-between text-sm text-gray-500 mb-4">
-                  <div className="flex items-center space-x-3">
-                    <div className="flex items-center">
-                      <User className="w-4 h-4 mr-1" />
-                      <span>{post.author}</span>
-                    </div>
-                    <div className="flex items-center">
-                      <Clock className="w-4 h-4 mr-1" />
-                      <span>{t('common.readTime', { count: post.readTime })}</span>
-                    </div>
-                  </div>
-                  <div className="flex items-center">
-                    <Calendar className="w-4 h-4 mr-1" />
-                    <span>{formatDate(post.publishDate)}</span>
-                  </div>
-                </div>
-
-                {/* タグ */}
-                <div className="flex flex-wrap gap-2 mb-4">
-                  {post.tags.slice(0, 2).map((tag: string) => (
-                    <span
-                      key={tag}
-                      className="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded"
-                    >
-                      #{tag}
-                    </span>
-                  ))}
-                  {post.tags.length > 2 && (
-                    <span className="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded">
-                      +{post.tags.length - 2}
-                    </span>
-                  )}
-                </div>
-
-                {/* 続きを読むボタン */}
+              <h3 className="mt-3 font-display text-[1.55rem] leading-[1.35] tracking-[-0.01em] text-[var(--ink)] lg:text-[1.7rem]">
                 <Link
                   href={`/blog/${post.id}`}
-                  className="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors group"
+                  className="line-clamp-3 transition-colors duration-200 group-hover:text-[var(--accent)]"
+                >
+                  {post.title}
+                </Link>
+              </h3>
+
+              <p className="mt-4 line-clamp-3 text-sm leading-7 text-[var(--muted)]">
+                {post.excerpt}
+              </p>
+
+              <div className="mt-auto pt-8">
+                <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-[var(--muted)]">
+                  <span>{post.author}</span>
+                  <span aria-hidden="true" className="h-1 w-1 rounded-full bg-[var(--faint)]" />
+                  <span>{t('common.readTime', { count: post.readTime })}</span>
+                </div>
+                <Link
+                  href={`/blog/${post.id}`}
+                  className="mt-4 inline-flex items-center gap-2 text-[13px] text-[var(--accent)] transition-colors hover:text-[var(--accent-deep)]"
                 >
                   {t('blog.readMore')}
-                  <ArrowRight className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1" />
                 </Link>
               </div>
             </article>
           ))}
         </div>
 
-        {/* 全記事を見るボタン */}
         {showTitle && (
-          <div className="text-center mt-12">
+          <div className="mt-12">
             <Link
               href="/blog"
-              className="inline-flex items-center px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
+              className="inline-flex items-center gap-2 rounded-full border border-[var(--line-strong)] px-6 py-3 text-[13px] text-[var(--ink)] transition-colors duration-200 hover:border-[var(--ink)] hover:text-[var(--accent)]"
             >
               {t('blog.viewAllPosts')}
-              <ArrowRight className="w-5 h-5 ml-2" />
+              <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
         )}

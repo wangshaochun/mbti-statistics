@@ -1,4 +1,5 @@
 import type { AppProps } from 'next/app';
+import Head from 'next/head';
 import { useRouter } from 'next/router';
 import Script from 'next/script';
 import '../styles/globals.css';
@@ -13,25 +14,35 @@ export default function App({ Component, pageProps }: AppProps) {
 
   return (
     <I18nProvider>
-      <div className={`min-h-screen bg-gray-50 lang-${locale}`} lang={localeMeta[locale].htmlLang}>
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-7V0CSS09LK"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
+      <div
+        className={`site-stage text-[var(--ink)] lang-${locale}`}
+        lang={localeMeta[locale].htmlLang}
+      >
+        <Head>
+          <link rel="preload" as="image" href="/images/site-backdrop.svg" type="image/svg+xml" />
+          <meta name="theme-color" content="#d8b183" />
+        </Head>
+        <div className="site-backdrop" aria-hidden="true" />
+        <div className="site-frame paper-grain text-[var(--ink)]">
+          <Script
+            src="https://www.googletagmanager.com/gtag/js?id=G-7V0CSS09LK"
+            strategy="afterInteractive"
+          />
+          <Script id="google-analytics" strategy="afterInteractive">
+            {`
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
 
-            gtag('config', 'G-7V0CSS09LK');
-          `}
-        </Script>
-        <Header />
-        <main>
-          <Component {...pageProps} />
-        </main>
-        <Footer />
+              gtag('config', 'G-7V0CSS09LK');
+            `}
+          </Script>
+          <Header />
+          <main>
+            <Component {...pageProps} />
+          </main>
+          <Footer />
+        </div>
       </div>
     </I18nProvider>
   );

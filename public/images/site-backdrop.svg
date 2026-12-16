@@ -1,0 +1,409 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="An illustrated valley with an observatory, a lakeside library, hills, water and trees">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d2a173" />
+      <stop offset="0.48" stop-color="#e7c59a" />
+      <stop offset="1" stop-color="#f4e2c3" />
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#50747b" />
+      <stop offset="1" stop-color="#7f9fa0" />
+    </linearGradient>
+    <linearGradient id="fore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f5a4e" />
+      <stop offset="1" stop-color="#253931" />
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="2" stitchTiles="stitch" result="noise" />
+      <feColorMatrix in="noise" type="saturate" values="0" />
+    </filter>
+  </defs>
+
+  <!-- Opaque base and dusk sky -->
+  <rect width="2400" height="1600" fill="#e7c79d" />
+  <rect width="2400" height="900" fill="url(#sky)" />
+  <path d="M0 0 H2400 V110 C2080 68 1860 88 1600 58 C1220 18 920 78 620 48 C410 28 210 60 0 38 Z" fill="#c9976a" opacity="0.42" />
+
+  <!-- Sun and its cut-paper cloud bands -->
+  <circle cx="426" cy="392" r="252" fill="none" stroke="#b85e34" stroke-width="3" opacity="0.28" />
+  <circle cx="426" cy="392" r="205" fill="none" stroke="#b85e34" stroke-width="3.5" opacity="0.38" />
+  <circle cx="426" cy="392" r="162" fill="#c96b38" />
+  <circle cx="426" cy="392" r="162" fill="none" stroke="#8f3d22" stroke-width="5" opacity="0.35" />
+  <path d="M232 412 C316 386 430 384 584 404 L590 432 C438 446 326 444 226 436 Z" fill="#efdbb9" />
+  <path d="M268 468 C350 448 458 450 552 466 L552 486 C452 496 352 494 274 486 Z" fill="#efdbb9" />
+  <path d="M300 520 C368 504 462 506 530 518 L530 532 C458 540 366 540 304 534 Z" fill="#e9cda7" />
+
+  <!-- Scroll clouds -->
+  <g fill="#f4e5ca" stroke="#8c6846" stroke-width="3" stroke-opacity="0.3" stroke-linejoin="round">
+    <path d="M52 162 C62 126 112 112 148 134 C168 94 232 92 262 128 C300 106 354 126 366 162 C398 160 424 180 428 204 L30 204 C24 184 36 168 52 162 Z" />
+    <path d="M140 170 C164 150 196 150 218 166 C238 148 272 150 288 172" fill="none" />
+    <path d="M640 226 C650 192 696 178 730 198 C748 160 810 158 838 192 C872 172 922 190 932 224 C962 222 986 240 990 262 L620 262 C614 244 624 230 640 226 Z" />
+    <path d="M724 230 C746 212 776 212 798 226 C816 210 848 212 864 232" fill="none" />
+    <path d="M1638 208 C1650 170 1700 154 1738 176 C1760 132 1828 128 1860 166 C1898 142 1956 162 1968 200 C2002 198 2028 218 2032 244 L1608 244 C1600 224 1618 210 1638 208 Z" />
+    <path d="M1724 212 C1748 192 1780 192 1804 208 C1826 188 1862 190 1880 214" fill="none" />
+    <path d="M2052 356 C2062 328 2100 318 2128 334 C2146 302 2198 300 2222 330 C2252 314 2296 330 2304 358 L2040 358 C2036 344 2042 360 2052 356 Z" />
+  </g>
+
+  <!-- Birds -->
+  <g fill="none" stroke="#33271d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.68">
+    <path d="M792 318 q20 -20 40 0 q20 -20 40 0" />
+    <path d="M884 276 q16 -16 32 0 q16 -16 32 0" />
+    <path d="M968 334 q14 -14 28 0 q14 -14 28 0" />
+    <path d="M1404 256 q18 -18 36 0 q18 -18 36 0" />
+    <path d="M1486 300 q14 -14 28 0 q14 -14 28 0" />
+    <path d="M1250 190 q12 -12 24 0 q12 -12 24 0" />
+  </g>
+
+  <!-- Distant mountain ranges -->
+  <path d="M0 762 L162 598 L292 678 L462 522 L642 688 L786 602 L972 770 V936 H0 Z" fill="#b98c61" />
+  <path d="M462 522 L556 606 L492 620 L438 678 L380 636 Z" fill="#d9bc8e" opacity="0.8" />
+  <path d="M162 598 L240 658 L176 690 L104 642 Z" fill="#d1ad7f" opacity="0.72" />
+  <path d="M786 602 L892 704 L806 716 L750 664 Z" fill="#cfaa7c" opacity="0.62" />
+  <path d="M0 762 L162 598 L292 678 L462 522 L642 688 L786 602 L972 770" fill="none" stroke="#5e452e" stroke-width="4" stroke-opacity="0.32" stroke-linejoin="round" />
+
+  <path d="M1470 792 L1662 636 L1820 724 L2022 552 L2190 696 L2316 616 L2400 678 V950 H1470 Z" fill="#b3875e" />
+  <path d="M2022 552 L2124 642 L2058 656 L2002 712 L1942 668 Z" fill="#d6b385" opacity="0.8" />
+  <path d="M1662 636 L1744 698 L1672 728 L1602 682 Z" fill="#cda77a" opacity="0.68" />
+  <path d="M2316 616 L2400 678 V720 L2310 664 Z" fill="#d0aa7c" opacity="0.6" />
+  <path d="M1470 792 L1662 636 L1820 724 L2022 552 L2190 696 L2316 616 L2400 678" fill="none" stroke="#5e452e" stroke-width="4" stroke-opacity="0.32" stroke-linejoin="round" />
+
+  <!-- Mist ribbons between the ridges -->
+  <path d="M0 806 C220 778 420 806 640 790 C760 782 840 792 900 804 L900 834 C760 820 620 846 440 838 C280 830 140 846 0 838 Z" fill="#f3e2c5" opacity="0.35" />
+  <path d="M1560 812 C1720 786 1900 802 2070 780 C2200 764 2310 784 2400 776 V808 C2280 816 2140 804 2000 820 C1840 838 1700 820 1560 840 Z" fill="#f3e2c5" opacity="0.32" />
+
+  <!-- Ochre hills -->
+  <path d="M0 870 C220 798 432 796 650 846 C860 890 1018 832 1200 838 C1414 844 1564 884 1782 846 C1996 808 2212 806 2400 864 V1148 H0 Z" fill="#b58452" />
+  <path d="M0 870 C220 798 432 796 650 846 C860 890 1018 832 1200 838 C1414 844 1564 884 1782 846 C1996 808 2212 806 2400 864" fill="none" stroke="#63442b" stroke-width="4" stroke-opacity="0.28" />
+  <path d="M60 906 C250 858 430 860 610 896 M1880 890 C2050 858 2230 858 2370 886" fill="none" stroke="#7a5737" stroke-width="3" stroke-opacity="0.28" />
+  <path d="M520 914 C610 896 700 896 790 910 M1570 908 C1680 890 1770 888 1860 902" fill="none" stroke="#7a5737" stroke-width="3" stroke-opacity="0.22" />
+
+  <!-- Sage hills -->
+  <path d="M0 986 C250 900 488 908 722 968 C942 1024 1080 944 1260 944 C1480 944 1642 992 1862 950 C2072 910 2234 920 2400 972 V1350 H0 Z" fill="#8b9971" />
+  <path d="M0 986 C250 900 488 908 722 968 C942 1024 1080 944 1260 944 C1480 944 1642 992 1862 950 C2072 910 2234 920 2400 972" fill="none" stroke="#3e4a34" stroke-width="4" stroke-opacity="0.32" />
+  <path d="M40 1030 C250 964 450 968 650 1016 M1740 1004 C1920 964 2120 966 2310 1004" fill="none" stroke="#586849" stroke-width="3" stroke-opacity="0.36" />
+
+  <!-- Field marks and tiny far trees on the sage hills -->
+  <g fill="#42573f" opacity="0.75">
+    <path d="M566 944 C554 962 554 984 566 1004 C578 984 578 962 566 944 Z" />
+    <path d="M598 952 C588 968 588 986 598 1004 C608 986 608 968 598 952 Z" />
+    <path d="M628 960 C620 972 620 988 628 1002 C636 988 636 972 628 960 Z" />
+    <path d="M1816 932 C1802 954 1802 980 1816 1004 C1830 980 1830 954 1816 932 Z" />
+    <path d="M1856 926 C1844 946 1844 970 1856 992 C1868 970 1868 946 1856 926 Z" />
+    <path d="M1898 938 C1888 956 1888 976 1898 996 C1908 976 1908 956 1898 938 Z" />
+    <path d="M1952 946 C1942 960 1942 978 1952 994 C1962 978 1962 960 1952 946 Z" />
+  </g>
+  <g fill="none" stroke="#c5b77f" stroke-width="2.5" stroke-linecap="round" opacity="0.48">
+    <path d="M92 1010 q8 -12 16 0 M128 1022 q8 -12 16 0 M470 992 q8 -12 16 0 M760 1012 q8 -12 16 0 M1688 1002 q8 -12 16 0 M1998 972 q8 -12 16 0 M2268 990 q8 -12 16 0" />
+  </g>
+
+  <!-- Lower meadow -->
+  <path d="M0 1154 C210 1082 456 1092 648 1156 C830 1216 1022 1234 1200 1214 C1420 1192 1600 1136 1800 1156 C2000 1176 2240 1106 2400 1154 V1600 H0 Z" fill="url(#fore)" />
+  <path d="M0 1154 C210 1082 456 1092 648 1156 C830 1216 1022 1234 1200 1214 C1420 1192 1600 1136 1800 1156 C2000 1176 2240 1106 2400 1154" fill="none" stroke="#1d2c25" stroke-width="4" stroke-opacity="0.35" />
+
+  <!-- River entering from the left edge and winding up toward the horizon -->
+  <path d="M1120 852 C1016 980 904 1082 724 1152 C524 1228 302 1228 0 1248 L0 1456 C280 1438 522 1372 762 1242 C938 1146 1058 1010 1152 864 Z" fill="url(#water)" />
+  <path d="M1120 852 C1016 980 904 1082 724 1152 C524 1228 302 1228 0 1248" fill="none" stroke="#efd9b5" stroke-width="7" stroke-opacity="0.55" />
+  <path d="M0 1456 C280 1438 522 1372 762 1242 C938 1146 1058 1010 1152 864" fill="none" stroke="#233a38" stroke-width="6" stroke-opacity="0.42" />
+  <path d="M0 1292 C250 1282 480 1256 668 1188 C840 1124 972 1008 1088 888" fill="none" stroke="#b9cec7" stroke-width="4" stroke-opacity="0.36" stroke-linecap="round" />
+  <g fill="none" stroke="#d9e2d8" stroke-width="4" stroke-linecap="round" opacity="0.58">
+    <path d="M48 1322 c22 -10 44 -10 66 0 s44 10 66 0" />
+    <path d="M196 1362 c18 -8 36 -8 54 0 s36 8 54 0" />
+    <path d="M32 1394 c24 -11 48 -11 72 0 s48 11 72 0" />
+    <path d="M136 1312 c14 -6 28 -6 42 0" />
+    <path d="M306 1318 c18 -8 36 -8 54 0 s36 8 54 0" />
+    <path d="M352 1372 c16 -7 32 -7 48 0 s32 7 48 0" />
+    <path d="M470 1288 c14 -6 28 -6 42 0" />
+  </g>
+  <g fill="#2f4a48" opacity="0.55">
+    <ellipse cx="154" cy="1348" rx="28" ry="7" />
+    <ellipse cx="418" cy="1304" rx="22" ry="6" />
+    <ellipse cx="544" cy="1262" rx="16" ry="5" />
+  </g>
+
+  <!-- Sailboats on the river -->
+  <g>
+    <path d="M104 1290 L214 1290 L194 1316 L124 1316 Z" fill="#3c2a20" />
+    <path d="M158 1288 L158 1204" stroke="#3c2a20" stroke-width="5" stroke-linecap="round" />
+    <path d="M164 1212 L218 1274 L164 1284 Z" fill="#b2522f" />
+    <path d="M150 1228 L150 1284 L112 1276 Z" fill="#f1dfc0" />
+    <path d="M114 1324 c18 -6 36 -6 54 0 s36 6 54 0" fill="none" stroke="#dbe4db" stroke-width="3" opacity="0.55" stroke-linecap="round" />
+  </g>
+  <g>
+    <path d="M286 1262 L356 1262 L342 1280 L296 1280 Z" fill="#3c2a20" />
+    <path d="M320 1260 L320 1204" stroke="#3c2a20" stroke-width="4" stroke-linecap="round" />
+    <path d="M326 1210 L360 1252 L326 1258 Z" fill="#e8cfa4" />
+    <path d="M314 1220 L314 1258 L290 1252 Z" fill="#a94b2d" />
+  </g>
+
+  <!-- Left foreground bank -->
+  <path d="M0 1456 C132 1442 256 1482 376 1544 C458 1584 512 1600 552 1600 H0 Z" fill="#2a3f37" />
+  <g fill="none" stroke="#1b2a24" stroke-width="5" stroke-linecap="round">
+    <path d="M52 1518 C66 1482 84 1454 108 1428" />
+    <path d="M88 1472 C74 1454 68 1434 72 1412" />
+    <path d="M98 1458 C116 1452 132 1440 144 1420" />
+    <path d="M64 1502 C82 1500 98 1492 110 1478" />
+    <path d="M220 1560 C232 1528 252 1502 278 1482" />
+    <path d="M246 1528 C236 1510 232 1492 236 1474" />
+    <path d="M258 1512 C276 1508 292 1496 302 1478" />
+  </g>
+  <g fill="#71896f">
+    <ellipse cx="70" cy="1412" rx="9" ry="20" transform="rotate(-24 70 1412)" />
+    <ellipse cx="146" cy="1418" rx="9" ry="21" transform="rotate(40 146 1418)" />
+    <ellipse cx="112" cy="1476" rx="8" ry="19" transform="rotate(68 112 1476)" />
+    <ellipse cx="236" cy="1474" rx="8" ry="18" transform="rotate(-20 236 1474)" />
+    <ellipse cx="304" cy="1476" rx="8" ry="19" transform="rotate(44 304 1476)" />
+  </g>
+  <g fill="#d6a24a">
+    <circle cx="160" cy="1500" r="9" />
+    <circle cx="178" cy="1484" r="6" />
+    <circle cx="190" cy="1510" r="5" />
+    <circle cx="332" cy="1532" r="8" />
+    <circle cx="348" cy="1516" r="5" />
+    <circle cx="360" cy="1544" r="5" />
+  </g>
+
+  <!-- Right foreground slope and garden -->
+  <path d="M2400 1238 C2330 1260 2282 1320 2230 1384 C2178 1448 2108 1502 2038 1540 C1998 1562 1962 1582 1932 1600 H2400 Z" fill="#2b4139" />
+  <path d="M2400 1238 C2330 1260 2282 1320 2230 1384 C2178 1448 2108 1502 2038 1540" fill="none" stroke="#1a2923" stroke-width="5" stroke-opacity="0.5" />
+  <g fill="none" stroke="#1b2a24" stroke-width="5" stroke-linecap="round">
+    <path d="M2344 1396 C2328 1362 2320 1332 2322 1300" />
+    <path d="M2330 1362 C2348 1352 2360 1336 2366 1316" />
+    <path d="M2262 1470 C2250 1436 2244 1408 2246 1378" />
+    <path d="M2250 1436 C2266 1426 2276 1410 2282 1392" />
+    <path d="M2186 1524 C2172 1496 2166 1470 2168 1444" />
+    <path d="M2172 1492 C2188 1482 2198 1468 2204 1450" />
+  </g>
+  <g fill="#5e7a65">
+    <ellipse cx="2322" cy="1300" rx="8" ry="20" transform="rotate(14 2322 1300)" />
+    <ellipse cx="2366" cy="1316" rx="8" ry="19" transform="rotate(46 2366 1316)" />
+    <ellipse cx="2246" cy="1378" rx="8" ry="19" transform="rotate(12 2246 1378)" />
+    <ellipse cx="2282" cy="1392" rx="8" ry="18" transform="rotate(44 2282 1392)" />
+    <ellipse cx="2168" cy="1444" rx="7" ry="17" transform="rotate(12 2168 1444)" />
+    <ellipse cx="2204" cy="1450" rx="7" ry="17" transform="rotate(44 2204 1450)" />
+  </g>
+  <g fill="#e7c98c">
+    <circle cx="2306" cy="1430" r="7" />
+    <circle cx="2320" cy="1452" r="5" />
+    <circle cx="2226" cy="1512" r="7" />
+    <circle cx="2242" cy="1534" r="5" />
+    <circle cx="2118" cy="1560" r="6" />
+    <circle cx="2098" cy="1572" r="4" />
+  </g>
+
+  <!-- Observatory on the left hill -->
+  <g>
+    <path d="M150 956 C232 922 420 920 520 950 C560 962 594 980 618 1004 L600 1030 C512 996 366 986 220 1004 L136 994 Z" fill="#c7a673" />
+    <path d="M182 962 C266 938 420 936 512 958" fill="none" stroke="#6e5438" stroke-width="4" stroke-opacity="0.35" />
+    <rect x="262" y="820" width="22" height="142" fill="#8d3f29" stroke="#33261d" stroke-width="4" />
+    <rect x="392" y="840" width="22" height="122" fill="#8d3f29" stroke="#33261d" stroke-width="4" />
+    <path d="M214 964 L228 802 H404 L418 964 Z" fill="#ebd6b5" stroke="#33261d" stroke-width="5" stroke-linejoin="round" />
+    <path d="M228 802 H404 L412 852 H220 Z" fill="#dcc39e" />
+    <path d="M220 850 H412" stroke="#33261d" stroke-width="4" opacity="0.5" />
+    <path d="M284 870 C284 840 328 840 328 870 L328 962 H284 Z" fill="#3e5a5a" stroke="#33261d" stroke-width="4" />
+    <path d="M306 870 V962" stroke="#d8bd95" stroke-width="3" opacity="0.6" />
+    <rect x="240" y="892" width="22" height="34" rx="11" fill="#3e5a5a" stroke="#33261d" stroke-width="3" />
+    <rect x="352" y="892" width="22" height="34" rx="11" fill="#3e5a5a" stroke="#33261d" stroke-width="3" />
+    <rect x="302" y="914" width="8" height="50" fill="#33261d" />
+    <ellipse cx="306" cy="800" rx="88" ry="16" fill="#33261d" />
+    <path d="M218 800 A88 88 0 0 1 394 800 Z" fill="#a94a2c" stroke="#33261d" stroke-width="5" stroke-linejoin="round" />
+    <path d="M242 796 A64 64 0 0 1 338 742" fill="none" stroke="#d2784e" stroke-width="6" stroke-linecap="round" opacity="0.85" />
+    <path d="M306 712 V796" stroke="#33261d" stroke-width="7" stroke-linecap="round" />
+    <rect x="326" y="706" width="7" height="22" rx="3" fill="#e7c98c" />
+    <circle cx="306" cy="708" r="8" fill="#d6a24a" stroke="#33261d" stroke-width="3" />
+    <g transform="rotate(-28 392 782)">
+      <rect x="380" y="772" width="118" height="20" rx="5" fill="#c9953f" stroke="#33261d" stroke-width="4" />
+      <rect x="482" y="766" width="24" height="32" rx="4" fill="#a94a2c" stroke="#33261d" stroke-width="4" />
+      <rect x="404" y="770" width="12" height="24" fill="#8d3f29" />
+    </g>
+    <path d="M258 964 H380 L402 980 H240 Z" fill="#d9be96" stroke="#33261d" stroke-width="4" stroke-linejoin="round" />
+    <path d="M266 980 H376 L394 994 H248 Z" fill="#c8aa7e" stroke="#33261d" stroke-width="4" stroke-linejoin="round" />
+  </g>
+
+  <!-- Left edge tree (canopy hangs into the frame) -->
+  <g>
+    <path d="M34 1450 C64 1330 60 1190 86 1078 C96 1028 116 976 142 928 L168 940 C142 992 128 1048 126 1104 C118 1220 136 1346 118 1450 Z" fill="#3a2a20" />
+    <path d="M104 1128 C70 1082 48 1034 44 982 M116 1058 C148 1026 170 986 180 942" fill="none" stroke="#3a2a20" stroke-width="14" stroke-linecap="round" />
+    <path d="M-20 962 C-12 872 32 792 118 752 C174 702 252 706 296 754 C352 764 378 818 350 872 C332 924 274 952 222 934 C176 988 88 1002 34 970 Z" fill="#3c574a" />
+    <path d="M-10 848 C22 792 78 752 142 742 C194 712 250 722 286 760 C258 798 218 818 174 816 C126 854 62 866 -10 848 Z" fill="#4f6b58" />
+    <path d="M26 930 C62 884 116 862 170 872 C206 844 256 842 286 872 C254 902 216 914 182 910 C138 942 78 952 26 930 Z" fill="#58755f" />
+    <path d="M-16 760 C8 704 58 668 110 664 C142 628 200 626 234 656 C264 650 292 668 298 696 C254 708 224 700 198 690 C162 720 118 730 82 718 C48 740 16 758 -16 760 Z" fill="#2f493f" />
+    <g fill="#c96b3a">
+      <circle cx="66" cy="806" r="11" />
+      <circle cx="104" cy="770" r="7" />
+      <circle cx="190" cy="762" r="10" />
+      <circle cx="244" cy="806" r="8" />
+      <circle cx="276" cy="860" r="10" />
+      <circle cx="132" cy="876" r="8" />
+      <circle cx="52" cy="904" r="7" />
+      <circle cx="214" cy="896" r="6" />
+    </g>
+    <g fill="#e7c98c">
+      <circle cx="84" cy="832" r="5" />
+      <circle cx="154" cy="792" r="5" />
+      <circle cx="230" cy="870" r="4" />
+      <circle cx="292" cy="820" r="5" />
+    </g>
+  </g>
+
+  <!-- Lakeside pavilion on the right hill -->
+  <g>
+    <path d="M1804 1010 C1880 972 2050 952 2200 962 C2282 968 2352 988 2400 1012 V1080 H1776 Z" fill="#c7a673" />
+    <path d="M1818 1012 C1930 982 2120 972 2280 992" fill="none" stroke="#6e5438" stroke-width="4" stroke-opacity="0.35" />
+
+    <!-- right wing -->
+    <rect x="2156" y="878" width="126" height="148" fill="#ead5b4" stroke="#33261d" stroke-width="5" />
+    <path d="M2124 882 L2186 808 H2248 L2312 882 Z" fill="#93402a" stroke="#33261d" stroke-width="5" stroke-linejoin="round" />
+    <path d="M2166 882 H2270" stroke="#33261d" stroke-width="4" opacity="0.45" />
+    <rect x="2184" y="914" width="28" height="52" rx="14" fill="#3e5a5a" stroke="#33261d" stroke-width="4" />
+    <rect x="2230" y="914" width="28" height="52" rx="14" fill="#3e5a5a" stroke="#33261d" stroke-width="4" />
+    <path d="M2156 1026 H2282 L2296 1042 H2142 Z" fill="#d9be96" stroke="#33261d" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- main hall -->
+    <rect x="1972" y="842" width="212" height="186" fill="#efd9b9" stroke="#33261d" stroke-width="5" />
+    <path d="M1928 846 L2012 744 H2144 L2232 846 Z" fill="#a94a2c" stroke="#33261d" stroke-width="5" stroke-linejoin="round" />
+    <path d="M1970 846 H2192" stroke="#33261d" stroke-width="4" opacity="0.45" />
+    <path d="M2012 744 H2144" stroke="#d2784e" stroke-width="7" opacity="0.65" stroke-linecap="round" />
+    <path d="M2048 812 H2108" stroke="#6c2f1e" stroke-width="5" opacity="0.45" />
+    <circle cx="2078" cy="790" r="21" fill="#d6a24a" stroke="#33261d" stroke-width="4" />
+    <path d="M2078 776 V804 M2064 790 H2092 M2068 780 L2088 800 M2088 780 L2068 800" stroke="#6c3d1d" stroke-width="2.5" opacity="0.7" />
+    <rect x="1994" y="892" width="44" height="86" rx="22" fill="#3d5959" stroke="#33261d" stroke-width="4" />
+    <rect x="2056" y="892" width="44" height="86" rx="22" fill="#3d5959" stroke="#33261d" stroke-width="4" />
+    <rect x="2118" y="892" width="44" height="86" rx="22" fill="#3d5959" stroke="#33261d" stroke-width="4" />
+    <path d="M2016 900 V976 M2078 900 V976 M2140 900 V976" stroke="#e7c98c" stroke-width="4" opacity="0.55" />
+    <path d="M1990 880 H2166" stroke="#33261d" stroke-width="5" opacity="0.6" />
+    <path d="M1972 1028 H2184 L2210 1050 H1948 Z" fill="#d9be96" stroke="#33261d" stroke-width="4" stroke-linejoin="round" />
+    <path d="M1958 1050 H2200 L2224 1068 H1934 Z" fill="#c8aa7e" stroke="#33261d" stroke-width="4" stroke-linejoin="round" />
+    <rect x="2004" y="860" width="16" height="24" rx="4" fill="#d6a24a" />
+    <rect x="2136" y="860" width="16" height="24" rx="4" fill="#d6a24a" />
+    <path d="M1908 842 C1900 820 1904 798 1918 782" fill="none" stroke="#e8d6ba" stroke-width="5" opacity="0.45" stroke-linecap="round" />
+    <path d="M1924 836 C1920 820 1924 806 1934 796" fill="none" stroke="#e8d6ba" stroke-width="4" opacity="0.35" stroke-linecap="round" />
+
+    <!-- left wing -->
+    <rect x="1840" y="892" width="120" height="138" fill="#e6cfad" stroke="#33261d" stroke-width="5" />
+    <path d="M1808 896 L1864 824 H1936 L1998 896 Z" fill="#8d3f29" stroke="#33261d" stroke-width="5" stroke-linejoin="round" />
+    <rect x="1864" y="926" width="30" height="52" rx="15" fill="#3e5a5a" stroke="#33261d" stroke-width="4" />
+    <rect x="1910" y="926" width="30" height="52" rx="15" fill="#3e5a5a" stroke="#33261d" stroke-width="4" />
+    <path d="M1840 1030 H1960 L1974 1046 H1826 Z" fill="#d9be96" stroke="#33261d" stroke-width="4" stroke-linejoin="round" />
+  </g>
+
+  <!-- Lantern path from the pavilion down toward the valley -->
+  <g>
+    <path d="M1880 1068 C1776 1100 1708 1164 1656 1240 C1620 1292 1572 1344 1508 1388" fill="none" stroke="#e2cba5" stroke-width="30" stroke-linecap="round" opacity="0.9" />
+    <path d="M1880 1068 C1776 1100 1708 1164 1656 1240 C1620 1292 1572 1344 1508 1388" fill="none" stroke="#6f5739" stroke-width="3" stroke-dasharray="4 16" stroke-linecap="round" opacity="0.4" />
+    <g stroke="#33261d" stroke-width="5" stroke-linecap="round">
+      <path d="M1768 1138 V1186" />
+      <path d="M1640 1268 V1326" />
+      <path d="M1540 1380 V1442" />
+    </g>
+    <g fill="#e6ae54" stroke="#33261d" stroke-width="4">
+      <rect x="1750" y="1112" width="36" height="40" rx="7" />
+      <rect x="1622" y="1240" width="36" height="42" rx="7" />
+      <rect x="1522" y="1350" width="36" height="44" rx="7" />
+    </g>
+    <g fill="#ffe5aa" opacity="0.35">
+      <circle cx="1768" cy="1132" r="32" />
+      <circle cx="1640" cy="1262" r="34" />
+      <circle cx="1540" cy="1372" r="36" />
+    </g>
+    <path d="M1748 1108 H1788 M1620 1236 H1660 M1520 1346 H1560" stroke="#33261d" stroke-width="6" stroke-linecap="round" />
+  </g>
+
+  <!-- Cypresses beside the pavilion -->
+  <g>
+    <path d="M2292 1128 C2270 1090 2268 1024 2292 974 C2316 1024 2314 1090 2292 1128 Z" fill="#324c42" />
+    <path d="M2302 1110 C2300 1078 2296 1044 2292 1016" fill="none" stroke="#6d866c" stroke-width="4" stroke-linecap="round" opacity="0.55" />
+    <path d="M2330 1142 C2310 1110 2308 1058 2330 1018 C2352 1058 2350 1110 2330 1142 Z" fill="#3a5548" />
+    <path d="M1786 1160 C1762 1120 1760 1050 1786 996 C1812 1050 1810 1120 1786 1160 Z" fill="#354f44" />
+    <path d="M1798 1142 C1794 1108 1790 1068 1786 1040" fill="none" stroke="#6d866c" stroke-width="4" stroke-linecap="round" opacity="0.55" />
+    <path d="M1748 1180 C1728 1148 1726 1092 1748 1048 C1770 1092 1768 1148 1748 1180 Z" fill="#3d584b" />
+  </g>
+
+  <!-- Right edge tree -->
+  <g>
+    <path d="M2332 1600 C2352 1480 2342 1370 2356 1262 C2362 1208 2372 1160 2390 1120 L2400 1124 V1600 Z" fill="#38281e" />
+    <path d="M2368 1308 C2332 1278 2304 1236 2288 1190 M2376 1228 C2354 1196 2342 1160 2336 1124" fill="none" stroke="#38281e" stroke-width="14" stroke-linecap="round" />
+    <path d="M2400 984 C2342 980 2292 1010 2270 1058 C2242 1092 2242 1142 2272 1176 C2296 1212 2346 1222 2400 1204 Z" fill="#3a574b" />
+    <path d="M2400 1062 C2358 1048 2320 1064 2302 1094 C2284 1124 2292 1158 2320 1180 C2344 1198 2372 1200 2400 1192 Z" fill="#4d6b58" />
+    <path d="M2400 930 C2358 924 2320 946 2302 982 C2332 990 2364 980 2400 956 Z" fill="#2f4a40" />
+    <g fill="#cc713e">
+      <circle cx="2332" cy="1048" r="10" />
+      <circle cx="2372" cy="1022" r="7" />
+      <circle cx="2302" cy="1124" r="9" />
+      <circle cx="2360" cy="1148" r="8" />
+      <circle cx="2386" cy="1080" r="6" />
+    </g>
+    <g fill="#e7c98c">
+      <circle cx="2356" cy="1002" r="5" />
+      <circle cx="2320" cy="1172" r="5" />
+      <circle cx="2380" cy="1130" r="4" />
+    </g>
+  </g>
+
+  <!-- Foliage branch hanging into the top-right corner -->
+  <g>
+    <path d="M2400 12 C2326 64 2264 108 2196 172" fill="none" stroke="#33271d" stroke-width="10" stroke-linecap="round" />
+    <path d="M2338 58 C2318 108 2300 138 2270 172 M2290 96 C2280 70 2266 52 2248 38" fill="none" stroke="#33271d" stroke-width="6" stroke-linecap="round" />
+    <g fill="#3f5d4f">
+      <ellipse cx="2352" cy="90" rx="16" ry="36" transform="rotate(-34 2352 90)" />
+      <ellipse cx="2292" cy="128" rx="14" ry="32" transform="rotate(-44 2292 128)" />
+      <ellipse cx="2232" cy="158" rx="13" ry="28" transform="rotate(-50 2232 158)" />
+      <ellipse cx="2270" cy="52" rx="14" ry="30" transform="rotate(24 2270 52)" />
+      <ellipse cx="2320" cy="48" rx="13" ry="28" transform="rotate(30 2320 48)" />
+      <ellipse cx="2372" cy="36" rx="12" ry="26" transform="rotate(12 2372 36)" />
+    </g>
+    <g fill="#7d926e">
+      <ellipse cx="2340" cy="104" rx="9" ry="24" transform="rotate(-30 2340 104)" />
+      <ellipse cx="2282" cy="140" rx="8" ry="21" transform="rotate(-42 2282 140)" />
+      <ellipse cx="2310" cy="64" rx="8" ry="20" transform="rotate(26 2310 64)" />
+      <ellipse cx="2364" cy="52" rx="8" ry="19" transform="rotate(16 2364 52)" />
+    </g>
+    <g fill="#c96b3a">
+      <circle cx="2358" cy="134" r="8" />
+      <circle cx="2262" cy="92" r="7" />
+      <circle cx="2388" cy="76" r="6" />
+    </g>
+  </g>
+
+  <!-- Midground meadow details (shown on wider screens) -->
+  <g>
+    <path d="M1548 1452 C1568 1402 1608 1372 1650 1360" fill="none" stroke="#d9be96" stroke-width="26" stroke-linecap="round" opacity="0.5" />
+    <g fill="#334c42">
+      <path d="M1602 1490 C1580 1452 1578 1396 1602 1348 C1626 1396 1624 1452 1602 1490 Z" />
+      <path d="M1488 1472 C1470 1440 1468 1392 1488 1352 C1508 1392 1506 1440 1488 1472 Z" fill="#3d574b" />
+    </g>
+    <g fill="#e6ae54">
+      <circle cx="1404" cy="1478" r="9" />
+      <circle cx="1384" cy="1496" r="6" />
+      <circle cx="1430" cy="1500" r="5" />
+      <circle cx="1696" cy="1488" r="8" />
+      <circle cx="1716" cy="1506" r="5" />
+    </g>
+    <g fill="none" stroke="#a9b394" stroke-width="4" stroke-linecap="round" opacity="0.42">
+      <path d="M1436 1528 c2 -18 8 -30 16 -40 M1436 1528 c-4 -14 -10 -24 -18 -30 M1436 1528 c8 -10 16 -16 26 -20" />
+      <path d="M1718 1548 c2 -16 8 -28 14 -36 M1718 1548 c-4 -12 -8 -20 -16 -26 M1718 1548 c8 -8 14 -14 24 -18" />
+    </g>
+  </g>
+
+  <!-- Bottom foreground band -->
+  <path d="M0 1528 C250 1488 500 1556 748 1570 C984 1584 1082 1528 1210 1538 C1420 1554 1620 1492 1830 1528 C2050 1564 2230 1500 2400 1510 V1600 H0 Z" fill="#243830" />
+  <g fill="#56705d" opacity="0.75">
+    <path d="M460 1580 C480 1548 520 1530 560 1530 C540 1552 506 1570 460 1580 Z" />
+    <path d="M720 1588 C742 1560 780 1546 822 1548 C802 1568 764 1582 720 1588 Z" />
+    <path d="M1230 1578 C1250 1548 1288 1534 1330 1534 C1310 1556 1274 1572 1230 1578 Z" />
+    <path d="M1740 1580 C1762 1550 1800 1536 1842 1538 C1822 1560 1784 1574 1740 1580 Z" />
+    <path d="M2020 1584 C2040 1556 2078 1542 2118 1544 C2098 1566 2062 1578 2020 1584 Z" />
+  </g>
+  <g fill="#e7c98c">
+    <circle cx="900" cy="1576" r="5" />
+    <circle cx="1160" cy="1584" r="4" />
+    <circle cx="1560" cy="1572" r="5" />
+    <circle cx="1920" cy="1580" r="4" />
+    <circle cx="2260" cy="1570" r="5" />
+  </g>
+
+  <!-- Opaque painted grain over the whole scene -->
+  <rect width="2400" height="1600" filter="url(#grain)" opacity="0.11" style="mix-blend-mode:multiply" />
+
+  <!-- Soft vignette to settle the edges behind the paper sheet -->
+  <path d="M0 0 H2400 V1600 H0 Z M120 84 V1516 H2280 V84 Z" fill="#2c1f14" fill-rule="evenodd" opacity="0.16" />
+</svg>

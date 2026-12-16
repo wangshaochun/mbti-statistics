@@ -123,7 +123,7 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
   const currentContext = contexts.find(c => c.key === selectedContext);
 
   return (
-    <div className="min-h-screen bg-[#F0F7F4] py-12 font-sans">
+    <div className="min-h-screen py-12 font-sans">
       <Seo title={t('compat.seoTitle')} description={t('compat.seoDescription')} />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}

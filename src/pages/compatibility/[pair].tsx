@@ -1,4 +1,7 @@
 import Seo from '../../components/Seo';
+import TrustNotice from '../../components/TrustNotice';
+import { BreadcrumbStructuredData } from '../../components/StructuredData';
+import seoConfig from '../../config/seo.config';
 import Link from 'next/link';
 import { ArrowLeft, Heart, Users, Briefcase, AlertTriangle, CheckCircle, TrendingUp, MessageCircle } from 'lucide-react';
 import { allTypes } from '../../data/types';
@@ -79,7 +82,7 @@ type CompatibilityPairPageProps = {
 };
 
 export default function CompatibilityPairPage({ compatibility, typeNames }: CompatibilityPairPageProps) {
-  const { t } = useI18n();
+  const { t, localePath } = useI18n();
   const { type1, type2 } = compatibility;
   const type1Name = typeNames[type1] ?? type1;
   const type2Name = typeNames[type2] ?? type2;
@@ -99,10 +102,20 @@ export default function CompatibilityPairPage({ compatibility, typeNames }: Comp
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-50 via-white to-pink-50 py-12">
+    <div className="min-h-screen py-12">
       <Seo
         title={t('pair.seoTitle', { type1, type2 })}
         description={t('pair.seoDescription', { type1, type2 })}
+      />
+      <BreadcrumbStructuredData
+        items={[
+          { name: t('common.home'), url: `${seoConfig.siteUrl}${localePath('/')}` },
+          { name: t('nav.compatibility'), url: `${seoConfig.siteUrl}${localePath('/compatibility')}` },
+          {
+            name: t('pair.title', { type1, type2 }),
+            url: `${seoConfig.siteUrl}${localePath(`/compatibility/${type1.toLowerCase()}-${type2.toLowerCase()}`)}`,
+          },
+        ]}
       />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -143,6 +156,8 @@ export default function CompatibilityPairPage({ compatibility, typeNames }: Comp
             <span className="font-bold">{t('pair.overallRating')}: {compatibility.overallRating}%</span>
           </div>
         </div>
+
+        <TrustNotice kind="compatibility" className="mb-8" />
 
         {/* Overall Rating */}
         <div className="bg-white rounded-2xl p-8 shadow-lg mb-8 border border-purple-100">

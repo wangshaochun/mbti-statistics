@@ -1,5 +1,8 @@
 
 import Seo from '../../components/Seo';
+import TrustNotice from '../../components/TrustNotice';
+import { BreadcrumbStructuredData } from '../../components/StructuredData';
+import seoConfig from '../../config/seo.config';
 import Link from 'next/link';
 import { ArrowLeft, Users, Heart, Briefcase, Star, HeartHandshake, AlertTriangle, MessageCircle, Sparkles, Newspaper } from 'lucide-react';
 import { allTypes, TypeInfo } from '../../data/types';
@@ -18,14 +21,14 @@ type TypeDetailProps = {
 };
 
 export default function TypeDetailPage({ type, data, relatedBlogs, relatedTypes }: TypeDetailProps) {
-  const { t, formatDate } = useI18n();
+  const { t, formatDate, localePath } = useI18n();
   const upperType = type ? type.toUpperCase() : undefined;
   const currentType = data;
   const safeRelatedBlogs = relatedBlogs ?? [];
 
   if (!currentType) {
     return (
-      <div className="min-h-screen bg-white py-12">
+      <div className="min-h-screen py-12">
         <Seo title={t('typeDetail.notFoundSeoTitle')} description={t('common.typeNotFoundDesc')} />
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('common.typeNotFound')}</h1>
@@ -36,10 +39,20 @@ export default function TypeDetailPage({ type, data, relatedBlogs, relatedTypes 
   }
 
   return (
-    <div className="min-h-screen bg-white py-12">
+    <div className="min-h-screen py-12">
       <Seo
         title={t('typeDetail.seoTitle', { name: currentType.name, type: upperType ?? '' })}
         description={currentType.description || t('typeDetail.descriptionFallback')}
+      />
+      <BreadcrumbStructuredData
+        items={[
+          { name: t('common.home'), url: `${seoConfig.siteUrl}${localePath('/')}` },
+          { name: t('nav.types'), url: `${seoConfig.siteUrl}${localePath('/types')}` },
+          {
+            name: `${currentType.name} (${upperType ?? ''})`,
+            url: `${seoConfig.siteUrl}${localePath(`/type/${upperType?.toLowerCase() ?? ''}`)}`,
+          },
+        ]}
       />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Navigation */}
@@ -70,6 +83,8 @@ export default function TypeDetailPage({ type, data, relatedBlogs, relatedTypes 
             </>}
           </div>
         </div>
+
+        <TrustNotice kind="type" className="mb-12" />
 
         {/* Main Content Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">

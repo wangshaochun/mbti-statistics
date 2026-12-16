@@ -2,6 +2,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { Target, ArrowRight, RotateCcw, Heart, CheckCircle, Zap, Award, Crown, Brain, Sparkles, Info } from 'lucide-react';
 import Seo from '../components/Seo';
+import TrustNotice from '../components/TrustNotice';
 import { TypeDesc } from '../data/diagnostics';
 import { getTypeDescriptions } from '../data/localized';
 import { normalizeLocale, questionBankLocale } from '../i18n/config';
@@ -151,7 +152,7 @@ const Diagnostics = ({ typeDescriptions, availableVersions }: Props) => {
     ] as const).filter((version) => availableVersions.includes(version.id));
 
     return (
-      <div className="min-h-screen bg-[#F0F7F4] py-12 relative overflow-hidden font-sans">
+      <div className="min-h-screen py-12 relative overflow-hidden font-sans">
         <DecorativeBackground />
         <Seo title={t('diag.seoSelection')} description={t('diag.seoSelectionDesc')} />
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -164,6 +165,8 @@ const Diagnostics = ({ typeDescriptions, availableVersions }: Props) => {
               {t('diag.subtitle')}
             </p>
           </div>
+
+          <TrustNotice kind="diagnostics" className="mb-12" />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
             {versions.map((v) => (
@@ -216,7 +219,7 @@ const Diagnostics = ({ typeDescriptions, availableVersions }: Props) => {
   if (testMode === 'result' && showResult) {
     const result = typeDescriptions[showResult as string];
     return (
-      <div className="min-h-screen bg-[#F0F7F4] py-12 relative overflow-hidden font-sans">
+      <div className="min-h-screen py-12 relative overflow-hidden font-sans">
         <DecorativeBackground />
         <Seo
           title={t('diag.resultSeo', { type: showResult })}
@@ -305,7 +308,7 @@ const Diagnostics = ({ typeDescriptions, availableVersions }: Props) => {
 
   // Testing Mode
   return (
-    <div className="min-h-screen bg-[#F0F7F4] py-12 font-sans">
+    <div className="min-h-screen py-12 font-sans">
       <DecorativeBackground />
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <Seo

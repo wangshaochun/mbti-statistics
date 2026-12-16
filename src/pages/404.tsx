@@ -6,7 +6,7 @@ export default function NotFoundPage() {
   const { t } = useI18n();
 
   return (
-    <div className="min-h-screen bg-[#F0F7F4] flex items-center justify-center px-4 py-24">
+    <div className="min-h-screen flex items-center justify-center px-4 py-24">
       <Seo title={t('meta.notFoundTitle')} description={t('meta.notFoundDesc')} noIndex />
       <div className="text-center max-w-xl">
         <p className="text-7xl font-black text-[#4FC3F7] mb-4">404</p>

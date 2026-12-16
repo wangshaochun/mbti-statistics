@@ -51,6 +51,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts, availab
         availableLocales={availableLocales}
         article={{
           publishedTime: new Date(post.publishDate).toISOString(),
+          modifiedTime: post.updatedDate ? new Date(post.updatedDate).toISOString() : undefined,
           author: post.author,
           tags: post.tags
         }}
@@ -60,6 +61,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts, availab
         description={post.excerpt}
         author={post.author}
         publishDate={post.publishDate}
+        updatedDate={post.updatedDate}
         image={post.image}
         url={`${seoConfig.siteUrl}${localePath(`/blog/${post.id}`)}`}
       />

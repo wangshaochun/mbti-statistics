@@ -21,7 +21,7 @@ export default function ComparisonPage({ comparison, typeNames }: ComparisonPage
   const type2Name = typeNames[comparison.type2] ?? comparison.type2;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-green-50 py-12">
+    <div className="min-h-screen py-12">
       <Seo
         title={t('compare.seoTitle', { type1: comparison.type1, type2: comparison.type2 })}
         description={t('compare.seoDescription', { type1: comparison.type1, type2: comparison.type2 })}

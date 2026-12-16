@@ -65,6 +65,10 @@ function generateSiteMap() {
     { path: '/careers', priority: '0.8' },
     { path: '/faq', priority: '0.8' },
     { path: '/blog', priority: '0.8' },
+    { path: '/about', priority: '0.4' },
+    { path: '/editorial-policy', priority: '0.4' },
+    { path: '/sources', priority: '0.4' },
+    { path: '/disclaimer', priority: '0.4' },
   ];
 
   const typePages = allTypes.map((type) => `/type/${type}`);
@@ -81,16 +85,21 @@ function generateSiteMap() {
     getAllBlogMetas(locale).map((post) => ({
       id: post.id,
       publishDate: post.publishDate,
+      updatedDate: post.updatedDate,
       availableLocales: getBlogAvailableLocales(post.id),
     }))
   );
 
   // De-duplicate blog posts across locales, merging available locales.
-  const blogMap = new Map<string, { publishDate: string; availableLocales: Locale[] }>();
+  const blogMap = new Map<string, { publishDate: string; updatedDate?: string; availableLocales: Locale[] }>();
   for (const post of blogEntries) {
     const existing = blogMap.get(post.id);
     if (!existing) {
-      blogMap.set(post.id, { publishDate: post.publishDate, availableLocales: post.availableLocales });
+      blogMap.set(post.id, {
+        publishDate: post.publishDate,
+        updatedDate: post.updatedDate,
+        availableLocales: post.availableLocales,
+      });
     }
   }
 
@@ -119,7 +128,7 @@ function generateSiteMap() {
       urlEntries(`/blog/${id}`, {
         priority: '0.7',
         changefreq: 'monthly',
-        lastmod: new Date(post.publishDate).toISOString(),
+        lastmod: new Date(post.updatedDate || post.publishDate).toISOString(),
         availableLocales: post.availableLocales,
       })
     )

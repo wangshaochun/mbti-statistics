@@ -1,6 +1,14 @@
 import Seo from '../components/Seo';
 import Link from 'next/link';
-import { ArrowLeft, Briefcase, Users, TrendingUp, AlertCircle } from 'lucide-react';
+import {
+  ArrowLeft,
+  ArrowRight,
+  ArrowUpRight,
+  AlertCircle,
+  Plus,
+  TrendingUp,
+  Users,
+} from 'lucide-react';
 import { allTypes } from '../data/types';
 import { getCareerCatalog, getCareerDatabase, getTypeData } from '../data/localized';
 import type { CareerCatalogCategory } from '../data/careerCatalog';
@@ -15,190 +23,327 @@ type CareersProps = {
 
 export default function CareersPage({ catalog, typeNames, detailedCareers }: CareersProps) {
   const { t } = useI18n();
+  const totalCareers = catalog.reduce((sum, category) => sum + category.careers.length, 0);
+
+  const infoItems = [
+    {
+      icon: TrendingUp,
+      title: t('careers.info.bestTitle'),
+      description: t('careers.info.bestDesc'),
+    },
+    {
+      icon: Users,
+      title: t('careers.info.analysisTitle'),
+      description: t('careers.info.analysisDesc'),
+    },
+    {
+      icon: AlertCircle,
+      title: t('careers.info.tipsTitle'),
+      description: t('careers.info.tipsDesc'),
+    },
+  ];
+
+  const stats = [
+    { label: 'Fields', value: catalog.length },
+    { label: 'Roles', value: totalCareers },
+    { label: 'Types', value: allTypes.length },
+  ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-50 via-white to-blue-50 py-12">
-      <Seo
-        title={t('careers.seoTitle')}
-        description={t('careers.seoDescription')}
-      />
+    <div className="min-h-screen pb-16 pt-8 font-sans text-[var(--ink)] lg:pb-24 lg:pt-10">
+      <Seo title={t('careers.seoTitle')} description={t('careers.seoDescription')} />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Navigation */}
-        <div className="mb-8">
-          <Link href="/types" className="flex items-center text-purple-600 hover:text-purple-700 transition-colors">
-            <ArrowLeft className="w-4 h-4 mr-2" />
+      <div className="shell">
+        {/* Breadcrumb */}
+        <div className="flex items-center justify-between gap-4">
+          <Link
+            href="/types"
+            className="group inline-flex items-center gap-2 text-xs tracking-[0.06em] text-[var(--muted)] transition-colors hover:text-[var(--accent)]"
+          >
+            <ArrowLeft className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-translate-x-0.5" />
             {t('common.backToTypes')}
           </Link>
+          <span className="eyebrow hidden sm:block">Field Notes · No. 01</span>
         </div>
 
-        {/* Header */}
-        <div className="text-center mb-12">
-          <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-purple-500 to-blue-600 rounded-2xl mb-6">
-            <Briefcase className="w-8 h-8 text-white" />
-          </div>
-          <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-            {t('careers.title')}
-          </h1>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            {t('careers.subtitle')}
-          </p>
-        </div>
-
-        {/* Info Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-          <div className="bg-white rounded-xl p-6 shadow-sm border border-purple-100">
-            <div className="flex items-center mb-3">
-              <TrendingUp className="w-6 h-6 text-green-600 mr-2" />
-              <h3 className="font-bold text-gray-900">{t('careers.info.bestTitle')}</h3>
-            </div>
-            <p className="text-sm text-gray-600">
-              {t('careers.info.bestDesc')}
+        {/* Masthead */}
+        <div className="mt-8 grid gap-10 border-t border-[var(--line-strong)] pt-10 lg:grid-cols-12 lg:items-end lg:gap-8 lg:pt-12">
+          <div className="lg:col-span-8">
+            <p className="eyebrow flex items-center gap-3">
+              <span aria-hidden="true" className="h-px w-8 bg-[var(--accent)]" />
+              Work &amp; Calling
+            </p>
+            <h1 className="mt-6 max-w-3xl font-display text-[clamp(2.1rem,4.5vw,4.1rem)] leading-[1.12] tracking-[-0.025em] text-[var(--ink)] [text-wrap:balance]">
+              {t('careers.title')}
+            </h1>
+            <p className="mt-6 max-w-2xl text-[15.5px] leading-[1.95] text-[var(--muted)] sm:text-base">
+              {t('careers.subtitle')}
             </p>
           </div>
 
-          <div className="bg-white rounded-xl p-6 shadow-sm border border-purple-100">
-            <div className="flex items-center mb-3">
-              <Users className="w-6 h-6 text-blue-600 mr-2" />
-              <h3 className="font-bold text-gray-900">{t('careers.info.analysisTitle')}</h3>
-            </div>
-            <p className="text-sm text-gray-600">
-              {t('careers.info.analysisDesc')}
-            </p>
-          </div>
-
-          <div className="bg-white rounded-xl p-6 shadow-sm border border-purple-100">
-            <div className="flex items-center mb-3">
-              <AlertCircle className="w-6 h-6 text-orange-600 mr-2" />
-              <h3 className="font-bold text-gray-900">{t('careers.info.tipsTitle')}</h3>
-            </div>
-            <p className="text-sm text-gray-600">
-              {t('careers.info.tipsDesc')}
-            </p>
-          </div>
+          <dl className="grid grid-cols-3 border-t border-[var(--line)] pt-6 lg:col-span-4 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+            {stats.map((stat) => (
+              <div key={stat.label}>
+                <dt className="eyebrow text-[10px]">{stat.label}</dt>
+                <dd className="mt-2.5 font-display text-[2rem] leading-none tracking-[-0.02em] text-[var(--ink)] tabular-nums sm:text-[2.35rem]">
+                  {String(stat.value).padStart(2, '0')}
+                </dd>
+              </div>
+            ))}
+          </dl>
         </div>
 
-        {/* Career Categories */}
-        {catalog.map((category, categoryIndex) => (
-          <div key={categoryIndex} className="mb-12">
-            <h2 className="text-3xl font-bold text-gray-900 mb-6 flex items-center">
-              <div className="w-2 h-8 bg-gradient-to-b from-purple-500 to-blue-600 rounded-full mr-4"></div>
-              {category.name}
-            </h2>
+        {/* Reading notes */}
+        <div className="mt-10 grid border-y border-[var(--line-strong)] sm:grid-cols-3">
+          {infoItems.map((item) => {
+            const Icon = item.icon;
+            return (
+              <div
+                key={item.title}
+                className="flex gap-4 border-b border-[var(--line)] py-5 last:border-b-0 sm:border-b-0 sm:border-r sm:px-6 sm:first:pl-0 sm:last:border-r-0 sm:last:pr-0"
+              >
+                <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[var(--line-strong)] text-[var(--accent)]">
+                  <Icon className="h-3.5 w-3.5" />
+                </span>
+                <div>
+                  <h3 className="text-[13.5px] font-medium leading-6 text-[var(--ink)]">{item.title}</h3>
+                  <p className="mt-1 text-[12.5px] leading-6 text-[var(--muted)]">{item.description}</p>
+                </div>
+              </div>
+            );
+          })}
+        </div>
 
-            <div className="grid grid-cols-1 gap-6">
-              {category.careers.map((career, careerIndex) => (
-                <div key={careerIndex} className="bg-white rounded-2xl p-6 shadow-sm hover:shadow-md transition-all border border-gray-100">
-                  <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-                    <div className="flex-1">
-                      <h3 className="text-xl font-bold text-gray-900 mb-2">{career.name}</h3>
-                      <p className="text-gray-600 mb-4">{career.description}</p>
+        {/* Field index */}
+        <nav aria-label="Career fields" className="mt-12">
+          <p className="eyebrow">Index</p>
+          <div className="mt-4 grid gap-x-8 border-t border-[var(--line)] sm:grid-cols-2 lg:grid-cols-4">
+            {catalog.map((category, index) => (
+              <a
+                key={category.name}
+                href={`#field-${String(index + 1).padStart(2, '0')}`}
+                className="group flex items-baseline gap-3 border-b border-[var(--line)] py-3 text-[13px] leading-6 text-[var(--ink)]/80 transition-colors hover:text-[var(--accent)]"
+              >
+                <span className="font-display text-xs text-[var(--accent)]">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                <span>{category.name}</span>
+              </a>
+            ))}
+          </div>
+        </nav>
+      </div>
 
-                      <div className="flex flex-wrap gap-4">
-                        <div>
-                          <p className="text-sm font-semibold text-green-800 mb-2">{t('careers.bestTypes')}</p>
-                          <div className="flex flex-wrap gap-2">
-                            {career.bestTypes.map((type, idx) => (
-                              <Link
-                                key={idx}
-                                href={`/type/${type.toLowerCase()}`}
-                                className="px-3 py-1 bg-green-100 text-green-800 rounded-lg text-sm font-medium hover:bg-green-200 transition-colors"
-                              >
-                                {type}
-                              </Link>
-                            ))}
-                          </div>
+      {/* Career fields */}
+      <div className="shell mt-16 space-y-16 lg:mt-20 lg:space-y-20">
+        {catalog.map((category, categoryIndex) => {
+          const fieldId = `field-${String(categoryIndex + 1).padStart(2, '0')}`;
+          return (
+            <section key={category.name} id={fieldId} className="scroll-mt-32">
+              <div className="flex items-end justify-between gap-6 border-b border-[var(--line-strong)] pb-4">
+                <div className="flex items-baseline gap-4 sm:gap-5">
+                  <span className="font-display text-[13px] tracking-[0.06em] text-[var(--accent)]">
+                    {String(categoryIndex + 1).padStart(2, '0')}
+                  </span>
+                  <h2 className="font-display text-[clamp(1.65rem,2.8vw,2.35rem)] leading-tight tracking-[-0.02em] text-[var(--ink)]">
+                    {category.name}
+                  </h2>
+                </div>
+                <span className="shrink-0 font-display text-sm text-[var(--faint)] tabular-nums">
+                  {String(category.careers.length).padStart(2, '0')}
+                </span>
+              </div>
+
+              <div>
+                {category.careers.map((career, careerIndex) => (
+                  <div
+                    key={career.name}
+                    className="group -mx-3 grid gap-4 border-b border-[var(--line)] px-3 py-6 transition-colors duration-200 hover:bg-[#f1e9da]/70 sm:-mx-4 sm:px-4 lg:grid-cols-12 lg:items-start lg:gap-6"
+                  >
+                    <div className="flex items-start gap-3 sm:gap-4 lg:col-span-5">
+                      <span className="w-6 shrink-0 pt-1.5 font-display text-[11px] tracking-[0.08em] text-[var(--faint)]">
+                        {String(careerIndex + 1).padStart(2, '0')}
+                      </span>
+                      <div className="min-w-0">
+                        <h3 className="font-display text-[1.3rem] leading-snug tracking-[-0.01em] text-[var(--ink)] transition-colors duration-200 group-hover:text-[var(--accent)] sm:text-[1.4rem]">
+                          {career.name}
+                        </h3>
+                        <p className="mt-1.5 text-[13px] leading-6 text-[var(--muted)]">
+                          {career.description}
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="grid gap-4 pl-9 sm:grid-cols-2 sm:gap-6 lg:col-span-7 lg:pl-0">
+                      <div>
+                        <p className="flex items-center gap-2 text-[11px] tracking-[0.06em] text-[var(--muted)]">
+                          <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--sage)]" />
+                          {t('careers.bestTypes')}
+                        </p>
+                        <div className="mt-2.5 flex flex-wrap gap-1.5">
+                          {career.bestTypes.map((type) => (
+                            <Link
+                              key={type}
+                              href={`/type/${type.toLowerCase()}`}
+                              className="inline-flex items-center rounded-full border border-[#b3bfa2] bg-[#e4eadc] px-2.5 py-1 font-display text-[12.5px] leading-none tracking-[0.02em] text-[#3c4a33] transition-colors duration-200 hover:border-[var(--sage)] hover:bg-[#d8e0cc]"
+                            >
+                              {type}
+                            </Link>
+                          ))}
                         </div>
+                      </div>
 
-                        <div>
-                          <p className="text-sm font-semibold text-blue-800 mb-2">{t('careers.goodTypes')}</p>
-                          <div className="flex flex-wrap gap-2">
-                            {career.goodTypes.map((type, idx) => (
-                              <Link
-                                key={idx}
-                                href={`/type/${type.toLowerCase()}`}
-                                className="px-3 py-1 bg-blue-100 text-blue-800 rounded-lg text-sm font-medium hover:bg-blue-200 transition-colors"
-                              >
-                                {type}
-                              </Link>
-                            ))}
-                          </div>
+                      <div>
+                        <p className="flex items-center gap-2 text-[11px] tracking-[0.06em] text-[var(--muted)]">
+                          <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--ochre)]" />
+                          {t('careers.goodTypes')}
+                        </p>
+                        <div className="mt-2.5 flex flex-wrap gap-1.5">
+                          {career.goodTypes.map((type) => (
+                            <Link
+                              key={type}
+                              href={`/type/${type.toLowerCase()}`}
+                              className="inline-flex items-center rounded-full border border-[var(--line-strong)] bg-transparent px-2.5 py-1 font-display text-[12.5px] leading-none tracking-[0.02em] text-[var(--ink)]/75 transition-colors duration-200 hover:border-[var(--ink)] hover:text-[var(--accent)]"
+                            >
+                              {type}
+                            </Link>
+                          ))}
                         </div>
                       </div>
                     </div>
                   </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        ))}
+                ))}
+              </div>
+            </section>
+          );
+        })}
+      </div>
 
-        {/* MBTI Type Overview */}
-        <div className="mt-16 bg-gradient-to-br from-purple-100 to-blue-100 rounded-2xl p-8 border border-purple-200">
-          <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">
-            {t('careers.typeOverviewTitle')}
-          </h2>
-          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-3">
+      {/* Type overview */}
+      <section className="paper-band my-20 border-y border-[var(--line)] py-16 lg:my-24 lg:py-20">
+        <div className="shell">
+          <div className="mb-8 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <p className="eyebrow">The Sixteen</p>
+              <h2 className="mt-3 max-w-2xl font-display text-[clamp(1.85rem,3.2vw,2.7rem)] leading-tight tracking-[-0.02em] text-[var(--ink)]">
+                {t('careers.typeOverviewTitle')}
+              </h2>
+            </div>
+            <Link
+              href="/types"
+              className="group inline-flex items-center gap-2 self-start text-[13px] text-[var(--accent)] transition-colors hover:text-[var(--accent-deep)] lg:self-auto"
+            >
+              {t('common.allTypes')}
+              <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-2 border-l border-t border-[var(--line)] sm:grid-cols-4 lg:grid-cols-8">
             {allTypes.map((typeKey) => (
               <Link
                 key={typeKey}
                 href={`/type/${typeKey}`}
-                className="bg-white rounded-lg p-4 text-center hover:shadow-lg transition-all group"
+                className="group flex min-h-[86px] flex-col justify-center border-b border-r border-[var(--line)] px-4 py-4 transition-colors duration-200 hover:bg-[#e5dac8]"
               >
-                <div className="text-lg font-bold text-purple-600 group-hover:text-purple-700 mb-1">
+                <span className="font-display text-[1.35rem] leading-none tracking-[-0.01em] text-[var(--ink)] transition-colors duration-200 group-hover:text-[var(--accent)]">
                   {typeKey.toUpperCase()}
-                </div>
-                <div className="text-xs text-gray-600 group-hover:text-gray-700">
+                </span>
+                <span className="mt-2 truncate text-[11px] leading-4 text-[var(--muted)]">
                   {typeNames[typeKey.toUpperCase()] || ''}
-                </div>
+                </span>
               </Link>
             ))}
           </div>
         </div>
+      </section>
 
-        {/* Detailed Career Pages */}
-        <div className="mt-16 mb-16">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">
-            {t('careers.detailedTitle')}
-          </h2>
-          <p className="text-center text-gray-600 mb-8 max-w-3xl mx-auto">
-            {t('careers.detailedSubtitle')}
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {detailedCareers.map((career) => (
+      <div className="shell">
+        {/* Detailed career library */}
+        <section className="pb-20 lg:pb-24">
+          <div className="mb-10 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <p className="eyebrow">Career Library</p>
+              <h2 className="mt-3 font-display text-[clamp(1.85rem,3.2vw,2.7rem)] leading-tight tracking-[-0.02em] text-[var(--ink)]">
+                {t('careers.detailedTitle')}
+              </h2>
+            </div>
+            <p className="max-w-xl text-[15px] leading-7 text-[var(--muted)]">
+              {t('careers.detailedSubtitle')}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 border-l border-t border-[var(--line)] md:grid-cols-2 lg:grid-cols-3">
+            {detailedCareers.map((career, index) => (
               <Link
                 key={career.slug}
                 href={`/career/${career.slug}`}
-                className="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-gray-100 group"
+                className="group flex min-h-[210px] flex-col border-b border-r border-[var(--line)] p-6 transition-colors duration-200 hover:bg-[#f1e9da] lg:p-7"
               >
-                <h3 className="font-bold text-lg text-gray-900 mb-2 group-hover:text-blue-600">{career.name}</h3>
-                <p className="text-sm text-gray-600 mb-3">{career.category}</p>
-                <p className="text-xs text-gray-500">{t('careers.detailedCardDesc')}</p>
+                <div className="flex items-start justify-between gap-4">
+                  <span className="font-display text-sm tracking-[0.06em] text-[var(--accent)]">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <span className="flex items-center gap-2 text-right text-[10px] uppercase leading-4 tracking-[0.12em] text-[var(--muted)]">
+                    <span aria-hidden="true" className="mt-px h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--ochre)]" />
+                    {career.category}
+                  </span>
+                </div>
+
+                <h3 className="mt-6 font-display text-[1.55rem] leading-tight tracking-[-0.01em] text-[var(--ink)] transition-colors duration-200 group-hover:text-[var(--accent)]">
+                  {career.name}
+                </h3>
+                <p className="mt-3 text-[13px] leading-6 text-[var(--muted)]">
+                  {t('careers.detailedCardDesc')}
+                </p>
+
+                <span className="mt-auto inline-flex items-center gap-2 pt-6 text-[12px] text-[var(--accent)]">
+                  {t('careers.viewDetail')}
+                  <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                </span>
               </Link>
             ))}
 
-            <div className="bg-gradient-to-br from-blue-50 to-purple-50 rounded-xl p-6 border-2 border-dashed border-blue-300 flex flex-col items-center justify-center">
-              <p className="text-sm text-gray-600 text-center mb-2">{t('careers.moreTitle')}</p>
-              <p className="text-xs text-gray-500">{t('careers.moreSubtitle')}</p>
+            <div className="paper-band flex min-h-[210px] flex-col justify-between border-b border-r border-[var(--line)] p-6 lg:p-7">
+              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--line-strong)] text-[var(--accent)]">
+                <Plus className="h-4 w-4" />
+              </span>
+              <div>
+                <p className="font-display text-[1.35rem] leading-snug text-[var(--ink)]">
+                  {t('careers.moreTitle')}
+                </p>
+                <p className="mt-2 text-[12.5px] leading-6 text-[var(--muted)]">
+                  {t('careers.moreSubtitle')}
+                </p>
+              </div>
             </div>
           </div>
-        </div>
+        </section>
 
-        {/* CTA */}
-        <div className="mt-16 text-center">
-          <div className="bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-8 text-white">
-            <h3 className="text-2xl font-bold mb-4">{t('careers.ctaTitle')}</h3>
-            <p className="text-purple-100 mb-6">
-              {t('careers.ctaSubtitle')}
-            </p>
+        {/* Quiet call to action */}
+        <section className="ink-band relative overflow-hidden rounded-[3px] text-[#f5eee2]">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -bottom-20 -right-4 hidden select-none font-display text-[18rem] leading-none text-white/[0.035] lg:block"
+          >
+            16
+          </div>
+          <div className="relative flex flex-col gap-8 px-7 py-12 sm:px-10 lg:flex-row lg:items-end lg:justify-between lg:px-14 lg:py-16">
+            <div className="max-w-2xl">
+              <p className="eyebrow text-[#d3b18d]">Free Test</p>
+              <h2 className="mt-4 font-display text-[clamp(2rem,3.6vw,3.1rem)] leading-[1.18] tracking-[-0.02em] text-[#f5eee2]">
+                {t('careers.ctaTitle')}
+              </h2>
+              <p className="mt-4 text-[15px] leading-7 text-[#cfc4b3]">{t('careers.ctaSubtitle')}</p>
+            </div>
             <Link
               href="/diagnostics"
-              className="inline-block px-8 py-3 bg-white text-purple-600 font-semibold rounded-lg hover:bg-gray-50 transition-colors"
+              className="group inline-flex shrink-0 items-center gap-2.5 self-start rounded-full bg-[#b4552d] px-7 py-3.5 text-sm text-[#fff8ee] transition-colors duration-200 hover:bg-[#c6653a] lg:self-auto"
             >
               {t('careers.ctaButton')}
+              <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
             </Link>
           </div>
-        </div>
+        </section>
       </div>
     </div>
   );
