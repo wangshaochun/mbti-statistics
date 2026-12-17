@@ -2,11 +2,43 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/inter-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/poppins-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/poppins-800-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   --font-display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Songti SC", STSong, SimSun,
     "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif SC", "Noto Serif JP", "Nanum Myeongjo", Batang,
     "Times New Roman", serif;
-  --font-body: "Avenir Next", "Segoe UI", "Helvetica Neue", "Noto Sans SC", "Noto Sans JP", "PingFang SC",
+  --font-heading: "Poppins", "Segoe UI", "Helvetica Neue", "Noto Sans SC", "Noto Sans JP", "PingFang SC",
+    "Hiragino Sans", "Yu Gothic", "Microsoft YaHei", "Malgun Gothic", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", "Segoe UI", "Helvetica Neue", "Noto Sans SC", "Noto Sans JP", "PingFang SC",
     "Hiragino Sans", "Yu Gothic", "Microsoft YaHei", "Malgun Gothic", system-ui, -apple-system, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
@@ -26,6 +58,20 @@
   --sage: #67735d;
   --ochre: #ad8143;
   --slate: #4e6070;
+
+  /* Warm-white modern surface inspired by glasser.ai */
+  --app-bg: #fffaf6;
+  --surface: #ffffff;
+  --surface-soft: #f8f4f0;
+  --surface-border: #efe7e1;
+  --surface-border-strong: #e3d8d0;
+  --ink-strong: #171412;
+  --text-muted: #6b625b;
+  --brand: #f26339;
+  --brand-dark: #d94f27;
+  --brand-soft: #fff0e9;
+  --brand-line: #ffd5c5;
+
   --frame-x: clamp(14px, 4vw, 64px);
   --frame-y: clamp(14px, 2.2vw, 40px);
 }
@@ -95,14 +141,22 @@ body {
   max-width: 1480px;
   min-height: calc(100vh - 2 * var(--frame-y));
   margin-inline: auto;
-  border: 1px solid rgba(48, 34, 20, 0.42);
+  overflow: clip;
+  border: 1px solid rgba(48, 34, 20, 0.32);
+  border-radius: 22px;
   box-shadow:
-    0 30px 90px rgba(36, 24, 12, 0.42),
-    0 2px 10px rgba(36, 24, 12, 0.22);
+    0 34px 95px rgba(36, 24, 12, 0.4),
+    0 2px 10px rgba(36, 24, 12, 0.2);
 }
 
 .site-frame > main {
   flex: 1 0 auto;
+}
+
+.app-surface {
+  background-color: var(--app-bg);
+  background-image: url("/images/paper-grain.svg");
+  background-size: 220px 220px;
 }
 
 .paper-grain {
@@ -130,7 +184,7 @@ body {
 }
 
 @layer components {
-  /* Small editorial labels used for section eyebrows. */
+  /* Small editorial labels used for section eyebrows on inner pages. */
   .eyebrow {
     font-family: var(--font-body);
     font-size: 0.6875rem;
@@ -139,6 +193,17 @@ body {
     line-height: 1.4;
     text-transform: uppercase;
     color: var(--muted);
+  }
+
+  /* Modern section eyebrows used on the updated shell and homepage. */
+  .g-eyebrow {
+    font-family: var(--font-body);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    line-height: 1.4;
+    text-transform: uppercase;
+    color: var(--brand);
   }
 }
 

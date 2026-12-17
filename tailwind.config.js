@@ -5,6 +5,7 @@ export default {
     extend: {
       fontFamily: {
         display: ['var(--font-display)'],
+        heading: ['var(--font-heading)'],
         sans: ['var(--font-body)'],
       },
     },

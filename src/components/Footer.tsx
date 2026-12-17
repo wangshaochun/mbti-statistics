@@ -30,28 +30,36 @@ const Footer = () => {
   };
 
   return (
-    <footer className="paper-band border-t border-[var(--line-strong)] font-sans text-[var(--ink)]">
-      <div className="shell py-14 lg:py-16">
-        <div className="flex flex-col gap-7 border-b border-[var(--line)] pb-10 lg:flex-row lg:items-end lg:justify-between">
-          <div>
-            <p className="eyebrow">Colophon</p>
-            <Link href="/" className="group mt-4 inline-flex items-center gap-3">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[var(--ink)]/65 font-display text-[15px] leading-none tracking-[-0.03em] transition-colors group-hover:border-[var(--accent)] group-hover:text-[var(--accent)]">
+    <footer className="border-t border-[var(--surface-border)] bg-[#fffdfb] font-sans text-[var(--ink-strong)]">
+      <div className="shell py-12 lg:py-16">
+        <div className="flex flex-col gap-6 border-b border-[var(--surface-border)] pb-10 lg:flex-row lg:items-start lg:justify-between">
+          <div className="max-w-sm">
+            <Link
+              href="/"
+              className="group inline-flex items-center gap-2.5"
+              aria-label={t('common.siteName')}
+            >
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[10px] bg-[var(--brand)] font-heading text-[12px] font-extrabold leading-none tracking-[-0.03em] text-white">
                 16
               </span>
-              <span className="font-display text-[1.65rem] leading-none tracking-[-0.01em]">
+              <span className="font-heading text-[19px] font-bold leading-none tracking-[-0.03em] text-[var(--ink-strong)]">
                 {t('common.footerSiteName')}
+                <span className="text-[var(--brand)]">.</span>
               </span>
             </Link>
-            <p className="mt-3 text-sm text-[var(--muted)]">{t('common.siteTagline')}</p>
+            <p className="mt-4 text-[13px] leading-6 text-[var(--text-muted)]">
+              {t('common.siteTagline')}
+            </p>
           </div>
-          <p className="max-w-md text-sm leading-7 text-[var(--muted)]">{t('footer.disclaimer')}</p>
+          <p className="max-w-md text-[12.5px] leading-6 text-[var(--text-muted)]">
+            {t('footer.disclaimer')}
+          </p>
         </div>
 
-        <div className="grid grid-cols-2 gap-x-8 gap-y-10 py-10 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-x-8 gap-y-9 py-10 lg:grid-cols-4">
           {Object.entries(footerLinks).map(([category, links]) => (
             <div key={category}>
-              <h3 className="border-b border-[var(--line)] pb-3 font-display text-[1.1rem] leading-snug text-[var(--ink)]">
+              <h3 className="font-heading text-[13.5px] font-bold leading-snug tracking-[-0.01em] text-[var(--ink-strong)]">
                 {category}
               </h3>
               <ul className="mt-4 space-y-2.5">
@@ -59,7 +67,7 @@ const Footer = () => {
                   <li key={link.path + link.label}>
                     <Link
                       href={link.path}
-                      className="text-[13px] leading-6 text-[var(--muted)] transition-colors hover:text-[var(--accent)]"
+                      className="text-[13px] leading-6 text-[var(--text-muted)] transition-colors hover:text-[var(--brand)]"
                     >
                       {link.label}
                     </Link>
@@ -72,15 +80,15 @@ const Footer = () => {
 
         <nav
           aria-label={trust.footerHeading}
-          className="flex flex-col gap-3 border-t border-[var(--line)] py-6 sm:flex-row sm:items-center sm:justify-between"
+          className="flex flex-col gap-3 border-t border-[var(--surface-border)] py-6 sm:flex-row sm:items-center sm:justify-between"
         >
-          <p className="eyebrow">{trust.footerHeading}</p>
-          <ul className="flex flex-wrap gap-x-6 gap-y-2">
+          <p className="g-eyebrow text-[var(--text-muted)]">{trust.footerHeading}</p>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2">
             {trustSlugs.map((slug) => (
               <li key={slug}>
                 <Link
                   href={`/${slug}`}
-                  className="text-[13px] text-[var(--muted)] transition-colors hover:text-[var(--accent)]"
+                  className="text-[12.5px] text-[var(--text-muted)] transition-colors hover:text-[var(--brand)]"
                 >
                   {trust.pages[slug].navLabel}
                 </Link>
@@ -89,9 +97,9 @@ const Footer = () => {
           </ul>
         </nav>
 
-        <div className="flex flex-col gap-2 border-t border-[var(--line)] pt-6 text-xs text-[var(--muted)] sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-2 border-t border-[var(--surface-border)] pt-6 text-[12px] text-[var(--text-muted)] sm:flex-row sm:items-center sm:justify-between">
           <p>{t('footer.copyright')}</p>
-          <p className="tracking-[0.16em] text-[var(--faint)]">MBTI ATLAS · 16 TYPES</p>
+          <p className="font-medium tracking-[0.12em] text-[#a39a93]">MBTI ATLAS · 16 TYPES</p>
         </div>
       </div>
     </footer>

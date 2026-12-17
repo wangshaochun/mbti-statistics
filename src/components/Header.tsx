@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
-import { Menu, X, Globe, Check, ChevronDown } from 'lucide-react';
+import { Menu, X, Globe, Check, ChevronDown, ArrowRight } from 'lucide-react';
 import { useI18n } from '../i18n';
 import { localeMeta, type Locale } from '../i18n/config';
 
@@ -57,32 +57,32 @@ const Header = () => {
   };
 
   const BrandMark = () => (
-    <Link href="/" className="group flex shrink-0 items-center gap-3">
-      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[var(--ink)]/65 font-display text-[15px] leading-none tracking-[-0.03em] text-[var(--ink)] transition-colors duration-200 group-hover:border-[var(--accent)] group-hover:text-[var(--accent)]">
+    <Link
+      href="/"
+      className="group flex shrink-0 items-center gap-2.5"
+      aria-label={t('common.siteName')}
+    >
+      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[10px] bg-[var(--brand)] font-heading text-[12px] font-extrabold leading-none tracking-[-0.03em] text-white shadow-[0_6px_14px_-6px_rgba(242,99,57,0.65)] transition-transform duration-200 group-hover:-translate-y-0.5">
         16
       </span>
-      <span className="flex flex-col">
-        <span className="font-display text-[1.3rem] leading-none tracking-[-0.01em] text-[var(--ink)]">
-          {t('common.brandShort')}
-        </span>
-        <span className="mt-1.5 hidden text-[10px] leading-none tracking-[0.08em] text-[var(--muted)] sm:block">
-          {t('common.headerTagline')}
-        </span>
+      <span className="whitespace-nowrap font-heading text-[18px] font-bold leading-none tracking-[-0.03em] text-[var(--ink-strong)] sm:text-[19px]">
+        {t('common.brandShort')}
+        <span className="text-[var(--brand)]">.</span>
       </span>
     </Link>
   );
 
   const LanguageMenu = ({ mobile = false }: { mobile?: boolean }) => (
-    <div className={mobile ? 'mt-4 space-y-0.5 border-t border-[var(--line)] pt-4' : 'p-2'}>
+    <div className={mobile ? 'grid grid-cols-2 gap-1' : 'space-y-0.5'}>
       {locales.map((item) => (
         <button
           key={item}
           type="button"
           onClick={() => changeLocale(item)}
-          className={`flex w-full items-center justify-between rounded-[2px] px-3 py-2 text-left text-sm transition-colors ${
+          className={`flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-[13px] transition-colors ${
             item === locale
-              ? 'bg-[var(--paper-band)] font-medium text-[var(--accent)]'
-              : 'text-[var(--ink)]/80 hover:bg-[var(--paper-band)] hover:text-[var(--accent)]'
+              ? 'bg-[var(--brand-soft)] font-semibold text-[var(--brand-dark)]'
+              : 'text-[var(--text-muted)] hover:bg-[var(--surface-soft)] hover:text-[var(--ink-strong)]'
           }`}
         >
           <span>{localeMeta[item].label}</span>
@@ -93,23 +93,23 @@ const Header = () => {
   );
 
   return (
-    <header className="sticky top-[var(--frame-y)] z-50 border-b border-[var(--line)] bg-[rgba(247,243,232,0.94)] font-sans backdrop-blur-md">
+    <header className="sticky top-[var(--frame-y)] z-50 border-b border-[var(--surface-border)] bg-[rgba(255,250,246,0.93)] font-sans backdrop-blur-xl">
       <div className="shell">
-        <div className="flex h-[4.5rem] items-center justify-between gap-5 lg:h-20">
+        <div className="flex h-16 items-center justify-between gap-4">
           <BrandMark />
 
           {/* Desktop navigation */}
-          <nav className="hidden items-center gap-5 lg:flex xl:gap-7">
+          <nav className="hidden items-center gap-0.5 lg:flex xl:gap-1">
             {navigationItems.map((item) => {
               const active = isActivePath(item.path);
               return (
                 <Link
                   key={item.path}
                   href={item.path}
-                  className={`relative whitespace-nowrap py-2 text-[13px] tracking-[0.01em] transition-colors duration-200 after:absolute after:-bottom-0.5 after:left-0 after:h-px after:bg-current after:transition-all after:duration-200 ${
+                  className={`whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-medium tracking-[-0.005em] transition-colors duration-200 xl:px-3 xl:text-[13.5px] ${
                     active
-                      ? 'text-[var(--accent)] after:w-full'
-                      : 'text-[var(--ink)]/75 after:w-0 hover:text-[var(--accent)] hover:after:w-full'
+                      ? 'bg-[var(--surface-soft)] text-[var(--ink-strong)]'
+                      : 'text-[var(--text-muted)] hover:bg-[var(--surface-soft)] hover:text-[var(--ink-strong)]'
                   }`}
                 >
                   {item.label}
@@ -122,7 +122,7 @@ const Header = () => {
               <button
                 type="button"
                 onClick={() => setIsLanguageOpen((open) => !open)}
-                className="flex shrink-0 items-center gap-1.5 rounded-full border border-[var(--line-strong)] py-1.5 pl-3 pr-2.5 text-xs font-medium tracking-[0.04em] text-[var(--ink)]/80 transition-colors hover:border-[var(--ink)]/55 hover:text-[var(--accent)]"
+                className="flex shrink-0 items-center gap-1.5 rounded-lg px-2.5 py-2 text-[13px] font-medium text-[var(--text-muted)] transition-colors hover:bg-[var(--surface-soft)] hover:text-[var(--ink-strong)]"
                 aria-label={t('common.switchLanguage')}
                 aria-expanded={isLanguageOpen}
               >
@@ -140,7 +140,7 @@ const Header = () => {
                     className="fixed inset-0 z-40 cursor-default"
                     onClick={() => setIsLanguageOpen(false)}
                   />
-                  <div className="absolute right-0 z-50 mt-3 w-52 rounded-[3px] border border-[var(--line-strong)] bg-[var(--paper-soft)] shadow-[0_18px_40px_-24px_rgba(45,35,20,0.5)]">
+                  <div className="absolute right-0 z-50 mt-2 w-52 rounded-xl border border-[var(--surface-border)] bg-white p-1.5 shadow-[0_18px_45px_-20px_rgba(21,19,18,0.35)]">
                     <LanguageMenu />
                   </div>
                 </>
@@ -148,22 +148,32 @@ const Header = () => {
             </div>
           </nav>
 
-          {/* Mobile menu button */}
-          <button
-            type="button"
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="-mr-2 rounded-full p-2 text-[var(--ink)] transition-colors hover:bg-[var(--paper-band)] lg:hidden"
-            aria-label="toggle menu"
-            aria-expanded={isMenuOpen}
-          >
-            {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </button>
+          <div className="flex items-center gap-1.5">
+            <Link
+              href="/diagnostics"
+              className="hidden items-center gap-1.5 rounded-xl bg-[var(--ink-strong)] px-4 py-2 text-[13px] font-semibold text-white transition-colors duration-200 hover:bg-[var(--brand)] xl:inline-flex"
+            >
+              {t('home.heroCtaDiagnostics')}
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+
+            {/* Mobile menu button */}
+            <button
+              type="button"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              className="-mr-1 rounded-lg p-2 text-[var(--ink-strong)] transition-colors hover:bg-[var(--surface-soft)] lg:hidden"
+              aria-label="toggle menu"
+              aria-expanded={isMenuOpen}
+            >
+              {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            </button>
+          </div>
         </div>
 
         {/* Mobile navigation */}
         {isMenuOpen && (
-          <div className="border-t border-[var(--line)] py-5 lg:hidden">
-            <nav className="grid grid-cols-2 gap-x-5">
+          <div className="border-t border-[var(--surface-border)] pb-5 pt-4 lg:hidden">
+            <nav className="grid grid-cols-2 gap-1">
               {navigationItems.map((item) => {
                 const active = isActivePath(item.path);
                 return (
@@ -171,8 +181,10 @@ const Header = () => {
                     key={item.path}
                     href={item.path}
                     onClick={() => setIsMenuOpen(false)}
-                    className={`border-b border-[var(--line)] py-3 text-sm ${
-                      active ? 'text-[var(--accent)]' : 'text-[var(--ink)]/80'
+                    className={`rounded-lg px-3 py-2.5 text-[13.5px] font-medium ${
+                      active
+                        ? 'bg-[var(--brand-soft)] text-[var(--brand-dark)]'
+                        : 'text-[var(--text-muted)] hover:bg-[var(--surface-soft)]'
                     }`}
                   >
                     {item.label}
@@ -180,7 +192,20 @@ const Header = () => {
                 );
               })}
             </nav>
-            <LanguageMenu mobile />
+
+            <Link
+              href="/diagnostics"
+              onClick={() => setIsMenuOpen(false)}
+              className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[var(--ink-strong)] px-4 py-3 text-[13.5px] font-semibold text-white"
+            >
+              {t('home.heroCtaDiagnostics')}
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+
+            <div className="mt-4 border-t border-[var(--surface-border)] pt-3">
+              <p className="g-eyebrow mb-2 px-1 text-[var(--text-muted)]">{t('common.language')}</p>
+              <LanguageMenu mobile />
+            </div>
           </div>
         )}
       </div>

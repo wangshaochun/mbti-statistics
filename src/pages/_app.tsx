@@ -23,7 +23,7 @@ export default function App({ Component, pageProps }: AppProps) {
           <meta name="theme-color" content="#d8b183" />
         </Head>
         <div className="site-backdrop" aria-hidden="true" />
-        <div className="site-frame paper-grain text-[var(--ink)]">
+        <div className="site-frame app-surface text-[var(--ink)]">
           <Script
             src="https://www.googletagmanager.com/gtag/js?id=G-7V0CSS09LK"
             strategy="afterInteractive"
