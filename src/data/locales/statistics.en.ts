@@ -1,46 +1,81 @@
-import type { CareerStat } from '../statistics';
+import type { CareerStat, RegionalStats } from '../statistics';
+
+export const regionalStatsEn: RegionalStats = {
+  countryStats: [
+    { type: 'INFP', percentage: 11.6, color: 'bg-green-400' },
+    { type: 'ENFP', percentage: 11.2, color: 'bg-green-500' },
+    { type: 'ENFJ', percentage: 10.5, color: 'bg-green-300' },
+    { type: 'ENTJ', percentage: 8.0, color: 'bg-purple-200' },
+    { type: 'INFJ', percentage: 7.6, color: 'bg-green-200' },
+    { type: 'INTJ', percentage: 7.5, color: 'bg-purple-300' },
+    { type: 'INTP', percentage: 7.1, color: 'bg-purple-400' },
+    { type: 'ISFP', percentage: 6.2, color: 'bg-orange-500' },
+    { type: 'ENTP', percentage: 5.1, color: 'bg-purple-500' },
+    { type: 'ISFJ', percentage: 4.7, color: 'bg-blue-500' },
+    { type: 'ISTJ', percentage: 4.4, color: 'bg-blue-300' },
+    { type: 'ESFJ', percentage: 4.1, color: 'bg-blue-400' },
+    { type: 'ESFP', percentage: 4.0, color: 'bg-orange-400' },
+    { type: 'ISTP', percentage: 3.6, color: 'bg-orange-200' },
+    { type: 'ESTJ', percentage: 2.7, color: 'bg-blue-200' },
+    { type: 'ESTP', percentage: 1.8, color: 'bg-orange-300' },
+  ],
+  diffHighlightType: 'ENFJ',
+  rareThreshold: 4,
+  dimensions: {
+    ei: '48.7% : 51.3%',
+    sn: '31.5% : 68.5%',
+    tf: '40.2% : 59.8%',
+    jp: '49.5% : 50.5%',
+  },
+  categories: {
+    diplomat: '40.9%',
+    analyst: '27.7%',
+    sentinel: '15.9%',
+    explorer: '15.6%',
+  },
+};
 
 export const careerStatsEn: CareerStat[] = [
   {
-    career: 'Education',
-    types: ['ISFJ', 'ESFJ', 'ESTJ'],
+    career: 'Education & Academia',
+    types: ['ENFJ', 'ISFJ', 'ESFJ', 'INFJ'],
     reason:
-      'In Japanese educational settings, "discipline," "responsibility," "dedication," and "cooperation" are emphasized. ISFJ and ESFJ are devoted, caring, parent-like types and are estimated to be especially common in elementary education. ESTJ values organizational discipline, so they tend to be common in management roles or environments that demand strict instruction.',
+      'In American K-12 schools and higher education, student engagement, individualized mentorship, and inclusive classroom leadership are heavily emphasized. ENFJ and ESFJ excel at motivating diverse classrooms and building school community, while ISFJ and INFJ are widely represented in elementary education, special education, and academic advising.',
   },
   {
-    career: 'IT & Engineering',
-    types: ['ISTJ', 'INTJ', 'INTP', 'ISTP'],
+    career: 'Software Engineering & Tech',
+    types: ['INTJ', 'INTP', 'ENTJ', 'ISTJ'],
     reason:
-      'This is a globally common tendency. Strong logical thinking (T) and introspective (I) qualities are required. In Japan in particular, ISTJ, who values accuracy and persistence, is presumed to be very common in solid system development and quality control. INTJ and INTP excel in complex system building and R&D departments.',
+      'Across Silicon Valley and the broader US tech ecosystem, architectural vision, rapid problem-solving, and scalable systems thinking drive career success. INTJ and INTP thrive in software architecture, AI/ML research, and full-stack engineering, while ENTJ frequently transitions into engineering leadership, product management, and tech entrepreneurship.',
   },
   {
-    career: 'Sales',
-    types: ['ESFJ', 'ESTP', 'ESTJ'],
+    career: 'Sales, Marketing & Business Development',
+    types: ['ENFP', 'ESTP', 'ENTJ', 'ESFJ'],
     reason:
-      'In Japanese sales roles, not mere "selling" but "long-term trust-based relationships with customers (relationship building)" are considered extremely important. In this regard, ESFJ, who excels in cooperation and empathy, is a very good fit. ESTP, who is realistic and good at negotiation, and ESTJ, who is strongly goal-oriented and diligent, are also said to be common.',
+      'In the US market, consultative B2B/SaaS sales, brand storytelling, and high-stakes negotiation reward both charisma and strategic drive. ENFP and ESFJ excel at client relationship management and creative growth marketing, while ESTP and ENTJ dominate enterprise deal-closing, account executive roles, and revenue leadership.',
   },
   {
-    career: 'Healthcare & Caregiving',
-    types: ['ISFJ', 'ESFJ', 'ISFP'],
+    career: 'Healthcare, Nursing & Mental Health',
+    types: ['ISFJ', 'ESFJ', 'INFJ', 'ENFJ'],
     reason:
-      'This is a tendency that is nearly consistent worldwide. In Japanese medical and caregiving settings, where "dedication" and "attentive care" are virtues, ISFJ is thought to be the most typical type. ESFJ are common as team coordinators and patient communicators, while ISFP are common as a type that provides gentle, patient-centered care.',
+      'In clinical healthcare, nursing, and the rapidly growing US mental health sector, bedside empathy must pair with composure under pressure. ISFJ and ESFJ form the backbone of patient care and clinical coordination, while INFJ and ENFJ are heavily represented among licensed therapists, counselors, and healthcare advocates.',
   },
   {
-    career: 'Creative',
-    types: ['INFP', 'ISFP', 'INTP'],
+    career: 'Creative Arts, Media & Design',
+    types: ['INFP', 'ENFP', 'ISFP', 'ENTP'],
     reason:
-      'INFP and ISFP, who express inner values and emotions, are common among writers, painters, musicians, and similar professions. INTP excels at creating concepts that break existing frameworks with original ideas. Japan\'s "craftsman spirit" is also a field in which ISTP is strongly involved.',
+      'From entertainment and publishing to UX/UI design and creator-economy media, American creative industries prize originality and authentic voice. INFP and ISFP gravitate toward writing, visual arts, and design craft, while ENFP and ENTP shine in creative direction, screenwriting, and digital media production.',
   },
   {
-    career: 'Management & Business',
-    types: ['ESTJ', 'ENTJ', 'ISTJ'],
+    career: 'Executive Leadership, Finance & Consulting',
+    types: ['ENTJ', 'ESTJ', 'INTJ', 'ISTJ'],
     reason:
-      'Japanese managers are said to have a very high proportion of ESTJ (the "Executive" type) even by global standards. The reason is that valuing organizational order and tradition, a strong sense of responsibility, and skill in practical business execution fit Japan\'s corporate culture. ENTJ tends to be found among more innovative and strategic executives and entrepreneurs, while ISTJ tends to be found among heads of finance and administration departments.',
+      'In Fortune 500 management, Wall Street finance, and management consulting, decisive execution, data-driven strategy, and operational accountability are paramount. ENTJ and ESTJ are disproportionately represented in C-suite and director roles, while INTJ and ISTJ anchor corporate strategy, investment analysis, and risk compliance.',
   },
   {
-    career: 'Research & Analysis',
-    types: ['INTJ', 'INTP', 'ISTJ'],
+    career: 'Scientific Research & Data Analytics',
+    types: ['INTP', 'INTJ', 'ISTJ', 'ENTP'],
     reason:
-      'This field is also not greatly different from global tendencies. INTJ, who is theoretical and future-oriented, and INTP, who pursues logic and possibilities, play core roles in academic research and basic research departments. Meanwhile, ISTJ, who excels at accurately accumulating facts and data, plays an important role in fields such as market research, data analysis, and quality control.',
+      'In R&D labs, biotech, data science, and policy think tanks, analytical rigor and hypothesis testing are essential. INTP and INTJ lead in theoretical modeling, quantitative research, and machine learning, while ISTJ ensures methodological precision in clinical trials, biostatistics, and data engineering.',
   },
 ];

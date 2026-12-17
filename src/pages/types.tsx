@@ -11,9 +11,10 @@ import { getTypeData, getTypeGridData, type TypeGridItem } from '../data/localiz
 type TypesOverviewProps = {
   gridTypes: TypeGridItem[];
   typeNames: Record<string, string>;
+  typePercentages: Record<string, string>;
 };
 
-const TypesOverview = ({ gridTypes, typeNames }: TypesOverviewProps) => {
+const TypesOverview = ({ gridTypes, typeNames, typePercentages }: TypesOverviewProps) => {
   const { t } = useI18n();
 
   const categories = [
@@ -57,12 +58,12 @@ const TypesOverview = ({ gridTypes, typeNames }: TypesOverviewProps) => {
   ];
 
   const popularTypes = [
-    { type: 'INFP', percentage: '16.44%', desc: t('types.popular.infpDesc'), color: 'bg-[#66BB6A]', text: 'text-[#43A047]' },
-    { type: 'ENFP', percentage: '13.79%', desc: t('types.popular.enfpDesc'), color: 'bg-[#42A5F5]', text: 'text-[#1E88E5]' },
-    { type: 'INTJ', percentage: '3.69%', desc: t('types.popular.intjDesc'), color: 'bg-[#AB47BC]', text: 'text-[#8E24AA]' },
-    { type: 'ISFJ', percentage: '6.81%', desc: t('types.popular.isfjDesc'), color: 'bg-[#FFA726]', text: 'text-[#FB8C00]' },
-    { type: 'ENFJ', percentage: '5.59%', desc: t('types.popular.enfjDesc'), color: 'bg-[#26A69A]', text: 'text-[#00897B]' },
-    { type: 'INTP', percentage: '7.19%', desc: t('types.popular.intpDesc'), color: 'bg-[#5C6BC0]', text: 'text-[#3949AB]' },
+    { type: 'INFP', percentage: typePercentages.INFP ?? '16.44%', desc: t('types.popular.infpDesc'), color: 'bg-[#66BB6A]', text: 'text-[#43A047]' },
+    { type: 'ENFP', percentage: typePercentages.ENFP ?? '13.79%', desc: t('types.popular.enfpDesc'), color: 'bg-[#42A5F5]', text: 'text-[#1E88E5]' },
+    { type: 'INTJ', percentage: typePercentages.INTJ ?? '3.69%', desc: t('types.popular.intjDesc'), color: 'bg-[#AB47BC]', text: 'text-[#8E24AA]' },
+    { type: 'ISFJ', percentage: typePercentages.ISFJ ?? '6.81%', desc: t('types.popular.isfjDesc'), color: 'bg-[#FFA726]', text: 'text-[#FB8C00]' },
+    { type: 'ENFJ', percentage: typePercentages.ENFJ ?? '5.59%', desc: t('types.popular.enfjDesc'), color: 'bg-[#26A69A]', text: 'text-[#00897B]' },
+    { type: 'INTP', percentage: typePercentages.INTP ?? '7.19%', desc: t('types.popular.intpDesc'), color: 'bg-[#5C6BC0]', text: 'text-[#3949AB]' },
   ];
 
   return (
@@ -261,13 +262,16 @@ export async function getStaticProps({ locale }: { locale?: string }) {
   const activeLocale = normalizeLocale(locale);
   const localizedTypes = getTypeData(activeLocale);
   const typeNames: Record<string, string> = {};
+  const typePercentages: Record<string, string> = {};
   for (const type of ['INFP', 'ENFP', 'INTJ', 'ISFJ', 'ENFJ', 'INTP']) {
     typeNames[type] = localizedTypes[type]?.name ?? type;
+    typePercentages[type] = localizedTypes[type]?.percentage ?? '';
   }
   return {
     props: {
       gridTypes: getTypeGridData(activeLocale),
       typeNames,
+      typePercentages,
     },
   };
 }

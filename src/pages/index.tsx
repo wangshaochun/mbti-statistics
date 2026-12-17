@@ -8,7 +8,7 @@ import BlogPreview from '../components/BlogPreview';
 import QuickStartCard from '../components/QuickStartCard';
 import TypeTileGrid from '../components/TypeTileGrid';
 import { useI18n } from '../i18n';
-import { getTypeData, getTypeGridData, type TypeGridItem } from '../data/localized';
+import { getRegionalStats, getTypeData, getTypeGridData, type TypeGridItem } from '../data/localized';
 import { normalizeLocale } from '../i18n/config';
 
 import type { BlogPostMeta } from '../lib/blog';
@@ -17,9 +17,10 @@ type HomeProps = {
   latestPosts: BlogPostMeta[];
   typeNames: Record<string, string>;
   gridTypes: TypeGridItem[];
+  popularTypes: Array<{ type: string; percentage: string }>;
 };
 
-const HomePage = ({ latestPosts, typeNames, gridTypes }: HomeProps) => {
+const HomePage = ({ latestPosts, typeNames, gridTypes, popularTypes }: HomeProps) => {
   const { t, localePath, locale } = useI18n();
   const hasCompactHeading = locale === 'en' || locale === 'es' || locale === 'ru';
 
@@ -54,12 +55,6 @@ const HomePage = ({ latestPosts, typeNames, gridTypes }: HomeProps) => {
     },
   ];
 
-  const popularTypes = [
-    { type: 'INFP', percentage: '16.44%' },
-    { type: 'ENFP', percentage: '13.79%' },
-    { type: 'INTP', percentage: '7.19%' },
-    { type: 'ISFJ', percentage: '6.81%' },
-  ];
   const maxPercentage = Math.max(...popularTypes.map((item) => parseFloat(item.percentage)));
 
   const featuredTypes = [
@@ -395,10 +390,21 @@ export async function getStaticProps({ locale }: { locale?: string }) {
   const activeLocale = normalizeLocale(locale);
   const latestPosts = getAllBlogMetas(activeLocale).slice(0, 6);
   const localizedTypes = getTypeData(activeLocale);
-  const codes = ['INFP', 'ENFP', 'INTP', 'ISFJ', 'INTJ', 'ENFJ'];
+  const regionalStats = getRegionalStats(activeLocale);
+  const popularTypes = regionalStats.countryStats.slice(0, 4).map((item) => ({
+    type: item.type,
+    percentage: `${item.percentage}%`,
+  }));
   const typeNames: Record<string, string> = {};
-  for (const code of codes) {
+  for (const code of Object.keys(localizedTypes)) {
     typeNames[code] = localizedTypes[code]?.name ?? code;
   }
-  return { props: { latestPosts, typeNames, gridTypes: getTypeGridData(activeLocale) } };
+  return {
+    props: {
+      latestPosts,
+      typeNames,
+      gridTypes: getTypeGridData(activeLocale),
+      popularTypes,
+    },
+  };
 }

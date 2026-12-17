@@ -93,12 +93,12 @@ export const en: Record<keyof JaMessages, string> = {
     'Explore how each type pairs in love, friendship, and work, and find your ideal partner.',
   'home.feature.statisticsTitle': 'Population Statistics',
   'home.feature.statisticsDesc':
-    'Up-to-date rankings and statistics on the most common MBTI types in Japan.',
+    'Up-to-date rankings and statistics on the most common MBTI types in the US and worldwide.',
   'home.feature.charactersTitle': 'Character Analysis',
   'home.feature.charactersDesc':
     'MBTI profiles of popular anime and manga characters. Discover what makes your favorites tick.',
   'home.feature.learnMore': 'Learn More',
-  'home.popularTitle': 'Most Common MBTI Types in Japan',
+  'home.popularTitle': 'Most Common MBTI Types in the US',
   'home.popularSubtitle': 'Personality type distribution based on statistical data',
   'home.viewAllStats': 'View All Statistics',
   'home.gridTitle': 'Explore All 16 MBTI Types',
@@ -169,7 +169,7 @@ export const en: Record<keyof JaMessages, string> = {
   'types.ctaButton': 'Start the Test',
   'types.popularTitle': 'Featured Type Profiles',
   'types.popular.infpDesc':
-    'A poetic, kind-hearted altruist and the most common type in Japan, known for creativity and idealism.',
+    'A poetic, kind-hearted altruist and the most common type in US online assessments, known for creativity and idealism.',
   'types.popular.enfpDesc':
     'A passionate, creative idea catalyst—energetic and naturally magnetic.',
   'types.popular.intjDesc':
@@ -313,15 +313,15 @@ export const en: Record<keyof JaMessages, string> = {
   'pair.ctaButton': 'Take the Free Test',
 
   // Statistics
-  'stats.seoTitle': 'MBTI Statistics - Type Distribution',
+  'stats.seoTitle': 'MBTI Statistics - US & Global Type Distribution',
   'stats.seoDescription':
-    'Statistics on MBTI type distribution in Japan and worldwide, plus trends by profession. See type percentages and insights in easy-to-read visuals.',
+    'Statistics on MBTI type distribution in the United States and worldwide, plus trends by profession. See type percentages and insights in easy-to-read visuals.',
   'stats.title': 'MBTI Statistics and Percentages',
   'stats.subtitle1':
-    'Compare MBTI distributions in Japan and worldwide, explore career trends, and',
+    'Compare MBTI distributions in the United States and worldwide, explore career trends, and',
   'stats.subtitle2': 'see what the data reveals about each personality type.',
-  'stats.japan': 'Japan',
-  'stats.japanDesc': 'Personality type distribution',
+  'stats.japan': 'United States',
+  'stats.japanDesc': 'US personality type distribution',
   'stats.global': 'Global',
   'stats.globalDesc': 'Worldwide personality type distribution',
   'stats.career': 'Career Analysis',
@@ -562,19 +562,19 @@ export const en: Record<keyof JaMessages, string> = {
   'compat.ctaButton2': 'Check Compatibility Now',
 
   // Statistics (additional)
-  'stats.distributionJapan': 'MBTI Distribution',
+  'stats.distributionJapan': 'US MBTI Distribution',
   'stats.distributionGlobal': 'Global MBTI Distribution',
   'stats.insightsTitle': 'What the Data Reveals',
   'stats.mostCommonLabel': 'Most Common Type',
   'stats.mostCommonText':
     '{type} ({name}) is the most common type, accounting for {percentage}% of the total.',
-  'stats.diffLabel': 'Japan vs. Global Gap',
+  'stats.diffLabel': 'US vs. Global Gap',
   'stats.diffText':
-    'ENFP makes up {jp}% in Japan, a large gap compared with the global figure of {global}%.',
+    'ENFJ makes up {jp}% in the US online sample, a notable gap compared with the global baseline of {global}%.',
   'stats.diffFallback':
-    'There are notable differences between Japan and the rest of the world in the most common types.',
+    'There are notable differences between the United States and global baselines in the most common types.',
   'stats.rareLabel': 'Rare Types',
-  'stats.rareText': 'Types such as {types} are relatively rare in Japan.',
+  'stats.rareText': 'Types such as {types} are relatively rare in the US online sample.',
   'stats.rareNone': 'No types stand out as especially rare.',
   'stats.careerInsightLabel': 'Career Connection',
   'stats.careerInsightText': 'The {career} field tends to have a high share of {types}.',
@@ -582,13 +582,13 @@ export const en: Record<keyof JaMessages, string> = {
   'stats.personalityTitle': 'Personality Tendencies',
   'stats.categoryTitle': 'Distribution by Category',
   'stats.featured.infpDesc':
-    'The most common type in Japan—a popular type that combines creativity and idealism.',
+    'The most common type in US online assessments (11.6%)—combining creativity, empathy, and idealism.',
   'stats.featured.enfpDesc':
-    'The second most popular type; energetic and values connections with others.',
+    'A close second in the US (11.2%); energetic, expressive, and driven by human connection.',
   'stats.featured.intjDesc':
-    'A rare type known for strategic thinking and independence—an ideal leader.',
+    'A prominent strategic analyst in the US (7.5%), prized for independent vision and systems thinking.',
   'stats.featured.isfjDesc':
-    'Dedicated and caring, and skilled at building stable relationships.',
+    'The leading Sentinel type in the US (4.7%), dedicated, reliable, and skilled at building stable communities.',
 
   // Characters (additional)
   'chars.popularSeries': 'Popular Series',

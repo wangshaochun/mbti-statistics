@@ -513,7 +513,7 @@ const en: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: 'How we treat numbers',
           paragraphs: [
-            'Population percentages on this site (for example, INFP 16.44%) are reference figures compiled from publicly available online-test aggregates and similar sources. They are not a random-sample survey; results vary by age, region and the test used. They do not show an exact share of the whole population.',
+            'Population percentages on this site (for example, INFP 11.6% in the US online sample) are reference figures compiled from publicly available online-test aggregates and similar sources. They are not a random-sample survey; results vary by age, region and the test used. They do not show an exact share of the whole population.',
             'Some figures still lack a fully documented original source. Once primary sources are confirmed, we will update the pages with sources and calculation notes.',
             'Please treat these numbers not as proof of a type’s worth or potential, but as a reminder that people of the same type vary widely.',
           ],
@@ -810,7 +810,7 @@ const ko: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: '수치 데이터 취급',
           paragraphs: [
-            '이 사이트에서 소개하는 인구 비율(예: INFP 16.44% 등)은 공개된 온라인 진단 집계 등을 참고해 정리한 ‘참고값’입니다. 무작위 표본 조사가 아니며, 응답자의 연령·지역·이용한 진단에 따라 결과가 달라집니다. 전체 인구의 정확한 비율을 보여 주지 않습니다.',
+            '이 사이트에서 소개하는 인구 비율(예: 한국 표본 ISTJ 10.7% 등)은 공개된 온라인 진단 집계 등을 참고해 정리한 ‘참고값’입니다. 무작위 표본 조사가 아니며, 응답자의 연령·지역·이용한 진단에 따라 결과가 달라집니다. 전체 인구의 정확한 비율을 보여 주지 않습니다.',
             '현재 일부 수치는 원출처 정보가 충분히 정리되지 않았습니다. 1차 자료가 확인되는 대로 출처와 산출 방법을 명시해 업데이트합니다.',
             '수치는 유형의 우열이나 가능성을 정하는 근거가 아니라, 같은 유형 안에서도 분포에 폭이 있다는 것을 알기 위한 단서로 사용해 주세요.',
           ],
@@ -1079,7 +1079,7 @@ const es: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: 'Cómo tratamos las cifras',
           paragraphs: [
-            'Los porcentajes de población de este sitio (por ejemplo, INFP 16,44 %) son cifras de referencia elaboradas a partir de agregados públicos de tests en línea y fuentes similares. No proceden de una encuesta aleatoria; varían según edad, región y test. No muestran una proporción exacta de toda la población.',
+            'Los porcentajes de población de este sitio (por ejemplo, ENFP 13,6 % en la muestra de España) son cifras de referencia elaboradas a partir de agregados públicos de tests en línea y fuentes similares. No proceden de una encuesta aleatoria; varían según edad, región y test. No muestran una proporción exacta de toda la población.',
             'Algunas cifras aún carecen de una fuente original completamente documentada. Cuando confirmemos fuentes primarias, actualizaremos las páginas con la fuente y el método de cálculo.',
             'No interpretes estas cifras como prueba del valor o potencial de un tipo, sino como recordatorio de que las personas de un mismo tipo varían mucho.',
           ],
@@ -1348,7 +1348,7 @@ const zh: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: '数值数据的处理',
           paragraphs: [
-            '本站介绍的人口比例（例如 INFP 16.44% 等）是参考公开在线测评汇总等资料整理的“参考值”，并非随机抽样调查，会因回答者年龄、地区和所用测评而不同，不代表整体人口的精确比例。',
+            '本站介绍的人口比例（例如中国样本 INFP 10.63%、ESFJ 10.16% 等）是参考公开在线测评汇总等资料整理的“参考值”，并非随机抽样调查，会因回答者年龄、地区和所用测评而不同，不代表整体人口的精确比例。',
             '目前部分数值的原始出处尚未完整整理。待核实一次资料后，会注明出处与计算方法并更新页面。',
             '请不要把这些数值当作判断类型优劣或潜力的依据，而把它看作“同一类型内部也存在分布差异”的提示。',
           ],
@@ -1617,7 +1617,7 @@ const ru: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: 'Как мы обращаемся с числами',
           paragraphs: [
-            'Проценты населения на сайте (например, INFP 16,44%) — справочные значения, составленные по открытым сводкам онлайн-тестов и похожим источникам. Это не случайная выборка; результаты зависят от возраста, региона и теста. Они не показывают точную долю всего населения.',
+            'Проценты населения на сайте (например, INFP 13,3% в российской онлайн-выборке) — справочные значения, составленные по открытым сводкам онлайн-тестов и похожим источникам. Это не случайная выборка; результаты зависят от возраста, региона и теста. Они не показывают точную долю всего населения.',
             'Для части значений первоисточник пока недостаточно задокументирован. После подтверждения первичных источников мы обновим страницы, указав источник и способ расчёта.',
             'Воспринимайте эти числа не как доказательство ценности или потенциала типа, а как напоминание, что люди одного типа сильно различаются.',
           ],

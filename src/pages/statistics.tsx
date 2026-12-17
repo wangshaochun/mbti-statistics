@@ -5,64 +5,68 @@ import { BarChart3, Users, TrendingUp, Globe, Target, Award, Sparkles } from 'lu
 import Seo from '../components/Seo';
 import TrustNotice from '../components/TrustNotice';
 import { useI18n } from '../i18n';
-import { getCareerStats, getTypeData } from '../data/localized';
+import { getCareerStats, getRegionalStats, getTypeData } from '../data/localized';
 import { normalizeLocale } from '../i18n/config';
-import type { CareerStat } from '../data/statistics';
+import { globalStatsData, type CareerStat, type RegionalStats } from '../data/statistics';
 
 type StatisticsProps = {
   typeNames: Record<string, string>;
   careerStats: CareerStat[];
+  regionalStats: RegionalStats;
 };
 
-const Statistics = ({ typeNames, careerStats }: StatisticsProps) => {
+const Statistics = ({ typeNames, careerStats, regionalStats }: StatisticsProps) => {
   const { t } = useI18n();
   const [selectedView, setSelectedView] = useState<'japan' | 'global' | 'age' | 'career'>('japan');
 
-  const japaneseStats = [
-    { type: 'INFP', percentage: 16.44, color: 'bg-green-400' },
-    { type: 'ENFP', percentage: 13.79, color: 'bg-green-500' },
-    { type: 'INTP', percentage: 7.19, color: 'bg-purple-400' },
-    { type: 'ISFJ', percentage: 6.81, color: 'bg-blue-500' },
-    { type: 'INFJ', percentage: 6.79, color: 'bg-green-200' },
-    { type: 'ESFJ', percentage: 6.75, color: 'bg-blue-400' },
-    { type: 'ISFP', percentage: 6.74, color: 'bg-orange-500' },
-    { type: 'ESFP', percentage: 6.01, color: 'bg-orange-400' },
-    { type: 'ENFJ', percentage: 5.59, color: 'bg-green-300' },
-    { type: 'ENTP', percentage: 5.18, color: 'bg-purple-500' },
-    { type: 'INTJ', percentage: 3.69, color: 'bg-purple-300' },
-    { type: 'ISTJ', percentage: 3.57, color: 'bg-blue-300' },
-    { type: 'ESTJ', percentage: 3.38, color: 'bg-blue-200' },
-    { type: 'ISTP', percentage: 2.87, color: 'bg-orange-200' },
-    { type: 'ESTP', percentage: 2.62, color: 'bg-orange-300' },
-    { type: 'ENTJ', percentage: 2.57, color: 'bg-purple-200' },
-  ].map((stat) => ({ ...stat, name: typeNames[stat.type] ?? stat.type }));
+  const countryStats = regionalStats.countryStats.map((stat) => ({
+    ...stat,
+    name: typeNames[stat.type] ?? stat.type,
+  }));
 
-  const globalStats = [
-    { type: 'ISFP', percentage: 8, color: 'bg-orange-500' },
-    { type: 'ISFJ', percentage: 13, color: 'bg-blue-500' },
-    { type: 'ESFP', percentage: 7, color: 'bg-orange-400' },
-    { type: 'ISTP', percentage: 5, color: 'bg-orange-200' },
-    { type: 'ISTJ', percentage: 13, color: 'bg-blue-300' },
-    { type: 'ESFJ', percentage: 12, color: 'bg-blue-400' },
-    { type: 'INFP', percentage: 4, color: 'bg-green-400' },
-    { type: 'ENFP', percentage: 7, color: 'bg-green-500' },
-    { type: 'ESTP', percentage: 4, color: 'bg-orange-300' },
-    { type: 'ESTJ', percentage: 11, color: 'bg-blue-200' },
-    { type: 'INTP', percentage: 3, color: 'bg-purple-400' },
-    { type: 'INFJ', percentage: 1, color: 'bg-green-200' },
-    { type: 'INTJ', percentage: 2, color: 'bg-purple-300' },
-    { type: 'ENTP', percentage: 3, color: 'bg-purple-500' },
-    { type: 'ENFJ', percentage: 2, color: 'bg-green-300' },
-    { type: 'ENTJ', percentage: 3, color: 'bg-purple-200' },
-  ].map((stat) => ({ ...stat, name: typeNames[stat.type] ?? stat.type }));
+  const globalStats = globalStatsData.map((stat) => ({
+    ...stat,
+    name: typeNames[stat.type] ?? stat.type,
+  }));
 
   const getCurrentStats = () => {
     switch (selectedView) {
-      case 'japan': return japaneseStats;
-      case 'global': return globalStats;
-      default: return japaneseStats;
+      case 'japan':
+        return countryStats;
+      case 'global':
+        return globalStats;
+      default:
+        return countryStats;
     }
   };
+
+  const getTypePercentage = (type: string) => {
+    const found = regionalStats.countryStats.find((s) => s.type === type);
+    return found ? `${found.percentage}%` : '';
+  };
+
+  const categoryRows = [
+    {
+      label: t('types.category.diplomat'),
+      value: regionalStats.categories.diplomat,
+      colorClass: 'text-green-600',
+    },
+    {
+      label: t('types.category.explorer'),
+      value: regionalStats.categories.explorer,
+      colorClass: 'text-orange-600',
+    },
+    {
+      label: t('types.category.analyst'),
+      value: regionalStats.categories.analyst,
+      colorClass: 'text-purple-600',
+    },
+    {
+      label: t('types.category.sentinel'),
+      value: regionalStats.categories.sentinel,
+      colorClass: 'text-blue-600',
+    },
+  ].sort((a, b) => parseFloat(b.value) - parseFloat(a.value));
 
   const viewOptions = [
     { key: 'japan' as const, label: t('stats.japan'), icon: Globe, description: t('stats.japanDesc') },
@@ -205,16 +209,16 @@ const Statistics = ({ typeNames, careerStats }: StatisticsProps) => {
               </p>
             </div>
 
-            {/* Japan vs Global highlight */}
+            {/* Country vs Global highlight */}
             <div className="bg-[#E1F5FE] rounded-3xl p-6 border-2 border-[#81D4FA] shadow-[0_6px_0_#81D4FA] hover:-translate-y-1 transition-transform duration-300">
               <BarChart3 className="w-10 h-10 text-[#039BE5] mb-4" />
               <h3 className="text-lg font-bold text-[#0277BD] mb-2">{t('stats.diffLabel')}</h3>
               <p className="text-[#0288D1] text-sm font-medium">
                 {(() => {
-                  const jp = japaneseStats.find(s => s.type === 'ENFP');
-                  const gl = globalStats.find(s => s.type === 'ENFP');
-                  if (jp && gl) {
-                    return t('stats.diffText', { jp: jp.percentage, global: gl.percentage });
+                  const local = countryStats.find(s => s.type === regionalStats.diffHighlightType);
+                  const gl = globalStats.find(s => s.type === regionalStats.diffHighlightType);
+                  if (local && gl) {
+                    return t('stats.diffText', { jp: local.percentage, global: gl.percentage });
                   }
                   return t('stats.diffFallback');
                 })()}
@@ -227,7 +231,9 @@ const Statistics = ({ typeNames, careerStats }: StatisticsProps) => {
               <h3 className="text-lg font-bold text-[#7B1FA2] mb-2">{t('stats.rareLabel')}</h3>
               <p className="text-[#8E24AA] text-sm font-medium">
                 {(() => {
-                  const rares = japaneseStats.filter(s => s.percentage < 4).map(s => s.type);
+                  const rares = countryStats
+                    .filter(s => s.percentage < regionalStats.rareThreshold)
+                    .map(s => s.type);
                   if (rares.length) return t('stats.rareText', { types: rares.join(', ') });
                   return t('stats.rareNone');
                 })()}
@@ -264,19 +270,19 @@ const Statistics = ({ typeNames, careerStats }: StatisticsProps) => {
                 <div className="space-y-4">
                   <div className="flex justify-between items-center p-4 bg-[#F0F7F4] rounded-2xl border-2 border-gray-100">
                     <span className="text-gray-700 font-bold">{t('types.dim.ei')}</span>
-                    <span className="font-black text-[#4FC3F7]">52% : 48%</span>
+                    <span className="font-black text-[#4FC3F7]">{regionalStats.dimensions.ei}</span>
                   </div>
                   <div className="flex justify-between items-center p-4 bg-[#F0F7F4] rounded-2xl border-2 border-gray-100">
                     <span className="text-gray-700 font-bold">{t('types.dim.sn')}</span>
-                    <span className="font-black text-[#FF8A80]">65% : 35%</span>
+                    <span className="font-black text-[#FF8A80]">{regionalStats.dimensions.sn}</span>
                   </div>
                   <div className="flex justify-between items-center p-4 bg-[#F0F7F4] rounded-2xl border-2 border-gray-100">
                     <span className="text-gray-700 font-bold">{t('types.dim.tf')}</span>
-                    <span className="font-black text-[#AED581]">71% : 29%</span>
+                    <span className="font-black text-[#AED581]">{regionalStats.dimensions.tf}</span>
                   </div>
                   <div className="flex justify-between items-center p-4 bg-[#F0F7F4] rounded-2xl border-2 border-gray-100">
                     <span className="text-gray-700 font-bold">{t('types.dim.jp')}</span>
-                    <span className="font-black text-[#FFD54F]">68% : 32%</span>
+                    <span className="font-black text-[#FFD54F]">{regionalStats.dimensions.jp}</span>
                   </div>
                 </div>
               </div>
@@ -287,22 +293,12 @@ const Statistics = ({ typeNames, careerStats }: StatisticsProps) => {
                   {t('stats.categoryTitle')}
                 </h3>
                 <div className="space-y-3">
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-700">{t('types.category.diplomat')}</span>
-                    <span className="font-semibold text-green-600">48.43%</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-700">{t('types.category.explorer')}</span>
-                    <span className="font-semibold text-orange-600">22.62%</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-700">{t('types.category.analyst')}</span>
-                    <span className="font-semibold text-purple-600">19.47%</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-700">{t('types.category.sentinel')}</span>
-                    <span className="font-semibold text-blue-600">9.48%</span>
-                  </div>
+                  {categoryRows.map((row) => (
+                    <div key={row.label} className="flex justify-between items-center">
+                      <span className="text-gray-700">{row.label}</span>
+                      <span className={`font-semibold ${row.colorClass}`}>{row.value}</span>
+                    </div>
+                  ))}
                 </div>
               </div>
             </div>
@@ -331,10 +327,10 @@ const Statistics = ({ typeNames, careerStats }: StatisticsProps) => {
           <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">{t('stats.featuredTitle')}</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { type: 'INFP', percentage: '16.44%', color: 'bg-green-500', text: 'text-green-600', desc: t('stats.featured.infpDesc') },
-              { type: 'ENFP', percentage: '13.79%', color: 'bg-blue-500', text: 'text-blue-600', desc: t('stats.featured.enfpDesc') },
-              { type: 'INTJ', percentage: '3.69%', color: 'bg-purple-500', text: 'text-purple-600', desc: t('stats.featured.intjDesc') },
-              { type: 'ISFJ', percentage: '6.81%', color: 'bg-orange-500', text: 'text-orange-600', desc: t('stats.featured.isfjDesc') },
+              { type: 'INFP', percentage: getTypePercentage('INFP'), color: 'bg-green-500', text: 'text-green-600', desc: t('stats.featured.infpDesc') },
+              { type: 'ENFP', percentage: getTypePercentage('ENFP'), color: 'bg-blue-500', text: 'text-blue-600', desc: t('stats.featured.enfpDesc') },
+              { type: 'INTJ', percentage: getTypePercentage('INTJ'), color: 'bg-purple-500', text: 'text-purple-600', desc: t('stats.featured.intjDesc') },
+              { type: 'ISFJ', percentage: getTypePercentage('ISFJ'), color: 'bg-orange-500', text: 'text-orange-600', desc: t('stats.featured.isfjDesc') },
             ].map((item) => (
               <Link key={item.type} href={`/type/${item.type.toLowerCase()}`} className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-6 hover:shadow-lg transition-all group">
                 <div className="flex items-center mb-3">
@@ -369,6 +365,7 @@ export async function getStaticProps({ locale }: { locale?: string }) {
     props: {
       typeNames,
       careerStats: getCareerStats(activeLocale),
+      regionalStats: getRegionalStats(activeLocale),
     },
   };
 }

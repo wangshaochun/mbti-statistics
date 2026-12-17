@@ -20,12 +20,12 @@ import { characterSeriesEs, charactersEs } from './locales/characters.es';
 import { characterSeriesZh, charactersZh } from './locales/characters.zh';
 import { characterSeriesRu, charactersRu } from './locales/characters.ru';
 
-import { careerStatsJa, type CareerStat } from './statistics';
-import { careerStatsEn } from './locales/statistics.en';
-import { careerStatsKo } from './locales/statistics.ko';
-import { careerStatsEs } from './locales/statistics.es';
-import { careerStatsZh } from './locales/statistics.zh';
-import { careerStatsRu } from './locales/statistics.ru';
+import { careerStatsJa, regionalStatsJa, type CareerStat, type RegionalStats } from './statistics';
+import { careerStatsEn, regionalStatsEn } from './locales/statistics.en';
+import { careerStatsKo, regionalStatsKo } from './locales/statistics.ko';
+import { careerStatsEs, regionalStatsEs } from './locales/statistics.es';
+import { careerStatsZh, regionalStatsZh } from './locales/statistics.zh';
+import { careerStatsRu, regionalStatsRu } from './locales/statistics.ru';
 
 import { faqData as faqDataJa, type FAQItem } from './faqs';
 import { faqDataEn } from './locales/faqs.en';
@@ -97,9 +97,17 @@ const typeOverrides: Record<Locale, Record<string, TypeInfo>> = {
 export function getTypeData(locale: Locale): Record<string, TypeInfo> {
   if (locale === 'ja') return typeDataJa;
   const overrides = typeOverrides[locale] ?? {};
+  const regional = regionalStatsOverrides[locale] ?? regionalStatsJa;
+  const pctMap = new Map(regional.countryStats.map((s) => [s.type, s.percentage]));
   const result: Record<string, TypeInfo> = {};
   for (const [type, info] of Object.entries(typeDataJa)) {
-    result[type] = mergeDeep(info, overrides[type]);
+    const merged = mergeDeep(info, overrides[type]);
+    const countryPct = pctMap.get(type);
+    if (countryPct !== undefined) {
+      merged.jpPercentage = countryPct;
+      merged.percentage = `${countryPct}%`;
+    }
+    result[type] = merged;
   }
   for (const [type, info] of Object.entries(overrides)) {
     if (!result[type]) result[type] = info;
@@ -155,6 +163,15 @@ const careerStatsOverrides: Record<Locale, CareerStat[]> = {
   es: careerStatsEs,
   zh: careerStatsZh,
   ru: careerStatsRu,
+};
+
+const regionalStatsOverrides: Record<Locale, RegionalStats> = {
+  ja: regionalStatsJa,
+  en: regionalStatsEn,
+  ko: regionalStatsKo,
+  es: regionalStatsEs,
+  zh: regionalStatsZh,
+  ru: regionalStatsRu,
 };
 
 const careerCatalogOverrides: Record<Locale, CareerCatalogCategory[]> = {
@@ -230,6 +247,10 @@ export function getCharacters(locale: Locale): CharacterItem[] {
 export function getCareerStats(locale: Locale): CareerStat[] {
   const overrides = careerStatsOverrides[locale];
   return overrides && overrides.length > 0 ? overrides : careerStatsJa;
+}
+
+export function getRegionalStats(locale: Locale): RegionalStats {
+  return regionalStatsOverrides[locale] ?? regionalStatsJa;
 }
 
 export function getCareerCatalog(locale: Locale): CareerCatalogCategory[] {
