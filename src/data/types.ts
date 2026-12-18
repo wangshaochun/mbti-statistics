@@ -1,4 +1,8 @@
-export const allTypes = ['infp','enfp','intp','isfj','infj','esfj','isfp','esfp','enfj','entp','intj','istj','estj','istp','estp','entj'];
+export const allTypes = ['infp','enfp','intp','isfj','infj','esfj','isfp','esfp','enfj','entp','intj','istj','estj','istp','estp','entj'] as const;
+
+export type MBTIType = Uppercase<(typeof allTypes)[number]>;
+
+export type TypeOverview = Record<'traits' | 'strengths' | 'weaknesses', { title: string; description: string }[]>;
 
 export type TypeInfo = {
   name: string;
@@ -7,6 +11,7 @@ export type TypeInfo = {
   traits?: string[];
   strengths?: string[];
   weaknesses?: string[];
+
   cognitiveFunctions?: { dominant: string; auxiliary: string; tertiary: string; inferior: string };
   workEnvironment?: string[];
   leadershipStyle?: string;

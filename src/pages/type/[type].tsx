@@ -5,8 +5,9 @@ import { BreadcrumbStructuredData } from '../../components/StructuredData';
 import seoConfig from '../../config/seo.config';
 import Link from 'next/link';
 import { ArrowLeft, Users, Heart, Briefcase, Star, HeartHandshake, AlertTriangle, MessageCircle, Sparkles, Newspaper } from 'lucide-react';
-import { allTypes, TypeInfo } from '../../data/types';
+import { allTypes, type MBTIType, type TypeInfo, type TypeOverview } from '../../data/types';
 import { getCharacterExamples, getTypeData } from '../../data/localized';
+import { typeOverviews } from '../../data/typeOverviews';
 import { locales, normalizeLocale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 import type { BlogPostMeta } from '../../lib/blog';
@@ -15,11 +16,41 @@ type RelatedType = { type: string; name: string; desc: string; color: string };
 
 type TypeDetailProps = {
   type: string;
-  data: TypeInfo | null;
+  data: (TypeInfo & { overview: TypeOverview }) | null;
   relatedBlogs: BlogPostMeta[];
   relatedTypes: RelatedType[];
   characterExamples: ReturnType<typeof getCharacterExamples>;
 };
+
+function TypeOverviewCards({ overview }: { overview: TypeOverview }) {
+  const { t } = useI18n();
+  const sections = [
+    { title: t('typeDetail.traitsTitle'), items: overview.traits, tone: 'border-sky-200 bg-sky-50', marker: 'bg-sky-500' },
+    { title: t('typeDetail.strengthsTitle'), items: overview.strengths, tone: 'border-emerald-200 bg-emerald-50', marker: 'bg-emerald-500' },
+    { title: t('typeDetail.cautionsTitle'), items: overview.weaknesses, tone: 'border-amber-200 bg-amber-50', marker: 'bg-amber-500' },
+  ];
+
+  return (
+    <div className="mb-12 grid gap-5 lg:grid-cols-3 lg:items-start">
+      {sections.map(({ title, items, tone, marker }) => (
+        <section key={title} className={`rounded-xl border p-5 sm:p-6 ${tone}`}>
+          <h2 className="flex items-center gap-2 text-lg font-bold text-gray-900">
+            <span className={`h-5 w-1 shrink-0 rounded-full ${marker}`} aria-hidden="true" />
+            {title}
+          </h2>
+          <ul className="mt-5 space-y-4">
+            {items.map((item) => (
+              <li key={item.title}>
+                <h3 className="text-sm font-semibold text-gray-900">{item.title}</h3>
+                <p className="mt-1 text-sm leading-6 text-gray-600">{item.description}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  );
+}
 
 export default function TypeDetailPage({ type, data, relatedBlogs, relatedTypes, characterExamples }: TypeDetailProps) {
   const { t, formatDate, localePath } = useI18n();
@@ -85,53 +116,9 @@ export default function TypeDetailPage({ type, data, relatedBlogs, relatedTypes,
           </div>
         </div>
 
-        <TrustNotice kind="type" className="mb-12" />
+        <TrustNotice kind="type" compact className="mb-6" />
 
-        {/* Main Content Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
-          {/* Characteristics */}
-          <div className="bg-white rounded-2xl shadow-lg p-8">
-            <h2 className="text-2xl font-bold text-gray-900 mb-6">{t('typeDetail.traitsTitle')}</h2>
-            <div className="space-y-4">
-              {currentType.traits?.map((trait: string, index: number) => (
-                <div key={index} className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
-                  <span className="text-gray-700">{trait}</span>
-                </div>
-              )) || <p className="text-sm text-gray-500">{t('typeDetail.noInfo')}</p>}
-            </div>
-          </div>
-
-          {/* Strengths & Weaknesses */}
-          <div className="space-y-6">
-            <div className="bg-green-50 rounded-2xl p-6">
-              <h3 className="text-xl font-bold text-green-800 mb-4 flex items-center">
-                <Star className="w-5 h-5 mr-2" />
-                {t('typeDetail.strengthsTitle')}
-              </h3>
-              <div className="space-y-2">
-                {currentType.strengths?.map((strength: string, index: number) => (
-                  <div key={index} className="flex items-center space-x-2">
-                    <div className="w-1.5 h-1.5 bg-green-500 rounded-full"></div>
-                    <span className="text-green-700 text-sm">{strength}</span>
-                  </div>
-                )) || <p className="text-sm text-green-700">{t('typeDetail.noData')}</p>}
-              </div>
-            </div>
-
-            <div className="bg-red-50 rounded-2xl p-6">
-              <h3 className="text-xl font-bold text-red-800 mb-4">{t('typeDetail.cautionsTitle')}</h3>
-              <div className="space-y-2">
-                {currentType.weaknesses?.map((weakness: string, index: number) => (
-                  <div key={index} className="flex items-center space-x-2">
-                    <div className="w-1.5 h-1.5 bg-red-500 rounded-full"></div>
-                    <span className="text-red-700 text-sm">{weakness}</span>
-                  </div>
-                )) || <p className="text-sm text-red-700">{t('typeDetail.noData')}</p>}
-              </div>
-            </div>
-          </div>
-        </div>
+        <TypeOverviewCards overview={currentType.overview} />
 
         {/* Compatibility Section */}
         {currentType.compatibility && (
@@ -673,9 +660,11 @@ export async function getStaticPaths() {
 
 export async function getStaticProps({ params, locale }: { params: { type: string }; locale?: string }) {
   const activeLocale = normalizeLocale(locale);
-  const key = params.type.toUpperCase();
+  const key = params.type.toUpperCase() as MBTIType;
   const localizedTypes = getTypeData(activeLocale);
-  const data = localizedTypes[key] ?? null;
+  const info = localizedTypes[key];
+  const overview = typeOverviews[activeLocale][key];
+  const data = info && overview ? { ...info, overview } : null;
   const characterExamples = getCharacterExamples(key, activeLocale);
   const { getAllBlogMetas } = await import('../../lib/blog');
   const relatedBlogs = getAllBlogMetas(activeLocale)
