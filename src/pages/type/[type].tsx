@@ -1,10 +1,23 @@
-
 import Seo from '../../components/Seo';
 import TrustNotice from '../../components/TrustNotice';
 import { BreadcrumbStructuredData } from '../../components/StructuredData';
 import seoConfig from '../../config/seo.config';
 import Link from 'next/link';
-import { ArrowLeft, Users, Heart, Briefcase, Star, HeartHandshake, AlertTriangle, MessageCircle, Sparkles, Newspaper } from 'lucide-react';
+import {
+  AlertTriangle,
+  ArrowLeft,
+  ArrowRight,
+  ArrowUpRight,
+  Briefcase,
+  Check,
+  Compass,
+  HeartHandshake,
+  Lightbulb,
+  MessageCircle,
+  Sparkles,
+  Star,
+  Users,
+} from 'lucide-react';
 import { allTypes, type MBTIType, type TypeInfo, type TypeOverview } from '../../data/types';
 import { getCharacterExamples, getTypeData } from '../../data/localized';
 import { typeOverviews } from '../../data/typeOverviews';
@@ -22,27 +35,105 @@ type TypeDetailProps = {
   characterExamples: ReturnType<typeof getCharacterExamples>;
 };
 
+const typeTones: Record<string, { badge: string; dot: string }> = {
+  NT: { badge: 'bg-[#f0ebff] text-[#6a4cde]', dot: 'bg-[#7b5ce6]' },
+  NF: { badge: 'bg-[#e6f6f0] text-[#0e8a72]', dot: 'bg-[#169c88]' },
+  SJ: { badge: 'bg-[#eaf2ff] text-[#256bc9]', dot: 'bg-[#2f7de1]' },
+  SP: { badge: 'bg-[#fff0e8] text-[#de5429]', dot: 'bg-[var(--brand)]' },
+};
+
+function getTypeTone(type?: string) {
+  return typeTones[(type ?? '').slice(1, 3)] ?? typeTones.NF;
+}
+
+function SectionHeader({
+  eyebrow,
+  title,
+  subtitle,
+}: {
+  eyebrow: string;
+  title: string;
+  subtitle?: string;
+}) {
+  return (
+    <div className="mx-auto mb-9 max-w-2xl text-center lg:mb-10">
+      <p className="g-eyebrow">{eyebrow}</p>
+      <h2 className="mt-3 font-heading text-[clamp(1.75rem,3vw,2.4rem)] font-extrabold leading-[1.18] tracking-[-0.025em] text-[var(--ink-strong)]">
+        {title}
+      </h2>
+      {subtitle ? (
+        <p className="mt-3 text-[14.5px] leading-7 text-[var(--text-muted)]">{subtitle}</p>
+      ) : null}
+    </div>
+  );
+}
+
+function BulletList({
+  items,
+  dotClass = 'bg-[var(--brand)]',
+}: {
+  items: string[];
+  dotClass?: string;
+}) {
+  return (
+    <ul className="space-y-2.5">
+      {items.map((item, index) => (
+        <li key={index} className="flex gap-2.5 text-[13px] leading-6 text-[var(--text-muted)]">
+          <span
+            aria-hidden="true"
+            className={`mt-[0.55rem] h-1 w-1 shrink-0 rounded-full ${dotClass}`}
+          />
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 function TypeOverviewCards({ overview }: { overview: TypeOverview }) {
   const { t } = useI18n();
   const sections = [
-    { title: t('typeDetail.traitsTitle'), items: overview.traits, tone: 'border-sky-200 bg-sky-50', marker: 'bg-sky-500' },
-    { title: t('typeDetail.strengthsTitle'), items: overview.strengths, tone: 'border-emerald-200 bg-emerald-50', marker: 'bg-emerald-500' },
-    { title: t('typeDetail.cautionsTitle'), items: overview.weaknesses, tone: 'border-amber-200 bg-amber-50', marker: 'bg-amber-500' },
+    {
+      title: t('typeDetail.traitsTitle'),
+      items: overview.traits,
+      tone: 'bg-[#eaf2ff] text-[#2f6fd6]',
+    },
+    {
+      title: t('typeDetail.strengthsTitle'),
+      items: overview.strengths,
+      tone: 'bg-[#e8f7ef] text-[#16875a]',
+    },
+    {
+      title: t('typeDetail.cautionsTitle'),
+      items: overview.weaknesses,
+      tone: 'bg-[#fff5e3] text-[#b37314]',
+    },
   ];
 
   return (
-    <div className="mb-12 grid gap-5 lg:grid-cols-3 lg:items-start">
-      {sections.map(({ title, items, tone, marker }) => (
-        <section key={title} className={`rounded-xl border p-5 sm:p-6 ${tone}`}>
-          <h2 className="flex items-center gap-2 text-lg font-bold text-gray-900">
-            <span className={`h-5 w-1 shrink-0 rounded-full ${marker}`} aria-hidden="true" />
-            {title}
-          </h2>
-          <ul className="mt-5 space-y-4">
+    <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+      {sections.map(({ title, items, tone }) => (
+        <section
+          key={title}
+          className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)]"
+        >
+          <div className="flex items-center gap-3">
+            <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${tone}`}>
+              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-current" />
+            </span>
+            <h2 className="font-heading text-[15px] font-bold leading-snug tracking-[-0.01em] text-[var(--ink-strong)]">
+              {title}
+            </h2>
+          </div>
+          <ul className="mt-5 divide-y divide-[var(--surface-border)]">
             {items.map((item) => (
-              <li key={item.title}>
-                <h3 className="text-sm font-semibold text-gray-900">{item.title}</h3>
-                <p className="mt-1 text-sm leading-6 text-gray-600">{item.description}</p>
+              <li key={item.title} className="py-4 first:pt-0 last:pb-0">
+                <h3 className="text-[13.5px] font-semibold leading-6 text-[var(--ink-strong)]">
+                  {item.title}
+                </h3>
+                <p className="mt-1 text-[13px] leading-6 text-[var(--text-muted)]">
+                  {item.description}
+                </p>
               </li>
             ))}
           </ul>
@@ -52,7 +143,13 @@ function TypeOverviewCards({ overview }: { overview: TypeOverview }) {
   );
 }
 
-export default function TypeDetailPage({ type, data, relatedBlogs, relatedTypes, characterExamples }: TypeDetailProps) {
+export default function TypeDetailPage({
+  type,
+  data,
+  relatedBlogs,
+  relatedTypes,
+  characterExamples,
+}: TypeDetailProps) {
   const { t, formatDate, localePath } = useI18n();
   const upperType = type ? type.toUpperCase() : undefined;
   const currentType = data;
@@ -60,18 +157,121 @@ export default function TypeDetailPage({ type, data, relatedBlogs, relatedTypes,
 
   if (!currentType) {
     return (
-      <div className="min-h-screen py-12">
+      <div className="min-h-screen py-16">
         <Seo title={t('typeDetail.notFoundSeoTitle')} description={t('common.typeNotFoundDesc')} />
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('common.typeNotFound')}</h1>
-          <Link href="/types" className="text-blue-600 hover:text-blue-700">{t('common.backToTypes')}</Link>
+        <div className="shell">
+          <div className="mx-auto max-w-xl rounded-2xl border border-[var(--surface-border)] bg-white p-8 text-center shadow-[0_1px_2px_rgba(21,19,18,0.04)]">
+            <h1 className="font-heading text-[26px] font-extrabold tracking-[-0.02em] text-[var(--ink-strong)]">
+              {t('common.typeNotFound')}
+            </h1>
+            <Link
+              href="/types"
+              className="mt-5 inline-flex items-center gap-2 rounded-xl bg-[var(--brand)] px-5 py-2.5 text-[13px] font-semibold text-white transition-colors hover:bg-[var(--brand-dark)]"
+            >
+              <ArrowLeft className="h-3.5 w-3.5" />
+              {t('common.backToTypes')}
+            </Link>
+          </div>
         </div>
       </div>
     );
   }
 
+  const tone = getTypeTone(upperType);
+
+  const compatibilityCards = currentType.compatibility
+    ? [
+        {
+          title: t('typeDetail.excellent'),
+          description: t('typeDetail.excellentDesc'),
+          items: currentType.compatibility.excellent,
+          surface: 'border-[#ccebd9] bg-[#ecf8f1]',
+          chip: 'border-[#b9e2cf] bg-white/70 text-[#14704a] hover:bg-white',
+          heading: 'text-[#14704a]',
+          dot: 'bg-[#1b8f61]',
+        },
+        {
+          title: t('typeDetail.good'),
+          description: t('typeDetail.goodDesc'),
+          items: currentType.compatibility.good,
+          surface: 'border-[#f3dfb8] bg-[#fff7e6]',
+          chip: 'border-[#efd6a6] bg-white/70 text-[#95600a] hover:bg-white',
+          heading: 'text-[#805208]',
+          dot: 'bg-[#d6952b]',
+        },
+        {
+          title: t('typeDetail.challenging'),
+          description: t('typeDetail.challengingDesc'),
+          items: currentType.compatibility.challenging,
+          surface: 'border-[#ffd3c8] bg-[#fff0eb]',
+          chip: 'border-[#f6c1b2] bg-white/70 text-[#b93c22] hover:bg-white',
+          heading: 'text-[#a3341d]',
+          dot: 'bg-[#e05633]',
+        },
+      ]
+    : [];
+
+  const loveGroups = currentType.loveTendencies
+    ? [
+        { title: t('typeDetail.loveStrengths'), items: currentType.loveTendencies.strengths },
+        { title: t('typeDetail.loveChallenges'), items: currentType.loveTendencies.challenges },
+        { title: t('typeDetail.loveAdvice'), items: currentType.loveTendencies.advice },
+      ]
+    : [];
+
+  const stressGroups = currentType.stressResponse
+    ? [
+        { title: t('typeDetail.stressSigns'), items: currentType.stressResponse.signs },
+        { title: t('typeDetail.stressTriggers'), items: currentType.stressResponse.triggers },
+        { title: t('typeDetail.stressCoping'), items: currentType.stressResponse.copingStrategies },
+        ...(currentType.stressResponse.avoid && currentType.stressResponse.avoid.length > 0
+          ? [{ title: t('typeDetail.stressAvoid'), items: currentType.stressResponse.avoid }]
+          : []),
+      ]
+    : [];
+
+  const communicationGroups = currentType.communicationStyle
+    ? [
+        {
+          title: t('typeDetail.commStrengths'),
+          items: currentType.communicationStyle.strengths,
+        },
+        {
+          title: t('typeDetail.commChallenges'),
+          items: currentType.communicationStyle.challenges,
+        },
+        {
+          title: t('typeDetail.commTipsOthers'),
+          items: currentType.communicationStyle.tipsForOthers,
+        },
+        {
+          title: t('typeDetail.commTipsSelf'),
+          items: currentType.communicationStyle.tipsForSelf,
+        },
+      ]
+    : [];
+
+  const teamGroups = currentType.teamRole
+    ? [
+        { title: t('typeDetail.teamRoles'), items: currentType.teamRole.preferredRoles },
+        { title: t('typeDetail.teamCollab'), items: currentType.teamRole.collaborationTips },
+        ...(currentType.teamRole.leadershipNotes && currentType.teamRole.leadershipNotes.length > 0
+          ? [{ title: t('typeDetail.teamLeadershipNotes'), items: currentType.teamRole.leadershipNotes }]
+          : []),
+      ]
+    : [];
+
+  const cognitiveLabels = currentType.cognitiveFunctions
+    ? [
+        { label: t('typeDetail.cognitive.dominant'), value: currentType.cognitiveFunctions.dominant },
+        { label: t('typeDetail.cognitive.auxiliary'), value: currentType.cognitiveFunctions.auxiliary },
+        { label: t('typeDetail.cognitive.tertiary'), value: currentType.cognitiveFunctions.tertiary },
+        { label: t('typeDetail.cognitive.inferior'), value: currentType.cognitiveFunctions.inferior },
+      ]
+    : [];
+
   return (
-    <div className="min-h-screen py-12">
+    <div className="min-h-screen pb-16 pt-8 font-sans text-[var(--ink-strong)] lg:pb-24 lg:pt-10">
       <Seo
         title={t('typeDetail.seoTitle', { name: currentType.name, type: upperType ?? '' })}
         description={currentType.description || t('typeDetail.descriptionFallback')}
@@ -86,566 +286,638 @@ export default function TypeDetailPage({ type, data, relatedBlogs, relatedTypes,
           },
         ]}
       />
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Navigation */}
-        <div className="mb-8">
-          <Link href="/types" className="flex items-center text-blue-600 hover:text-blue-700 transition-colors">
-            <ArrowLeft className="w-4 h-4 mr-2" />
+
+      <div className="shell">
+        {/* Breadcrumb */}
+        <div className="flex items-center justify-between gap-4">
+          <Link
+            href="/types"
+            className="group inline-flex items-center gap-2 text-[12.5px] font-medium text-[var(--text-muted)] transition-colors hover:text-[var(--brand)]"
+          >
+            <ArrowLeft className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-translate-x-0.5" />
             {t('common.backToTypes')}
           </Link>
+          <span className="g-eyebrow hidden sm:block">Profile · {upperType}</span>
         </div>
 
-        {/* Header */}
-        <div className="text-center mb-12">
-          <div className="w-24 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
-            <span className="text-2xl font-bold text-white">{upperType}</span>
+        {/* Type masthead */}
+        <header className="mt-8 border-t border-[var(--surface-border)] pt-10 lg:pt-12">
+          <p className="g-eyebrow">
+            Personality Profile{currentType.category ? ` · ${currentType.category}` : ''}
+          </p>
+          <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-5">
+            <span
+              className={`flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl font-heading text-[15px] font-extrabold leading-none tracking-[-0.02em] ${tone.badge}`}
+            >
+              {upperType}
+            </span>
+            <h1 className="font-heading text-[clamp(2rem,4.3vw,3.6rem)] font-extrabold leading-[1.1] tracking-[-0.03em] text-[var(--ink-strong)] [text-wrap:balance]">
+              {currentType.name} <span className="text-[var(--brand)]">({upperType})</span>
+            </h1>
           </div>
-          <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-            {currentType.name} ({upperType})
-          </h1>
+
           {currentType.description && (
-            <p className="text-xl text-gray-600 mb-4">{currentType.description}</p>
-          )}
-          <div className="inline-flex items-center space-x-2 bg-blue-100 text-blue-800 px-4 py-2 rounded-full">
-            <Users className="w-4 h-4" />
-            {currentType.category && <span className="font-medium">{currentType.category}</span>}
-            {currentType.percentage && <>
-              <span>•</span>
-              <span>{currentType.percentage}</span>
-            </>}
-          </div>
-        </div>
-
-        <TrustNotice kind="type" compact className="mb-6" />
-
-        <TypeOverviewCards overview={currentType.overview} />
-
-        {/* Compatibility Section */}
-        {currentType.compatibility && (
-          <div className="mb-12">
-            <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center flex items-center justify-center">
-              <Heart className="w-6 h-6 mr-2" />
-              {t('typeDetail.compatibilityTitle')}
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              <div className="bg-green-50 rounded-2xl p-6 border-2 border-green-200">
-                <h3 className="text-xl font-bold text-green-800 mb-4">{t('typeDetail.excellent')}</h3>
-                <div className="flex flex-wrap gap-2">
-                  {currentType.compatibility.excellent.map((item: string) => (
-                    <Link
-                      key={item}
-                      href={`/type/${item.toLowerCase()}`}
-                      className="px-3 py-1 bg-green-200 text-green-800 rounded-lg text-sm font-medium hover:bg-green-300 transition-colors"
-                    >
-                      {item}
-                    </Link>
-                  ))}
-                </div>
-                <p className="text-green-700 text-sm mt-3">{t('typeDetail.excellentDesc')}</p>
-              </div>
-              <div className="bg-blue-50 rounded-2xl p-6 border-2 border-blue-200">
-                <h3 className="text-xl font-bold text-blue-800 mb-4">{t('typeDetail.good')}</h3>
-                <div className="flex flex-wrap gap-2">
-                  {currentType.compatibility.good.map((item: string) => (
-                    <Link
-                      key={item}
-                      href={`/type/${item.toLowerCase()}`}
-                      className="px-3 py-1 bg-blue-200 text-blue-800 rounded-lg text-sm font-medium hover:bg-blue-300 transition-colors"
-                    >
-                      {item}
-                    </Link>
-                  ))}
-                </div>
-                <p className="text-blue-700 text-sm mt-3">{t('typeDetail.goodDesc')}</p>
-              </div>
-              <div className="bg-red-50 rounded-2xl p-6 border-2 border-red-200">
-                <h3 className="text-xl font-bold text-red-800 mb-4">{t('typeDetail.challenging')}</h3>
-                <div className="flex flex-wrap gap-2">
-                  {currentType.compatibility.challenging.map((item: string) => (
-                    <Link
-                      key={item}
-                      href={`/type/${item.toLowerCase()}`}
-                      className="px-3 py-1 bg-red-200 text-red-800 rounded-lg text-sm font-medium hover:bg-red-300 transition-colors"
-                    >
-                      {item}
-                    </Link>
-                  ))}
-                </div>
-                <p className="text-red-700 text-sm mt-3">{t('typeDetail.challengingDesc')}</p>
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* Pair Highlights (dynamic showcase) */}
-        {currentType.pairHighlights && currentType.pairHighlights.length > 0 && (
-          <div className="mb-12">
-            <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center flex items-center justify-center">
-              <HeartHandshake className="w-6 h-6 mr-2 text-pink-600" />
-              {t('typeDetail.pairHighlightsTitle')}
-            </h2>
-            {currentType.pairHighlights.map((pair, index) => (
-              <div key={index} id={`pair-${upperType}-${pair.partner}`} className="bg-gradient-to-br from-pink-50 to-purple-50 rounded-2xl p-6 shadow-sm mb-6 border border-pink-100">
-                <h3 className="text-xl font-bold mb-3 text-gray-900">{pair.title}</h3>
-                <p className="text-gray-700 text-sm leading-relaxed whitespace-pre-line mb-4">{pair.description}</p>
-                <div className="flex gap-3">
-                  <Link
-                    href={`/type/${upperType?.toLowerCase()}`}
-                    className="px-4 py-2 bg-white text-purple-700 rounded-lg text-sm font-medium hover:bg-purple-50 transition-colors border border-purple-200"
-                  >
-                    {t('typeDetail.typeDetailLink', { type: upperType ?? '' })}
-                  </Link>
-                  <Link
-                    href={`/type/${pair.partner.toLowerCase()}`}
-                    className="px-4 py-2 bg-purple-600 text-white rounded-lg text-sm font-medium hover:bg-purple-700 transition-colors"
-                  >
-                    {t('typeDetail.typeDetailLink', { type: pair.partner })}
-                  </Link>
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
-
-        {/* Career Suggestions */}
-        {currentType.careers && currentType.careers.length > 0 && (
-          <div className="mb-12">
-            <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center flex items-center justify-center">
-              <Briefcase className="w-6 h-6 mr-2" />
-              {t('typeDetail.careersTitle')}
-            </h2>
-            <div className="bg-gradient-to-br from-purple-50 to-blue-50 rounded-2xl p-8 border border-purple-100">
-              {/* Career Reasons Section */}
-              {currentType.careerReasons && (
-                <div className="mb-6 bg-white rounded-xl p-6 shadow-sm">
-                  <h3 className="text-lg font-bold text-purple-900 mb-3 flex items-center">
-                    <Star className="w-5 h-5 mr-2 text-purple-600" />
-                    {t('typeDetail.careerReasonsTitle')}
-                  </h3>
-                  {currentType.careerReasons.why && (
-                    <p className="text-gray-700 mb-4 leading-relaxed">{currentType.careerReasons.why}</p>
-                  )}
-                  {currentType.careerReasons.strengths && currentType.careerReasons.strengths.length > 0 && (
-                    <div className="space-y-2">
-                      <p className="text-sm font-semibold text-purple-800">{t('typeDetail.careerStrengths')}</p>
-                      <ul className="space-y-2">
-                        {currentType.careerReasons.strengths.map((strength: string, idx: number) => (
-                          <li key={idx} className="flex items-start text-sm text-gray-700">
-                            <span className="mt-1 mr-2 text-purple-600">✓</span>
-                            <span>{strength}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-                </div>
-              )}
-
-              {/* Career List */}
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-6">
-                {currentType.careers.map((career: string, index: number) => (
-                  <div key={index} className="bg-white rounded-lg p-4 text-center shadow-sm hover:shadow-md transition-shadow">
-                    <div className="text-gray-700 font-medium">{career}</div>
-                  </div>
-                ))}
-              </div>
-
-              {/* Link to Career Compatibility Page */}
-              <div className="text-center mt-6 pt-6 border-t border-purple-200">
-                <Link
-                  href="/careers"
-                  className="inline-flex items-center px-6 py-3 bg-purple-600 text-white rounded-lg font-medium hover:bg-purple-700 transition-colors shadow-sm"
-                >
-                  <Briefcase className="w-5 h-5 mr-2" />
-                  {t('typeDetail.viewAllCareers')}
-                </Link>
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* Additional Analysis */}
-        <div className="max-w-6xl mx-auto px-0 sm:px-0 lg:px-0">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-12">
-            {/* Cognitive Functions */}
-            <div className="bg-yellow-50 rounded-2xl p-6">
-              <h3 className="text-xl font-bold text-yellow-800 mb-4">{t('typeDetail.cognitiveTitle')}</h3>
-              {currentType.cognitiveFunctions ? (
-                <div className="space-y-3 text-sm text-gray-700">
-                  <div><strong>{t('typeDetail.cognitive.dominant')}:</strong> {currentType.cognitiveFunctions.dominant}</div>
-                  <div><strong>{t('typeDetail.cognitive.auxiliary')}:</strong> {currentType.cognitiveFunctions.auxiliary}</div>
-                  <div><strong>{t('typeDetail.cognitive.tertiary')}:</strong> {currentType.cognitiveFunctions.tertiary}</div>
-                  <div><strong>{t('typeDetail.cognitive.inferior')}:</strong> {currentType.cognitiveFunctions.inferior}</div>
-                </div>
-              ) : (
-                <p className="text-sm text-gray-500">{t('typeDetail.noCognitive')}</p>
-              )}
-            </div>
-
-            {/* Work Environment */}
-            <div className="bg-indigo-50 rounded-2xl p-6">
-              <h3 className="text-xl font-bold text-indigo-800 mb-4">{t('typeDetail.workEnvTitle')}</h3>
-              {currentType.workEnvironment && currentType.workEnvironment.length ? (
-                <ul className="list-disc list-inside text-sm text-gray-700 space-y-2">
-                  {currentType.workEnvironment.map((env: string, idx: number) => (
-                    <li key={idx}>{env}</li>
-                  ))}
-                </ul>
-              ) : (
-                <p className="text-sm text-gray-500">{t('typeDetail.noWorkEnv')}</p>
-              )}
-            </div>
-
-            {/* Leadership & Growth */}
-            <div className="bg-gray-50 rounded-2xl p-6">
-              <h3 className="text-xl font-bold text-gray-900 mb-4">{t('typeDetail.leadershipTitle')}</h3>
-              {currentType.leadershipStyle && (
-                <div className="mb-3 text-sm text-gray-700">
-                  <strong className="block">{t('typeDetail.leadershipLabel')}:</strong>
-                  <p>{currentType.leadershipStyle}</p>
-                </div>
-              )}
-              {currentType.growthTips && currentType.growthTips.length ? (
-                <div>
-                  <strong className="block text-sm text-gray-700 mb-2">{t('typeDetail.growthTipsLabel')}:</strong>
-                  <ul className="list-disc list-inside text-sm text-gray-700 space-y-2">
-                    {currentType.growthTips.map((tip: string, idx: number) => (
-                      <li key={idx}>{tip}</li>
-                    ))}
-                  </ul>
-                </div>
-              ) : (
-                <p className="text-sm text-gray-500">{t('typeDetail.noGrowthTips')}</p>
-              )}
-            </div>
-          </div>
-        </div>
-
-        {/* Love Tendencies */}
-        {currentType.loveTendencies && (
-          <div className="mb-12">
-            <div className="bg-pink-50 rounded-2xl p-8 shadow-sm">
-              <h2 className="text-2xl font-bold text-pink-800 mb-4 flex items-center">
-                <HeartHandshake className="w-6 h-6 mr-3" />
-                {t('typeDetail.loveTitle')}
-              </h2>
-              {currentType.loveTendencies.approach && (
-                <p className="text-pink-900 text-sm md:text-base mb-6 leading-relaxed">
-                  {currentType.loveTendencies.approach}
-                </p>
-              )}
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                <div>
-                  <h3 className="text-lg font-semibold text-pink-900 mb-3">{t('typeDetail.loveStrengths')}</h3>
-                  <ul className="space-y-2 text-sm text-pink-900">
-                    {currentType.loveTendencies.strengths.map((item, idx) => (
-                      <li key={idx} className="flex items-start">
-                        <span className="mt-1 mr-2 text-pink-600">•</span>
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="text-lg font-semibold text-pink-900 mb-3">{t('typeDetail.loveChallenges')}</h3>
-                  <ul className="space-y-2 text-sm text-pink-900">
-                    {currentType.loveTendencies.challenges.map((item, idx) => (
-                      <li key={idx} className="flex items-start">
-                        <span className="mt-1 mr-2 text-pink-600">•</span>
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="text-lg font-semibold text-pink-900 mb-3">{t('typeDetail.loveAdvice')}</h3>
-                  <ul className="space-y-2 text-sm text-pink-900">
-                    {currentType.loveTendencies.advice.map((item, idx) => (
-                      <li key={idx} className="flex items-start">
-                        <span className="mt-1 mr-2 text-pink-600">•</span>
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-              {currentType.loveTendencies.idealPartnerTraits && currentType.loveTendencies.idealPartnerTraits.length > 0 && (
-                <div className="mt-6">
-                  <h3 className="text-sm font-semibold text-pink-800 mb-2">{t('typeDetail.idealPartnerTraits')}</h3>
-                  <div className="flex flex-wrap gap-2">
-                    {currentType.loveTendencies.idealPartnerTraits.map((trait, idx) => (
-                      <span key={idx} className="px-3 py-1 bg-pink-100 text-pink-700 rounded-full text-xs md:text-sm">
-                        {trait}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              )}
-            </div>
-          </div>
-        )}
-
-        {/* Stress Response */}
-        {currentType.stressResponse && (
-          <div className="mb-12">
-            <div className="bg-red-50 rounded-2xl p-8 shadow-sm border border-red-100">
-              <h2 className="text-2xl font-bold text-red-800 mb-4 flex items-center">
-                <AlertTriangle className="w-6 h-6 mr-3" />
-                {t('typeDetail.stressTitle')}
-              </h2>
-              <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 text-sm text-red-900">
-                <div>
-                  <h3 className="font-semibold mb-2">{t('typeDetail.stressSigns')}</h3>
-                  <ul className="space-y-2">
-                    {currentType.stressResponse.signs.map((item, idx) => (
-                      <li key={idx}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="font-semibold mb-2">{t('typeDetail.stressTriggers')}</h3>
-                  <ul className="space-y-2">
-                    {currentType.stressResponse.triggers.map((item, idx) => (
-                      <li key={idx}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="font-semibold mb-2">{t('typeDetail.stressCoping')}</h3>
-                  <ul className="space-y-2">
-                    {currentType.stressResponse.copingStrategies.map((item, idx) => (
-                      <li key={idx}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-                {currentType.stressResponse.avoid && currentType.stressResponse.avoid.length > 0 && (
-                  <div>
-                    <h3 className="font-semibold mb-2">{t('typeDetail.stressAvoid')}</h3>
-                    <ul className="space-y-2">
-                      {currentType.stressResponse.avoid.map((item, idx) => (
-                        <li key={idx}>{item}</li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* Communication Style */}
-        {currentType.communicationStyle && (
-          <div className="mb-12">
-            <div className="bg-blue-50 rounded-2xl p-8 shadow-sm">
-              <h2 className="text-2xl font-bold text-blue-800 mb-4 flex items-center">
-                <MessageCircle className="w-6 h-6 mr-3" />
-                {t('typeDetail.communicationTitle')}
-              </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-blue-900">
-                <div>
-                  <h3 className="font-semibold mb-2">{t('typeDetail.commStrengths')}</h3>
-                  <ul className="space-y-2">
-                    {currentType.communicationStyle.strengths.map((item, idx) => (
-                      <li key={idx}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="font-semibold mb-2">{t('typeDetail.commChallenges')}</h3>
-                  <ul className="space-y-2">
-                    {currentType.communicationStyle.challenges.map((item, idx) => (
-                      <li key={idx}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="font-semibold mb-2">{t('typeDetail.commTipsOthers')}</h3>
-                  <ul className="space-y-2">
-                    {currentType.communicationStyle.tipsForOthers.map((item, idx) => (
-                      <li key={idx}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="font-semibold mb-2">{t('typeDetail.commTipsSelf')}</h3>
-                  <ul className="space-y-2">
-                    {currentType.communicationStyle.tipsForSelf.map((item, idx) => (
-                      <li key={idx}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* Team Role */}
-        {currentType.teamRole && (
-          <div className="mb-12">
-            <div className="bg-indigo-50 rounded-2xl p-8 shadow-sm border border-indigo-100">
-              <h2 className="text-2xl font-bold text-indigo-900 mb-4 flex items-center">
-                <Users className="w-6 h-6 mr-3" />
-                {t('typeDetail.teamTitle')}
-              </h2>
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 text-sm text-indigo-900">
-                <div>
-                  <h3 className="font-semibold mb-2">{t('typeDetail.teamRoles')}</h3>
-                  <ul className="space-y-2">
-                    {currentType.teamRole.preferredRoles.map((item, idx) => (
-                      <li key={idx}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="font-semibold mb-2">{t('typeDetail.teamCollab')}</h3>
-                  <ul className="space-y-2">
-                    {currentType.teamRole.collaborationTips.map((item, idx) => (
-                      <li key={idx}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-                {currentType.teamRole.leadershipNotes && currentType.teamRole.leadershipNotes.length > 0 && (
-                  <div>
-                    <h3 className="font-semibold mb-2">{t('typeDetail.teamLeadershipNotes')}</h3>
-                    <ul className="space-y-2">
-                      {currentType.teamRole.leadershipNotes.map((item, idx) => (
-                        <li key={idx}>{item}</li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* Famous People */}
-        {(characterExamples.real.length > 0 || characterExamples.fictional.length > 0) && (
-          <div className="mb-12">
-            <div className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
-              <h2 className="text-2xl font-bold text-gray-900 mb-4 flex items-center">
-                <Sparkles className="w-6 h-6 mr-3 text-yellow-500" />
-                {t('typeDetail.famousTitle')}
-              </h2>
-              <p className="text-sm text-gray-600 mb-5">{t('chars.editorialNote')}</p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {(['real', 'fictional'] as const).map((kind) => (
-                  characterExamples[kind].length > 0 && (
-                    <div key={kind}>
-                      <h3 className="text-lg font-semibold text-gray-800 mb-2">
-                        {t(kind === 'real' ? 'typeDetail.famousReal' : 'typeDetail.famousFictional')}
-                      </h3>
-                      <ul className="space-y-2">
-                        {characterExamples[kind].map(({ name, category, description }) => (
-                          <li key={`${category}:${name}`} className="rounded-xl bg-gray-50 px-3 py-2 text-sm">
-                            <span className="font-semibold text-gray-900">{name}</span>
-                            {kind === 'fictional' && <span className="ms-2 text-xs text-gray-500">{category}</span>}
-                            <p className="text-gray-600">{description}</p>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )
-                ))}
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* Call to Action */}
-        <div className="text-center mb-16">
-          <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 text-white">
-            <h3 className="text-2xl font-bold mb-4">{t('typeDetail.ctaTitle')}</h3>
-            <p className="text-blue-100 mb-6">
-              {t('typeDetail.ctaSubtitle')}
+            <p className="mt-5 max-w-2xl text-[15.5px] leading-8 text-[var(--text-muted)]">
+              {currentType.description}
             </p>
-            <Link
-              href="/diagnostics"
-              className="inline-block px-8 py-3 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-50 transition-colors"
-            >
-              {t('typeDetail.ctaButton')}
-            </Link>
+          )}
+
+          <div className="mt-5 flex flex-wrap items-center gap-2">
+            {currentType.category && (
+              <span className="inline-flex items-center gap-2 rounded-full border border-[var(--surface-border)] bg-white px-3 py-1.5 text-[12px] font-medium text-[var(--text-muted)]">
+                <span aria-hidden="true" className={`h-1.5 w-1.5 rounded-full ${tone.dot}`} />
+                {currentType.category}
+              </span>
+            )}
+            {currentType.percentage && (
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--brand-soft)] px-3 py-1.5 text-[12px] font-semibold text-[var(--brand-dark)]">
+                <Users className="h-3.5 w-3.5" />
+                {currentType.percentage}
+              </span>
+            )}
           </div>
-        </div>
+        </header>
 
-        {/* Related Types */}
-        <div className="mb-16">
-          <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">{t('typeDetail.relatedTitle')}</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {relatedTypes.map((relatedType, index) => (
-              <Link
-                key={index}
-                href={`/type/${relatedType.type.toLowerCase()}`}
-                className="bg-white rounded-xl shadow-sm p-6 hover:shadow-lg transition-all group"
-              >
-                <div className={`w-12 h-8 ${relatedType.color} rounded-lg flex items-center justify-center mb-3`}>
-                  <span className="text-white text-sm font-bold">{relatedType.type}</span>
-                </div>
-                <h4 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors">
-                  {relatedType.name}
-                </h4>
-                <p className="text-gray-600 text-sm">{relatedType.desc}</p>
-                <div className="mt-3 text-blue-600 text-sm font-medium">{t('common.viewDetails')} →</div>
-              </Link>
-            ))}
+        <TrustNotice kind="type" compact className="mt-8" />
 
-            {/* Link to all types */}
-            <Link
-              href="/types"
-              className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-6 hover:shadow-lg transition-all group flex flex-col items-center justify-center text-center"
-            >
-              <Users className="w-12 h-12 text-gray-400 mb-3 group-hover:text-blue-500 transition-colors" />
-              <h4 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors">
-                {t('common.allTypes')}
-              </h4>
-              <p className="text-gray-600 text-sm">{t('typeDetail.relatedAllDesc')}</p>
-              <div className="mt-3 text-blue-600 text-sm font-medium">{t('common.viewAll')} →</div>
-            </Link>
-          </div>
-        </div>
+        <div className="mt-12 space-y-16 lg:mt-16 lg:space-y-24">
+          <TypeOverviewCards overview={currentType.overview} />
 
-        {/* Related Blogs */}
-        {safeRelatedBlogs.length > 0 && (
-          <div className="mb-16">
-            <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center flex items-center justify-center">
-              <Newspaper className="w-6 h-6 mr-2 text-blue-600" />
-              {t('typeDetail.relatedBlogsTitle')}
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {safeRelatedBlogs.map(post => (
-                <Link
-                  key={post.id}
-                  href={`/blog/${post.id}`}
-                  className="bg-white rounded-xl shadow-sm p-6 hover:shadow-lg transition-all flex flex-col h-full"
-                >
-                  <div className="flex items-center justify-between text-xs text-blue-600 font-semibold mb-3">
-                    <span className="uppercase tracking-wider">{upperType}</span>
-                    <span>{formatDate(post.publishDate)}</span>
-                  </div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-3 leading-snug">
-                    {post.title}
-                  </h3>
-                  <p className="text-sm text-gray-600 mb-4">
-                    {post.excerpt.length > 80 ? `${post.excerpt.slice(0, 80)}…` : post.excerpt}
-                  </p>
-                  <div className="mt-auto pt-4 border-t border-gray-100 text-xs text-gray-500 flex items-center justify-between">
-                    <span>{t('common.minutesRead', { count: post.readTime })}</span>
-                    <span className="flex flex-wrap gap-1 justify-end">
-                      {post.tags.slice(0, 2).map(tag => (
-                        <span
-                          key={tag}
-                          className="px-2 py-0.5 bg-blue-50 text-blue-600 rounded-full"
+          {/* Compatibility */}
+          {compatibilityCards.length > 0 && (
+            <section>
+              <SectionHeader eyebrow="Compatibility" title={t('typeDetail.compatibilityTitle')} />
+              <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+                {compatibilityCards.map((card) => (
+                  <div key={card.title} className={`rounded-2xl border p-6 ${card.surface}`}>
+                    <div className="flex items-center gap-2.5">
+                      <span aria-hidden="true" className={`h-2 w-2 rounded-full ${card.dot}`} />
+                      <h3 className={`font-heading text-[15px] font-bold leading-snug ${card.heading}`}>
+                        {card.title}
+                      </h3>
+                    </div>
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      {card.items.map((item) => (
+                        <Link
+                          key={item}
+                          href={`/type/${item.toLowerCase()}`}
+                          className={`rounded-full border px-3 py-1 font-heading text-[12px] font-bold leading-5 transition-colors ${card.chip}`}
                         >
-                          {tag}
-                        </span>
+                          {item}
+                        </Link>
                       ))}
-                    </span>
+                    </div>
+                    <p className="mt-4 text-[12.5px] leading-6 text-[var(--text-muted)]">
+                      {card.description}
+                    </p>
                   </div>
-                </Link>
-              ))}
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* Pair highlights */}
+          {currentType.pairHighlights && currentType.pairHighlights.length > 0 && (
+            <section>
+              <SectionHeader eyebrow="Pair Notes" title={t('typeDetail.pairHighlightsTitle')} />
+              <div className="space-y-4">
+                {currentType.pairHighlights.map((pair, index) => (
+                  <article
+                    key={index}
+                    id={`pair-${upperType}-${pair.partner}`}
+                    className="scroll-mt-28 rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] sm:p-7"
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-3">
+                      <h3 className="font-heading text-[17px] font-bold leading-snug tracking-[-0.015em] text-[var(--ink-strong)]">
+                        {pair.title}
+                      </h3>
+                      <span className="rounded-lg bg-[var(--surface-soft)] px-2.5 py-1 font-heading text-[11px] font-bold tracking-[0.04em] text-[var(--text-muted)]">
+                        {upperType} × {pair.partner}
+                      </span>
+                    </div>
+                    <p className="mt-4 whitespace-pre-line text-[13.5px] leading-7 text-[var(--text-muted)]">
+                      {pair.description}
+                    </p>
+                    <div className="mt-6 flex flex-wrap gap-2.5">
+                      <Link
+                        href={`/type/${upperType?.toLowerCase()}`}
+                        className="inline-flex items-center gap-2 rounded-xl border border-[var(--surface-border)] bg-white px-4 py-2 text-[12.5px] font-semibold text-[var(--ink-strong)] transition-colors hover:border-[var(--brand-line)] hover:text-[var(--brand)]"
+                      >
+                        {t('typeDetail.typeDetailLink', { type: upperType ?? '' })}
+                        <ArrowUpRight className="h-3.5 w-3.5" />
+                      </Link>
+                      <Link
+                        href={`/type/${pair.partner.toLowerCase()}`}
+                        className="inline-flex items-center gap-2 rounded-xl bg-[var(--ink-strong)] px-4 py-2 text-[12.5px] font-semibold text-white transition-colors hover:bg-[var(--brand)]"
+                      >
+                        {t('typeDetail.typeDetailLink', { type: pair.partner })}
+                        <ArrowUpRight className="h-3.5 w-3.5" />
+                      </Link>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* Careers */}
+          {currentType.careers && currentType.careers.length > 0 && (
+            <section>
+              <SectionHeader eyebrow="Career Paths" title={t('typeDetail.careersTitle')} />
+              <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] sm:p-8">
+                {currentType.careerReasons && (
+                  <div className="mb-6 rounded-xl bg-[var(--surface-soft)] p-5 sm:p-6">
+                    <h3 className="flex items-center gap-2 font-heading text-[15px] font-bold text-[var(--ink-strong)]">
+                      <Star className="h-4 w-4 text-[var(--brand)]" />
+                      {t('typeDetail.careerReasonsTitle')}
+                    </h3>
+                    {currentType.careerReasons.why && (
+                      <p className="mt-3 text-[13.5px] leading-7 text-[var(--text-muted)]">
+                        {currentType.careerReasons.why}
+                      </p>
+                    )}
+                    {currentType.careerReasons.strengths &&
+                      currentType.careerReasons.strengths.length > 0 && (
+                        <div className="mt-5">
+                          <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]">
+                            {t('typeDetail.careerStrengths')}
+                          </p>
+                          <ul className="mt-3 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
+                            {currentType.careerReasons.strengths.map((strength, idx) => (
+                              <li
+                                key={idx}
+                                className="flex gap-2.5 text-[13px] leading-6 text-[var(--text-muted)]"
+                              >
+                                <Check className="mt-1 h-3.5 w-3.5 shrink-0 text-[var(--brand)]" />
+                                <span>{strength}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+                  </div>
+                )}
+
+                <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
+                  {currentType.careers.map((career, index) => (
+                    <div
+                      key={index}
+                      className="flex min-h-[58px] items-center justify-center rounded-xl border border-[var(--surface-border)] bg-[var(--surface-soft)] px-3 py-3 text-center text-[12.5px] font-medium leading-5 text-[var(--ink-strong)]"
+                    >
+                      {career}
+                    </div>
+                  ))}
+                </div>
+
+                <div className="mt-6 flex justify-center border-t border-[var(--surface-border)] pt-6">
+                  <Link
+                    href="/careers"
+                    className="group inline-flex items-center gap-2 rounded-xl bg-[var(--ink-strong)] px-5 py-2.5 text-[13px] font-semibold text-white transition-colors hover:bg-[var(--brand)]"
+                  >
+                    <Briefcase className="h-4 w-4" />
+                    {t('typeDetail.viewAllCareers')}
+                    <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
+                  </Link>
+                </div>
+              </div>
+            </section>
+          )}
+
+          {/* Cognitive functions, work environment and leadership */}
+          <section>
+            <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+              <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)]">
+                <div className="flex items-center gap-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#fff5e3] text-[#b37314]">
+                    <Lightbulb className="h-4 w-4" />
+                  </span>
+                  <h2 className="font-heading text-[15px] font-bold leading-snug text-[var(--ink-strong)]">
+                    {t('typeDetail.cognitiveTitle')}
+                  </h2>
+                </div>
+                {cognitiveLabels.length > 0 ? (
+                  <dl className="mt-5 divide-y divide-[var(--surface-border)]">
+                    {cognitiveLabels.map((item) => (
+                      <div key={item.label} className="flex items-start justify-between gap-4 py-3 first:pt-0 last:pb-0">
+                        <dt className="text-[12.5px] leading-6 text-[var(--text-muted)]">{item.label}</dt>
+                        <dd className="text-right text-[13px] font-medium leading-6 text-[var(--ink-strong)]">
+                          {item.value}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                ) : (
+                  <p className="mt-4 text-[13px] leading-6 text-[var(--text-muted)]">
+                    {t('typeDetail.noCognitive')}
+                  </p>
+                )}
+              </div>
+
+              <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)]">
+                <div className="flex items-center gap-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#eaf2ff] text-[#2f6fd6]">
+                    <Briefcase className="h-4 w-4" />
+                  </span>
+                  <h2 className="font-heading text-[15px] font-bold leading-snug text-[var(--ink-strong)]">
+                    {t('typeDetail.workEnvTitle')}
+                  </h2>
+                </div>
+                {currentType.workEnvironment && currentType.workEnvironment.length > 0 ? (
+                  <div className="mt-5">
+                    <BulletList items={currentType.workEnvironment} dotClass="bg-[#2f6fd6]" />
+                  </div>
+                ) : (
+                  <p className="mt-4 text-[13px] leading-6 text-[var(--text-muted)]">
+                    {t('typeDetail.noWorkEnv')}
+                  </p>
+                )}
+              </div>
+
+              <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)]">
+                <div className="flex items-center gap-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#e8f7ef] text-[#16875a]">
+                    <Compass className="h-4 w-4" />
+                  </span>
+                  <h2 className="font-heading text-[15px] font-bold leading-snug text-[var(--ink-strong)]">
+                    {t('typeDetail.leadershipTitle')}
+                  </h2>
+                </div>
+
+                {currentType.leadershipStyle && (
+                  <div className="mt-5 rounded-xl bg-[var(--surface-soft)] p-4">
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]">
+                      {t('typeDetail.leadershipLabel')}
+                    </p>
+                    <p className="mt-1.5 text-[13px] leading-6 text-[var(--ink-strong)]/85">
+                      {currentType.leadershipStyle}
+                    </p>
+                  </div>
+                )}
+
+                {currentType.growthTips && currentType.growthTips.length > 0 ? (
+                  <div className="mt-5">
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]">
+                      {t('typeDetail.growthTipsLabel')}
+                    </p>
+                    <div className="mt-3">
+                      <BulletList items={currentType.growthTips} dotClass="bg-[#16875a]" />
+                    </div>
+                  </div>
+                ) : (
+                  <p className="mt-4 text-[13px] leading-6 text-[var(--text-muted)]">
+                    {t('typeDetail.noGrowthTips')}
+                  </p>
+                )}
+              </div>
             </div>
-          </div>
-        )}
+          </section>
+
+          {/* Love tendencies */}
+          {currentType.loveTendencies && (
+            <section>
+              <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] sm:p-8">
+                <div className="flex items-center gap-3">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#fdeef3] text-[#d84374]">
+                    <HeartHandshake className="h-5 w-5" />
+                  </span>
+                  <h2 className="font-heading text-[clamp(1.3rem,2.2vw,1.65rem)] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink-strong)]">
+                    {t('typeDetail.loveTitle')}
+                  </h2>
+                </div>
+
+                {currentType.loveTendencies.approach && (
+                  <p className="mt-4 max-w-3xl text-[13.5px] leading-7 text-[var(--text-muted)]">
+                    {currentType.loveTendencies.approach}
+                  </p>
+                )}
+
+                <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
+                  {loveGroups.map((group) => (
+                    <div key={group.title} className="rounded-xl bg-[var(--surface-soft)] p-5">
+                      <h3 className="font-heading text-[13px] font-bold leading-snug text-[var(--ink-strong)]">
+                        {group.title}
+                      </h3>
+                      <div className="mt-3">
+                        <BulletList items={group.items} dotClass="bg-[#d84374]" />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                {currentType.loveTendencies.idealPartnerTraits &&
+                  currentType.loveTendencies.idealPartnerTraits.length > 0 && (
+                    <div className="mt-6 border-t border-[var(--surface-border)] pt-5">
+                      <h3 className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]">
+                        {t('typeDetail.idealPartnerTraits')}
+                      </h3>
+                      <div className="mt-3 flex flex-wrap gap-2">
+                        {currentType.loveTendencies.idealPartnerTraits.map((trait, idx) => (
+                          <span
+                            key={idx}
+                            className="rounded-full border border-[#f9d5e1] bg-[#fdf0f4] px-3 py-1 text-[12px] font-medium text-[#b83762]"
+                          >
+                            {trait}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+              </div>
+            </section>
+          )}
+
+          {/* Stress response */}
+          {currentType.stressResponse && (
+            <section>
+              <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] sm:p-8">
+                <div className="flex items-center gap-3">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#fff0eb] text-[#b93c22]">
+                    <AlertTriangle className="h-5 w-5" />
+                  </span>
+                  <h2 className="font-heading text-[clamp(1.3rem,2.2vw,1.65rem)] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink-strong)]">
+                    {t('typeDetail.stressTitle')}
+                  </h2>
+                </div>
+
+                <div
+                  className={`mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 ${
+                    stressGroups.length > 3 ? 'xl:grid-cols-4' : 'xl:grid-cols-3'
+                  }`}
+                >
+                  {stressGroups.map((group) => (
+                    <div key={group.title} className="rounded-xl bg-[var(--surface-soft)] p-5">
+                      <h3 className="font-heading text-[13px] font-bold leading-snug text-[var(--ink-strong)]">
+                        {group.title}
+                      </h3>
+                      <div className="mt-3">
+                        <BulletList items={group.items} dotClass="bg-[#b93c22]" />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
+          )}
+
+          {/* Communication style */}
+          {currentType.communicationStyle && (
+            <section>
+              <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] sm:p-8">
+                <div className="flex items-center gap-3">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#eaf2ff] text-[#2f6fd6]">
+                    <MessageCircle className="h-5 w-5" />
+                  </span>
+                  <h2 className="font-heading text-[clamp(1.3rem,2.2vw,1.65rem)] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink-strong)]">
+                    {t('typeDetail.communicationTitle')}
+                  </h2>
+                </div>
+
+                <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+                  {communicationGroups.map((group) => (
+                    <div key={group.title} className="rounded-xl bg-[var(--surface-soft)] p-5">
+                      <h3 className="font-heading text-[13px] font-bold leading-snug text-[var(--ink-strong)]">
+                        {group.title}
+                      </h3>
+                      <div className="mt-3">
+                        <BulletList items={group.items} dotClass="bg-[#2f6fd6]" />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
+          )}
+
+          {/* Team role */}
+          {currentType.teamRole && (
+            <section>
+              <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] sm:p-8">
+                <div className="flex items-center gap-3">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#f0ebff] text-[#6a4cde]">
+                    <Users className="h-5 w-5" />
+                  </span>
+                  <h2 className="font-heading text-[clamp(1.3rem,2.2vw,1.65rem)] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink-strong)]">
+                    {t('typeDetail.teamTitle')}
+                  </h2>
+                </div>
+
+                <div
+                  className={`mt-6 grid grid-cols-1 gap-4 ${
+                    teamGroups.length > 2 ? 'md:grid-cols-2 xl:grid-cols-3' : 'md:grid-cols-2'
+                  }`}
+                >
+                  {teamGroups.map((group) => (
+                    <div key={group.title} className="rounded-xl bg-[var(--surface-soft)] p-5">
+                      <h3 className="font-heading text-[13px] font-bold leading-snug text-[var(--ink-strong)]">
+                        {group.title}
+                      </h3>
+                      <div className="mt-3">
+                        <BulletList items={group.items} dotClass="bg-[#7b5ce6]" />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
+          )}
+
+          {/* Famous people */}
+          {(characterExamples.real.length > 0 || characterExamples.fictional.length > 0) && (
+            <section>
+              <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] sm:p-8">
+                <div className="flex items-center gap-3">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#fff5e3] text-[#b37314]">
+                    <Sparkles className="h-5 w-5" />
+                  </span>
+                  <h2 className="font-heading text-[clamp(1.3rem,2.2vw,1.65rem)] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink-strong)]">
+                    {t('typeDetail.famousTitle')}
+                  </h2>
+                </div>
+                <p className="mt-3 text-[12.5px] leading-6 text-[var(--text-muted)]">
+                  {t('chars.editorialNote')}
+                </p>
+
+                <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+                  {(['real', 'fictional'] as const).map(
+                    (kind) =>
+                      characterExamples[kind].length > 0 && (
+                        <div key={kind} className="rounded-xl bg-[var(--surface-soft)] p-5">
+                          <h3 className="font-heading text-[13px] font-bold leading-snug text-[var(--ink-strong)]">
+                            {t(kind === 'real' ? 'typeDetail.famousReal' : 'typeDetail.famousFictional')}
+                          </h3>
+                          <ul className="mt-3 divide-y divide-[var(--surface-border)]">
+                            {characterExamples[kind].map(({ name, category, description }) => (
+                              <li key={`${category}:${name}`} className="py-3.5 first:pt-0 last:pb-0">
+                                <div className="flex flex-wrap items-center gap-2">
+                                  <span className="text-[13px] font-semibold leading-6 text-[var(--ink-strong)]">
+                                    {name}
+                                  </span>
+                                  {kind === 'fictional' && category && (
+                                    <span className="rounded-md border border-[var(--surface-border)] bg-white px-2 py-0.5 text-[10.5px] font-medium leading-4 text-[var(--text-muted)]">
+                                      {category}
+                                    </span>
+                                  )}
+                                </div>
+                                <p className="mt-1.5 text-[12.5px] leading-6 text-[var(--text-muted)]">
+                                  {description}
+                                </p>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      )
+                  )}
+                </div>
+              </div>
+            </section>
+          )}
+
+          {/* Call to action */}
+          <section>
+            <div className="relative overflow-hidden rounded-[28px] bg-[#151312] px-6 py-14 text-center sm:px-10 lg:px-16 lg:py-16">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,_rgba(242,99,57,0.3),_transparent_58%)]"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -left-20 -top-24 h-64 w-64 rounded-full bg-[#f26339]/10 blur-3xl"
+              />
+              <div className="relative mx-auto max-w-2xl">
+                <p className="g-eyebrow text-[#ff9d7f]">Free Test</p>
+                <h2 className="mt-4 font-heading text-[clamp(1.85rem,3.6vw,2.8rem)] font-extrabold leading-[1.15] tracking-[-0.03em] text-white [text-wrap:balance]">
+                  {t('typeDetail.ctaTitle')}
+                </h2>
+                <p className="mx-auto mt-4 max-w-xl text-[14.5px] leading-7 text-white/65">
+                  {t('typeDetail.ctaSubtitle')}
+                </p>
+                <div className="mt-8 flex justify-center">
+                  <Link
+                    href="/diagnostics"
+                    className="group inline-flex items-center gap-2 rounded-xl bg-[var(--brand)] px-6 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[var(--brand-dark)]"
+                  >
+                    {t('typeDetail.ctaButton')}
+                    <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* Related types */}
+          <section>
+            <SectionHeader eyebrow="Keep Exploring" title={t('typeDetail.relatedTitle')} />
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {relatedTypes.map((relatedType) => {
+                const relatedTone = getTypeTone(relatedType.type);
+                return (
+                  <Link
+                    key={relatedType.type}
+                    href={`/type/${relatedType.type.toLowerCase()}`}
+                    className="group flex flex-col rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] transition-all duration-200 hover:-translate-y-1 hover:border-[var(--brand-line)] hover:shadow-[0_20px_40px_-24px_rgba(80,34,12,0.25)]"
+                  >
+                    <div className="flex items-center justify-between gap-3">
+                      <span
+                        className={`flex h-9 min-w-[2.5rem] items-center justify-center rounded-lg px-2 font-heading text-[12px] font-extrabold leading-none ${relatedTone.badge}`}
+                      >
+                        {relatedType.type}
+                      </span>
+                      <ArrowUpRight className="h-4 w-4 text-[#c8beb6] transition-colors duration-200 group-hover:text-[var(--brand)]" />
+                    </div>
+                    <h3 className="mt-5 font-heading text-[17px] font-bold leading-snug tracking-[-0.015em] text-[var(--ink-strong)] transition-colors duration-200 group-hover:text-[var(--brand)]">
+                      {relatedType.name}
+                    </h3>
+                    <p className="mt-2.5 line-clamp-3 flex-1 text-[13px] leading-6 text-[var(--text-muted)]">
+                      {relatedType.desc}
+                    </p>
+                    <span className="mt-5 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-[var(--brand)]">
+                      {t('common.viewDetails')}
+                      <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
+                    </span>
+                  </Link>
+                );
+              })}
+
+              <Link
+                href="/types"
+                className="group flex flex-col items-center justify-center rounded-2xl border border-[var(--brand-line)] bg-[var(--brand-soft)] p-6 text-center transition-all duration-200 hover:-translate-y-1 hover:border-[var(--brand)]"
+              >
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white text-[var(--brand)] shadow-[0_1px_2px_rgba(21,19,18,0.06)]">
+                  <Users className="h-5 w-5" />
+                </span>
+                <h3 className="mt-4 font-heading text-[17px] font-bold leading-snug text-[var(--ink-strong)]">
+                  {t('common.allTypes')}
+                </h3>
+                <p className="mt-2 text-[12.5px] leading-6 text-[var(--text-muted)]">
+                  {t('typeDetail.relatedAllDesc')}
+                </p>
+                <span className="mt-4 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-[var(--brand)]">
+                  {t('common.viewAll')}
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
+                </span>
+              </Link>
+            </div>
+          </section>
+
+          {/* Related blogs */}
+          {safeRelatedBlogs.length > 0 && (
+            <section>
+              <SectionHeader eyebrow="Journal" title={t('typeDetail.relatedBlogsTitle')} />
+              <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+                {safeRelatedBlogs.map((post) => (
+                  <article
+                    key={post.id}
+                    className="group flex flex-col rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] transition-all duration-200 hover:-translate-y-1 hover:border-[var(--brand-line)] hover:shadow-[0_20px_40px_-24px_rgba(80,34,12,0.22)]"
+                  >
+                    <div className="flex items-center justify-between gap-3">
+                      <div className="flex flex-wrap gap-1.5">
+                        {post.tags.slice(0, 2).map((tag) => (
+                          <span
+                            key={tag}
+                            className="rounded-md bg-[var(--brand-soft)] px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.03em] text-[var(--brand-dark)]"
+                          >
+                            #{tag}
+                          </span>
+                        ))}
+                      </div>
+                      <time
+                        dateTime={post.publishDate}
+                        className="shrink-0 text-[11px] leading-none text-[var(--text-muted)]"
+                      >
+                        {formatDate(post.publishDate)}
+                      </time>
+                    </div>
+
+                    <h3 className="mt-5 font-heading text-[16px] font-bold leading-[1.45] tracking-[-0.015em] text-[var(--ink-strong)]">
+                      <Link
+                        href={`/blog/${post.id}`}
+                        className="line-clamp-3 transition-colors duration-200 group-hover:text-[var(--brand)]"
+                      >
+                        {post.title}
+                      </Link>
+                    </h3>
+                    <p className="mt-3 line-clamp-3 text-[13px] leading-6 text-[var(--text-muted)]">
+                      {post.excerpt}
+                    </p>
+
+                    <div className="mt-auto flex items-center justify-between gap-3 pt-6">
+                      <span className="text-[11px] text-[var(--text-muted)]">
+                        {t('common.minutesRead', { count: post.readTime })}
+                      </span>
+                      <Link
+                        href={`/blog/${post.id}`}
+                        aria-label={`${t('blog.readMore')} · ${post.title}`}
+                        className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[var(--surface-soft)] text-[var(--ink-strong)] transition-colors duration-200 group-hover:bg-[var(--brand)] group-hover:text-white"
+                      >
+                        <ArrowUpRight className="h-4 w-4" />
+                      </Link>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </section>
+          )}
+        </div>
       </div>
     </div>
   );
