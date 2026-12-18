@@ -23,9 +23,14 @@ const Footer = () => {
       { label: t('footer.stats.career'), path: '/statistics#career-stats' },
     ],
     [t('footer.entertainment')]: [
-      { label: t('footer.entertainment.anime'), path: '/characters#character-grid' },
-      { label: t('footer.entertainment.onepiece'), path: '/characters?series=one-piece#character-grid' },
-      { label: t('footer.entertainment.haikyuu'), path: '/characters?series=haikyuu#character-grid' },
+      { label: t('footer.entertainment.overview'), path: '/characters#character-grid' },
+      { label: t('footer.entertainment.people'), path: '/characters?series=public-figures#character-grid' },
+      ...(locale === 'ja'
+        ? [
+            { label: t('footer.entertainment.onepiece'), path: '/characters?series=one-piece#character-grid' },
+            { label: t('footer.entertainment.haikyuu'), path: '/characters?series=haikyuu#character-grid' },
+          ]
+        : []),
     ],
   };
 

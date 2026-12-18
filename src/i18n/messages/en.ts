@@ -60,7 +60,8 @@ export const en: Record<keyof JaMessages, string> = {
   'footer.stats.ranking': 'Type Popularity Ranking',
   'footer.stats.career': 'Careers by Type',
   'footer.entertainment': 'Entertainment & Characters',
-  'footer.entertainment.anime': 'Anime Character MBTI',
+  'footer.entertainment.overview': 'Characters & Public Figures',
+  'footer.entertainment.people': 'U.S. Public Figures',
   'footer.entertainment.onepiece': 'One Piece MBTI',
   'footer.entertainment.haikyuu': 'Haikyuu!! MBTI',
   'footer.feature.types': '16-Type Analysis',
@@ -94,9 +95,8 @@ export const en: Record<keyof JaMessages, string> = {
   'home.feature.statisticsTitle': 'Population Statistics',
   'home.feature.statisticsDesc':
     'Up-to-date rankings and statistics on the most common MBTI types in the US and worldwide.',
-  'home.feature.charactersTitle': 'Character Analysis',
-  'home.feature.charactersDesc':
-    'MBTI profiles of popular anime and manga characters. Discover what makes your favorites tick.',
+  'home.feature.charactersTitle': 'Characters & Public Figures',
+  'home.feature.charactersDesc': 'Explore the 16 MBTI types through familiar U.S. characters and public figures.',
   'home.feature.learnMore': 'Learn More',
   'home.popularTitle': 'Most Common MBTI Types in the US',
   'home.popularSubtitle': 'Personality type distribution based on statistical data',
@@ -340,19 +340,17 @@ export const en: Record<keyof JaMessages, string> = {
   'stats.ctaButton': 'Start the Test',
 
   // Characters
-  'chars.seoTitle': 'Character MBTI Analysis - Anime and Celebrity Personality Types',
-  'chars.seoDescription':
-    'Explore the MBTI types of popular anime characters and celebrities, with clear explanations of their traits and trends by series.',
-  'chars.title': 'Character MBTI Analysis',
-  'chars.subtitle1':
-    'MBTI profiles of characters from popular anime and manga, plus celebrities.',
-  'chars.subtitle2':
-    'Understand your favorite characters on a deeper level and see how you match up.',
+  'chars.seoTitle': 'Character & Celebrity MBTI: U.S. Examples',
+  'chars.seoDescription': 'Explore all 16 MBTI types through characters from U.S. film, television, animation and comics, alongside familiar American public figures.',
+  'chars.title': 'Character & Public Figure MBTI',
+  'chars.subtitle1': 'Explore the 16 types through American public figures and characters from film, TV, animation and comics.',
+  'chars.subtitle2': 'Search by name, work or MBTI type.',
+  'chars.editorialNote': 'Types are editorial interpretations of fictional portrayals or public personas, not verified results or personal disclosures.',
   'chars.allSeries': 'All',
-  'chars.filterSeries': 'Filter by Series',
-  'chars.searchPlaceholder': 'Search by character name or MBTI type...',
+  'chars.filterSeries': 'Filter by category',
+  'chars.searchPlaceholder': 'Search by name, work or MBTI type…',
   'chars.resultCount': '{count} characters',
-  'chars.noResults': 'No characters match your filters.',
+  'chars.noResults': 'No entries match your filters.',
   'chars.typeLabel': 'MBTI Type',
   'chars.ctaTitle': 'Want to Know Your Own MBTI Type?',
   'chars.ctaSubtitle':
@@ -591,23 +589,20 @@ export const en: Record<keyof JaMessages, string> = {
     'The leading Sentinel type in the US (4.7%), dedicated, reliable, and skilled at building stable communities.',
 
   // Characters (additional)
-  'chars.popularSeries': 'Popular Series',
-  'chars.charactersCount': '{count} characters',
-  'chars.distributionTitle': 'Character MBTI Distribution',
-  'chars.insightsTitle': 'Key Takeaways from the Character Analysis',
-  'chars.insight1Title': 'Protagonist Types',
-  'chars.insight1Desc':
-    'ENFJ and ENFP are especially common, bringing charisma and idealism that draw people in.',
-  'chars.insight2Title': 'The Appeal of Variety',
-  'chars.insight2Desc':
-    'A wide range of MBTI types adds depth to the story and creates moments that readers and viewers can relate to.',
-  'chars.insight3Title': 'Stories of Growth',
-  'chars.insight3Desc':
-    'Each character’s MBTI traits are closely tied to their growth, creating a rich, layered narrative.',
-  'chars.ctaTitle2': 'How Compatible Are You With Your Favorite Character?',
-  'chars.ctaSubtitle2':
-    'Discover your MBTI type and check your compatibility with the characters you love. You might learn something new!',
-  'chars.ctaButton2': 'Check Compatibility',
+  'chars.popularSeries': 'Browse by Category',
+  'chars.charactersCount': '{count} entries',
+  'chars.distributionTitle': 'Featured Examples by MBTI Type',
+  'chars.distributionNote': 'These counts cover only the examples on this page. Entries with more than one suggested type count toward each type.',
+  'chars.insightsTitle': 'How to Read the Types',
+  'chars.insight1Title': 'Look at Choices',
+  'chars.insight1Desc': 'Two people with the same suggested type can act differently depending on what matters to them and what the situation calls for.',
+  'chars.insight2Title': 'Portrayals Can Vary',
+  'chars.insight2Desc': 'Different adaptations or stages of a story can bring out different sides of the same character.',
+  'chars.insight3Title': 'Public Personas Have Limits',
+  'chars.insight3Desc': 'Interviews and public work offer a partial picture, not a complete account of someone’s personality.',
+  'chars.ctaTitle2': 'What’s Your MBTI Type?',
+  'chars.ctaSubtitle2': 'Take the free test to reflect on your own preferences and habits.',
+  'chars.ctaButton2': 'Take the Free Test',
 
   // Careers (additional)
   'careers.typeOverviewTitle': 'Explore Career Trends by MBTI Type',

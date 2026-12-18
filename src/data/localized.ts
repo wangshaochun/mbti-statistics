@@ -235,13 +235,26 @@ export function getTypeDescriptions(locale: Locale): Record<string, TypeDesc> {
 }
 
 export function getCharacterSeries(locale: Locale): CharacterSeries[] {
-  const overrides = characterSeriesOverrides[locale];
-  return overrides && overrides.length > 0 ? overrides : characterSeriesJa;
+  return characterSeriesOverrides[locale];
 }
 
 export function getCharacters(locale: Locale): CharacterItem[] {
-  const overrides = charactersOverrides[locale];
-  return overrides && overrides.length > 0 ? overrides : charactersJa;
+  return charactersOverrides[locale];
+}
+
+type CharacterExample = Pick<CharacterItem, 'name' | 'description'> & { category: string };
+
+export function getCharacterExamples(type: string, locale: Locale) {
+  const seriesByKey = new Map(getCharacterSeries(locale).map((series) => [series.key, series]));
+  const examples = { real: [] as CharacterExample[], fictional: [] as CharacterExample[] };
+  const code = type.toUpperCase();
+  for (const { name, description, seriesKey, type: characterType } of getCharacters(locale)) {
+    if (!characterType.split('/').some((candidate) => candidate.trim() === code)) continue;
+    const series = seriesByKey.get(seriesKey);
+    if (!series) continue;
+    examples[series.kind === 'real' ? 'real' : 'fictional'].push({ name, description, category: series.label });
+  }
+  return examples;
 }
 
 export function getCareerStats(locale: Locale): CareerStat[] {

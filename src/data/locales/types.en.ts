@@ -60,10 +60,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       collaborationTips: ['Make members’ workload visible and avoid overburdening them', 'Manage progress objectively based on data', 'Model taking rest yourself'],
       leadershipNotes: ['An inspirational leader who engages others through empathy and vision', 'Protecting boundaries while sharing responsibility leads to long-term success']
     },
-    famousPeople: {
-      real: ['Barack Obama', 'Oprah Winfrey', 'Ariana Grande'],
-      fictional: ['Hermione Granger from "Harry Potter"', 'Hange Zoë from "Attack on Titan"', 'Naruto Uzumaki from "Naruto"']
-    },
     subtypes: {
       assertive: 'ENFJ-A (Assertive): Relatively stable and highly resistant to pressure. They are confident in their abilities and tend to stay calm even in stressful situations. They provide a sense of stability when leading and can give those around them peace of mind.',
       turbulent: 'ENFJ-T (Turbulent): A "turbulent" type with high neuroticism who is easily affected by criticism. They are prone to stress and negative thinking. They may worry excessively about others’ evaluations, and their self-esteem can fluctuate sharply. Emotional care is important.'
@@ -130,10 +126,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       collaborationTips: ['Hold regular progress reviews and update hypotheses', 'Pair with an executor to balance speed and accuracy', 'Document decisions to maintain transparency'],
       leadershipNotes: ['A leader who directs the team with quiet influence', 'Clarify success criteria and allocate tasks using individual strengths']
     },
-    famousPeople: {
-      real: ['Angela Merkel', 'Marie Curie', 'Elon Musk'],
-      fictional: ['Light Yagami from "Death Note"', 'Lelouch Lamperouge from "Code Geass"', 'Severus Snape from "Harry Potter"']
-    },
   jpPercentage: 3.69,
   globalPercentage: 2,
   percentage: '3.69%'
@@ -179,10 +171,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       preferredRoles: ['Conceptual design and theoretical validation', 'Building data models and algorithms', 'Formulating hypotheses for problem-solving'],
       collaborationTips: ['Develop the habit of documenting and sharing ideas', 'Pair with an executor to confirm deadlines', 'Agree on the goal of a discussion at the outset'],
       leadershipNotes: ['Intellectual leadership that supports the team with expertise', 'Produces creative solutions when given a flexible environment']
-    },
-    famousPeople: {
-      real: ['Albert Einstein', 'Larry Page', 'Shinya Yamanaka'],
-      fictional: ['L from "Death Note"', 'Sherlock Holmes from "Sherlock Holmes"', 'Rintaro Okabe from "Steins;Gate"']
     },
   jpPercentage: 7.19,
   globalPercentage: 3,
@@ -230,10 +218,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       preferredRoles: ['Formulating business strategy', 'Driving and managing large-scale projects', 'Optimizing organizational structure'],
       collaborationTips: ['Define success metrics and set shared goals', 'Assign roles based on members’ strengths', 'Hold regular review and retrospective sessions'],
       leadershipNotes: ['A charismatic leader who drives the team with high standards', 'Delivers results through rapid decisions and execution, but rest planning is key']
-    },
-    famousPeople: {
-      real: ['Margaret Thatcher', 'Steve Jobs', 'Masayoshi Son'],
-      fictional: ['Erwin Smith from "Attack on Titan"', 'Darth Vader from "Star Wars"', 'Char Aznable from "Mobile Suit Gundam"']
     },
     subtypes: {
       assertive: 'ENTJ-A (Assertive): A confident type. Because there is a risk of overconfidence and an inability to listen openly to others, it is important never to forget a humble attitude toward learning. They have high stress tolerance and stable self-evaluation.',
@@ -284,10 +268,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       preferredRoles: ['Creating new businesses and ideas', 'Proposing alternatives to problems', 'Networking and negotiating with external parties'],
       collaborationTips: ['Clarify the decision-making process and settle on an outcome', 'Partner with a member who excels at ongoing management', 'Have someone follow up on minutes and next actions'],
       leadershipNotes: ['A catalyst-type leader who draws out the team’s creativity', 'Collaborating with a supporting role stabilizes finalizing direction']
-    },
-    famousPeople: {
-      real: ['Thomas Edison', 'Richard Branson', 'Takafumi Horie'],
-      fictional: ['Tony Stark from "Iron Man"', 'Usopp from "One Piece"', 'Bulma from "Dragon Ball"']
     },
   jpPercentage: 5.18,
   globalPercentage: 3,
@@ -351,10 +331,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       preferredRoles: ['Proposing and driving new initiatives', 'Community building and event management', 'Brand storytelling'],
       collaborationTips: ['Team up with a member good at task management', 'Set midpoint reviews to confirm direction', 'Prototype high-energy ideas early'],
       leadershipNotes: ['A leader who lifts team morale with emotion and vision', 'Leaving margin in your own schedule increases staying power']
-    },
-    famousPeople: {
-      real: ['Robin Williams', 'Will Smith', 'Kyary Pamyu Pamyu'],
-      fictional: ['The Little Prince from "The Little Prince"', 'Spider-Man (Peter Parker) from "Marvel"', 'Sanji from "One Piece"']
     },
     subtypes: {
       assertive: 'ENFP-A (Assertive): A confident type. They are highly resistant to stress and tend to maintain an optimistic outlook. They are confident in their values and less swayed by others’ opinions. They can sustain stable energy in creative activities.',
@@ -423,10 +399,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       collaborationTips: ['Visualize tasks in a shared note and check progress', 'Combine a follow-up role with an execution role to complement results', 'Set aside time to regularly reconfirm the meaning of the mission'],
       leadershipNotes: ['A servant leader who organizes situations with quiet passion', 'Give deep feedback after building trust']
     },
-    famousPeople: {
-      real: ['Audrey Hepburn', 'Martin Luther King Jr.', 'Hayao Miyazaki'],
-      fictional: ['Gandalf from "The Lord of the Rings"', 'Albus Dumbledore from "Harry Potter"', 'Armin Arlert from "Attack on Titan"']
-    },
     subtypes: {
       assertive: 'INFJ-A (Assertive): Confident, highly resistant to stress, and able to behave in a relaxed manner. They actively cope with stress and excel in leadership and communication. They remain confident under pressure and can give those around them peace of mind.',
       turbulent: 'INFJ-T (Turbulent): Sensitive to stressors, expressing deep introspection and a longing for meaning. Under stress they tend to process things internally, are easily concerned about others’ evaluations, and feel stress readily. They may doubt their own abilities and need more self-affirmation.'
@@ -493,10 +465,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       collaborationTips: ['Explain changes in advance and introduce them gradually', 'Share success stories to increase reassurance', 'Visualize results to maintain motivation'],
       leadershipNotes: ['A stable leader who supports team trust through steady operation', 'Protects quality with clear rules and procedures']
     },
-    famousPeople: {
-      real: ['George Washington', 'Jeff Bezos', 'Konosuke Matsushita'],
-      fictional: ['Mikasa Ackerman from "Attack on Titan"', 'Giyu Tomioka from "Demon Slayer"', 'Juzo Megure from "Detective Conan"']
-    },
   jpPercentage: 3.57,
   globalPercentage: 13,
   percentage: '3.57%'
@@ -560,10 +528,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       collaborationTips: ['Clearly share task priorities', 'Create a culture where help can be requested without overexertion', 'Visualize results and express gratitude', 'Find fulfillment in supporting the leader', 'Strive for harmony-oriented team management'],
       leadershipNotes: ['A leader who maintains the team’s reassurance through quiet support', 'Supports stable operation with attention to detail', 'Pairs well with ENTJ, ENFJ, and INFJ types', 'Finds value in supporting leaders behind the scenes']
     },
-    famousPeople: {
-      real: ['Taylor Swift', 'Kate Middleton', 'Yui Aragaki'],
-      fictional: ['Tony Tony Chopper from "One Piece"', 'Molly Weasley from "Harry Potter"', 'Satsuki Kusakabe from "My Neighbor Totoro"']
-    },
     subtypes: {
       assertive: 'ISFJ-A (Assertive): Confident in their abilities and judgment, with emotional stability. They do not place much importance on others’ approval, often act according to their own standards, and can adapt flexibly to change and new environments. They can also tell others what they believe is good for them.',
       turbulent: 'ISFJ-T (Turbulent): Sensitive to emotional fluctuations and often prone to anxiety and worry. Because they fundamentally prioritize others, they are always attentive to those around them. They are sensitive to change and easily feel anxious about new environments and unknown situations. They are also modest and cautious in asserting themselves.'
@@ -615,10 +579,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       collaborationTips: ['Visualize tasks and clarify areas of responsibility', 'Understand members’ strengths and assign the right people to the right roles', 'Regularly provide a space for flexible exchange of views'],
       leadershipNotes: ['An authority-type leader who drives the team with high execution ability', 'Balancing results and people builds long-term trust']
     },
-    famousPeople: {
-      real: ['Michelle Obama', 'Marie Kondo', 'Yoko Shibata'],
-      fictional: ['Roy Mustang from "Fullmetal Alchemist"', 'Kento Nanami from "Jujutsu Kaisen"', 'Piccolo from "Dragon Ball"']
-    },
     subtypes: {
       assertive: 'ESTJ-A (Assertive): Full of confidence, with conviction in their abilities and judgment. They are highly resistant to pressure and provide stability when leading. With fewer emotional ups and downs, they can deliver consistent performance.',
       turbulent: 'ESTJ-T (Turbulent): Strongly perfectionistic and self-conscious. They are prone to stress and tend to fear failure. They may care too much about others’ evaluations, and their self-esteem can fluctuate. Balanced leadership is important.'
@@ -669,10 +629,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       collaborationTips: ['Clarify expected roles to provide reassurance', 'Visualize results and contributions and express gratitude', 'Regularly set aside time for casual conversation and care'],
       leadershipNotes: ['A support-oriented leader who values relationships and lifts team morale', 'Earns trust through fair consideration and practical ability']
     },
-    famousPeople: {
-      real: ['Jennifer Lopez', 'Ed Sheeran', 'Yumiko Udo'],
-      fictional: ['Sonoko Suzuki from "Detective Conan"', 'Shizuka from "Doraemon"', 'Historia Reiss from "Attack on Titan"']
-    },
   jpPercentage: 6.75,
   globalPercentage: 12,
   percentage: '6.75%'
@@ -718,10 +674,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       preferredRoles: ['Rapid troubleshooting', 'On-site technical support', 'Prototype validation'],
       collaborationTips: ['Set up a way to share results and show progress', 'Keep rules to a minimum and preserve flexibility', 'Assign tasks with visible outcomes'],
       leadershipNotes: ['A hands-on leader who is relied on for practical matters', 'Excels in environments where they can act freely in normal times']
-    },
-    famousPeople: {
-      real: ['Bear Grylls', 'Clint Eastwood', 'Issey Takahashi'],
-      fictional: ['Shuichi Akai from "Detective Conan"', 'Batou from "Ghost in the Shell"', 'Dominic Toretto from "The Fast and the Furious"']
     },
   jpPercentage: 2.87,
   globalPercentage: 5,
@@ -769,10 +721,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       preferredRoles: ['Creative expression and design', 'Care and support work', 'Fine-tuned on-site coordination'],
       collaborationTips: ['Secure quiet work time', 'Pair affirmation with improvement suggestions in feedback', 'Share goals and deadlines and check in at short intervals'],
       leadershipNotes: ['A support-oriented leader who supports from behind', 'Strong at flexible coordination while preserving harmony']
-    },
-    famousPeople: {
-      real: ['Audrey Hepburn', 'Hikaru Utada', 'Michael Jackson'],
-      fictional: ['Mei from "My Neighbor Totoro"', 'Belle from "Beauty and the Beast"', 'Mitsuri Kanroji from "Demon Slayer"']
     },
     subtypes: {
       assertive: 'ISFP-A (Assertive): Low in neuroticism and not easily stressed. They maintain a relatively stable emotional state and are fairly resilient to denial and criticism. They can express their sensitivity confidently and engage in stable creative activity.',
@@ -825,10 +773,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       collaborationTips: ['Divide roles with a member who can manage progress', 'Set aside time for risk assessment', 'Regularly review results and issues'],
       leadershipNotes: ['An execution-oriented leader who leads from the front by example', 'Combining momentum with reflection is effective']
     },
-    famousPeople: {
-      real: ['Bruce Lee', 'Takaaki Ishibashi', 'Cristiano Ronaldo'],
-      fictional: ['Kagura from "Gintama"', 'Might Guy from "Naruto"', 'Portgas D. Ace from "One Piece"']
-    },
     subtypes: {
       assertive: 'ESTP-A (Assertive): Confident in their abilities and capable of decisive decision-making. They respond calmly to stress and can behave in a relaxed manner. They readily exercise leadership and can act confidently even in difficult situations.',
       turbulent: 'ESTP-T (Turbulent): Prone to feelings of inferiority and needs more time to make decisions. They easily feel anxiety and agitation and tend to care about others’ opinions. They are avoidance-oriented and need training to build stress tolerance.'
@@ -878,10 +822,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       preferredRoles: ['Center of events and customer service', 'Team mood-maker', 'Presentations and public relations'],
       collaborationTips: ['Make task deadlines easy to see', 'Share success stories to maintain motivation', 'Be mindful of health management and break times together'],
       leadershipNotes: ['An entertainment-style leader who lifts the mood and connects it to results', 'Complement planning by drawing on support from those around them']
-    },
-    famousPeople: {
-      real: ['Britney Spears', 'Dwayne Johnson', 'Rino Sashihara'],
-      fictional: ['Monkey D. Luffy from "One Piece"', 'Rapunzel from "Tangled"', 'Shoyo Hinata from "Haikyu!!"']
     },
   jpPercentage: 6.01,
   globalPercentage: 7,
@@ -945,10 +885,6 @@ export const typeDataEn: Record<string, TypeInfo> = {
       preferredRoles: ['Roles where they can work independently', 'Guardian of values', 'Advisor to team members'],
       collaborationTips: ['Give them freedom and discretion', 'Avoid conflict or criticism in public settings', 'Respect personal values and contributions'],
       leadershipNotes: ['Lead by example and inspire others', 'Consider both task achievement and members’ feelings', 'Build a highly loyal team']
-    },
-    famousPeople: {
-      real: ['John Lennon', 'Hayao Miyazaki', 'J. K. Rowling'],
-      fictional: ['Frodo Baggins from "The Lord of the Rings"', 'Chihiro from "Spirited Away"', 'Armin Arlert from "Attack on Titan"', 'Amélie from "Amélie"']
     },
     jpPercentage: 16.44,
     globalPercentage: 4,

@@ -6,7 +6,7 @@ import seoConfig from '../../config/seo.config';
 import Link from 'next/link';
 import { ArrowLeft, Users, Heart, Briefcase, Star, HeartHandshake, AlertTriangle, MessageCircle, Sparkles, Newspaper } from 'lucide-react';
 import { allTypes, TypeInfo } from '../../data/types';
-import { getTypeData, getTypeInfo } from '../../data/localized';
+import { getCharacterExamples, getTypeData } from '../../data/localized';
 import { locales, normalizeLocale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 import type { BlogPostMeta } from '../../lib/blog';
@@ -18,9 +18,10 @@ type TypeDetailProps = {
   data: TypeInfo | null;
   relatedBlogs: BlogPostMeta[];
   relatedTypes: RelatedType[];
+  characterExamples: ReturnType<typeof getCharacterExamples>;
 };
 
-export default function TypeDetailPage({ type, data, relatedBlogs, relatedTypes }: TypeDetailProps) {
+export default function TypeDetailPage({ type, data, relatedBlogs, relatedTypes, characterExamples }: TypeDetailProps) {
   const { t, formatDate, localePath } = useI18n();
   const upperType = type ? type.toUpperCase() : undefined;
   const currentType = data;
@@ -532,38 +533,33 @@ export default function TypeDetailPage({ type, data, relatedBlogs, relatedTypes 
         )}
 
         {/* Famous People */}
-        {currentType.famousPeople && (
+        {(characterExamples.real.length > 0 || characterExamples.fictional.length > 0) && (
           <div className="mb-12">
             <div className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
               <h2 className="text-2xl font-bold text-gray-900 mb-4 flex items-center">
                 <Sparkles className="w-6 h-6 mr-3 text-yellow-500" />
                 {t('typeDetail.famousTitle')}
               </h2>
+              <p className="text-sm text-gray-600 mb-5">{t('chars.editorialNote')}</p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {currentType.famousPeople.real && currentType.famousPeople.real.length > 0 && (
-                  <div>
-                    <h3 className="text-lg font-semibold text-gray-800 mb-2">{t('typeDetail.famousReal')}</h3>
-                    <div className="flex flex-wrap gap-2">
-                      {currentType.famousPeople.real.map((person, idx) => (
-                        <span key={idx} className="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm">
-                          {person}
-                        </span>
-                      ))}
+                {(['real', 'fictional'] as const).map((kind) => (
+                  characterExamples[kind].length > 0 && (
+                    <div key={kind}>
+                      <h3 className="text-lg font-semibold text-gray-800 mb-2">
+                        {t(kind === 'real' ? 'typeDetail.famousReal' : 'typeDetail.famousFictional')}
+                      </h3>
+                      <ul className="space-y-2">
+                        {characterExamples[kind].map(({ name, category, description }) => (
+                          <li key={`${category}:${name}`} className="rounded-xl bg-gray-50 px-3 py-2 text-sm">
+                            <span className="font-semibold text-gray-900">{name}</span>
+                            {kind === 'fictional' && <span className="ms-2 text-xs text-gray-500">{category}</span>}
+                            <p className="text-gray-600">{description}</p>
+                          </li>
+                        ))}
+                      </ul>
                     </div>
-                  </div>
-                )}
-                {currentType.famousPeople.fictional && currentType.famousPeople.fictional.length > 0 && (
-                  <div>
-                    <h3 className="text-lg font-semibold text-gray-800 mb-2">{t('typeDetail.famousFictional')}</h3>
-                    <div className="flex flex-wrap gap-2">
-                      {currentType.famousPeople.fictional.map((person, idx) => (
-                        <span key={idx} className="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm">
-                          {person}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                )}
+                  )
+                ))}
               </div>
             </div>
           </div>
@@ -679,7 +675,8 @@ export async function getStaticProps({ params, locale }: { params: { type: strin
   const activeLocale = normalizeLocale(locale);
   const key = params.type.toUpperCase();
   const localizedTypes = getTypeData(activeLocale);
-  const data: TypeInfo | null = getTypeInfo(params.type, activeLocale) ?? null;
+  const data = localizedTypes[key] ?? null;
+  const characterExamples = getCharacterExamples(key, activeLocale);
   const { getAllBlogMetas } = await import('../../lib/blog');
   const relatedBlogs = getAllBlogMetas(activeLocale)
     .filter((post) => post.tags.some((tag) => tag.toUpperCase() === key))
@@ -701,5 +698,5 @@ export async function getStaticProps({ params, locale }: { params: { type: strin
       color: palette[type] ?? 'bg-gray-500',
     }));
 
-  return { props: { type: params.type, data, relatedBlogs, relatedTypes } };
+  return { props: { type: params.type, data, relatedBlogs, relatedTypes, characterExamples } };
 }

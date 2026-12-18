@@ -60,10 +60,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       collaborationTips: ['让成员的工作负荷可视化，避免让大家超负荷', '基于数据客观地管理进度', '以身作则，让成员看到自己也会休息'],
       leadershipNotes: ['以共情与愿景带动周围人的鼓舞型领导者', '在守住边界的同时分担责任，才能带来长期成功']
     },
-    famousPeople: {
-      real: ['贝拉克·奥巴马', '奥普拉·温弗瑞', '爱莉安娜·格兰德'],
-      fictional: ['《哈利·波特》的赫敏·格兰杰', '《进击的巨人》的韩吉·佐耶', '《火影忍者》的漩涡鸣人']
-    },
     subtypes: {
       assertive: 'ENFJ-A（自信型）：相对稳定，抗压能力较强。对自己的能力有信心，在压力情境下也容易保持冷静。发挥领导力时沉稳可靠，能给周围人带来安全感。',
       turbulent: 'ENFJ-T（动荡型）：神经质水平较高，容易受批评影响，属于“动荡型”。容易感到压力，也容易陷入消极思维。过度在意他人的评价，自我价值感波动较大。情绪上的关怀十分重要。'
@@ -130,10 +126,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       collaborationTips: ['定期进行进度复盘并更新假设', '与执行负责人搭档，兼顾速度与精度', '将决定事项文档化，保持透明'],
       leadershipNotes: ['以沉静的影响力校准团队方向的领导者', '明确成果标准，并根据个人优势分配任务']
     },
-    famousPeople: {
-      real: ['安格拉·默克尔', '玛丽·居里', '埃隆·马斯克'],
-      fictional: ['《死亡笔记》的夜神月', '《叛逆的鲁路修》的鲁路修·兰佩路基', '《哈利·波特》的西弗勒斯·斯内普']
-    },
     jpPercentage: 3.69,
     globalPercentage: 2,
     percentage: '3.69%'
@@ -179,10 +171,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       preferredRoles: ['概念设计与理论验证', '数据模型与算法构建', '拟定解决问题的假设'],
       collaborationTips: ['养成把想法写成文档并分享的习惯', '与执行负责人搭档，确认截止时间', '讨论开始时先就目标达成一致'],
       leadershipNotes: ['以专业能力支撑团队的智力型领导', '在灵活的环境中更能得出创造性方案']
-    },
-    famousPeople: {
-      real: ['阿尔伯特·爱因斯坦', '拉里·佩奇', '山中伸弥'],
-      fictional: ['《死亡笔记》的L', '《福尔摩斯探案集》的夏洛克·福尔摩斯', '《命运石之门》的冈部伦太郎']
     },
     jpPercentage: 7.19,
     globalPercentage: 3,
@@ -230,10 +218,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       preferredRoles: ['制定商业战略', '大型项目的推进与管理', '优化组织结构'],
       collaborationTips: ['明确成果指标，设定共同目标', '根据成员擅长的领域分配角色', '定期安排评审与复盘'],
       leadershipNotes: ['以高标准带领团队的魅力型领导者', '以迅速决策与执行取得成果，但合理安排休息是关键']
-    },
-    famousPeople: {
-      real: ['玛格丽特·撒切尔', '史蒂夫·乔布斯', '孙正义'],
-      fictional: ['《进击的巨人》的埃尔文·史密斯', '《星球大战》的达斯·维达', '《机动战士高达》的夏亚·阿兹纳布尔']
     },
     subtypes: {
       assertive: 'ENTJ-A（自信型）：充满自信的类型。但自信过头时可能听不进他人意见，因此始终不忘谦虚学习的态度很重要。抗压能力强，自我评价也稳定。',
@@ -284,10 +268,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       preferredRoles: ['新业务与创意产出', '针对课题提出替代方案', '对外建立人脉与谈判'],
       collaborationTips: ['明确决策流程，确定最终方案', '与擅长持续管理的成员搭档', '由某人跟进会议纪要与后续行动'],
       leadershipNotes: ['激发团队创造力的催化型领导者', '最终确定方向时与支持型角色配合会更稳妥']
-    },
-    famousPeople: {
-      real: ['托马斯·爱迪生', '理查德·布兰森', '堀江贵文'],
-      fictional: ['《钢铁侠》的托尼·斯塔克', '《海贼王》的乌索普', '《龙珠》的布尔玛']
     },
     jpPercentage: 5.18,
     globalPercentage: 3,
@@ -351,10 +331,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       preferredRoles: ['提出并推动新企划', '建设社群与运营活动', '品牌故事讲述'],
       collaborationTips: ['与擅长任务管理的成员搭档', '设置中期评审以确认方向', '热情高涨的想法尽早做成原型'],
       leadershipNotes: ['以情感与愿景提升团队士气的领导者', '给自己的日程留出余地，持久力会更强']
-    },
-    famousPeople: {
-      real: ['罗宾·威廉姆斯', '威尔·史密斯', '凯莉·葩缪葩缪'],
-      fictional: ['《小王子》的小王子', '漫威的蜘蛛侠（彼得·帕克）', '《海贼王》的山治']
     },
     subtypes: {
       assertive: 'ENFP-A（自信型）：充满自信的类型。抗压能力较强，容易保持乐观姿态。确信自己的价值观，不易被周围意见左右。在创造性活动中能发挥稳定的能量。',
@@ -423,10 +399,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       collaborationTips: ['用共享笔记让任务可视化并确认进度', '让跟进者与执行者搭档，互补成果', '定期安排重温使命意义的时间'],
       leadershipNotes: ['以沉静的热情理顺局面的服务型领导者', '在建立信任关系后进行深度反馈']
     },
-    famousPeople: {
-      real: ['奥黛丽·赫本', '马丁·路德·金', '宫崎骏'],
-      fictional: ['《指环王》的甘道夫', '《哈利·波特》的阿不思·邓布利多', '《进击的巨人》的阿尔敏·阿诺德']
-    },
     subtypes: {
       assertive: 'INFJ-A（自信型）：充满自信，抗压能力较强，举止从容放松。能积极主动地应对压力，领导力与沟通能力出色。面对压力也保持自信，能给周围人带来安全感。',
       turbulent: 'INFJ-T（谨慎型）：对压力源敏感，表现出深刻内省与对意义的渴求。压力下倾向于在内心消化，容易在意他人评价，也容易感到压力。有时会怀疑自己的能力，需要更多的自我认可。'
@@ -493,10 +465,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       collaborationTips: ['变更点事先说明，分阶段引入', '分享成功案例，提升安全感', '让成果可视化以维持动力'],
       leadershipNotes: ['以稳健运营支撑团队信赖的稳定型领导者', '以明确的规则与流程守护质量']
     },
-    famousPeople: {
-      real: ['乔治·华盛顿', '杰夫·贝索斯', '松下幸之助'],
-      fictional: ['《进击的巨人》的三笠·阿克曼', '《鬼灭之刃》的富冈义勇', '《名侦探柯南》的目暮十三']
-    },
     jpPercentage: 3.57,
     globalPercentage: 13,
     percentage: '3.57%'
@@ -560,10 +528,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       collaborationTips: ['明确共享任务优先级', '营造不勉强、能主动求助的文化', '让成果可视化并表达感谢', '通过支持领导者获得成就感', '以和谐为重来运营团队'],
       leadershipNotes: ['以安静的支持维持团队安全感的领导者', '以对细节的关照支撑稳定运营', '与ENTJ、ENFJ、INFJ类型契合度高', '在背后支持领导者时最能体现自身价值']
     },
-    famousPeople: {
-      real: ['泰勒·斯威夫特', '凯特·米德尔顿', '新垣结衣'],
-      fictional: ['《海贼王》的托尼托尼·乔巴', '《哈利·波特》的莫丽·韦斯莱', '《龙猫》的草壁皋月']
-    },
     subtypes: {
       assertive: 'ISFJ-A（自信型）：对自己的能力与判断有信心，情绪稳定。不太看重他人的认可，多半按自己的标准行动，也能灵活应对变化与新环境。此外，还能把自己认为对对方好的事情表达出来。',
       turbulent: 'ISFJ-T（动荡型）：对情绪波动敏感，常感到不安与担忧。本质上习惯以他人为先，因此总是留意周围。对变化敏感，面对新环境与未知状况容易不安。同时也是含蓄谨慎、不张扬的类型。'
@@ -615,10 +579,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       collaborationTips: ['让任务可视化并明确责任范围', '把握成员长处，做到人尽其才', '定期安排灵活交换意见的场合'],
       leadershipNotes: ['以高执行力带领团队的权威型领导者', '兼顾成果与人，才能建立长期信赖']
     },
-    famousPeople: {
-      real: ['米歇尔·奥巴马', '近藤麻理惠', '柴田阳子'],
-      fictional: ['《钢之炼金术师》的罗伊·马斯坦', '《咒术回战》的七海建人', '《龙珠》的比克']
-    },
     subtypes: {
       assertive: 'ESTJ-A（自信型）：充满自信，对自己的能力与判断有把握。抗压能力较强，发挥领导力时沉稳可靠。情绪起伏较少，能保持稳定的表现。',
       turbulent: 'ESTJ-T（动荡型）：完美主义倾向较强，自我意识强。容易感到压力，也容易害怕失败。有时过度在意他人评价，自我价值感会有所波动。平衡的领导方式很重要。'
@@ -669,10 +629,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       collaborationTips: ['明确期待的角色，给人安全感', '让成果与贡献可视化并表达感谢', '定期安排闲聊与关怀时间'],
       leadershipNotes: ['重视关系、提升团队士气的支持型领导者', '以公平的体贴与实务能力赢得信赖']
     },
-    famousPeople: {
-      real: ['詹妮弗·洛佩兹', '艾德·希兰', '有动由美子'],
-      fictional: ['《名侦探柯南》的铃木园子', '《哆啦A梦》的静香', '《进击的巨人》的希斯特利亚·雷斯']
-    },
     jpPercentage: 6.75,
     globalPercentage: 12,
     percentage: '6.75%'
@@ -718,10 +674,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       preferredRoles: ['快速排障', '现场技术支持', '原型验证'],
       collaborationTips: ['建立分享结果的机制，让进度可见', '把规则控制在最低限度，保持灵活', '分配成果可见的任务'],
       leadershipNotes: ['在实务上值得信赖的实操型领导者', '平时在能自由行动的环境中更能发挥实力']
-    },
-    famousPeople: {
-      real: ['贝尔·格里尔斯', '克林特·伊斯特伍德', '高桥一生'],
-      fictional: ['《名侦探柯南》的赤井秀一', '《攻壳机动队》的巴特', '《速度与激情》的多米尼克·托雷托']
     },
     jpPercentage: 2.87,
     globalPercentage: 5,
@@ -769,10 +721,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       preferredRoles: ['创意表达与设计', '关怀与支持业务', '现场的细致协调'],
       collaborationTips: ['确保安静的作业时间', '反馈以肯定加改善建议的形式给出', '共享目标与截止时间并小步确认'],
       leadershipNotes: ['在背后支撑的支持型领导者', '在守护和谐的同时灵活协调的能力很强']
-    },
-    famousPeople: {
-      real: ['奥黛丽·赫本', '宇多田光', '迈克尔·杰克逊'],
-      fictional: ['《龙猫》的小梅', '《美女与野兽》的贝儿', '《鬼灭之刃》的甘露寺蜜璃']
     },
     subtypes: {
       assertive: 'ISFP-A（自信型）：神经质水平较低，不易感到压力。情绪状态相对稳定，对否定与批评也较为坚韧。能自信地表达自己的感性，稳定地进行创作活动。',
@@ -825,10 +773,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       collaborationTips: ['与能进行进度管理的成员分工', '安排风险评估的时间', '定期复盘成果与课题'],
       leadershipNotes: ['站在前线、以行动示人的执行型领导者', '不仅靠冲劲，也配套复盘会更有效']
     },
-    famousPeople: {
-      real: ['李小龙', '石桥贵明', '克里斯蒂亚诺·罗纳尔多'],
-      fictional: ['《银魂》的神乐', '《火影忍者》的迈特凯', '《海贼王》的波特卡斯·D·艾斯']
-    },
     subtypes: {
       assertive: 'ESTP-A（自信型）：对自己的能力有信心，能果断决策。面对压力能冷静应对，举止从容放松。容易发挥领导力，在困难状况下也能自信行动。',
       turbulent: 'ESTP-T（动荡型）：容易怀有自卑感，做决定需要更多时间。容易感到不安与动摇，也在意他人的意见。有回避问题的倾向，需要训练提升抗压能力。'
@@ -878,10 +822,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       preferredRoles: ['活动与接待的核心', '团队的气氛制造者', '演示与公关活动'],
       collaborationTips: ['把任务截止时间清楚可视化', '分享成功体验以维持动力', '一起关注健康管理与休息时间'],
       leadershipNotes: ['提升气氛并转化为成果的活力型领导者', '借助周围支持补足计划层面会更好']
-    },
-    famousPeople: {
-      real: ['布兰妮·斯皮尔斯', '道恩·强森', '指原莉乃'],
-      fictional: ['《海贼王》的蒙奇·D·路飞', '《长发公主》的乐佩', '《排球少年!!》的日向翔阳']
     },
     jpPercentage: 6.01,
     globalPercentage: 7,
@@ -945,10 +885,6 @@ export const typeDataZh: Record<string, TypeInfo> = {
       preferredRoles: ['能独立行动的角色', '价值观的守护者', '成员的咨询对象'],
       collaborationTips: ['给予自由的裁量权', '避免公开场合的对立与批评', '尊重个人价值观与贡献'],
       leadershipNotes: ['以身作则，给予启发', '兼顾任务达成与成员情感', '建立忠诚度高的团队']
-    },
-    famousPeople: {
-      real: ['约翰·列侬', '宫崎骏', 'J·K·罗琳'],
-      fictional: ['《指环王》的弗罗多·巴金斯', '《千与千寻》的千寻', '《进击的巨人》的阿尔敏·阿诺德', '《天使爱美丽》的艾米丽']
     },
     jpPercentage: 16.44,
     globalPercentage: 4,

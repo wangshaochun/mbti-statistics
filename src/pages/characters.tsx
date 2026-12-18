@@ -21,10 +21,8 @@ const CharacterAnalysis = ({ series, characters }: CharactersPageProps) => {
 
   useEffect(() => {
     if (!router.isReady) return;
-    const requested = typeof router.query.series === 'string' ? router.query.series : '';
-    if (requested && series.some((item) => item.key === requested)) {
-      setSelectedSeries(requested);
-    }
+    const requested = router.query.series;
+    setSelectedSeries(typeof requested === 'string' && series.some(({ key }) => key === requested) ? requested : 'all');
   }, [router.isReady, router.query.series, series]);
 
   const seriesLabel = useMemo(() => {
@@ -33,10 +31,11 @@ const CharacterAnalysis = ({ series, characters }: CharactersPageProps) => {
     return map;
   }, [series]);
 
+  const query = searchTerm.trim().toLowerCase();
   const filteredCharacters = characters.filter(character => {
     const matchesSeries = selectedSeries === 'all' || character.seriesKey === selectedSeries;
-    const matchesSearch = character.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      character.type.toLowerCase().includes(searchTerm.toLowerCase());
+    const matchesSearch = [character.name, character.type, character.description, seriesLabel[character.seriesKey]]
+      .some((value) => value?.toLowerCase().includes(query));
     return matchesSeries && matchesSearch;
   });
 
@@ -83,10 +82,11 @@ const CharacterAnalysis = ({ series, characters }: CharactersPageProps) => {
             <br className="hidden sm:block" />
             {t('chars.subtitle2')}
           </p>
+          <p className="mt-4 text-sm text-gray-600 max-w-2xl mx-auto">{t('chars.editorialNote')}</p>
         </div>
 
         {/* Filters */}
-        <div className="mb-12">
+        <div id="character-grid" className="mb-12 scroll-mt-24">
           <div className="flex flex-col lg:flex-row gap-6 items-center justify-center">
             {/* Series Filter */}
             <div className="flex items-center space-x-3 bg-white p-2 rounded-2xl border-2 border-gray-200 shadow-[0_4px_0_#E0E0E0]">
@@ -125,9 +125,9 @@ const CharacterAnalysis = ({ series, characters }: CharactersPageProps) => {
             <p className="text-gray-600 font-medium">{t('chars.noResults')}</p>
           </div>
         ) : (
-          <div id="character-grid" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mb-16">
-            {filteredCharacters.map((character, index) => (
-              <div key={index} className="bg-white rounded-3xl shadow-[0_8px_0_rgba(0,0,0,0.05)] border-2 border-gray-100 p-6 hover:border-[#4FC3F7] hover:-translate-y-1 transition-all duration-300 group">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mb-16">
+            {filteredCharacters.map((character) => (
+              <div key={`${character.seriesKey}:${character.name}`} className="bg-white rounded-3xl shadow-[0_8px_0_rgba(0,0,0,0.05)] border-2 border-gray-100 p-6 hover:border-[#4FC3F7] hover:-translate-y-1 transition-all duration-300 group">
                 <div className="text-center mb-4">
                   <div className="text-5xl mb-4 transform group-hover:scale-110 transition-transform duration-300">{character.image}</div>
                   <h3 className="text-xl font-bold text-gray-800 mb-1">{character.name}</h3>
@@ -165,7 +165,8 @@ const CharacterAnalysis = ({ series, characters }: CharactersPageProps) => {
 
         {/* Type Distribution */}
         <div className="mb-16">
-          <h2 className="text-2xl font-bold text-gray-800 mb-8 text-center">{t('chars.distributionTitle')}</h2>
+          <h2 className="text-2xl font-bold text-gray-800 mb-2 text-center">{t('chars.distributionTitle')}</h2>
+          <p className="mb-6 text-sm text-gray-600 text-center">{t('chars.distributionNote')}</p>
           <div className="bg-white rounded-3xl shadow-[0_8px_0_rgba(0,0,0,0.05)] border-2 border-gray-100 p-8">
             <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4">
               {Array.from(new Set(characters.flatMap(c => c.type.split('/').map(type => type.trim())))).map((type) => {
