@@ -3,67 +3,40 @@ import TrustNotice from '../../components/TrustNotice';
 import { BreadcrumbStructuredData } from '../../components/StructuredData';
 import seoConfig from '../../config/seo.config';
 import Link from 'next/link';
-import { ArrowLeft, Heart, Users, Briefcase, AlertTriangle, CheckCircle, TrendingUp, MessageCircle } from 'lucide-react';
+import { ArrowLeft, Heart, Users, Briefcase, AlertTriangle, CheckCircle, MessageCircle } from 'lucide-react';
+import { getAuthoredPairSlug } from '../../lib/compatibilitySeo';
 import { allTypes } from '../../data/types';
 import { getCompatibilityDatabase, getTypeData } from '../../data/localized';
 import { CompatibilityDetail } from '../../data/compatibility_pairs';
 import { locales, normalizeLocale, type Locale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 import { pairDefaultCopy } from '../../i18n/pairDefaults';
-import CompatibilityRadar from '../../components/charts/CompatibilityRadar';
-import type { TypeInfo } from '../../data/types';
+
 
 // デフォルトの相性データを生成する関数
 function getDefaultCompatibility(
   type1: string,
   type2: string,
-  typeData: Record<string, TypeInfo>,
   locale: Locale
-): CompatibilityDetail {
+): QualitativeCompatibility {
   const copy = pairDefaultCopy[locale];
-  const t1Data = typeData[type1.toUpperCase()];
-
-  // 相性レベルを判定（タイプコードのみを利用。言語非依存）
-  let overallRating = 70;
-  let loveRating = 70;
-  let friendshipRating = 70;
-  let workRating = 70;
-
-  if (t1Data?.compatibility?.excellent.includes(type2.toUpperCase())) {
-    overallRating = 90;
-    loveRating = 92;
-    friendshipRating = 90;
-    workRating = 88;
-  } else if (t1Data?.compatibility?.good.includes(type2.toUpperCase())) {
-    overallRating = 75;
-    loveRating = 78;
-    friendshipRating = 75;
-    workRating = 73;
-  } else if (t1Data?.compatibility?.challenging.includes(type2.toUpperCase())) {
-    overallRating = 55;
-    loveRating = 55;
-    friendshipRating = 58;
-    workRating = 60;
-  }
 
   return {
     type1: type1.toUpperCase(),
     type2: type2.toUpperCase(),
-    overallRating,
     loveCompatibility: {
-      rating: loveRating,
       strengths: copy.love.strengths,
       challenges: copy.love.challenges,
       advice: copy.love.advice
     },
     friendshipCompatibility: {
-      rating: friendshipRating,
+
       strengths: copy.friendship.strengths,
       challenges: copy.friendship.challenges,
       advice: copy.friendship.advice
     },
     workCompatibility: {
-      rating: workRating,
+
       strengths: copy.work.strengths,
       challenges: copy.work.challenges,
       advice: copy.work.advice
@@ -75,37 +48,31 @@ function getDefaultCompatibility(
   };
 }
 
+type QualitativeCompatibility = Pick<CompatibilityDetail, 'type1' | 'type2' | 'cognitiveDynamics' | 'realLifeExample'> & {
+  [Key in 'loveCompatibility' | 'friendshipCompatibility' | 'workCompatibility']: Omit<CompatibilityDetail[Key], 'rating'>;
+};
+
 type CompatibilityPairPageProps = {
-  pair: string;
-  compatibility: CompatibilityDetail;
+  canonicalPair: string | null;
+  compatibility: QualitativeCompatibility;
   typeNames: Record<string, string>;
 };
 
-export default function CompatibilityPairPage({ compatibility, typeNames }: CompatibilityPairPageProps) {
+export default function CompatibilityPairPage({ compatibility, typeNames, canonicalPair }: CompatibilityPairPageProps) {
   const { t, localePath } = useI18n();
   const { type1, type2 } = compatibility;
   const type1Name = typeNames[type1] ?? type1;
   const type2Name = typeNames[type2] ?? type2;
 
-  const getRatingColor = (rating: number) => {
-    if (rating >= 90) return 'text-green-600 bg-green-50 border-green-200';
-    if (rating >= 75) return 'text-blue-600 bg-blue-50 border-blue-200';
-    if (rating >= 60) return 'text-yellow-600 bg-yellow-50 border-yellow-200';
-    return 'text-red-600 bg-red-50 border-red-200';
-  };
-
-  const getRatingLabel = (rating: number) => {
-    if (rating >= 90) return t('typeDetail.excellent');
-    if (rating >= 75) return t('typeDetail.good');
-    if (rating >= 60) return t('typeDetail.challenging');
-    return t('pair.challenges');
-  };
+  const pairPath = `/compatibility/${canonicalPair ?? `${type1.toLowerCase()}-${type2.toLowerCase()}`}`;
 
   return (
     <div className="min-h-screen py-12">
       <Seo
         title={t('pair.seoTitle', { type1, type2 })}
-        description={t('pair.seoDescription', { type1, type2 })}
+        description={canonicalPair ? t('pair.seoDescription', { type1, type2 }) : t('pair.generalGuide')}
+        canonical={pairPath}
+        noIndex={!canonicalPair}
       />
       <BreadcrumbStructuredData
         items={[
@@ -113,7 +80,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames }: Comp
           { name: t('nav.compatibility'), url: `${seoConfig.siteUrl}${localePath('/compatibility')}` },
           {
             name: t('pair.title', { type1, type2 }),
-            url: `${seoConfig.siteUrl}${localePath(`/compatibility/${type1.toLowerCase()}-${type2.toLowerCase()}`)}`,
+            url: `${seoConfig.siteUrl}${localePath(pairPath)}`,
           },
         ]}
       />
@@ -151,42 +118,15 @@ export default function CompatibilityPairPage({ compatibility, typeNames }: Comp
             {t('pair.title', { type1, type2 })}
           </h1>
 
-          <div className={`inline-flex items-center px-6 py-3 rounded-full border-2 ${getRatingColor(compatibility.overallRating)}`}>
-            <TrendingUp className="w-5 h-5 mr-2" />
-            <span className="font-bold">{t('pair.overallRating')}: {compatibility.overallRating}%</span>
-          </div>
+          {!canonicalPair && <p className="max-w-3xl mx-auto text-gray-700">{t('pair.generalGuide')}</p>}
         </div>
 
         <TrustNotice kind="compatibility" className="mb-8" />
 
-        {/* Overall Rating */}
-        <div className="bg-white rounded-2xl p-8 shadow-lg mb-8 border border-purple-100">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            {getRatingLabel(compatibility.overallRating)}
-          </h2>
-          <div className="w-full bg-gray-200 rounded-full h-4 mb-4">
-            <div
-              className="bg-gradient-to-r from-purple-500 to-pink-500 h-4 rounded-full transition-all duration-1000"
-              style={{ width: `${compatibility.overallRating}%` }}
-            />
-          </div>
-          <div className="flex flex-col md:flex-row items-center gap-8 mt-6">
-            <div className="flex-1">
-              {compatibility.cognitiveDynamics && (
-                <p className="text-gray-700 leading-relaxed">{compatibility.cognitiveDynamics}</p>
-              )}
-            </div>
-            <div className="flex-shrink-0">
-              <CompatibilityRadar
-                love={compatibility.loveCompatibility.rating}
-                friendship={compatibility.friendshipCompatibility.rating}
-                work={compatibility.workCompatibility.rating}
-                type1={compatibility.type1}
-                type2={compatibility.type2}
-              />
-            </div>
-          </div>
-        </div>
+        {canonicalPair && <section className="bg-white rounded-2xl p-8 shadow-lg mb-8 border border-purple-100">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">{t('pair.communication')}</h2>
+          <p className="text-gray-700 leading-relaxed">{compatibility.cognitiveDynamics}</p>
+        </section>}
 
         {/* Love Compatibility */}
         <div className="bg-gradient-to-br from-pink-50 to-red-50 rounded-2xl p-8 shadow-lg mb-8 border border-pink-200">
@@ -195,9 +135,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames }: Comp
               <Heart className="w-6 h-6 mr-3" />
               {t('pair.love')}
             </h2>
-            <div className={`px-4 py-2 rounded-lg border-2 ${getRatingColor(compatibility.loveCompatibility.rating)}`}>
-              <span className="font-bold">{compatibility.loveCompatibility.rating}%</span>
-            </div>
+
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -255,9 +193,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames }: Comp
               <Users className="w-6 h-6 mr-3" />
               {t('pair.friendship')}
             </h2>
-            <div className={`px-4 py-2 rounded-lg border-2 ${getRatingColor(compatibility.friendshipCompatibility.rating)}`}>
-              <span className="font-bold">{compatibility.friendshipCompatibility.rating}%</span>
-            </div>
+
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -315,9 +251,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames }: Comp
               <Briefcase className="w-6 h-6 mr-3" />
               {t('pair.work')}
             </h2>
-            <div className={`px-4 py-2 rounded-lg border-2 ${getRatingColor(compatibility.workCompatibility.rating)}`}>
-              <span className="font-bold">{compatibility.workCompatibility.rating}%</span>
-            </div>
+
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -368,8 +302,8 @@ export default function CompatibilityPairPage({ compatibility, typeNames }: Comp
           </div>
         </div>
 
-        {/* Real Life Example */}
-        {compatibility.realLifeExample && (
+        {/* Illustrative scenario */}
+        {canonicalPair && compatibility.realLifeExample && (
           <div className="bg-gradient-to-br from-yellow-50 to-orange-50 rounded-2xl p-8 shadow-lg mb-8 border border-yellow-200">
             <h2 className="text-2xl font-bold text-orange-900 mb-4 flex items-center">
               <Users className="w-6 h-6 mr-3" />
@@ -397,6 +331,10 @@ export default function CompatibilityPairPage({ compatibility, typeNames }: Comp
             <p className="text-sm text-gray-600">{type2Name}</p>
           </Link>
         </div>
+
+        {canonicalPair && <p className="mb-8 text-center">
+          <Link href="/blog/12" className="font-semibold text-purple-700 underline">{t('compat.rankingsGuide')}</Link>
+        </p>}
 
         {/* CTA */}
         <div className="text-center bg-gradient-to-r from-purple-600 to-pink-600 rounded-2xl p-8 text-white">
@@ -435,16 +373,11 @@ export async function getStaticProps({ params, locale }: { params: { pair: strin
   const activeLocale = normalizeLocale(locale);
   const [type1, type2] = params.pair.split('-');
 
-  const database = getCompatibilityDatabase(activeLocale);
-  const key1 = `${type1}-${type2}`;
-  const key2 = `${type2}-${type1}`;
-
+  const canonicalPair = getAuthoredPairSlug(type1, type2) ?? null;
   const typeData = getTypeData(activeLocale);
-  let compatibility = database[key1] || database[key2];
-
-  if (!compatibility) {
-    compatibility = getDefaultCompatibility(type1, type2, typeData, activeLocale);
-  }
+  const compatibility = canonicalPair
+    ? getCompatibilityDatabase(activeLocale)[canonicalPair]
+    : getDefaultCompatibility(type1, type2, activeLocale);
 
   const typeNames: Record<string, string> = {};
   for (const type of allTypes) {
@@ -453,7 +386,7 @@ export async function getStaticProps({ params, locale }: { params: { pair: strin
 
   return {
     props: {
-      pair: params.pair,
+      canonicalPair,
       compatibility,
       typeNames,
     },

@@ -1,156 +1,70 @@
-import { NextApiRequest, NextApiResponse } from 'next';
+import type { NextApiRequest, NextApiResponse } from 'next';
 import { allTypes } from '../../data/types';
 import { allCareerSlugs } from '../../data/careers';
 import { allComparisonSlugs } from '../../data/comparisons';
-import { getAllBlogMetas, getBlogAvailableLocales } from '../../lib/blog';
+import { getAllBlogMetas } from '../../lib/blog';
+import { authoredPairSlugs } from '../../lib/compatibilitySeo';
+import { getAlternateLanguages, isIndexableBlogPost } from '../../lib/indexing';
 import seoConfig from '../../config/seo.config';
-import { locales, localeMeta, localizedPath, type Locale } from '../../i18n/config';
+import { locales, localizedPath, type Locale } from '../../i18n/config';
 
-const SITE_URL = seoConfig.siteUrl;
+const sections = {
+  pages: ['/', '/faq', '/about', '/editorial-policy', '/sources', '/disclaimer'],
+  types: ['/types', ...allTypes.map((type) => `/type/${type}`), ...allComparisonSlugs.map((slug) => `/compare/${slug}`)],
+  compatibility: ['/compatibility', ...authoredPairSlugs.map((slug) => `/compatibility/${slug}`)],
+  topics: ['/diagnostics', '/statistics', '/characters', '/careers', ...allCareerSlugs.map((slug) => `/career/${slug}`)],
+  blog: ['/blog'],
+};
+type Section = keyof typeof sections;
 
 function escapeXml(value: string): string {
-  return value
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&apos;');
+  return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 }
 
-function alternateLinks(path: string, availableLocales: Locale[] = [...locales]): string {
-  return availableLocales
-    .map(
-      (locale) =>
-        `    <xhtml:link rel="alternate" hreflang="${localeMeta[locale].htmlLang}" href="${escapeXml(
-          `${SITE_URL}${localizedPath(path, locale)}`
-        )}" />`
-    )
+function urlEntries(path: string, available: readonly Locale[] = locales, lastmods?: Partial<Record<Locale, string>>) {
+  const url = (locale: Locale) => escapeXml(`${seoConfig.siteUrl}${localizedPath(path, locale)}`);
+  const alternates = getAlternateLanguages(available)
+    .map(({ locale, language }) => `    <xhtml:link rel="alternate" hreflang="${language}" href="${url(locale)}" />`)
     .join('\n');
+  return available.map((locale) => {
+    const lastmod = lastmods?.[locale];
+    return `  <url>\n    <loc>${url(locale)}</loc>\n${alternates}${lastmod ? `\n    <lastmod>${escapeXml(lastmod)}</lastmod>` : ''}\n  </url>`;
+  });
 }
 
-function urlEntries(path: string, options: {
-  lastmod?: string;
-  changefreq?: string;
-  priority?: string;
-  availableLocales?: Locale[];
-} = {}): string {
-  const {
-    lastmod = new Date().toISOString(),
-    changefreq = 'weekly',
-    priority = '0.8',
-    availableLocales = [...locales],
-  } = options;
-  const alternates = alternateLinks(path, availableLocales);
-  return availableLocales
-    .map(
-      (locale) => `  <url>
-    <loc>${escapeXml(`${SITE_URL}${localizedPath(path, locale)}`)}</loc>
-${alternates}
-    <lastmod>${lastmod}</lastmod>
-    <changefreq>${changefreq}</changefreq>
-    <priority>${priority}</priority>
-  </url>`
-    )
-    .join('\n');
-}
-
-function generateSiteMap() {
-  const staticPages = [
-    { path: '', priority: '1.0' },
-    { path: '/types', priority: '0.9' },
-    { path: '/compatibility', priority: '0.9' },
-    { path: '/statistics', priority: '0.8' },
-    { path: '/characters', priority: '0.8' },
-    { path: '/diagnostics', priority: '0.9' },
-    { path: '/careers', priority: '0.8' },
-    { path: '/faq', priority: '0.8' },
-    { path: '/blog', priority: '0.8' },
-    { path: '/about', priority: '0.4' },
-    { path: '/editorial-policy', priority: '0.4' },
-    { path: '/sources', priority: '0.4' },
-    { path: '/disclaimer', priority: '0.4' },
-  ];
-
-  const typePages = allTypes.map((type) => `/type/${type}`);
-  const careerPages = allCareerSlugs.map((slug) => `/career/${slug}`);
-  const comparisonPages = allComparisonSlugs.map((slug) => `/compare/${slug}`);
-  const pairPages: string[] = [];
-  for (const type1 of allTypes) {
-    for (const type2 of allTypes) {
-      if (type1 !== type2) pairPages.push(`/compatibility/${type1}-${type2}`);
+function blogEntries() {
+  const posts = new Map<string, Partial<Record<Locale, string>>>();
+  for (const locale of locales) {
+    for (const post of getAllBlogMetas(locale)) {
+      if (!isIndexableBlogPost(post.id)) continue;
+      const dates = posts.get(post.id) ?? {};
+      dates[locale] = post.updatedDate ?? post.publishDate;
+      posts.set(post.id, dates);
     }
   }
-
-  const blogEntries = locales.flatMap((locale) =>
-    getAllBlogMetas(locale).map((post) => ({
-      id: post.id,
-      publishDate: post.publishDate,
-      updatedDate: post.updatedDate,
-      availableLocales: getBlogAvailableLocales(post.id),
-    }))
+  return [...posts].sort(([a], [b]) => a.localeCompare(b)).flatMap(([id, dates]) =>
+    urlEntries(`/blog/${id}`, locales.filter((locale) => dates[locale] !== undefined), dates)
   );
-
-  // De-duplicate blog posts across locales, merging available locales.
-  const blogMap = new Map<string, { publishDate: string; updatedDate?: string; availableLocales: Locale[] }>();
-  for (const post of blogEntries) {
-    const existing = blogMap.get(post.id);
-    if (!existing) {
-      blogMap.set(post.id, {
-        publishDate: post.publishDate,
-        updatedDate: post.updatedDate,
-        availableLocales: post.availableLocales,
-      });
-    }
-  }
-
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  ${staticPages
-    .map((page) =>
-      urlEntries(page.path, { priority: page.priority, changefreq: 'weekly' })
-    )
-    .join('\n')}
-  ${typePages
-    .map((page) => urlEntries(page, { priority: '0.8', changefreq: 'monthly' }))
-    .join('\n')}
-  ${careerPages
-    .map((page) => urlEntries(page, { priority: '0.7', changefreq: 'monthly' }))
-    .join('\n')}
-  ${comparisonPages
-    .map((page) => urlEntries(page, { priority: '0.7', changefreq: 'monthly' }))
-    .join('\n')}
-  ${pairPages
-    .map((page) => urlEntries(page, { priority: '0.6', changefreq: 'monthly' }))
-    .join('\n')}
-  ${[...blogMap.entries()]
-    .map(([id, post]) =>
-      urlEntries(`/blog/${id}`, {
-        priority: '0.7',
-        changefreq: 'monthly',
-        lastmod: new Date(post.updatedDate || post.publishDate).toISOString(),
-        availableLocales: post.availableLocales,
-      })
-    )
-    .join('\n')}
-</urlset>
-`;
 }
 
 export default function handler(req: NextApiRequest, res: NextApiResponse) {
-  if (req.method !== 'GET') {
-    return res.status(405).json({ message: 'Method not allowed' });
+  if (req.method !== 'GET' && req.method !== 'HEAD') {
+    res.setHeader('Allow', 'GET, HEAD');
+    return res.status(405).end();
+  }
+  const section = req.query.section;
+  const keys = Object.keys(sections) as Section[];
+  if (section !== undefined && (typeof section !== 'string' || !keys.includes(section as Section))) {
+    return res.status(404).end();
   }
 
-  try {
-    const sitemap = generateSiteMap();
-
-    res.setHeader('Content-Type', 'text/xml');
-    res.setHeader('Cache-Control', 'public, s-maxage=86400, stale-while-revalidate');
-
-    res.status(200).send(sitemap);
-  } catch (error) {
-    console.error('Error generating sitemap:', error);
-    res.status(500).json({ message: 'Error generating sitemap' });
-  }
+  const requested = section === undefined ? keys : [section as Section];
+  const entries = requested.flatMap((key) => [
+    ...sections[key].flatMap((path) => urlEntries(path)),
+    ...(key === 'blog' ? blogEntries() : []),
+  ]);
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join('\n')}\n</urlset>\n`;
+  res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+  res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
+  return req.method === 'HEAD' ? res.status(200).end() : res.status(200).send(xml);
 }

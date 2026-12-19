@@ -4,12 +4,11 @@ import {
   ArrowLeft,
   ArrowRight,
   ArrowUpRight,
-  AlertCircle,
-  Plus,
-  TrendingUp,
-  Users,
+
 } from 'lucide-react';
+import { allCareerSlugs } from '../data/careers';
 import { allTypes } from '../data/types';
+import { careerGuidance } from '../data/trustPages';
 import { getCareerCatalog, getCareerDatabase, getTypeData } from '../data/localized';
 import type { CareerCatalogCategory } from '../data/careerCatalog';
 import { useI18n } from '../i18n';
@@ -18,40 +17,24 @@ import { normalizeLocale } from '../i18n/config';
 type CareersProps = {
   catalog: CareerCatalogCategory[];
   typeNames: Record<string, string>;
-  detailedCareers: Array<{ slug: string; name: string; category: string }>;
+  detailedCareers: Array<{ slug: string; name: string; category: string; description: string }>;
 };
 
 export default function CareersPage({ catalog, typeNames, detailedCareers }: CareersProps) {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
+  const guidance = careerGuidance[locale];
   const totalCareers = catalog.reduce((sum, category) => sum + category.careers.length, 0);
 
-  const infoItems = [
-    {
-      icon: TrendingUp,
-      title: t('careers.info.bestTitle'),
-      description: t('careers.info.bestDesc'),
-    },
-    {
-      icon: Users,
-      title: t('careers.info.analysisTitle'),
-      description: t('careers.info.analysisDesc'),
-    },
-    {
-      icon: AlertCircle,
-      title: t('careers.info.tipsTitle'),
-      description: t('careers.info.tipsDesc'),
-    },
-  ];
 
   const stats = [
-    { label: 'Fields', value: catalog.length },
-    { label: 'Roles', value: totalCareers },
-    { label: 'Types', value: allTypes.length },
+    { label: guidance.fields, value: catalog.length },
+    { label: guidance.roles, value: totalCareers },
+    { label: t('nav.types'), value: allTypes.length },
   ];
 
   return (
     <div className="min-h-screen pb-16 pt-8 font-sans text-[var(--ink)] lg:pb-24 lg:pt-10">
-      <Seo title={t('careers.seoTitle')} description={t('careers.seoDescription')} />
+      <Seo title={guidance.title} description={guidance.note} />
 
       <div className="shell">
         {/* Breadcrumb */}
@@ -63,7 +46,7 @@ export default function CareersPage({ catalog, typeNames, detailedCareers }: Car
             <ArrowLeft className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-translate-x-0.5" />
             {t('common.backToTypes')}
           </Link>
-          <span className="eyebrow hidden sm:block">Field Notes · No. 01</span>
+
         </div>
 
         {/* Masthead */}
@@ -71,13 +54,14 @@ export default function CareersPage({ catalog, typeNames, detailedCareers }: Car
           <div className="lg:col-span-8">
             <p className="eyebrow flex items-center gap-3">
               <span aria-hidden="true" className="h-px w-8 bg-[var(--accent)]" />
-              Work &amp; Calling
+              {t('nav.careers')}
             </p>
             <h1 className="mt-6 max-w-3xl font-display text-[clamp(2.1rem,4.5vw,4.1rem)] leading-[1.12] tracking-[-0.025em] text-[var(--ink)] [text-wrap:balance]">
-              {t('careers.title')}
+              {guidance.title}
             </h1>
             <p className="mt-6 max-w-2xl text-[15.5px] leading-[1.95] text-[var(--muted)] sm:text-base">
-              {t('careers.subtitle')}
+              {guidance.note}{' '}
+              <Link href="/sources" className="underline underline-offset-4">{guidance.sources}</Link>
             </p>
           </div>
 
@@ -93,30 +77,15 @@ export default function CareersPage({ catalog, typeNames, detailedCareers }: Car
           </dl>
         </div>
 
-        {/* Reading notes */}
-        <div className="mt-10 grid border-y border-[var(--line-strong)] sm:grid-cols-3">
-          {infoItems.map((item) => {
-            const Icon = item.icon;
-            return (
-              <div
-                key={item.title}
-                className="flex gap-4 border-b border-[var(--line)] py-5 last:border-b-0 sm:border-b-0 sm:border-r sm:px-6 sm:first:pl-0 sm:last:border-r-0 sm:last:pr-0"
-              >
-                <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[var(--line-strong)] text-[var(--accent)]">
-                  <Icon className="h-3.5 w-3.5" />
-                </span>
-                <div>
-                  <h3 className="text-[13.5px] font-medium leading-6 text-[var(--ink)]">{item.title}</h3>
-                  <p className="mt-1 text-[12.5px] leading-6 text-[var(--muted)]">{item.description}</p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
 
         {/* Field index */}
-        <nav aria-label="Career fields" className="mt-12">
-          <p className="eyebrow">Index</p>
+        <nav aria-label={guidance.fields} className="mt-12">
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <p className="eyebrow">{guidance.fields}</p>
+            <Link href="#career-guides" className="text-sm text-[var(--accent)] underline underline-offset-4">
+              {t('careers.detailedTitle')} ({detailedCareers.length})
+            </Link>
+          </div>
           <div className="mt-4 grid gap-x-8 border-t border-[var(--line)] sm:grid-cols-2 lg:grid-cols-4">
             {catalog.map((category, index) => (
               <a
@@ -178,7 +147,7 @@ export default function CareersPage({ catalog, typeNames, detailedCareers }: Car
                       <div>
                         <p className="flex items-center gap-2 text-[11px] tracking-[0.06em] text-[var(--muted)]">
                           <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--sage)]" />
-                          {t('careers.bestTypes')}
+                          {guidance.examples}
                         </p>
                         <div className="mt-2.5 flex flex-wrap gap-1.5">
                           {career.bestTypes.map((type) => (
@@ -196,7 +165,7 @@ export default function CareersPage({ catalog, typeNames, detailedCareers }: Car
                       <div>
                         <p className="flex items-center gap-2 text-[11px] tracking-[0.06em] text-[var(--muted)]">
                           <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--ochre)]" />
-                          {t('careers.goodTypes')}
+                          {guidance.moreExamples}
                         </p>
                         <div className="mt-2.5 flex flex-wrap gap-1.5">
                           {career.goodTypes.map((type) => (
@@ -224,7 +193,7 @@ export default function CareersPage({ catalog, typeNames, detailedCareers }: Car
         <div className="shell">
           <div className="mb-8 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
             <div>
-              <p className="eyebrow">The Sixteen</p>
+
               <h2 className="mt-3 max-w-2xl font-display text-[clamp(1.85rem,3.2vw,2.7rem)] leading-tight tracking-[-0.02em] text-[var(--ink)]">
                 {t('careers.typeOverviewTitle')}
               </h2>
@@ -259,16 +228,16 @@ export default function CareersPage({ catalog, typeNames, detailedCareers }: Car
 
       <div className="shell">
         {/* Detailed career library */}
-        <section className="pb-20 lg:pb-24">
+        <section id="career-guides" className="scroll-mt-24 pb-20 lg:pb-24">
           <div className="mb-10 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
             <div>
-              <p className="eyebrow">Career Library</p>
+
               <h2 className="mt-3 font-display text-[clamp(1.85rem,3.2vw,2.7rem)] leading-tight tracking-[-0.02em] text-[var(--ink)]">
                 {t('careers.detailedTitle')}
               </h2>
             </div>
             <p className="max-w-xl text-[15px] leading-7 text-[var(--muted)]">
-              {t('careers.detailedSubtitle')}
+              {guidance.guideSummary}
             </p>
           </div>
 
@@ -293,7 +262,7 @@ export default function CareersPage({ catalog, typeNames, detailedCareers }: Car
                   {career.name}
                 </h3>
                 <p className="mt-3 text-[13px] leading-6 text-[var(--muted)]">
-                  {t('careers.detailedCardDesc')}
+                  {career.description}
                 </p>
 
                 <span className="mt-auto inline-flex items-center gap-2 pt-6 text-[12px] text-[var(--accent)]">
@@ -303,19 +272,6 @@ export default function CareersPage({ catalog, typeNames, detailedCareers }: Car
               </Link>
             ))}
 
-            <div className="paper-band flex min-h-[210px] flex-col justify-between border-b border-r border-[var(--line)] p-6 lg:p-7">
-              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--line-strong)] text-[var(--accent)]">
-                <Plus className="h-4 w-4" />
-              </span>
-              <div>
-                <p className="font-display text-[1.35rem] leading-snug text-[var(--ink)]">
-                  {t('careers.moreTitle')}
-                </p>
-                <p className="mt-2 text-[12.5px] leading-6 text-[var(--muted)]">
-                  {t('careers.moreSubtitle')}
-                </p>
-              </div>
-            </div>
           </div>
         </section>
 
@@ -329,11 +285,10 @@ export default function CareersPage({ catalog, typeNames, detailedCareers }: Car
           </div>
           <div className="relative flex flex-col gap-8 px-7 py-12 sm:px-10 lg:flex-row lg:items-end lg:justify-between lg:px-14 lg:py-16">
             <div className="max-w-2xl">
-              <p className="eyebrow text-[#d3b18d]">Free Test</p>
+
               <h2 className="mt-4 font-display text-[clamp(2rem,3.6vw,3.1rem)] leading-[1.18] tracking-[-0.02em] text-[#f5eee2]">
-                {t('careers.ctaTitle')}
+                {t('nav.diagnostics')}
               </h2>
-              <p className="mt-4 text-[15px] leading-7 text-[#cfc4b3]">{t('careers.ctaSubtitle')}</p>
             </div>
             <Link
               href="/diagnostics"
@@ -357,10 +312,10 @@ export async function getStaticProps({ locale }: { locale?: string }) {
     typeNames[type.toUpperCase()] = typeData[type.toUpperCase()]?.name ?? type.toUpperCase();
   }
   const careerDb = getCareerDatabase(activeLocale);
-  const detailedCareers = ['software-engineer', 'teacher', 'designer', 'nurse', 'entrepreneur']
-    .map((slug) => careerDb[slug])
-    .filter(Boolean)
-    .map((career) => ({ slug: career.slug, name: career.name, category: career.category }));
+  const detailedCareers = allCareerSlugs.map((slug) => {
+    const { name, category, description } = careerDb[slug];
+    return { slug, name, category, description };
+  });
 
   return {
     props: {

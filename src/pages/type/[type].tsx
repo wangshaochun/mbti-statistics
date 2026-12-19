@@ -24,6 +24,7 @@ import { typeOverviews } from '../../data/typeOverviews';
 import { locales, normalizeLocale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 import type { BlogPostMeta } from '../../lib/blog';
+import { getAuthoredPairSlug } from '../../lib/compatibilitySeo';
 
 type RelatedType = { type: string; name: string; desc: string; color: string };
 
@@ -329,12 +330,10 @@ export default function TypeDetailPage({
                 {currentType.category}
               </span>
             )}
-            {currentType.percentage && (
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--brand-soft)] px-3 py-1.5 text-[12px] font-semibold text-[var(--brand-dark)]">
-                <Users className="h-3.5 w-3.5" />
-                {currentType.percentage}
-              </span>
-            )}
+            <Link href="/statistics#distribution-chart" className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[var(--brand-dark)] underline underline-offset-4">
+              {t('nav.statistics')}
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </Link>
           </div>
         </header>
 
@@ -360,7 +359,8 @@ export default function TypeDetailPage({
                       {card.items.map((item) => (
                         <Link
                           key={item}
-                          href={`/type/${item.toLowerCase()}`}
+                          href={getAuthoredPairSlug(upperType, item) ? `/compatibility/${getAuthoredPairSlug(upperType, item)}` : `/type/${item.toLowerCase()}`}
+                          prefetch={false}
                           className={`rounded-full border px-3 py-1 font-heading text-[12px] font-bold leading-5 transition-colors ${card.chip}`}
                         >
                           {item}
@@ -399,13 +399,11 @@ export default function TypeDetailPage({
                       {pair.description}
                     </p>
                     <div className="mt-6 flex flex-wrap gap-2.5">
-                      <Link
-                        href={`/type/${upperType?.toLowerCase()}`}
-                        className="inline-flex items-center gap-2 rounded-xl border border-[var(--surface-border)] bg-white px-4 py-2 text-[12.5px] font-semibold text-[var(--ink-strong)] transition-colors hover:border-[var(--brand-line)] hover:text-[var(--brand)]"
-                      >
-                        {t('typeDetail.typeDetailLink', { type: upperType ?? '' })}
-                        <ArrowUpRight className="h-3.5 w-3.5" />
-                      </Link>
+                      {getAuthoredPairSlug(upperType, pair.partner) && (
+                        <Link href={`/compatibility/${getAuthoredPairSlug(upperType, pair.partner)}`} className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--brand-dark)] underline">
+                          {t('pair.title', { type1: upperType ?? '', type2: pair.partner })}
+                        </Link>
+                      )}
                       <Link
                         href={`/type/${pair.partner.toLowerCase()}`}
                         className="inline-flex items-center gap-2 rounded-xl bg-[var(--ink-strong)] px-4 py-2 text-[12.5px] font-semibold text-white transition-colors hover:bg-[var(--brand)]"
@@ -418,6 +416,14 @@ export default function TypeDetailPage({
                 ))}
               </div>
             </section>
+          )}
+          {(compatibilityCards.length > 0 || Boolean(currentType.pairHighlights?.length)) && (
+            <div className="!mt-6">
+              <Link href="/compatibility" className="inline-flex items-center gap-2 text-sm font-medium text-[var(--brand-dark)] underline underline-offset-4">
+                {t('nav.compatibility')}
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </Link>
+            </div>
           )}
 
           {/* Careers */}
@@ -736,6 +742,10 @@ export default function TypeDetailPage({
                 <p className="mt-3 text-[12.5px] leading-6 text-[var(--text-muted)]">
                   {t('chars.editorialNote')}
                 </p>
+                <Link href="/characters#character-grid" className="mt-2 inline-flex items-center gap-1.5 text-[12.5px] font-medium text-[var(--brand-dark)] underline underline-offset-4">
+                  {t('chars.title')}
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </Link>
 
                 <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
                   {(['real', 'fictional'] as const).map(

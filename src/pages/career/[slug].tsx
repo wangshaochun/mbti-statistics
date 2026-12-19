@@ -3,6 +3,7 @@ import { BreadcrumbStructuredData } from '../../components/StructuredData';
 import Link from 'next/link';
 import { ArrowLeft, Briefcase, Star, TrendingUp, Target, Users, Award, BookOpen, ArrowRight } from 'lucide-react';
 import { allCareerSlugs } from '../../data/careers';
+import { careerGuidance } from '../../data/trustPages';
 import { getCareerDatabase, getTypeData } from '../../data/localized';
 import { locales, normalizeLocale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
@@ -16,23 +17,14 @@ type CareerDetailPageProps = {
 };
 
 export default function CareerDetailPage({ career, typeNames, relatedCareers }: CareerDetailPageProps) {
-  const { t, localePath } = useI18n();
-
-  const getRatingStars = (rating: number) => {
-    return '★'.repeat(rating) + '☆'.repeat(5 - rating);
-  };
-
-  const getRatingColor = (rating: number) => {
-    if (rating >= 5) return 'text-green-600 bg-green-50 border-green-200';
-    if (rating >= 4) return 'text-blue-600 bg-blue-50 border-blue-200';
-    return 'text-gray-600 bg-gray-50 border-gray-200';
-  };
+  const { t, locale, localePath } = useI18n();
+  const guidance = careerGuidance[locale];
 
   return (
     <div className="min-h-screen py-12">
       <Seo
-        title={t('careerDetail.seoTitle', { name: career.name })}
-        description={t('careerDetail.seoDescription', { name: career.name })}
+        title={`${career.name} | ${guidance.title}`}
+        description={career.description}
       />
       <BreadcrumbStructuredData
         items={[
@@ -65,6 +57,10 @@ export default function CareerDetailPage({ career, typeNames, relatedCareers }: 
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             {career.description}
           </p>
+          <p className="mx-auto mt-4 max-w-2xl text-sm text-gray-600">
+            {guidance.note}{' '}
+            <Link href="/sources" className="underline underline-offset-4">{guidance.sources}</Link>
+          </p>
         </div>
 
         {/* Required Skills */}
@@ -89,11 +85,11 @@ export default function CareerDetailPage({ career, typeNames, relatedCareers }: 
         <div className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-8 shadow-lg mb-8 border border-purple-100">
           <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center">
             <Star className="w-6 h-6 mr-3 text-purple-600" />
-            {t('careerDetail.suitableTypes')}
+            {guidance.examples}
           </h2>
           <div className="space-y-4">
-            {career.suitableTypes
-              .sort((a, b) => b.rating - a.rating)
+            {[...career.suitableTypes]
+              .sort((a, b) => a.type.localeCompare(b.type, 'en'))
               .map((item) => (
                 <div key={item.type} className="bg-white rounded-xl p-6 shadow-sm">
                   <div className="flex items-start justify-between mb-3">
@@ -108,9 +104,7 @@ export default function CareerDetailPage({ career, typeNames, relatedCareers }: 
                         <div className="font-bold text-gray-900 group-hover:text-purple-600 transition-colors">
                           {item.type} - {typeNames[item.type]}
                         </div>
-                        <div className={`text-sm font-bold ${getRatingColor(item.rating)}`}>
-                          {getRatingStars(item.rating)}
-                        </div>
+
                       </div>
                     </Link>
                   </div>
@@ -228,7 +222,7 @@ export default function CareerDetailPage({ career, typeNames, relatedCareers }: 
                     {person.name.charAt(0)}
                   </div>
                   <h3 className="font-bold text-gray-900 mb-1">{person.name}</h3>
-                  <div className="text-sm text-purple-600 font-bold mb-2">{person.type}</div>
+
                   <p className="text-sm text-gray-600">{person.achievement}</p>
                 </div>
               ))}
@@ -237,7 +231,7 @@ export default function CareerDetailPage({ career, typeNames, relatedCareers }: 
         )}
 
         {/* Related Careers */}
-        {career.relatedCareers && career.relatedCareers.length > 0 && (
+        {relatedCareers.length > 0 && (
           <div className="bg-white rounded-2xl p-8 shadow-lg mb-8 border border-gray-100">
             <h2 className="text-2xl font-bold text-gray-900 mb-6">{t('careerDetail.relatedCareers')}</h2>
             <div className="flex flex-wrap gap-3">
@@ -256,10 +250,7 @@ export default function CareerDetailPage({ career, typeNames, relatedCareers }: 
 
         {/* CTA */}
         <div className="text-center bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 text-white">
-          <h3 className="text-2xl font-bold mb-4">{t('careerDetail.ctaTitle')}</h3>
-          <p className="text-blue-100 mb-6">
-            {t('careerDetail.ctaSubtitle')}
-          </p>
+          <h2 className="mb-4 text-2xl font-bold">{t('nav.diagnostics')}</h2>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/diagnostics"
@@ -268,7 +259,7 @@ export default function CareerDetailPage({ career, typeNames, relatedCareers }: 
               {t('careerDetail.ctaButton')}
             </Link>
             <Link
-              href="/careers"
+              href="/careers#career-guides"
               className="inline-block px-8 py-3 bg-transparent border-2 border-white text-white font-semibold rounded-lg hover:bg-white/10 transition-colors"
             >
               {t('nav.careers')}

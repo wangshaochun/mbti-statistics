@@ -1,5 +1,6 @@
 import Head from 'next/head';
 import { useI18n } from '../i18n';
+import seoConfig from '../config/seo.config';
 
 type FAQStructuredDataProps = {
   faqs: Array<{
@@ -32,61 +33,6 @@ export function FAQStructuredData({ faqs }: FAQStructuredDataProps) {
   );
 }
 
-type ArticleStructuredDataProps = {
-  title: string;
-  description: string;
-  author: string;
-  publishDate: string;
-  updatedDate?: string;
-  image?: string;
-  url: string;
-};
-
-export function ArticleStructuredData({
-  title,
-  description,
-  author,
-  publishDate,
-  updatedDate,
-  image,
-  url
-}: ArticleStructuredDataProps) {
-  const { t } = useI18n();
-  const schema = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: title,
-    description: description,
-    author: {
-      '@type': 'Person',
-      name: author
-    },
-    datePublished: publishDate,
-    dateModified: updatedDate || publishDate,
-    ...(image && { image: image }),
-    publisher: {
-      '@type': 'Organization',
-      name: t('common.siteName'),
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://mbti-aisho.com/logo.png' // Update with actual logo URL
-      }
-    },
-    mainEntityOfPage: {
-      '@type': 'WebPage',
-      '@id': url
-    }
-  };
-
-  return (
-    <Head>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-      />
-    </Head>
-  );
-}
 
 type BreadcrumbStructuredDataProps = {
   items: Array<{
@@ -135,6 +81,7 @@ export function OrganizationStructuredData({
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${seoConfig.siteUrl}/#organization`,
     name: name,
     url: url,
     ...(logo && { logo: logo }),
@@ -170,8 +117,9 @@ export function WebPageStructuredData({ name, description, url, dateModified }: 
     ...(dateModified && { dateModified }),
     isPartOf: {
       '@type': 'WebSite',
+      '@id': `${seoConfig.siteUrl}/#website`,
       name: t('common.siteName'),
-      url: 'https://mbti-aisho.com' // Update with actual site URL
+      url: `${seoConfig.siteUrl}/`
     }
   };
 

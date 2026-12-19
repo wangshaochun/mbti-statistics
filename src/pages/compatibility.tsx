@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { Heart, Users, Briefcase, Star, Shield, Zap, Brain, Sparkles, Activity, Flower } from 'lucide-react';
 import Seo from '../components/Seo';
+import TrustNotice from '../components/TrustNotice';
+import { authoredPairSlugs, getAuthoredPairSlug } from '../lib/compatibilitySeo';
 import { getCompatibilityDatabase } from '../data/localized';
 import { normalizeLocale } from '../i18n/config';
 import { useI18n } from '../i18n';
@@ -121,6 +123,8 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
   ];
 
   const currentContext = contexts.find(c => c.key === selectedContext);
+  const pairSlug = (first: string, second: string) =>
+    getAuthoredPairSlug(first, second) ?? `${first}-${second}`.toLowerCase();
 
   return (
     <div className="min-h-screen py-12 font-sans">
@@ -136,7 +140,13 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
             <br className="hidden sm:block" />
             {t('compat.subtitle2')}
           </p>
+          <p className="mt-4 text-sm text-gray-700">{t('compat.editorialNote')}</p>
+          <Link href="/blog/12" className="mt-4 inline-block font-semibold text-purple-700 underline">
+            {t('compat.rankingsGuide')}
+          </Link>
         </div>
+
+        <TrustNotice kind="compatibility" compact className="mb-10" />
 
         {/* Context Selection */}
         <div className="mb-12">
@@ -148,6 +158,7 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
               return (
                 <button
                   key={context.key}
+                  aria-pressed={isSelected}
                   onClick={() => setSelectedContext(context.key)}
                   className={`flex items-center space-x-3 px-8 py-5 rounded-2xl font-bold text-lg transition-all transform border-2 ${
                     isSelected
@@ -176,6 +187,7 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
               {allTypes.map((type) => (
                 <button
                   key={type}
+                  aria-pressed={selectedType === type}
                   onClick={() => setSelectedType(type)}
                   className={`px-2 py-3 rounded-xl font-bold text-sm transition-all border-2 ${
                     selectedType === type
@@ -222,7 +234,9 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
                         {types.map((compatibleType) => (
                           <Link
                             key={compatibleType}
-                            href={`/type/${compatibleType.toLowerCase()}`}
+                            href={compatibleType === selectedType ? `/type/${compatibleType.toLowerCase()}` : `/compatibility/${pairSlug(selectedType, compatibleType)}`}
+                            prefetch={false}
+                            aria-label={compatibleType === selectedType ? undefined : t('pair.title', { type1: selectedType, type2: compatibleType })}
                             className="px-4 py-2 bg-white/60 rounded-lg text-sm font-bold hover:bg-white/90 transition-all shadow-sm"
                           >
                             {compatibleType}
@@ -324,7 +338,7 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
                         href={`/compatibility/${pair.slug}`}
                         className="inline-block w-full px-4 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl text-sm font-bold hover:from-purple-700 hover:to-pink-700 transition-all shadow-md"
                       >
-                        {t('compat.viewDetailAnalysis')}
+                        {pair.types} — {t('compat.viewDetailAnalysis')}
                       </Link>
                     </div>
                   </div>
@@ -369,8 +383,7 @@ export default CompatibilityOverview;
 export async function getStaticProps({ locale }: { locale?: string }) {
   const activeLocale = normalizeLocale(locale);
   const database = getCompatibilityDatabase(activeLocale);
-  const pairSlugs = ['infj-enfp', 'istj-esfj', 'intj-entp', 'intp-entj', 'enfp-intj', 'isfp-esfj', 'estp-isfj', 'infp-enfj'];
-  const popularPairs = pairSlugs
+  const popularPairs = authoredPairSlugs
     .map((slug) => {
       const data = database[slug];
       if (!data) return null;

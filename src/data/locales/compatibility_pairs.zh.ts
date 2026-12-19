@@ -66,7 +66,7 @@ export const compatibilityDatabaseZh: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INFJ 的主导功能 Ni（内向直觉）与 ENFP 的主导功能 Ne（外向直觉）都重视直觉（N），但 INFJ 收敛于一个深层愿景，而 ENFP 拓展多样的可能性。这种互补性会产生创造性的化学反应。',
-    realLifeExample: '许多富有创造力的夫妻或创业搭档属于这一组合。他们常常在支持彼此理想的同时，实现具有社会影响力的项目。'
+    realLifeExample: '虚构示例：商量周末怎么过时，ENFP 想约几个朋友，INFJ 则希望也能留点时间让两个人单独聊聊。INFJ 具体说出自己的想法：“晚饭后我想和你单独散散步。”ENFP 在邀请朋友前先确认：“那我们只在中午和大家见面，好吗？”'
   },
   'intj-entp': {
     type1: 'INTJ',
@@ -132,7 +132,7 @@ export const compatibilityDatabaseZh: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INTJ 的 Ni-Te 收敛且有规划，ENTP 的 Ne-Ti 发散且灵活。这种对照性的方法有时会产生冲突，但若适当整合，将成为极强的互补。',
-    realLifeExample: '硅谷创业搭档中常见的组合。战略家与创新者联手，常常创造出颠覆性创新。'
+    realLifeExample: '虚构示例：评审一项新功能时，ENTP 接连提出替代方案，INTJ 觉得已经定下来的事又要重新讨论。ENTP 先说明：“现在的方向不变，我只想提一个方案，留到下一轮验证时试试。”INTJ 则用一个具体的使用场景说明什么情况下值得重新考虑，而不是给出一个数字作为标准。'
   },
   'istj-esfj': {
     type1: 'ISTJ',
@@ -197,7 +197,7 @@ export const compatibilityDatabaseZh: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: '两者都拥有 Si（内向感觉），重视过去的经验与既定的方法。ISTJ 以 Te（外向思考）追求效率，ESFJ 以 Fe（外向情感）追求和谐，实现实务与人际关系的平衡。',
-    realLifeExample: '在传统企业或家族企业中取得成功的组合。他们常常在重视稳定性与可靠性的环境中建立长期关系。'
+    realLifeExample: '虚构示例：筹备家庭聚餐时，ESFJ 想再邀请几位原本不在计划里的亲戚，ISTJ 则担心座位和准备工作。ESFJ 先说清楚想邀请谁、为什么，ISTJ 再说明计划能调整到什么程度：“最多再加两个人，我们能安排得过来。”'
   },
   'intp-entj': {
     type1: 'INTP',
@@ -260,7 +260,7 @@ export const compatibilityDatabaseZh: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'ENTJ 的 Te（外向思考）与 INTP 的 Ti（内向思考）从不同角度构建逻辑，消除盲区。INTP 的 Ne 拓展可能性，ENTJ 的 Ni 将其收敛。',
-    realLifeExample: '如同技术创业者与经营专家，技术愿景与经营手腕的互补关系。'
+    realLifeExample: '虚构示例：临近截止日期，INTP 发现设计里有一个没考虑到的特殊情况，ENTJ 则希望按期发布。INTP 用一页纸写清哪些用户会受影响，以及可以采取什么临时措施。两人一起决定，哪些情况必须暂缓发布，哪些可以留到下个版本再修。'
   },
   'enfp-intj': {
     type1: 'ENFP',
@@ -324,7 +324,7 @@ export const compatibilityDatabaseZh: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INTJ 的主导功能 Ni 与 ENFP 的主导功能 Ne 都运用直觉，但方向相反。Ni 的深度与 Ne 的广度相结合，能拥有全方位的视角。',
-    realLifeExample: '如同故事主角（ENFP）与睿智顾问（INTJ）的关系。彼此给予人生中重要的视角。'
+    realLifeExample: '虚构示例：商量旅行计划时，ENFP 想留些余地，到了当地再决定做什么；INTJ 只想先确定返程的交通安排。ENFP 选出一项不想错过的体验，INTJ 则提议只订返程的交通，把下午空出来。'
   },
   'isfp-esfj': {
     type1: 'ISFP',
@@ -388,7 +388,7 @@ export const compatibilityDatabaseZh: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: '两者都优先感觉（S）与情感（F），因此容易共享务实且有人情味的判断。理解 ESFJ 的 Fe 与 ISFP 的 Fi 之间的差异是关键。',
-    realLifeExample: '在社区或艺术活动中相互合作的伴侣。体现了平和而脚踏实地的幸福。'
+    realLifeExample: '虚构示例：ESFJ 请 ISFP 在展览上做讲解，但 ISFP 不太愿意当着许多人的面介绍自己的作品。ISFP 说可以写一张作品说明卡。ESFJ 便负责当天的讲解，只请 ISFP 确认一下介绍文字。'
   },
   'estp-isfj': {
     type1: 'ESTP',
@@ -452,7 +452,7 @@ export const compatibilityDatabaseZh: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'ESTP 的 Se（外向感觉）与 ISFJ 的 Si（内向感觉）虽然都属于“感觉”，但存在“此时此地”与“过去的经验”的对比。Ti 与 Fe 的平衡也很好，具有互补性。',
-    realLifeExample: '活跃的创业者与支持他的稳健伴侣。或者是销售王牌与可靠的业务支持。'
+    realLifeExample: '虚构示例：和朋友一起出门时，ESTP 提议趁还有空再去一家店。ISFJ 担心赶不上接下来的安排，就说清楚几点得出发。ESTP 则提议改去回程路上的一家店。关键是找到第三种选择，而不是只能拒绝或照原提议去做。'
   },
   'infp-enfj': {
     type1: 'INFP',
@@ -518,6 +518,6 @@ export const compatibilityDatabaseZh: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INFP 的 Fi（内向情感）与 ENFJ 的 Fe（外向情感），是内在价值观与外在和谐的对比。ENFJ 将 INFP 的情感语言化，INFP 教给 ENFJ 真正的自我。',
-    realLifeExample: '精神导师与诗人，或 NPO 代表与充满热情的员工。为了实现理想而紧密相连。'
+    realLifeExample: '虚构示例：INFP 刚开始聊今天发生的事，ENFJ 就已经在想解决办法了。INFP 说：“今天先不用急着下结论，我想让你先听我说完。”ENFJ 听完后问：“我可以提个建议吗？还是今天就先聊到这儿？”'
   }
 };

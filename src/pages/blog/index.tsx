@@ -125,7 +125,9 @@ const BlogPage = ({ posts, popularTags }: BlogPageProps) => {
             >
               {/* 記事画像 */}
               {post.image && (
-                <img src={post.image} alt={post.title} className="max-h-full max-w-full object-contain" />
+                <div className="aspect-video bg-gray-50">
+                  <img src={post.image} alt="" loading="lazy" decoding="async" className="h-full w-full object-contain" />
+                </div>
               )}
 
               <div className="p-6">
@@ -149,7 +151,7 @@ const BlogPage = ({ posts, popularTags }: BlogPageProps) => {
                   <div className="flex items-center space-x-4">
                     <div className="flex items-center">
                       <User className="w-4 h-4 mr-1" />
-                      <span>{post.author}</span>
+                      <span>{t('blog.editorialByline')}</span>
                     </div>
                     <div className="flex items-center">
                       <Clock className="w-4 h-4 mr-1" />
@@ -190,6 +192,17 @@ const BlogPage = ({ posts, popularTags }: BlogPageProps) => {
             </article>
           ))}
         </div>
+
+        <details className="mt-8 rounded-xl border border-gray-200 bg-white p-5">
+          <summary className="cursor-pointer font-semibold">{t('blog.seoTitle')}</summary>
+          <ul className="mt-4 grid gap-2 md:grid-cols-2">
+            {posts.map((post) => (
+              <li key={post.id}>
+                <Link href={`/blog/${post.id}`} prefetch={false} className="text-sm text-blue-700 hover:underline">{post.title}</Link>
+              </li>
+            ))}
+          </ul>
+        </details>
 
         {/* Pagination */}
         {totalPages > 1 && (

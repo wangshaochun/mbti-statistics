@@ -5,7 +5,7 @@ import { Menu, X, Globe, Check, ChevronDown, ArrowRight } from 'lucide-react';
 import { useI18n } from '../i18n';
 import { localeMeta, type Locale } from '../i18n/config';
 
-const Header = () => {
+const Header = ({ availableLocales }: { availableLocales?: Locale[] }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isLanguageOpen, setIsLanguageOpen] = useState(false);
   const router = useRouter();
@@ -28,33 +28,11 @@ const Header = () => {
     return router.pathname === path || router.pathname.startsWith(`${path}/`);
   };
 
-  const changeLocale = (nextLocale: Locale) => {
-    setIsLanguageOpen(false);
-    setIsMenuOpen(false);
-    if (nextLocale === locale) return;
-
-    // Remember the user's explicit choice for future visits to `/`.
-    document.cookie = `NEXT_LOCALE=${nextLocale}; path=/; max-age=31536000; samesite=lax`;
-
-    const { pathname, query, asPath } = router;
-
-    // Individual blog posts may not exist in every language yet. Fall back to
-    // that language's blog index instead of producing a 404.
-    if (pathname.startsWith('/blog/')) {
-      const nextData = (
-        window as unknown as {
-          __NEXT_DATA__?: { props?: { pageProps?: { availableLocales?: string[] } } };
-        }
-      ).__NEXT_DATA__;
-      const availableLocales = nextData?.props?.pageProps?.availableLocales;
-      if (!availableLocales || !availableLocales.includes(nextLocale)) {
-        void router.push('/blog', undefined, { locale: nextLocale });
-        return;
-      }
-    }
-
-    void router.push({ pathname, query }, asPath, { locale: nextLocale });
-  };
+  function languageTarget(nextLocale: Locale) {
+    if (router.pathname === '/404') return '/';
+    if (router.pathname === '/blog/[id]' && !availableLocales?.includes(nextLocale)) return '/blog';
+    return router.asPath.split(/[?#]/, 1)[0];
+  }
 
   const BrandMark = () => (
     <Link
@@ -75,10 +53,15 @@ const Header = () => {
   const LanguageMenu = ({ mobile = false }: { mobile?: boolean }) => (
     <div className={mobile ? 'grid grid-cols-2 gap-1' : 'space-y-0.5'}>
       {locales.map((item) => (
-        <button
+        <Link
           key={item}
-          type="button"
-          onClick={() => changeLocale(item)}
+          href={languageTarget(item)}
+          locale={item}
+          hrefLang={localeMeta[item].htmlLang}
+          lang={localeMeta[item].htmlLang}
+          prefetch={false}
+          aria-current={item === locale ? 'page' : undefined}
+          onClick={() => { setIsLanguageOpen(false); setIsMenuOpen(false); }}
           className={`flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-[13px] transition-colors ${
             item === locale
               ? 'bg-[var(--brand-soft)] font-semibold text-[var(--brand-dark)]'
@@ -87,7 +70,7 @@ const Header = () => {
         >
           <span>{localeMeta[item].label}</span>
           {item === locale ? <Check className="h-3.5 w-3.5" /> : null}
-        </button>
+        </Link>
       ))}
     </div>
   );
@@ -133,18 +116,16 @@ const Header = () => {
                 />
               </button>
               {isLanguageOpen && (
-                <>
                   <button
                     type="button"
                     aria-label="close language menu"
                     className="fixed inset-0 z-40 cursor-default"
                     onClick={() => setIsLanguageOpen(false)}
                   />
-                  <div className="absolute right-0 z-50 mt-2 w-52 rounded-xl border border-[var(--surface-border)] bg-white p-1.5 shadow-[0_18px_45px_-20px_rgba(21,19,18,0.35)]">
-                    <LanguageMenu />
-                  </div>
-                </>
               )}
+              <div hidden={!isLanguageOpen} className="absolute right-0 z-50 mt-2 w-52 rounded-xl border border-[var(--surface-border)] bg-white p-1.5 shadow-[0_18px_45px_-20px_rgba(21,19,18,0.35)]">
+                <LanguageMenu />
+              </div>
             </div>
           </nav>
 

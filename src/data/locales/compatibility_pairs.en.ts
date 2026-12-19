@@ -66,7 +66,7 @@ export const compatibilityDatabaseEn: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INFJ\'s dominant Ni (Introverted Intuition) and ENFP\'s dominant Ne (Extraverted Intuition) both value intuition (N), but INFJ converges on one deep vision while ENFP expands diverse possibilities. This complementarity creates creative chemistry.',
-    realLifeExample: 'Many creative couples and entrepreneurial pairs have this combination. They often support each other\'s ideals and realize projects with social impact.'
+    realLifeExample: 'Fictional example: While making weekend plans, the ENFP wants to invite a few friends, while the INFJ also wants time for the two of them to talk. The INFJ makes a specific request: “I’d like to go for a walk after dinner, just the two of us.” Before inviting anyone, the ENFP asks, “How about we just meet up with everyone at lunchtime?”'
   },
   'intj-entp': {
     type1: 'INTJ',
@@ -132,7 +132,7 @@ export const compatibilityDatabaseEn: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INTJ\'s Ni-Te is convergent and planned; ENTP\'s Ne-Ti is divergent and flexible. This contrasting approach sometimes causes clashes, but when integrated properly, it becomes overwhelmingly complementary.',
-    realLifeExample: 'A common combination among Silicon Valley entrepreneur pairs. By pairing a strategist with an innovator, they often produce disruptive innovation.'
+    realLifeExample: 'Fictional example: During a review of a new feature, the ENTP keeps suggesting alternatives, and the INTJ feels like a decision they had already made is back on the table. The ENTP clarifies: “Let’s stick with the current plan. I’d just like to suggest one option for the next round of testing.” The INTJ explains what would make it worth revisiting the decision by describing a specific way someone might use the feature, rather than giving a numerical target.'
   },
   'istj-esfj': {
     type1: 'ISTJ',
@@ -197,7 +197,7 @@ export const compatibilityDatabaseEn: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'Both have Si (Introverted Sensing) and value past experience and established methods. ISTJ pursues efficiency with Te (Extraverted Thinking), while ESFJ pursues harmony with Fe (Extraverted Feeling), achieving a balance between practical work and human relationships.',
-    realLifeExample: 'A pair that succeeds in traditional companies or family-run businesses. They often build long-term relationships in environments that value stability and reliability.'
+    realLifeExample: 'Fictional example: The ESFJ wants to invite a few more relatives to a family meal, and the ISTJ worries about seating and preparation. The ESFJ starts by explaining who they want to invite and why. The ISTJ spells out what they can accommodate: “We can make room for up to two more people.”'
   },
   'intp-entj': {
     type1: 'INTP',
@@ -260,7 +260,7 @@ export const compatibilityDatabaseEn: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'ENTJ\'s Te (Extraverted Thinking) and INTP\'s Ti (Introverted Thinking) build logic from different angles and eliminate blind spots. INTP\'s Ne expands possibilities, and ENTJ\'s Ni converges them.',
-    realLifeExample: 'A complementary relationship between technical vision and business acumen, like a technical founder and a seasoned business executive.'
+    realLifeExample: 'Fictional example: Just before a deadline, the INTP spots an edge case in the design, while the ENTJ wants to stick to the release date. The INTP puts together a one-page summary of which users are affected and what temporary fix is possible. Together, they decide when to hold the release and when the fix can wait until the next version.'
   },
   'enfp-intj': {
     type1: 'ENFP',
@@ -324,7 +324,7 @@ export const compatibilityDatabaseEn: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INTJ\'s dominant Ni and ENFP\'s dominant Ne both use intuition but in opposite directions. By combining Ni\'s depth with Ne\'s breadth, they can have an all-around perspective.',
-    realLifeExample: 'A relationship like a story\'s protagonist (ENFP) and a wise advisor (INTJ). They give each other important perspectives on life.'
+    realLifeExample: 'Fictional example: While planning a trip, the ENFP wants to leave room to decide what to do once they get there, and the INTJ only wants to settle how they’ll get back. The ENFP picks one thing they don’t want to miss, and the INTJ suggests booking only the return trip and keeping the afternoon free.'
   },
   'isfp-esfj': {
     type1: 'ISFP',
@@ -388,7 +388,7 @@ export const compatibilityDatabaseEn: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'Both prioritize sensing (S) and feeling (F), so they easily share realistic, human-centered judgments. The key is understanding the difference between ESFJ\'s Fe and ISFP\'s Fi.',
-    realLifeExample: 'Partners who cooperate in local communities and artistic activities. They embody calm, grounded happiness.'
+    realLifeExample: 'Fictional example: The ESFJ asks the ISFP to talk about their own work at an exhibition, but the ISFP is uncomfortable doing so in front of a crowd. The ISFP says they could write a display label instead. The ESFJ takes care of speaking at the exhibition and only asks the ISFP to check the introductory text.'
   },
   'estp-isfj': {
     type1: 'ESTP',
@@ -452,7 +452,7 @@ export const compatibilityDatabaseEn: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'ESTP\'s Se (Extraverted Sensing) and ISFJ\'s Si (Introverted Sensing) share "sensing" but contrast "here and now" with "past experience." The Ti-Fe balance is also good, making them complementary.',
-    realLifeExample: 'An active entrepreneur and the steady partner who supports them. Or a star salesperson and a dependable operational support.'
+    realLifeExample: 'Fictional example: While out with friends, the ESTP suggests using some spare time to stop at another shop. The ISFJ is worried about being late for their next commitment, so they say what time they need to leave. The ESTP suggests a shop on the way back instead. The point is to make room for an alternative so neither person has to simply say no or go along with the plan.'
   },
   'infp-enfj': {
     type1: 'INFP',
@@ -518,6 +518,6 @@ export const compatibilityDatabaseEn: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INFP\'s Fi (Introverted Feeling) and ENFJ\'s Fe (Extraverted Feeling) contrast inner values with outer harmony. ENFJ verbalizes INFP\'s emotions, and INFP teaches ENFJ what true authenticity is.',
-    realLifeExample: 'A spiritual leader and a poet, or an NPO director and a passionate staff member. They bond strongly to make ideals a reality.'
+    realLifeExample: 'Fictional example: When the INFP starts talking about their day, the ENFJ immediately starts thinking of solutions. The INFP says, “Today I’d rather you listened first instead of trying to reach a conclusion.” After hearing them out, the ENFJ asks, “Can I make a suggestion, or should we leave it there for today?”'
   }
 };

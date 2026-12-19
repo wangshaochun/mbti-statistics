@@ -4,7 +4,7 @@ export const typeDataEn: Record<string, TypeInfo> = {
   ENFJ: {
     name: 'Protagonist',
     category: 'Diplomat',
-    description: 'A charismatic and magnetic leader. This type excels at presenting a vision through interpersonal relationships and guiding people. It is an extremely rare type, making up only about 2% of the population, and possesses natural leadership qualities. Known for empathy, diplomatic skill, and passionate idealism, they have strong charisma (leadership charm).',
+    description: 'The ENFJ profile emphasizes building relationships, communicating a shared goal, and supporting other people as they grow.',
     traits: ['Highly empathetic', 'Leadership', 'Idealism', 'Inspires others', 'Sociable', 'Insightful', 'Charisma', 'Diplomatic skill', 'Passionate', 'Service-oriented', 'Optimistic', 'Organizational skill'],
     strengths: ['Excellent communication skills', 'Deep understanding of others', 'Boosts motivation', 'Organizational skill', 'Persuasive presentations', 'Extremely strong social skills', 'Excellent listening skills', 'Intuitive judgment', 'Team building', 'Ability to unite people'],
     weaknesses: ['Perfectionism', 'Sensitive to criticism', 'Self-sacrificing', 'Burnout', 'Over-prioritizes others', 'Puts own needs last', 'Blurred boundaries', 'Takes on excessive responsibility'],
@@ -179,7 +179,7 @@ export const typeDataEn: Record<string, TypeInfo> = {
   ENTJ: {
     name: 'Commander',
     category: 'Analyst',
-    description: 'A born leader who guides others toward goals with an emphasis on logic and efficiency. They combine strong will, charisma, and strategic thinking that anticipates the future. An extremely rare MBTI type comprising only about 2–3% of the population; the more difficult the goal, the more passionate they become, and they lead discussions at the center of the group.',
+    description: 'The ENTJ profile emphasizes setting long-term goals, weighing options logically, and turning plans into concrete steps.',
     traits: ['Decisiveness', 'Results-oriented', 'Logical organization', 'High energy', 'Leadership temperament', 'Long-term perspective', 'Charisma', 'Strategic thinking', 'Highly competitive', 'Confident', 'Efficiency-focused', 'Goal-oriented'],
     strengths: ['Rapid decision-making', 'Breaking down issues', 'Setting the team’s direction', 'Pressure tolerance', 'Drive for improvement', 'Leadership', 'Ability to discern the essence of matters and future possibilities', 'Long-term planning for complex problems', 'Uniting the team and powerfully leading toward goals', 'Stepping to the front without hesitation even in difficult situations'],
     weaknesses: ['Insufficient emotional consideration', 'Forcefulness', 'Neglect of rest', 'Frustration with failure', 'Poor at gentle feedback', 'Dismissing others’ opinions as “illogical”', 'Unintentionally hurting others’ feelings', 'Overconfidence and inability to listen openly', 'Misunderstood as “cold” or “scary”'],
@@ -343,7 +343,7 @@ export const typeDataEn: Record<string, TypeInfo> = {
   INFJ: {
     name: 'Advocate',
     category: 'Diplomat',
-    description: 'An idealistic counselor type who draws out the potential of people and organizations through quiet passion and insight. One of the rarest MBTI types; idealistic and principled, they are not content with a peaceful life and want to accomplish something. Quiet and mysterious yet highly inspiring, they are known for empathy, diplomatic skill, and passionate idealism.',
+    description: 'The INFJ profile emphasizes looking for underlying meaning, making choices guided by personal values, and supporting others in thoughtful ways.',
     traits: ['Insightful', 'Empathetic', 'Purpose-driven', 'Quiet passion', 'Intuitive', 'Structure-oriented', 'Idealistic', 'Principled', 'Mysterious', 'Thoughtful', 'Introspective', 'Perfectionist'],
     strengths: ['Deep interpersonal understanding', 'Long-term vision design', 'Ability to create meaning', 'Sincerity and consistency', 'Introspective analysis', 'Relentless effort', 'Excellent insight', 'Distinctive and original thinking'],
     weaknesses: ['Thin boundaries leading to exhaustion', 'Easily hurt by criticism', 'Perfectionism', 'Excessive introspection', 'Tends to hold feelings in', 'Overemphasizes harmony with others', 'Struggles with the gap between reality and ideals'],

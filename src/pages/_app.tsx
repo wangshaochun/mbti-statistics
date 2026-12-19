@@ -19,7 +19,6 @@ export default function App({ Component, pageProps }: AppProps) {
         lang={localeMeta[locale].htmlLang}
       >
         <Head>
-          <link rel="preload" as="image" href="/images/site-backdrop.svg" type="image/svg+xml" />
           <meta name="theme-color" content="#d8b183" />
         </Head>
         <div className="site-backdrop" aria-hidden="true" />
@@ -37,7 +36,7 @@ export default function App({ Component, pageProps }: AppProps) {
               gtag('config', 'G-7V0CSS09LK');
             `}
           </Script>
-          <Header />
+          <Header availableLocales={pageProps.availableLocales} />
           <main>
             <Component {...pageProps} />
           </main>

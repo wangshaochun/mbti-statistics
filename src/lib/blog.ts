@@ -39,17 +39,19 @@ function normalizeIdFromFilename(filename: string) {
 }
 
 function localizeImage(image: string | undefined, locale: Locale): string | undefined {
-  if (!image || locale === defaultLocale) return image;
-  if (!image.startsWith('/images/')) return image;
-
-  const localized = image.replace('/images/', `/images/${locale}/`);
-  const publicPath = path.join(process.cwd(), 'public', localized.replace(/^\//, ''));
-  return fs.existsSync(publicPath) ? localized : image;
+  if (!image?.startsWith('/images/')) return image;
+  const exists = (candidate: string) => fs.existsSync(path.join(process.cwd(), 'public', candidate.slice(1)));
+  if (locale !== defaultLocale) {
+    const localized = image.replace('/images/', `/images/${locale}/`);
+    if (exists(localized)) return localized;
+  }
+  return exists(image) ? image : undefined;
 }
 
 function localizeMeta(meta: BlogPostMeta, locale: Locale): BlogPostMeta {
-  const localizedImage = localizeImage(meta.image, locale);
-  return localizedImage === meta.image ? meta : { ...meta, image: localizedImage };
+  const { image, ...rest } = meta;
+  const localizedImage = localizeImage(image, locale);
+  return localizedImage ? { ...rest, image: localizedImage } : rest;
 }
 
 function parseFrontmatter(data: unknown, fallbackId: string): BlogPostMeta {

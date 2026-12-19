@@ -5,8 +5,29 @@ export type TrustSlug = (typeof trustSlugs)[number];
 
 export type TrustReference = { label: string; url: string };
 
+const correctionsContact: TrustReference = { label: '@mbti_compat', url: 'https://x.com/mbti_compat' };
+export const referenceDataAnchor = 'reference-data';
+
+export const careerGuidance = {
+  ja: { title: 'MBTIとキャリアのヒント', fields: '分野', roles: '職種', examples: 'タイプの例', moreExamples: 'その他の例', note: 'タイプと職種の組み合わせは、仕事の好みを考えるための編集上の例です。適性検査や採用・選考の基準ではありません。', guideSummary: '仕事内容、必要なスキル、キャリアパスの例を紹介します。', sources: 'データと出典' },
+  en: { title: 'MBTI and Career Exploration', fields: 'Fields', roles: 'Roles', examples: 'Type examples', moreExamples: 'More examples', note: 'These editorial examples are prompts for exploring work preferences, not aptitude tests or hiring criteria.', guideSummary: 'Explore what each role involves, key skills, and example career paths.', sources: 'Data and sources' },
+  ko: { title: 'MBTI와 진로 탐색', fields: '분야', roles: '직무', examples: '유형 예시', moreExamples: '다른 예시', note: '직무와 유형의 조합은 일에 대한 선호를 돌아보기 위한 편집상의 예시입니다. 적성 검사나 채용 기준이 아닙니다.', guideSummary: '직무 내용, 필요한 기술, 경력 경로의 예를 살펴보세요.', sources: '데이터와 출처' },
+  es: { title: 'MBTI y exploración profesional', fields: 'Áreas', roles: 'Profesiones', examples: 'Ejemplos de tipos', moreExamples: 'Otros ejemplos', note: 'Estas combinaciones son ejemplos editoriales para explorar preferencias laborales, no pruebas de aptitud ni criterios de contratación.', guideSummary: 'Consulta las tareas, las habilidades y posibles trayectorias de cada profesión.', sources: 'Datos y fuentes' },
+  zh: { title: 'MBTI 与职业探索', fields: '领域', roles: '职业', examples: '类型示例', moreExamples: '其他示例', note: '这些职业与类型的组合是帮助思考工作偏好的编辑示例，不是能力测试或招聘标准。', guideSummary: '了解各职业的工作内容、所需技能和职业发展路径示例。', sources: '数据与来源' },
+  ru: { title: 'MBTI и выбор профессии', fields: 'Сферы', roles: 'Профессии', examples: 'Примеры типов', moreExamples: 'Другие примеры', note: 'Это редакционные примеры для размышления о рабочих предпочтениях, а не тесты профпригодности или критерии отбора.', guideSummary: 'Что входит в работу, какие навыки нужны и как может развиваться карьера.', sources: 'Данные и источники' },
+} satisfies Record<Locale, Record<'title' | 'fields' | 'roles' | 'examples' | 'moreExamples' | 'note' | 'guideSummary' | 'sources', string>>;
+
+export const statisticsGuidance = {
+  ja: { title: 'MBTIのタイプ分布：参考データ', regional: '日本の参考値', baseline: '比較用の参考値', note: '数値の原典・調査時期・回答者数・使用した検査を確認できていません。人口全体の割合や世界平均としては読めません。', career: '仕事とタイプ：編集上の例', careerNote: '以下は編集上の仮説や解釈です。職業別の回答者データはなく、タイプの多さや適性を示すものではありません。', totals: '表示値の合計' },
+  en: { title: 'MBTI Type Distribution: Reference Figures', regional: 'US reference figures', baseline: 'Reference comparison', note: 'The original datasets, dates, sample sizes, and instruments are not documented here. These figures are not population estimates or a world average.', career: 'Work and type: editorial examples', careerNote: 'These write-ups are editorial interpretations. There are no occupation-level respondent counts here, so they do not show prevalence or aptitude.', totals: 'Sum of displayed values' },
+  ko: { title: 'MBTI 유형 분포: 참고 수치', regional: '한국 참고 수치', baseline: '비교용 참고 수치', note: '원자료, 조사 시기, 표본 수와 검사 도구가 확인되지 않았습니다. 인구 전체의 비율이나 세계 평균으로 해석할 수 없습니다.', career: '직무와 유형: 편집상의 예시', careerNote: '아래 내용은 편집상의 해석입니다. 직무별 응답자 집계가 없어 유형의 빈도나 적성을 보여 주지 않습니다.', totals: '표시 수치의 합계' },
+  es: { title: 'Distribución de tipos MBTI: cifras de referencia', regional: 'Cifras de referencia de España', baseline: 'Cifras para comparar', note: 'No se documentan aquí los datos originales, las fechas, el tamaño de las muestras ni los instrumentos. Las cifras no estiman la población ni son una media mundial.', career: 'Profesiones y tipos: ejemplos editoriales', careerNote: 'Estos textos son interpretaciones editoriales. No hay recuentos de participantes por profesión, así que no indican frecuencia ni aptitud.', totals: 'Suma de las cifras mostradas' },
+  zh: { title: 'MBTI 类型分布：参考数据', regional: '中国参考数据', baseline: '对照参考数据', note: '此处未记录原始数据、调查日期、样本量及测评工具。这些数字不是总体人口估计值，也不是全球平均值。', career: '职业与类型：编辑示例', careerNote: '以下文字是编辑解读，没有按职业统计的受访者数据，不能用于判断类型的常见程度或职业适性。', totals: '所示数值合计' },
+  ru: { title: 'Распределение типов MBTI: справочные данные', regional: 'Справочные данные по России', baseline: 'Справочные данные для сравнения', note: 'Первоисточники, даты, размеры выборок и методики здесь не указаны. Эти цифры не отражают доли населения или среднемировой показатель.', career: 'Профессии и типы: редакционные примеры', careerNote: 'Это редакционные интерпретации. Данных о количестве респондентов по профессиям нет, поэтому эти примеры не показывают частоту типов или пригодность к работе.', totals: 'Сумма показанных значений' },
+} satisfies Record<Locale, Record<'title' | 'regional' | 'baseline' | 'note' | 'career' | 'careerNote' | 'totals', string>>;
+
 export type TrustSection =
-  | { kind: 'paragraphs'; heading?: string; paragraphs: string[] }
+  | { kind: 'paragraphs'; id?: string; heading?: string; paragraphs: Array<string | { before: string; reference: TrustReference; after: string }> }
   | { kind: 'bullets'; heading?: string; items: string[] }
   | { kind: 'numbered'; heading?: string; items: Array<{ title: string; body: string }> }
   | { kind: 'table'; heading?: string; headers: string[]; rows: string[][]; note?: string }
@@ -59,23 +80,22 @@ const ja: TrustLocaleContent = {
       title: 'このページを読む前に',
       items: [
         'タイプ名（建築家・提唱者など）は 16Personalities の呼び名で、公式MBTI®の用語ではありません。',
-        '掲載している割合は当サイトが整理した参考値であり、日本人口全体の統計ではありません。',
         'タイプは能力や優劣を表すものではなく、相手のタイプを決めつけるためにも使えません。',
       ],
     },
     compatibility: {
-      eyebrow: 'About the score',
-      title: '相性スコアについて',
+      eyebrow: '読み方',
+      title: '相性ページの読み方',
       items: [
-        '表示しているスコアは、共通する文字の数や当サイトのタイプ分類をもとに独自に算出した目安です。科学的に検証された指標や公式の相性理論ではありません。',
-        '公式団体は「関係において、より良い・成功しやすいタイプの組み合わせはない」と説明しています。スコアで相手や関係を決めつけず、違いを話し合うきっかけとしてご利用ください。',
+        '組み合わせの詳細ページでは、相性のパーセント表示とレーダーチャートを廃止しました。一覧の分類は、恋愛・友情・職場などの場面ごとに組み合わせを読むための編集上の区分で、関係の結果を予測するものではありません。',
+        'タイプや区分で相手や関係を決めつけず、違いを話し合うきっかけとしてお使いください。',
       ],
     },
     statistics: {
       eyebrow: 'About the data',
       title: '数値データについて',
       items: [
-        '掲載している割合は、公開されているオンライン診断の集計値などを参考に整理した参考値です。無作為抽出の調査ではなく、回答者の年代・地域・利用する診断によって結果は変わります。',
+        statisticsGuidance.ja.note,
         '日本人口全体の正確な割合や、タイプの優劣を示すものではありません。',
       ],
     },
@@ -111,7 +131,7 @@ const ja: TrustLocaleContent = {
           heading: '提供している内容',
           items: [
             '16タイプの特徴・強み・課題・認知機能・仕事や恋愛の傾向',
-            'タイプ同士の相性（120通り）と、タイプ別の比較',
+            '場面別の組み合わせ一覧、一部の組み合わせの解説、タイプ別の比較',
             'キャリア・職場・人間関係・自己成長に関する読みもの',
             '無料のセルフチェック（公式のMBTI®診断ではありません）',
             'キャラクター分析や統計など、楽しみながら知るコンテンツ',
@@ -199,7 +219,7 @@ const ja: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: '訂正について',
           paragraphs: [
-            '内容の誤りや古くなった情報に気づかれた場合は、X（@mbti_compat）までご連絡ください。確認のうえ、必要に応じて訂正・更新します。',
+            { before: "内容の誤りや古くなった情報に気づかれた場合は、X（", reference: correctionsContact, after: "）までご連絡ください。確認のうえ、必要に応じて訂正・更新します。" },
           ],
         },
         {
@@ -216,15 +236,16 @@ const ja: TrustLocaleContent = {
       eyebrow: 'Data & Sources',
       title: 'データと出典',
       seoTitle: 'データと出典',
-      seoDescription: '当サイトで使っている数値・分類・相性スコアの扱いと、主な参照元をまとめています。',
-      lead: '当サイトで使っている数値・分類・スコアの扱いと、主な参照元をまとめています。',
+      seoDescription: '当サイトの参考値、組み合わせの編集上の区分、廃止した相性スコアの設定方法と主な参照元をまとめています。',
+      lead: '参考値の限界、組み合わせ一覧の読み方、以前のスコアの設定方法と主な参照元をまとめています。',
       updated: UPDATED,
       sections: [
         {
           kind: 'paragraphs',
+          id: referenceDataAnchor,
           heading: '数値データの扱い',
           paragraphs: [
-            '当サイトで紹介する人口比（例：INFP 16.44% など）は、公開されているオンライン診断の集計値などを参考に整理した「参考値」です。無作為抽出の調査ではなく、回答者の年代・地域・利用する診断によって結果は変わります。日本人口全体の正確な割合を示すものではありません。',
+            statisticsGuidance.ja.note,
             '現在、個々の数値の原典情報が十分に整理できていないものがあります。一次資料の確認が取れ次第、出典と算出方法を明記して更新します。',
             '数値はタイプの優劣や可能性を決める根拠ではなく、「同じタイプの人でも分布に幅がある」ことを知る手がかりとして扱ってください。',
           ],
@@ -250,14 +271,14 @@ const ja: TrustLocaleContent = {
               'Myers & Briggs Foundation',
             ],
             [
-              '相性スコア・相性ランキング',
-              '共通する文字数や当サイトのタイプ説明をもとにした独自の目安。科学的検証や公式の相性理論ではない',
-              'Myers & Briggs Foundation / 日本MBTI協会',
+              '相性一覧の場面別区分',
+              '当サイトの編集上の区分。適性や関係の結果を予測するものではなく、公式MBTI®の判定でもない',
+              '当サイト',
             ],
             [
               '職業・キャリアの傾向',
-              '一般的な傾向の紹介。適性検査ではない',
-              'Myers & Briggs Foundation',
+              careerGuidance.ja.note,
+              '当サイト',
             ],
             ['セルフチェック（93/145/200題）', '当サイトが用意した自己理解用のチェック。公式MBTI®でも16Personalitiesでもない', '当サイト'],
             ['記事中の調査・研究への言及', '参照元を記事末尾などに記載。確認できないものは断定しない', '各記事の出典'],
@@ -265,10 +286,12 @@ const ja: TrustLocaleContent = {
         },
         {
           kind: 'paragraphs',
-          heading: '相性スコアについて',
+          heading: '組み合わせの区分と廃止したスコア',
           paragraphs: [
-            '相性ページのスコア（総合・恋愛・友情・職場）は、共通する文字の数や当サイトのタイプ分類をもとに算出した目安です。心理学の研究で効果が確認された指標ではありません。',
-            'Myers & Briggs Foundation は、関係においてより良い・成功しやすいタイプの組み合わせはないと説明しており、日本MBTI協会もMBTIで相性を判定しないとしています。スコアは二人の関係を決めるものではなく、違いを話し合うきっかけとして読んでください。',
+            '詳細ページのパーセント表示とレーダーチャートは廃止しました。一覧に残る場面別の区分は編集上の分類で、関係の結果を予測するものではありません。',
+            '以前、個別に執筆した組み合わせでは、総合・恋愛・友情・職場に別々の固定値を手作業で設定していました。個別データがない場合は、1番目のタイプから見た2番目のタイプの区分（excellent／good／challenging）に応じ、総合を順に90／75／55、該当しなければ70とし、各場面にも別の固定値をコードで設定していました。',
+            '以前の説明とは異なり、共通する文字の数は使っていません。実際の結果に照らした較正は行っておらず、個別データがない場合はタイプの順序を逆にすると値が変わることがありました。',
+            'Myers & Briggs Foundation は、関係においてより良い・成功しやすいタイプの組み合わせはないと説明しており、日本MBTI協会もMBTIで相性を判定しないとしています。',
           ],
         },
         {
@@ -308,7 +331,7 @@ const ja: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: '正確性・完全性の保証はありません',
           paragraphs: [
-            '内容の正確性・最新性の維持に努めますが、誤りや古い情報を含む可能性があります。数値や相性スコアは参考値であり、結果を保証するものではありません。',
+            '内容の正確性・最新性の維持に努めますが、誤りや古い情報を含む可能性があります。数値は参考値です。相性一覧の区分は編集上の分類で、関係の結果を予測または保証するものではありません。',
           ],
         },
         {
@@ -348,23 +371,22 @@ const en: TrustLocaleContent = {
       title: 'Before you read this page',
       items: [
         'Type nicknames (such as Architect or Advocate) are 16Personalities labels, not official MBTI® terminology.',
-        'Population percentages shown here are reference figures compiled by this site, not statistics for the whole population.',
         'A type does not measure ability or worth, and should not be used to decide someone else’s type for them.',
       ],
     },
     compatibility: {
-      eyebrow: 'About the score',
-      title: 'About compatibility scores',
+      eyebrow: 'How to read this',
+      title: 'How to read the compatibility pages',
       items: [
-        'Scores on this page are our own estimate, calculated from shared letters and our type profiles. They are not a scientifically validated measure or an official compatibility theory.',
-        'The Myers & Briggs Foundation states that no pairing of types is “better” or more likely to succeed in relationships. Please do not use a score to judge a partner or a relationship; treat it as a prompt for talking about differences.',
+        'Pair guides no longer show compatibility percentages or radar charts. The hub groups pairings by context, such as romance, friendship, or work. These are editorial categories, not predictions about relationships.',
+        'Use the guides to talk about differences, not to judge a partner or a relationship.',
       ],
     },
     statistics: {
       eyebrow: 'About the data',
       title: 'About the numbers',
       items: [
-        'The percentages shown here are reference figures compiled from publicly available online-test aggregates and similar sources. They are not a random-sample survey; results vary by age, region and the test used.',
+        statisticsGuidance.en.note,
         'They do not represent an exact share of the population, nor do they indicate that one type is better than another.',
       ],
     },
@@ -400,7 +422,7 @@ const en: TrustLocaleContent = {
           heading: 'What we offer',
           items: [
             'Profiles of the 16 types: traits, strengths, growth areas, cognitive functions, work and love tendencies',
-            'Type-to-type compatibility (120 pairings) and type comparisons',
+            'A compatibility hub organized by context, selected pair guides, and type comparisons',
             'Articles on careers, workplace, relationships and personal growth',
             'A free self-check (not the official MBTI® assessment)',
             'Character analyses and statistics for light-hearted exploration',
@@ -488,7 +510,7 @@ const en: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: 'Corrections',
           paragraphs: [
-            'If you notice an error or outdated information, please contact us on X (@mbti_compat). We will check it and correct or update the page as needed.',
+            { before: "If you notice an error or outdated information, please contact us on X (", reference: correctionsContact, after: "). We will check it and correct or update the page as needed." },
           ],
         },
         {
@@ -505,15 +527,16 @@ const en: TrustLocaleContent = {
       eyebrow: 'Data & Sources',
       title: 'Data and sources',
       seoTitle: 'Data & Sources',
-      seoDescription: 'How MBTI Type Guide treats numbers, categories and compatibility scores, and our main references.',
-      lead: 'How we treat the numbers, categories and scores on this site, and where our main references come from.',
+      seoDescription: 'Reference figures, editorial compatibility categories, how the retired scores were assigned, and our main sources.',
+      lead: 'What our reference figures and compatibility categories mean, how the old scores were assigned, and which sources we consult.',
       updated: UPDATED,
       sections: [
         {
           kind: 'paragraphs',
+          id: referenceDataAnchor,
           heading: 'How we treat numbers',
           paragraphs: [
-            'Population percentages on this site (for example, INFP 11.6% in the US online sample) are reference figures compiled from publicly available online-test aggregates and similar sources. They are not a random-sample survey; results vary by age, region and the test used. They do not show an exact share of the whole population.',
+            statisticsGuidance.en.note,
             'Some figures still lack a fully documented original source. Once primary sources are confirmed, we will update the pages with sources and calculation notes.',
             'Please treat these numbers not as proof of a type’s worth or potential, but as a reminder that people of the same type vary widely.',
           ],
@@ -539,14 +562,14 @@ const en: TrustLocaleContent = {
               'Myers & Briggs Foundation',
             ],
             [
-              'Compatibility scores and rankings',
-              'Our own estimate based on shared letters and our type descriptions. Not scientifically validated and not an official theory of compatibility',
-              'Myers & Briggs Foundation / Japan MBTI Association',
+              'Compatibility hub categories',
+              'Editorial groupings by context, not aptitude measures, relationship predictions, or official MBTI® assessments',
+              'This site',
             ],
             [
               'Career tendencies',
-              'An introduction to general tendencies. Not an aptitude test',
-              'Myers & Briggs Foundation',
+              careerGuidance.en.note,
+              'This site',
             ],
             [
               'Self-check (93/145/200 questions)',
@@ -562,10 +585,12 @@ const en: TrustLocaleContent = {
         },
         {
           kind: 'paragraphs',
-          heading: 'About compatibility scores',
+          heading: 'Compatibility categories and retired scores',
           paragraphs: [
-            'Scores on compatibility pages (overall, love, friendship, work) are an estimate calculated from shared letters and our own type profiles. They are not a measure validated by psychological research.',
-            'The Myers & Briggs Foundation states that no pairing of types is better or more likely to succeed in relationships, and the Japan MBTI Association says MBTI does not judge compatibility. Read scores not as a verdict on a relationship, but as a starting point for talking about differences.',
+            'Pair guides no longer display percentages or radar charts. The hub still groups pairings by context for browsing. Those groupings are editorial, not predictions.',
+            'For individually written pair guides, the overall, romance, friendship, and work values were fixed and assigned separately by hand. For other pairs, the site looked up the second type in the first type’s excellent, good, or challenging list and assigned a fixed overall value of 90, 75, or 55, respectively, or 70 if there was no match. Each context had its own hardcoded values.',
+            'Contrary to our previous explanation, this method did not count shared letters. The values were not calibrated against real outcomes, and reversing the type order could change the fallback result.',
+            'The Myers & Briggs Foundation states that no pairing of types is better or more likely to succeed in relationships, and the Japan MBTI Association says MBTI does not determine compatibility.',
           ],
         },
         {
@@ -605,7 +630,7 @@ const en: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: 'No guarantee of accuracy or completeness',
           paragraphs: [
-            'We work to keep content accurate and current, but it may contain errors or outdated information. Percentages and compatibility scores are reference figures and do not guarantee any outcome.',
+            'We work to keep content accurate and current, but it may contain errors or outdated information. Percentages are reference figures. The compatibility hub’s editorial categories neither predict nor guarantee relationship outcomes.',
           ],
         },
         {
@@ -645,23 +670,22 @@ const ko: TrustLocaleContent = {
       title: '이 페이지를 읽기 전에',
       items: [
         '유형 이름(건축가, 옹호자 등)은 16Personalities의 명칭이며 공식 MBTI® 용어가 아닙니다.',
-        '표시된 비율은 이 사이트가 정리한 참고값이며, 전체 인구의 통계가 아닙니다.',
         '유형은 능력이나 우열을 나타내지 않으며, 다른 사람의 유형을 임의로 단정하는 데 쓸 수 없습니다.',
       ],
     },
     compatibility: {
-      eyebrow: 'About the score',
-      title: '궁합 점수에 대하여',
+      eyebrow: '읽는 법',
+      title: '궁합 페이지를 읽는 법',
       items: [
-        '점수는 공통된 글자 수와 이 사이트의 유형 분류를 바탕으로 자체 산출한 참고값입니다. 과학적으로 검증된 지표나 공식 궁합 이론이 아닙니다.',
-        '공식 단체는 관계에서 더 좋거나 성공하기 쉬운 유형 조합은 없다고 설명합니다. 점수로 상대나 관계를 단정하지 말고, 차이를 이야기하는 계기로 활용해 주세요.',
+        '조합 상세 페이지에는 더 이상 궁합 백분율이나 레이더 차트가 표시되지 않습니다. 목록은 연애, 우정, 직장 등 상황별로 조합을 살펴볼 수 있도록 편집한 분류이며, 관계의 결과를 예측하지 않습니다.',
+        '상대나 관계를 단정하기보다는 서로의 차이를 이야기하는 계기로 활용해 주세요.',
       ],
     },
     statistics: {
       eyebrow: 'About the data',
       title: '수치 데이터에 대하여',
       items: [
-        '비율은 공개된 온라인 진단 집계 등을 참고해 정리한 참고값입니다. 무작위 표본 조사가 아니며, 응답자의 연령·지역·사용한 진단에 따라 달라집니다.',
+        statisticsGuidance.ko.note,
         '전체 인구의 정확한 비율이나 유형의 우열을 나타내지 않습니다.',
       ],
     },
@@ -697,7 +721,7 @@ const ko: TrustLocaleContent = {
           heading: '제공하는 내용',
           items: [
             '16유형의 특징·강점·과제·인지 기능·일과 연애 경향',
-            '유형 간 궁합(120가지)과 유형별 비교',
+            '상황별 조합 목록, 일부 조합에 대한 해설 및 유형별 비교',
             '커리어·직장·인간관계·자기 성장 읽을거리',
             '무료 셀프 체크(공식 MBTI® 진단이 아님)',
             '캐릭터 분석과 통계 등 즐기며 알아보는 콘텐츠',
@@ -785,7 +809,7 @@ const ko: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: '정정 안내',
           paragraphs: [
-            '내용의 오류나 오래된 정보를 발견하시면 X(@mbti_compat)로 알려 주세요. 확인 후 필요에 따라 정정·업데이트합니다.',
+            { before: "내용의 오류나 오래된 정보를 발견하시면 X(", reference: correctionsContact, after: ")로 알려 주세요. 확인 후 필요에 따라 정정·업데이트합니다." },
           ],
         },
         {
@@ -802,15 +826,16 @@ const ko: TrustLocaleContent = {
       eyebrow: 'Data & Sources',
       title: '데이터와 출처',
       seoTitle: '데이터와 출처',
-      seoDescription: '이 사이트에서 쓰는 수치·분류·궁합 점수의 취급과 주요 참조처를 정리했습니다.',
-      lead: '이 사이트에서 쓰는 수치·분류·점수의 취급과 주요 참조처를 정리했습니다.',
+      seoDescription: '참고 수치, 조합의 편집상 분류, 폐지된 궁합 점수의 설정 방식과 주요 출처를 설명합니다.',
+      lead: '참고 수치의 한계, 조합 목록을 읽는 법, 이전 점수의 설정 방식과 주요 출처를 정리했습니다.',
       updated: UPDATED,
       sections: [
         {
           kind: 'paragraphs',
+          id: referenceDataAnchor,
           heading: '수치 데이터 취급',
           paragraphs: [
-            '이 사이트에서 소개하는 인구 비율(예: 한국 표본 ISTJ 10.7% 등)은 공개된 온라인 진단 집계 등을 참고해 정리한 ‘참고값’입니다. 무작위 표본 조사가 아니며, 응답자의 연령·지역·이용한 진단에 따라 결과가 달라집니다. 전체 인구의 정확한 비율을 보여 주지 않습니다.',
+            statisticsGuidance.ko.note,
             '현재 일부 수치는 원출처 정보가 충분히 정리되지 않았습니다. 1차 자료가 확인되는 대로 출처와 산출 방법을 명시해 업데이트합니다.',
             '수치는 유형의 우열이나 가능성을 정하는 근거가 아니라, 같은 유형 안에서도 분포에 폭이 있다는 것을 알기 위한 단서로 사용해 주세요.',
           ],
@@ -823,18 +848,20 @@ const ko: TrustLocaleContent = {
             ['유형 이름·별칭(건축가·옹호자 등)', '16Personalities에서 쓰는 명칭. 공식 MBTI® 용어가 아님', '16Personalities'],
             ['4가지 지표(E/I·S/N·T/F·J/P)와 16유형', '융의 유형론을 바탕으로 한 일반적 틀. 공식 MBTI® 실시·판정은 자격을 갖춘 전문가가 진행', 'Myers & Briggs Foundation / 일본 MBTI 협회'],
             ['인지 기능(Ni·Ne·Si·Se·Ti·Te·Fi·Fe)', '유형 커뮤니티에서 널리 쓰는 4기능 배열. 공식 유형 역동에서는 3차 기능의 방향을 고정하지 않음', 'Myers & Briggs Foundation'],
-            ['궁합 점수·궁합 순위', '공통 글자 수와 이 사이트의 유형 설명을 바탕으로 한 독자적 기준. 과학적 검증이나 공식 궁합 이론이 아님', 'Myers & Briggs Foundation / 일본 MBTI 협회'],
-            ['직업·커리어 경향', '일반적 경향 소개. 적성 검사가 아님', 'Myers & Briggs Foundation'],
+            ['궁합 목록의 상황별 분류', '편집상의 분류이며 적성이나 관계의 결과를 예측하지 않음. 공식 MBTI® 판정이 아님', '이 사이트'],
+            ['직업·커리어 경향', careerGuidance.ko.note, '이 사이트'],
             ['셀프 체크(93/145/200문항)', '이 사이트가 준비한 자기 이해용 체크. 공식 MBTI®도 16Personalities도 아님', '이 사이트'],
             ['기사 중 조사·연구 언급', '참조처를 기사 끝 등에 기재. 확인할 수 없는 것은 단정하지 않음', '각 기사의 출처'],
           ],
         },
         {
           kind: 'paragraphs',
-          heading: '궁합 점수에 대하여',
+          heading: '조합 분류와 폐지된 궁합 점수',
           paragraphs: [
-            '궁합 페이지의 점수(종합·연애·우정·직장)는 공통 글자 수와 이 사이트의 유형 분류를 바탕으로 산출한 기준입니다. 심리학 연구로 효과가 확인된 지표가 아닙니다.',
-            'Myers & Briggs Foundation은 관계에서 더 좋거나 성공하기 쉬운 유형 조합은 없다고 설명하며, 일본 MBTI 협회도 MBTI로 궁합을 판정하지 않는다고 밝히고 있습니다. 점수는 두 사람의 관계를 정하는 것이 아니라 차이를 이야기하는 계기로 읽어 주세요.',
+            '조합 상세 페이지에서 백분율과 레이더 차트를 없앴습니다. 목록에는 상황별 분류가 남아 있지만, 이는 편집상의 구분일 뿐 관계의 결과를 예측하지 않습니다.',
+            '이전에는 개별 해설을 작성한 조합에 종합·연애·우정·직장 값을 각각 고정값으로 직접 지정했습니다. 별도 데이터가 없는 경우 첫 번째 유형의 목록에서 두 번째 유형의 분류(excellent, good, challenging)를 찾아 종합에 각각 90, 75, 55를 적용했습니다. 해당 분류가 없으면 70을 적용했고, 상황별 값도 코드에 별도로 고정해 두었습니다.',
+            '이전 설명과 달리 공통 글자 수는 사용하지 않았습니다. 실제 관계 결과를 기준으로 보정하지 않았고, 별도 데이터가 없는 조합은 유형의 순서를 바꾸면 값이 달라질 수 있었습니다.',
+            'Myers & Briggs Foundation은 더 좋거나 성공하기 쉬운 유형 조합은 없다고 설명하며, 일본 MBTI 협회도 MBTI로 궁합을 판정하지 않는다고 밝힙니다.',
           ],
         },
         {
@@ -874,7 +901,7 @@ const ko: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: '정확성·완전성을 보장하지 않습니다',
           paragraphs: [
-            '내용의 정확성과 최신성을 유지하도록 노력하지만 오류나 오래된 정보가 포함될 수 있습니다. 수치와 궁합 점수는 참고값이며 결과를 보장하지 않습니다.',
+            '내용의 정확성과 최신성을 유지하도록 노력하지만 오류나 오래된 정보가 포함될 수 있습니다. 수치는 참고값입니다. 궁합 목록의 편집상 분류는 관계의 결과를 예측하거나 보장하지 않습니다.',
           ],
         },
         {
@@ -914,23 +941,22 @@ const es: TrustLocaleContent = {
       title: 'Antes de leer esta página',
       items: [
         'Los nombres de tipo (Arquitecto, Abogado, etc.) son etiquetas de 16Personalities, no terminología oficial de MBTI®.',
-        'Los porcentajes mostrados son cifras de referencia recopiladas por este sitio, no estadísticas de toda la población.',
         'Un tipo no mide la capacidad ni el valor de una persona y no debe usarse para decidir el tipo de otra persona.',
       ],
     },
     compatibility: {
-      eyebrow: 'About the score',
-      title: 'Sobre la puntuación de compatibilidad',
+      eyebrow: 'Guía de lectura',
+      title: 'Cómo leer las páginas de compatibilidad',
       items: [
-        'Las puntuaciones son una estimación propia calculada a partir de las letras compartidas y nuestros perfiles de tipo. No son una medida validada científicamente ni una teoría oficial de compatibilidad.',
-        'The Myers & Briggs Foundation afirma que no hay combinaciones de tipos mejores ni con más probabilidad de éxito en las relaciones. No uses la puntuación para juzgar a tu pareja o la relación; tómala como una invitación a hablar de las diferencias.',
+        'Las guías de combinaciones ya no muestran porcentajes de compatibilidad ni gráficos de radar. El índice agrupa las combinaciones por contexto, como relaciones de pareja, amistad o trabajo. Son categorías editoriales, no predicciones sobre las relaciones.',
+        'Usa las guías para conversar sobre las diferencias, no para juzgar a una persona o una relación.',
       ],
     },
     statistics: {
       eyebrow: 'About the data',
       title: 'Sobre los datos numéricos',
       items: [
-        'Los porcentajes son cifras de referencia elaboradas a partir de agregados públicos de tests en línea y fuentes similares. No proceden de una encuesta con muestra aleatoria; varían según edad, región y test utilizado.',
+        statisticsGuidance.es.note,
         'No representan una proporción exacta de la población ni indican que un tipo sea mejor que otro.',
       ],
     },
@@ -966,7 +992,7 @@ const es: TrustLocaleContent = {
           heading: 'Qué ofrecemos',
           items: [
             'Perfiles de los 16 tipos: rasgos, fortalezas, áreas de crecimiento, funciones cognitivas y tendencias en trabajo y amor',
-            'Compatibilidad entre tipos (120 combinaciones) y comparaciones entre tipos',
+            'Un índice de combinaciones por contexto, guías de combinaciones seleccionadas y comparaciones entre tipos',
             'Artículos sobre carrera, trabajo, relaciones y crecimiento personal',
             'Un autotest gratuito (no es la evaluación oficial MBTI®)',
             'Análisis de personajes y estadísticas para explorar de forma amena',
@@ -1054,7 +1080,7 @@ const es: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: 'Correcciones',
           paragraphs: [
-            'Si detectas un error o información desactualizada, escríbenos en X (@mbti_compat). Lo comprobaremos y corregiremos o actualizaremos la página si es necesario.',
+            { before: "Si detectas un error o información desactualizada, escríbenos en X (", reference: correctionsContact, after: "). Lo comprobaremos y corregiremos o actualizaremos la página si es necesario." },
           ],
         },
         {
@@ -1071,15 +1097,16 @@ const es: TrustLocaleContent = {
       eyebrow: 'Data & Sources',
       title: 'Datos y fuentes',
       seoTitle: 'Datos y fuentes',
-      seoDescription: 'Cómo tratamos las cifras, categorías y puntuaciones de compatibilidad, y nuestras principales referencias.',
-      lead: 'Cómo tratamos las cifras, categorías y puntuaciones de este sitio, y cuáles son nuestras principales referencias.',
+      seoDescription: 'Cifras de referencia, categorías editoriales de compatibilidad, método de asignación de las puntuaciones retiradas y fuentes principales.',
+      lead: 'Qué significan las cifras y las categorías, cómo se asignaban las puntuaciones anteriores y qué fuentes consultamos.',
       updated: UPDATED,
       sections: [
         {
           kind: 'paragraphs',
+          id: referenceDataAnchor,
           heading: 'Cómo tratamos las cifras',
           paragraphs: [
-            'Los porcentajes de población de este sitio (por ejemplo, ENFP 13,6 % en la muestra de España) son cifras de referencia elaboradas a partir de agregados públicos de tests en línea y fuentes similares. No proceden de una encuesta aleatoria; varían según edad, región y test. No muestran una proporción exacta de toda la población.',
+            statisticsGuidance.es.note,
             'Algunas cifras aún carecen de una fuente original completamente documentada. Cuando confirmemos fuentes primarias, actualizaremos las páginas con la fuente y el método de cálculo.',
             'No interpretes estas cifras como prueba del valor o potencial de un tipo, sino como recordatorio de que las personas de un mismo tipo varían mucho.',
           ],
@@ -1092,18 +1119,20 @@ const es: TrustLocaleContent = {
             ['Nombres y apodos de tipo (Arquitecto, Abogado, etc.)', 'Etiquetas de 16Personalities; no son terminología oficial de MBTI®', '16Personalities'],
             ['Las cuatro dicotomías (E/I, S/N, T/F, J/P) y los 16 tipos', 'Marco general basado en la teoría de tipos de Jung. La evaluación oficial MBTI® la aplican profesionales cualificados', 'Myers & Briggs Foundation / Asociación MBTI de Japón'],
             ['Funciones cognitivas (Ni, Ne, Si, Se, Ti, Te, Fi, Fe)', 'Notación de cuatro funciones muy usada en comunidades. La dinámica oficial de tipos no fija la dirección de la función terciaria', 'Myers & Briggs Foundation'],
-            ['Puntuaciones y rankings de compatibilidad', 'Estimación propia a partir de letras compartidas y nuestras descripciones. No validada científicamente ni oficial', 'Myers & Briggs Foundation / Asociación MBTI de Japón'],
-            ['Tendencias profesionales', 'Presentación de tendencias generales. No es un test de aptitud', 'Myers & Briggs Foundation'],
+            ['Categorías del índice de compatibilidad', 'Agrupaciones editoriales por contexto. No miden la aptitud, no predicen resultados ni son evaluaciones oficiales de MBTI®', 'Este sitio'],
+            ['Tendencias profesionales', careerGuidance.es.note, 'Este sitio'],
             ['Autotest (93/145/200 preguntas)', 'Herramienta de autoconocimiento de este sitio. No es MBTI® oficial ni 16Personalities', 'Este sitio'],
             ['Investigación mencionada en artículos', 'Las fuentes figuran al final del artículo. Lo no verificado no se afirma como hecho', 'Fuentes de cada artículo'],
           ],
         },
         {
           kind: 'paragraphs',
-          heading: 'Sobre la puntuación de compatibilidad',
+          heading: 'Categorías de compatibilidad y puntuaciones retiradas',
           paragraphs: [
-            'Las puntuaciones (general, amor, amistad, trabajo) son una estimación calculada a partir de letras compartidas y nuestra clasificación de tipos. No son una medida validada por la investigación psicológica.',
-            'The Myers & Briggs Foundation afirma que no hay combinaciones de tipos mejores ni con más probabilidad de éxito, y la Asociación MBTI de Japón señala que el MBTI no determina la compatibilidad. Lee las puntuaciones no como un veredicto, sino como un punto de partida para hablar de las diferencias.',
+            'Las guías ya no muestran porcentajes ni gráficos de radar. El índice sigue agrupando las combinaciones por contexto para facilitar la consulta. Esas categorías son editoriales, no predicciones.',
+            'En las guías redactadas para combinaciones concretas se asignaba manualmente un valor fijo para cada apartado: general, relaciones de pareja, amistad y trabajo. Para las demás combinaciones, el sitio buscaba el segundo tipo en las listas del primero (excellent, good o challenging) y asignaba un valor general fijo de 90, 75 o 55, respectivamente, o de 70 si no estaba en ninguna lista. Cada contexto tenía sus propios valores fijados en el código.',
+            'Al contrario de lo que indicaba la explicación anterior, no se contaban las letras en común. Los valores no se calibraron con resultados reales. Al invertir el orden de los tipos, podía cambiar el valor en las combinaciones sin datos propios.',
+            'The Myers & Briggs Foundation afirma que no hay combinaciones de tipos mejores ni con más probabilidad de éxito, y la Asociación MBTI de Japón señala que el MBTI no determina la compatibilidad.',
           ],
         },
         {
@@ -1143,7 +1172,7 @@ const es: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: 'Sin garantía de exactitud ni integridad',
           paragraphs: [
-            'Nos esforzamos por mantener la información precisa y actualizada, pero puede contener errores o datos desfasados. Los porcentajes y puntuaciones de compatibilidad son referencias y no garantizan resultados.',
+            'Nos esforzamos por mantener la información precisa y actualizada, pero puede contener errores o datos desfasados. Los porcentajes son cifras de referencia. Las categorías editoriales del índice de compatibilidad no predicen ni garantizan resultados en una relación.',
           ],
         },
         {
@@ -1183,23 +1212,22 @@ const zh: TrustLocaleContent = {
       title: '阅读本页前请了解',
       items: [
         '类型名称（如建筑师、提倡者等）来自 16Personalities，并非官方 MBTI® 术语。',
-        '页面中的比例为本站整理的参考值，并非整体人口的统计数据。',
         '类型不代表能力高低或优劣，也不能用来擅自判断他人的类型。',
       ],
     },
     compatibility: {
-      eyebrow: 'About the score',
-      title: '关于契合度分数',
+      eyebrow: '阅读说明',
+      title: '如何阅读契合度页面',
       items: [
-        '页面分数是本站依据共同字母数量与类型分类自行计算的参考值，并非经科学验证的指标或官方契合度理论。',
-        '官方机构表示，在关系中并不存在“更好”或“更容易成功”的类型组合。请不要用分数评判对方或关系，而把它当作讨论彼此差异的契机。',
+        '组合详情页已不再显示契合度百分比或雷达图。总览页按恋爱、友谊、职场等情境整理组合。这些是编辑分类，并非对关系结果的预测。',
+        '可以用这些解读来讨论彼此的差异，而不是评判对方或这段关系。',
       ],
     },
     statistics: {
       eyebrow: 'About the data',
       title: '关于数值数据',
       items: [
-        '页面比例是参考公开在线测评汇总等资料整理的参考值，并非随机抽样调查，会因年龄、地区和所用测评而不同。',
+        statisticsGuidance.zh.note,
         '它不代表整体人口的精确比例，也不表示类型之间的优劣。',
       ],
     },
@@ -1235,7 +1263,7 @@ const zh: TrustLocaleContent = {
           heading: '提供的内容',
           items: [
             '16 型的特征、优势、课题、认知功能、工作与恋爱倾向',
-            '类型之间的契合度（120 组）与类型对比',
+            '按情境分类的组合总览、部分组合的解读及类型对比',
             '职业、职场、人际关系与自我成长相关文章',
             '免费自测（并非官方 MBTI® 测评）',
             '角色分析与统计等轻松了解类型的内容',
@@ -1323,7 +1351,7 @@ const zh: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: '关于更正',
           paragraphs: [
-            '如发现内容错误或过时信息，请通过 X（@mbti_compat）联系我们。确认后会视情况进行更正或更新。',
+            { before: "如发现内容错误或过时信息，请通过 X（", reference: correctionsContact, after: "）联系我们。确认后会视情况进行更正或更新。" },
           ],
         },
         {
@@ -1340,15 +1368,16 @@ const zh: TrustLocaleContent = {
       eyebrow: 'Data & Sources',
       title: '数据与来源',
       seoTitle: '数据与来源',
-      seoDescription: '本站如何使用数值、分类与契合度分数，以及主要参考来源。',
-      lead: '说明本站如何使用数值、分类与分数，以及主要参考来源。',
+      seoDescription: '说明参考数值、契合度编辑分类、已停用分数的设定方式及主要参考来源。',
+      lead: '说明参考数值的局限、如何阅读组合分类、旧分数的设定方式及主要参考来源。',
       updated: UPDATED,
       sections: [
         {
           kind: 'paragraphs',
+          id: referenceDataAnchor,
           heading: '数值数据的处理',
           paragraphs: [
-            '本站介绍的人口比例（例如中国样本 INFP 10.63%、ESFJ 10.16% 等）是参考公开在线测评汇总等资料整理的“参考值”，并非随机抽样调查，会因回答者年龄、地区和所用测评而不同，不代表整体人口的精确比例。',
+            statisticsGuidance.zh.note,
             '目前部分数值的原始出处尚未完整整理。待核实一次资料后，会注明出处与计算方法并更新页面。',
             '请不要把这些数值当作判断类型优劣或潜力的依据，而把它看作“同一类型内部也存在分布差异”的提示。',
           ],
@@ -1361,18 +1390,20 @@ const zh: TrustLocaleContent = {
             ['类型名称与别称（建筑师、提倡者等）', '16Personalities 使用的称呼，并非官方 MBTI® 术语', '16Personalities'],
             ['四个维度（E/I、S/N、T/F、J/P）与 16 型', '基于荣格类型论的通用框架。官方 MBTI® 的实施与判定由具备资质的人员进行', 'Myers & Briggs Foundation / 日本 MBTI 协会'],
             ['认知功能（Ni、Ne、Si、Se、Ti、Te、Fi、Fe）', '类型社区广泛使用的四功能排列。官方类型动力学并未固定第三功能的方向', 'Myers & Briggs Foundation'],
-            ['契合度分数与排名', '依据共同字母数量与本站类型说明自行计算的参考值，非科学验证或官方契合度理论', 'Myers & Briggs Foundation / 日本 MBTI 协会'],
-            ['职业与生涯倾向', '介绍一般倾向，并非适性测验', 'Myers & Briggs Foundation'],
+            ['契合度总览的情境分类', '本站按情境整理的编辑分类，不衡量能力或预测关系结果，也不属于官方 MBTI® 评估', '本站'],
+            ['职业与生涯倾向', careerGuidance.zh.note, '本站'],
             ['自测（93/145/200 题）', '本站提供的自我了解测试，既非官方 MBTI® 也非 16Personalities', '本站'],
             ['文章中提到的调查与研究', '在文章末尾等位置标明出处，无法核实的不作断定', '各文章出处'],
           ],
         },
         {
           kind: 'paragraphs',
-          heading: '关于契合度分数',
+          heading: '契合度分类与已停用的分数',
           paragraphs: [
-            '契合度页面的分数（综合、恋爱、友情、职场）是依据共同字母数量与本站类型分类计算的参考值，并非经心理学研究验证的指标。',
-            'Myers & Briggs Foundation 表示不存在更好或更容易成功的类型组合，日本 MBTI 协会也说明 MBTI 不用于判定契合度。请把分数当作讨论差异的起点，而不是对关系的结论。',
+            '组合详情页已移除百分比和雷达图。总览页仍按情境整理组合，方便浏览。这些是编辑分类，不是预测。',
+            '过去，对于有独立解读的组合，编辑分别为综合、恋爱、友谊和职场手动设定固定值。其他组合则在第一个类型的列表中查找第二个类型所属的类别（excellent、good 或 challenging），综合值分别固定为 90、75 或 55，未匹配时为 70。各情境的值也分别硬编码在程序中。',
+            '与先前的说明不同，旧方法没有统计共同字母的数量。分数未用真实关系结果进行校准；对于没有独立数据的组合，颠倒类型顺序可能会改变结果。',
+            'Myers & Briggs Foundation 表示不存在更好或更容易成功的类型组合，日本 MBTI 协会也说明 MBTI 不用于判定契合度。',
           ],
         },
         {
@@ -1412,7 +1443,7 @@ const zh: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: '不保证准确性与完整性',
           paragraphs: [
-            '本站努力保持内容准确、及时，但仍可能包含错误或过时信息。比例与契合度分数仅为参考值，不保证任何结果。',
+            '本站努力保持内容准确、及时，但仍可能包含错误或过时信息。比例仅供参考。契合度总览页的编辑分类不预测或保证关系结果。',
           ],
         },
         {
@@ -1452,23 +1483,22 @@ const ru: TrustLocaleContent = {
       title: 'Перед чтением этой страницы',
       items: [
         'Названия типов (Архитектор, Адвокат и т. д.) — это обозначения 16Personalities, а не официальная терминология MBTI®.',
-        'Указанные проценты — справочные значения, собранные этим сайтом, а не статистика всего населения.',
         'Тип не измеряет способности или ценность человека, и его нельзя использовать, чтобы определять тип другого человека за него.',
       ],
     },
     compatibility: {
-      eyebrow: 'About the score',
-      title: 'О баллах совместимости',
+      eyebrow: 'Как читать',
+      title: 'Как читать страницы о совместимости',
       items: [
-        'Баллы на этой странице — наша собственная оценка, рассчитанная по общим буквам и нашим описаниям типов. Это не научно подтверждённый показатель и не официальная теория совместимости.',
-        'Myers & Briggs Foundation отмечает, что не существует «лучших» или более успешных сочетаний типов в отношениях. Не используйте балл, чтобы судить о партнёре или отношениях; воспринимайте его как повод обсудить различия.',
+        'В разборах пар больше нет процентов совместимости и лепестковых диаграмм. В обзоре пары сгруппированы по ситуациям: романтические отношения, дружба, работа. Это редакционные категории, а не прогнозы развития отношений.',
+        'Используйте разборы, чтобы обсуждать различия, а не судить о человеке или отношениях.',
       ],
     },
     statistics: {
       eyebrow: 'About the data',
       title: 'О числовых данных',
       items: [
-        'Проценты на сайте — справочные значения, составленные по открытым сводкам онлайн-тестов и похожим источникам. Это не случайная выборка; результаты зависят от возраста, региона и использованного теста.',
+        statisticsGuidance.ru.note,
         'Они не отражают точную долю населения и не указывают на превосходство одних типов над другими.',
       ],
     },
@@ -1504,7 +1534,7 @@ const ru: TrustLocaleContent = {
           heading: 'Что мы предлагаем',
           items: [
             'Описания 16 типов: черты, сильные стороны, зоны роста, когнитивные функции, тенденции в работе и любви',
-            'Совместимость типов (120 пар) и сравнения типов',
+            'Обзор сочетаний по ситуациям, разборы отдельных пар и сравнения типов',
             'Статьи о карьере, работе, отношениях и личностном росте',
             'Бесплатный самотест (не официальная оценка MBTI®)',
             'Разбор персонажей и статистика для лёгкого знакомства с типами',
@@ -1592,7 +1622,7 @@ const ru: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: 'Исправления',
           paragraphs: [
-            'Если вы заметили ошибку или устаревшую информацию, напишите нам в X (@mbti_compat). Мы проверим и при необходимости исправим или обновим страницу.',
+            { before: "Если вы заметили ошибку или устаревшую информацию, напишите нам в X (", reference: correctionsContact, after: "). Мы проверим и при необходимости исправим или обновим страницу." },
           ],
         },
         {
@@ -1609,15 +1639,16 @@ const ru: TrustLocaleContent = {
       eyebrow: 'Data & Sources',
       title: 'Данные и источники',
       seoTitle: 'Данные и источники',
-      seoDescription: 'Как MBTI Type Guide обращается с числами, категориями и баллами совместимости, и основные источники.',
-      lead: 'Как мы обращаемся с числами, категориями и баллами на сайте, и наши основные источники.',
+      seoDescription: 'Справочные числа, редакционные категории совместимости, способ назначения отменённых баллов и основные источники.',
+      lead: 'Что означают справочные числа и категории, как назначались прежние баллы и к каким источникам мы обращаемся.',
       updated: UPDATED,
       sections: [
         {
           kind: 'paragraphs',
+          id: referenceDataAnchor,
           heading: 'Как мы обращаемся с числами',
           paragraphs: [
-            'Проценты населения на сайте (например, INFP 13,3% в российской онлайн-выборке) — справочные значения, составленные по открытым сводкам онлайн-тестов и похожим источникам. Это не случайная выборка; результаты зависят от возраста, региона и теста. Они не показывают точную долю всего населения.',
+            statisticsGuidance.ru.note,
             'Для части значений первоисточник пока недостаточно задокументирован. После подтверждения первичных источников мы обновим страницы, указав источник и способ расчёта.',
             'Воспринимайте эти числа не как доказательство ценности или потенциала типа, а как напоминание, что люди одного типа сильно различаются.',
           ],
@@ -1630,18 +1661,20 @@ const ru: TrustLocaleContent = {
             ['Названия и прозвища типов (Архитектор, Адвокат и т. д.)', 'Обозначения 16Personalities; не официальная терминология MBTI®', '16Personalities'],
             ['Четыре шкалы (E/I, S/N, T/F, J/P) и 16 типов', 'Общая модель на основе типологии Юнга. Официальную оценку MBTI® проводят квалифицированные специалисты', 'Myers & Briggs Foundation / Японская ассоциация MBTI'],
             ['Когнитивные функции (Ni, Ne, Si, Se, Ti, Te, Fi, Fe)', 'Распространённая в сообществах запись четырёх функций. Официальная типодинамика не фиксирует направленность третичной функции', 'Myers & Briggs Foundation'],
-            ['Баллы и рейтинги совместимости', 'Собственная оценка по общим буквам и нашим описаниям типов. Не научно подтверждена и не официальна', 'Myers & Briggs Foundation / Японская ассоциация MBTI'],
-            ['Карьерные тенденции', 'Обзор общих тенденций. Не тест способностей', 'Myers & Briggs Foundation'],
+            ['Категории в обзоре совместимости', 'Редакционная группировка по ситуациям. Не оценка пригодности, не прогноз отношений и не официальная оценка MBTI®', 'Наш сайт'],
+            ['Карьерные тенденции', careerGuidance.ru.note, 'Наш сайт'],
             ['Самотест (93/145/200 вопросов)', 'Инструмент самопознания от нашего сайта. Не официальный MBTI® и не 16Personalities', 'Наш сайт'],
             ['Исследования, упомянутые в статьях', 'Источники указываются в конце статьи. Непроверенное не утверждается как факт', 'Источники каждой статьи'],
           ],
         },
         {
           kind: 'paragraphs',
-          heading: 'О баллах совместимости',
+          heading: 'Категории совместимости и отменённые баллы',
           paragraphs: [
-            'Баллы на страницах совместимости (общий, любовь, дружба, работа) — оценка по общим буквам и нашей классификации типов. Это не показатель, подтверждённый психологическими исследованиями.',
-            'Myers & Briggs Foundation указывает, что не существует лучших или более успешных сочетаний типов, а Японская ассоциация MBTI отмечает, что MBTI не определяет совместимость. Читайте баллы не как приговор отношениям, а как повод обсудить различия.',
+            'В разборах пар больше не показываются проценты и лепестковые диаграммы. В обзоре пары по-прежнему сгруппированы по ситуациям для удобства чтения. Это редакционные категории, а не прогнозы.',
+            'Для пар с отдельным разбором вручную задавались фиксированные значения: общий балл и отдельные баллы для романтических отношений, дружбы и работы. Для остальных пар сайт искал второй тип в списках первого типа (excellent, good или challenging) и назначал общий балл 90, 75 или 55 соответственно, а при отсутствии совпадения — 70. Для каждой ситуации в коде задавались свои фиксированные значения.',
+            'Вопреки прежнему объяснению, общие буквы не подсчитывались. Значения не калибровались по реальным результатам, и у пар без отдельного разбора смена порядка типов могла изменить результат.',
+            'Myers & Briggs Foundation указывает, что не существует лучших или более успешных сочетаний типов, а Японская ассоциация MBTI отмечает, что MBTI не определяет совместимость.',
           ],
         },
         {
@@ -1681,7 +1714,7 @@ const ru: TrustLocaleContent = {
           kind: 'paragraphs',
           heading: 'Без гарантии точности и полноты',
           paragraphs: [
-            'Мы стремимся поддерживать точность и актуальность материалов, но возможны ошибки и устаревшие сведения. Проценты и баллы совместимости являются справочными и не гарантируют результат.',
+            'Мы стремимся поддерживать точность и актуальность материалов, но возможны ошибки и устаревшие сведения. Проценты приведены для справки. Редакционные категории в обзоре совместимости не предсказывают и не гарантируют исход отношений.',
           ],
         },
         {

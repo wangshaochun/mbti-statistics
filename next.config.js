@@ -9,14 +9,13 @@ const nextConfig = {
   i18n: {
     locales: ['ja', 'en', 'ko', 'es', 'zh', 'ru'],
     defaultLocale: 'ja',
+
   },
   async rewrites() {
-    return [
-      {
-        source: '/sitemap.xml',
-        destination: '/api/sitemap.xml',
-      },
-    ];
+    return ['pages', 'types', 'compatibility', 'topics', 'blog'].map((section) => ({
+      source: `/sitemap-${section}.xml`,
+      destination: `/api/sitemap.xml?section=${section}`,
+    }));
   },
 };
 

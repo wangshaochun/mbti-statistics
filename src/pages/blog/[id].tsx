@@ -3,43 +3,25 @@ import { GetStaticProps, GetStaticPaths } from 'next';
 import Link from 'next/link';
 import { Calendar, Clock, User, Tag, ArrowLeft } from 'lucide-react';
 import Seo from '../../components/Seo';
-import { ArticleStructuredData, BreadcrumbStructuredData } from '../../components/StructuredData';
+import { BreadcrumbStructuredData } from '../../components/StructuredData';
+import { isIndexableBlogPost } from '../../lib/indexing';
 import MarkdownRenderer from '../../components/MarkdownRenderer';
 import seoConfig from '../../config/seo.config';
-import { getBlogAvailableLocales } from '../../lib/blog';
+
 import { locales, normalizeLocale, type Locale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 
 import type { BlogPost, BlogPostMeta } from '../../lib/blog';
 
 interface BlogPostPageProps {
-  post: BlogPost | null;
+  post: BlogPost;
   relatedPosts: BlogPostMeta[];
   availableLocales: Locale[];
 }
 
 const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts, availableLocales }) => {
   const { t, formatDate, localePath } = useI18n();
-
-  if (!post) {
-    return (
-      <>
-        <div className="min-h-screen bg-gray-50 flex items-center justify-center">
-          <div className="text-center">
-            <h1 className="text-4xl font-bold text-gray-900 mb-4">404</h1>
-            <p className="text-xl text-gray-600 mb-8">{t('blog.notFound')}</p>
-            <Link
-              href="/blog"
-              className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
-            >
-              <ArrowLeft className="w-5 h-5 mr-2" />
-              {t('blog.backToBlog')}
-            </Link>
-          </div>
-        </div>
-      </>
-    );
-  }
+  const byline = t('blog.editorialByline');
 
   return (
     <>
@@ -49,22 +31,15 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts, availab
         type="article"
         image={post.image}
         availableLocales={availableLocales}
+        noIndex={!isIndexableBlogPost(post.id)}
         article={{
           publishedTime: new Date(post.publishDate).toISOString(),
           modifiedTime: post.updatedDate ? new Date(post.updatedDate).toISOString() : undefined,
-          author: post.author,
+          author: byline,
           tags: post.tags
         }}
       />
-      <ArticleStructuredData
-        title={post.title}
-        description={post.excerpt}
-        author={post.author}
-        publishDate={post.publishDate}
-        updatedDate={post.updatedDate}
-        image={post.image}
-        url={`${seoConfig.siteUrl}${localePath(`/blog/${post.id}`)}`}
-      />
+
       <BreadcrumbStructuredData
         items={[
           { name: t('common.home'), url: `${seoConfig.siteUrl}${localePath('/')}` },
@@ -95,11 +70,14 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts, availab
             <div className="flex flex-wrap items-center gap-6 text-sm text-gray-500 mb-6 border-b border-gray-200 pb-6">
               <div className="flex items-center">
                 <User className="w-4 h-4 mr-2" />
-                <span>{post.author}</span>
+                <Link href="/editorial-policy" className="underline underline-offset-2">{byline}</Link>
               </div>
               <div className="flex items-center">
                 <Calendar className="w-4 h-4 mr-2" />
-                <span>{formatDate(post.publishDate)}</span>
+                <time dateTime={post.publishDate}>{formatDate(post.publishDate)}</time>
+                {post.updatedDate && <time className="ml-2" dateTime={post.updatedDate}>
+                  {t('blog.updatedOn', { date: formatDate(post.updatedDate) })}
+                </time>}
               </div>
               <div className="flex items-center">
                 <Clock className="w-4 h-4 mr-2" />
@@ -269,20 +247,16 @@ export const getStaticPaths: GetStaticPaths = async ({ locales: buildLocales }) 
 export const getStaticProps: GetStaticProps<BlogPostPageProps> = async ({ params, locale }) => {
   const id = params?.id as string;
   const activeLocale = normalizeLocale(locale);
-  const { getBlogById, getAllBlogMetas } = await import('../../lib/blog');
-  let post: BlogPost | null = null;
-  try {
-    post = getBlogById(id, activeLocale);
-  } catch {
-    post = null;
-  }
-
-  // 获取相关文章
-  const relatedPosts = post
-    ? getAllBlogMetas(activeLocale)
-        .filter((p) => p.id !== post.id && p.tags.some((tag) => post.tags.includes(tag)))
-        .slice(0, 9)
-    : [];
+  const { getBlogById, getAllBlogMetas, getBlogAvailableLocales, hasBlogPost } = await import('../../lib/blog');
+  if (!hasBlogPost(id, activeLocale)) return { notFound: true };
+  const post = getBlogById(id, activeLocale);
+  const relatedPosts = getAllBlogMetas(activeLocale)
+    .filter((candidate) => candidate.id !== post.id && isIndexableBlogPost(candidate.id))
+    .map((candidate) => ({ candidate, overlap: candidate.tags.filter((tag) => post.tags.includes(tag)).length }))
+    .filter(({ overlap }) => overlap > 0)
+    .sort((a, b) => b.overlap - a.overlap)
+    .slice(0, 6)
+    .map(({ candidate }) => candidate);
 
   return {
     props: {

@@ -91,7 +91,7 @@ export const compatibilityDatabase: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INFJの主機能Ni（内向的直観）とENFPの主機能Ne（外向的直観）は、共に直観（N）を重視しながらも、INFJが一つの深いビジョンに収束するのに対し、ENFPは多様な可能性を広げる。この補完性が創造的な化学反応を生む。',
-    realLifeExample: '多くのクリエイティブな夫婦や起業家ペアがこの組み合わせ。互いの理想を支え合いながら、社会的なインパクトのあるプロジェクトを実現するケースが多い。'
+    realLifeExample: '架空の例：週末の予定を決めるとき、ENFPが友人を何人か誘いたいと言い、INFJは二人だけで話す時間もほしいと感じます。INFJは「夕食のあとは二人で歩きたい」と希望を具体化し、ENFPは誘う前に「みんなで会うのは昼だけにする？」と確認します。'
   },
   'intj-entp': {
     type1: 'INTJ',
@@ -157,7 +157,7 @@ export const compatibilityDatabase: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INTJのNi-Teは収束的で計画的、ENTPのNe-Tiは発散的で柔軟。この対照的なアプローチが、時に衝突を生むが、適切に統合されれば圧倒的な相互補完となる。',
-    realLifeExample: 'シリコンバレーの起業家ペアに多い組み合わせ。戦略家と革新者が組むことで、破壊的なイノベーションを生み出すケースが多い。'
+    realLifeExample: '架空の例：新機能を巡るレビューで、ENTPが代替案を続けて出し、INTJは決定が後戻りしたと受け取ります。ENTPは「今の方針は維持して、次の検証用に一案だけ出したい」と前置きし、INTJは再検討する条件を数値ではなく具体的な利用場面で共有します。'
   },
   'istj-esfj': {
     type1: 'ISTJ',
@@ -222,7 +222,7 @@ export const compatibilityDatabase: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: '両者ともSi（内向的感覚）を持ち、過去の経験と確立された方法を重視する。ISTJはTe（外向的思考）で効率を、ESFJはFe（外向的感情）で調和を追求し、実務と人間関係のバランスを実現する。',
-    realLifeExample: '伝統的な企業や家族経営ビジネスで成功するペア。安定性と信頼性を重視する環境で長期的な関係を築くケースが多い。'
+    realLifeExample: '架空の例：家族の食事会でESFJが予定外の親族も招きたくなり、ISTJは席数と準備が気になります。ESFJは誰をなぜ招きたいか先に伝え、ISTJは「あと二人までなら対応できる」と変更できる範囲を示します。'
   },
   'intp-entj': {
     type1: 'INTP',
@@ -285,7 +285,7 @@ export const compatibilityDatabase: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'ENTJのTe（外向的思考）とINTPのTi（内向的思考）は互いに異なる角度から論理を構築し、死角をなくす。INTPのNeが可能性を広げ、ENTJのNiがそれを収束させる。',
-    realLifeExample: '技術創業者と経営のプロのような、技術ビジョンと経営手腕の補完関係。'
+    realLifeExample: '架空の例：締切前にINTPが設計上の例外を見つけ、ENTJは公開日を守りたいと考えます。INTPは影響を受ける利用者と暫定策を一枚にまとめ、ENTJは「公開を止める条件」と「次版で直せる条件」を一緒に決めます。'
   },
   'enfp-intj': {
     type1: 'ENFP',
@@ -349,7 +349,7 @@ export const compatibilityDatabase: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INTJの主機能NiとENFPの主機能Neは、共に直観を駆使するが方向が逆。Niの深さとNeの広がりが合わさることで、全方位的な視点を持つことができる。',
-    realLifeExample: '物語の主人公（ENFP）と賢明な助言者（INTJ）のような関係性。互いに人生の重要な視点を与え合う。'
+    realLifeExample: '架空の例：旅行の相談でENFPが現地で決める余地を残したくなり、INTJは帰りの移動だけ確定したいと思います。ENFPは外せない体験を一つ選び、INTJは帰りの予約だけ押さえて、午後は予定を空ける提案をします。'
   },
   'isfp-esfj': {
     type1: 'ISFP',
@@ -413,7 +413,7 @@ export const compatibilityDatabase: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: '両者とも感覚（S）と感情（F）を優先するため、現実的で人間味のある判断を共有しやすい。ESFJのFeとISFPのFiの違いを理解することが鍵。',
-    realLifeExample: '地域のコミュニティや芸術活動で協力し合うパートナー。穏やかで地に足のついた幸せを体現する。'
+    realLifeExample: '架空の例：ESFJが作品展示会でISFPに説明役を頼みますが、ISFPは自分の作品を大勢の前で言葉にすることに抵抗があります。ISFPは作品カードなら書けると伝え、ESFJは当日の説明を自分が担い、紹介文だけ本人に確認します。'
   },
   'estp-isfj': {
     type1: 'ESTP',
@@ -477,7 +477,7 @@ export const compatibilityDatabase: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'ESTPのSe（外向的感覚）とISFJのSi（内向的感覚）は、同じ「感覚」でも「今ここ」と「過去の経験」という対比がある。TiとFeのバランスも良く、補完的。',
-    realLifeExample: '活動的な起業家とそれを支える堅実なパートナー。あるいは、営業エースと頼れる業務サポート。'
+    realLifeExample: '架空の例：友人同士の外出でESTPが、空いた時間に別の店にも寄ろうと提案します。ISFJは次の約束に遅れるのが気になるので出発時刻を伝え、ESTPは帰り道にある店に替える案を出します。断るか従うかの二択にしないのがポイントです。'
   },
   'infp-enfj': {
     type1: 'INFP',
@@ -543,6 +543,6 @@ export const compatibilityDatabase: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INFPのFi（内向的感情）とENFJのFe（外向的感情）は、内なる価値観と外なる調和という対比。ENFJはINFPの感情を言語化し、INFPはENFJに真の自分らしさを教える。',
-    realLifeExample: '精神的指導者と詩人、あるいはNPOの代表と情熱的なスタッフ。理想を現実にするために強く結びつく。'
+    realLifeExample: '架空の例：INFPが一日の出来事を話し始めると、ENFJがすぐに解決策を考えます。INFPは「今日は結論より、まず聞いてほしい」と伝え、ENFJは聞き終えてから「提案してもいい？　それとも今日はここまでにする？」と確かめます。'
   }
 };

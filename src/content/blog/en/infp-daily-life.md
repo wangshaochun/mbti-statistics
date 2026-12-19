@@ -152,7 +152,7 @@ Your INFP traits aren’t a “problem.” They’re your individuality. Make th
 - [In-Depth Analysis of the INFP Type](/type/infp)
 - [Careers That Suit INFPs](/career/designer)
 - [INFP × ENFP Compatibility](/compatibility/infp-enfp)
-- [Stress Management for Introverts](/blog/infp-stress-management)
+- [INFP stress responses and coping tips](/type/infp)
 
 ---
 

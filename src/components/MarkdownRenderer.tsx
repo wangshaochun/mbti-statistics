@@ -45,9 +45,9 @@ const MarkdownRenderer: React.FC<MarkdownRendererProps> = ({ content }) => {
         components={{
           // 标题样式
           h1: ({children}) => (
-            <h1 className="text-3xl font-bold text-gray-900 mt-8 mb-4 first:mt-0 border-b border-gray-200 pb-2">
+            <h2 className="text-3xl font-bold text-gray-900 mt-8 mb-4 first:mt-0 border-b border-gray-200 pb-2">
               {children}
-            </h1>
+            </h2>
           ),
           h2: ({children}) => (
             <h2 className="text-2xl font-bold text-gray-900 mt-6 mb-3 border-b border-gray-100 pb-1">
@@ -191,7 +191,9 @@ const MarkdownRenderer: React.FC<MarkdownRendererProps> = ({ content }) => {
           img: ({src, alt}) => (
             <img 
               src={src} 
-              alt={alt} 
+              alt={alt}
+              loading="lazy"
+              decoding="async"
               className="max-w-full h-auto rounded-lg shadow-md my-4"
             />
           ),

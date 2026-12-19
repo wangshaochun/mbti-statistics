@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap>
-    <loc>https://mbti-aisho.com/api/sitemap.xml</loc>
-    <lastmod>2025-12-12T00:00:00+00:00</lastmod>
-  </sitemap>
+  <sitemap><loc>https://mbti-aisho.com/sitemap-pages.xml</loc></sitemap>
+  <sitemap><loc>https://mbti-aisho.com/sitemap-types.xml</loc></sitemap>
+  <sitemap><loc>https://mbti-aisho.com/sitemap-compatibility.xml</loc></sitemap>
+  <sitemap><loc>https://mbti-aisho.com/sitemap-topics.xml</loc></sitemap>
+  <sitemap><loc>https://mbti-aisho.com/sitemap-blog.xml</loc></sitemap>
 </sitemapindex>

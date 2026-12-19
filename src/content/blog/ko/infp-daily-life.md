@@ -152,7 +152,7 @@ INFP로 일상을 산다는 것은 이상과 현실 사이에서 계속 균형�
 - [INFP 유형 상세 분석](/type/infp)
 - [INFP에게 어울리는 직업](/career/designer)
 - [INFP × ENFP 궁합](/compatibility/infp-enfp)
-- [내향형을 위한 스트레스 관리법](/blog/infp-stress-management)
+- [INFP의 스트레스 반응과 대처 방법](/type/infp)
 
 ---
 

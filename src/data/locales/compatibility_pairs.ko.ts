@@ -66,7 +66,7 @@ export const compatibilityDatabaseKo: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INFJ의 주기능 Ni(내향 직관)와 ENFP의 주기능 Ne(외향 직관)는 모두 직관(N)을 중시하지만, INFJ는 하나의 깊은 비전으로 수렴하는 반면 ENFP는 다양한 가능성을 넓힙니다. 이 상호보완성이 창의적인 화학 반응을 낳습니다.',
-    realLifeExample: '많은 크리에이티브 부부나 창업가 콤비가 이 조합입니다. 서로의 이상을 지지하며 사회적 임팩트가 있는 프로젝트를 실현하는 사례가 많습니다.'
+    realLifeExample: '가상의 예: 주말 계획을 짜면서 ENFP는 친구 몇 명을 부르고 싶어 하고, INFJ는 둘만 이야기할 시간도 갖고 싶어 합니다. INFJ는 “저녁 먹고 나서는 우리 둘이서 산책하고 싶어”라고 구체적으로 말하고, ENFP는 친구들을 부르기 전에 “그럼 다 같이 만나는 건 점심때만 할까?”라고 확인합니다.'
   },
   'intj-entp': {
     type1: 'INTJ',
@@ -132,7 +132,7 @@ export const compatibilityDatabaseKo: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INTJ의 Ni-Te는 수렴적이고 계획적이며, ENTP의 Ne-Ti는 발산적이고 유연합니다. 이 대조적인 접근이 때로는 충돌을 낳지만, 적절히 통합되면 압도적인 상호보완이 됩니다.',
-    realLifeExample: '실리콘밸리의 창업가 콤비에게 많은 조합입니다. 전략가와 혁신가가 손을 잡아 파괴적인 혁신을 낳는 사례가 많습니다.'
+    realLifeExample: '가상의 예: 새 기능을 검토하는 자리에서 ENTP가 대안을 잇달아 내놓자, INTJ는 이미 내린 결정이 다시 원점으로 돌아갔다고 느낍니다. ENTP는 “지금 방향은 그대로 두고, 다음 검증 때 시험해 볼 안을 하나만 제안하고 싶어요”라고 먼저 말합니다. INTJ는 수치 기준을 제시하는 대신, 어떤 사용 상황에서 결정을 다시 검토할지 구체적인 예를 들어 설명합니다.'
   },
   'istj-esfj': {
     type1: 'ISTJ',
@@ -197,7 +197,7 @@ export const compatibilityDatabaseKo: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: '두 사람 모두 Si(내향 감각)를 가지고 있어 과거 경험과 확립된 방법을 중시합니다. ISTJ는 Te(외향 사고)로 효율을, ESFJ는 Fe(외향 감정)로 조화를 추구하며 실무와 인간관계의 균형을 실현합니다.',
-    realLifeExample: '전통적인 기업이나 가족 경영 비즈니스에서 성공하는 콤비. 안정성과 신뢰성을 중시하는 환경에서 장기적인 관계를 구축하는 사례가 많습니다.'
+    realLifeExample: '가상의 예: 가족 식사 모임에 ESFJ가 예정에 없던 친척도 초대하고 싶어 하자, ISTJ는 자리와 준비가 걱정됩니다. ESFJ는 누구를 왜 초대하고 싶은지 먼저 말하고, ISTJ는 “두 명까지는 더 와도 괜찮아”라며 어느 정도까지 계획을 바꿀 수 있는지 알려 줍니다.'
   },
   'intp-entj': {
     type1: 'INTP',
@@ -260,7 +260,7 @@ export const compatibilityDatabaseKo: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'ENTJ의 Te(외향 사고)와 INTP의 Ti(내향 사고)는 서로 다른 각도에서 논리를 구축해 사각지대를 없앱니다. INTP의 Ne가 가능성을 넓히고 ENTJ의 Ni가 그것을 수렴시킵니다.',
-    realLifeExample: '기술 창업자와 경영 전문가처럼 기술 비전과 경영 수완의 보완 관계.'
+    realLifeExample: '가상의 예: 마감이 다가오는데 INTP가 설계에서 예외적인 상황을 발견합니다. ENTJ는 예정된 출시일을 지키고 싶어 합니다. INTP는 어떤 사용자가 영향을 받는지와 임시 대응책을 한 페이지에 정리하고, 두 사람은 어떤 경우에 출시를 미뤄야 하고 어떤 경우에 다음 버전에서 고쳐도 되는지 함께 정합니다.'
   },
   'enfp-intj': {
     type1: 'ENFP',
@@ -324,7 +324,7 @@ export const compatibilityDatabaseKo: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INTJ의 주기능 Ni와 ENFP의 주기능 Ne는 모두 직관을 구사하지만 방향이 반대입니다. Ni의 깊이와 Ne의 넓이가 결합하면 전방위적인 시점을 가질 수 있습니다.',
-    realLifeExample: '이야기의 주인공(ENFP)과 현명한 조언자(INTJ) 같은 관계. 서로에게 인생의 중요한 시점을 제시해 줍니다.'
+    realLifeExample: '가상의 예: 여행 계획을 짜면서 ENFP는 현지에 가서 일정을 정할 여지를 남기고 싶어 하고, INTJ는 돌아오는 교통편만큼은 미리 정해 두고 싶어 합니다. ENFP가 꼭 해 보고 싶은 것 한 가지를 고르고, INTJ는 돌아오는 교통편만 예약하고 오후 일정은 비워 두자고 제안합니다.'
   },
   'isfp-esfj': {
     type1: 'ISFP',
@@ -388,7 +388,7 @@ export const compatibilityDatabaseKo: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: '두 사람 모두 감각(S)과 감정(F)을 우선하기 때문에 현실적이고 인간미 있는 판단을 공유하기 쉽습니다. ESFJ의 Fe와 ISFP의 Fi 차이를 이해하는 것이 열쇠입니다.',
-    realLifeExample: '지역 커뮤니티나 예술 활동에서 협력하는 파트너. 온화하고 현실에 발을 디딘 행복을 구현합니다.'
+    realLifeExample: '가상의 예: ESFJ가 전시회에서 ISFP에게 작품 설명을 부탁하지만, ISFP는 많은 사람 앞에서 자기 작품을 말로 설명하는 게 부담스럽습니다. ISFP는 작품 설명 카드를 쓰는 건 괜찮다고 말합니다. ESFJ는 전시 당일 설명을 직접 맡고, 소개 글만 ISFP에게 확인받습니다.'
   },
   'estp-isfj': {
     type1: 'ESTP',
@@ -452,7 +452,7 @@ export const compatibilityDatabaseKo: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'ESTP의 Se(외향 감각)와 ISFJ의 Si(내향 감각)는 같은 "감각"이지만 "지금 여기"와 "과거의 경험"이라는 대비가 있습니다. Ti와 Fe의 균형도 좋아 상호보완적입니다.',
-    realLifeExample: '활동적인 창업가와 그를 받치는 견실한 파트너. 또는 영업 에이스와 믿음직한 업무 지원.'
+    realLifeExample: '가상의 예: 친구들과 외출한 ESTP가 시간이 남으니 다른 가게에도 들르자고 제안합니다. ISFJ는 다음 약속에 늦을까 봐 몇 시에 출발해야 하는지 알려 주고, ESTP는 돌아가는 길에 있는 가게로 바꾸자고 합니다. 핵심은 거절하거나 그대로 따르는 두 가지 선택지로만 좁히지 않는 것입니다.'
   },
   'infp-enfj': {
     type1: 'INFP',
@@ -518,6 +518,6 @@ export const compatibilityDatabaseKo: Record<string, CompatibilityDetail> = {
       ]
     },
     cognitiveDynamics: 'INFP의 Fi(내향 감정)와 ENFJ의 Fe(외향 감정)는 내면의 가치관과 외면의 조화라는 대비입니다. ENFJ는 INFP의 감정을 언어화하고, INFP는 ENFJ에게 진정한 자기다움을 가르쳐 줍니다.',
-    realLifeExample: '정신적 지도자와 시인, 또는 NPO 대표와 열정적인 스태프. 이상을 현실로 만들기 위해 강하게 결속됩니다.'
+    realLifeExample: '가상의 예: INFP가 오늘 있었던 일을 이야기하기 시작하자 ENFJ는 곧바로 해결책을 생각합니다. INFP는 “오늘은 결론을 내기보다 일단 내 얘기를 들어 줬으면 해”라고 말합니다. 이야기를 끝까지 들은 ENFJ는 “내 생각을 말해 봐도 될까? 아니면 오늘은 여기까지만 할까?”라고 묻습니다.'
   }
 };

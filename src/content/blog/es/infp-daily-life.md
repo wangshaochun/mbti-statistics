@@ -152,7 +152,7 @@ Tus rasgos como INFP no son un «problema», son tu «individualidad». Aprovech
 - [Análisis detallado del tipo INFP](/type/infp)
 - [Profesiones adecuadas para el INFP](/career/designer)
 - [Compatibilidad entre INFP y ENFP](/compatibility/infp-enfp)
-- [Gestión del estrés para introvertidos](/blog/infp-stress-management)
+- [Cómo puede reaccionar un INFP al estrés y qué puede probar](/type/infp)
 
 ---
 

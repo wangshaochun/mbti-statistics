@@ -4,7 +4,7 @@ export const typeDataEs: Record<string, TypeInfo> = {
   ENFJ: {
     name: 'Protagonista',
     category: 'Diplomáticos',
-    description: 'Un líder carismático y magnético. Destaca por su capacidad de proponer una visión a través de las relaciones interpersonales y de guiar a los demás. Es un tipo muy poco frecuente —solo alrededor del 2 % de la población— con cualidades innatas de liderazgo. Se le conoce por su empatía, su tacto diplomático y su idealismo apasionado, y posee un fuerte carisma (atractivo de líder).',
+    description: 'El perfil ENFJ destaca el interés por cultivar relaciones, comunicar objetivos compartidos y apoyar el crecimiento de otras personas.',
     traits: ['Alta empatía', 'Liderazgo', 'Idealismo', 'Inspira a los demás', 'Sociable', 'Perspicaz', 'Carisma', 'Tacto diplomático', 'Apasionado', 'Espíritu de servicio', 'Optimista', 'Capacidad organizativa'],
     strengths: ['Excelente comunicación', 'Comprensión profunda de los demás', 'Capacidad de motivar', 'Capacidad organizativa', 'Presentaciones persuasivas', 'Gran habilidad social', 'Escucha activa', 'Juicio intuitivo', 'Creación de equipos', 'Capacidad de unir a las personas'],
     weaknesses: ['Perfeccionismo', 'Sensibilidad a las críticas', 'Autosacrificio', 'Riesgo de agotamiento', 'Prioriza demasiado a los demás', 'Posterga sus propias necesidades', 'Límites difusos', 'Asume demasiada responsabilidad'],
@@ -179,7 +179,7 @@ export const typeDataEs: Record<string, TypeInfo> = {
   ENTJ: {
     name: 'Comandante',
     category: 'Analistas',
-    description: 'Un líder nato que valora la lógica y la eficiencia y guía a quienes le rodean para alcanzar objetivos. Combina una voluntad firme, carisma y un pensamiento estratégico que anticipa el futuro. Es uno de los tipos MBTI más raros —solo alrededor del 2-3 % de la población—; cuanto más difícil es la meta, más pasión siente, y suele liderar los debates en el centro del grupo.',
+    description: 'El perfil ENTJ destaca la tendencia a fijar metas a largo plazo, evaluar las opciones con lógica y convertir los planes en acciones concretas.',
     traits: ['Capacidad de decisión', 'Orientación a resultados', 'Organización lógica', 'Alta energía', 'Temperamento de líder', 'Visión a largo plazo', 'Carisma', 'Pensamiento estratégico', 'Espíritu competitivo', 'Seguridad en sí mismo', 'Prioriza la eficiencia', 'Enfoque en el logro de objetivos'],
     strengths: ['Toma de decisiones rápida', 'Segmentación de los problemas', 'Orientación del equipo', 'Resistencia a la presión', 'Impulso de mejora', 'Liderazgo', 'Capacidad de ver la esencia de las cosas y las posibilidades futuras', 'Planificación a largo plazo para problemas complejos', 'Unir al equipo y guiarlo con firmeza hacia la meta', 'Ponerse al frente sin titubear incluso en situaciones difíciles'],
     weaknesses: ['Escasa consideración emocional', 'Actitud impositiva', 'Descuido del descanso', 'Irritación ante el fracaso', 'Le cuesta dar feedback con suavidad', 'Descartar las opiniones ajenas por «ilógicas»', 'Herir los sentimientos del otro sin darse cuenta', 'Exceso de confianza que le impide escuchar de verdad', 'Que le malinterpreten como «frío» o «temible»'],
@@ -276,7 +276,7 @@ export const typeDataEs: Record<string, TypeInfo> = {
   ENFP: {
     name: 'Activista',
     category: 'Diplomáticos',
-    description: 'Un catalizador de ideas apasionado y creativo. Un animador energético que conecta a las personas con las posibilidades. Comunicador nato, positivo, optimista, curioso y capaz de conectar con cualquiera. De carácter apasionado y creativo, destaca inspirando a los demás y descubriendo nuevas posibilidades.',
+    description: 'El perfil ENFP destaca la curiosidad por nuevas ideas, el interés por conectar con otras personas y el entusiasmo por explorar posibilidades.',
     traits: ['Apasionado', 'Muy curioso', 'Empático', 'Flexible', 'Imaginativo', 'Espontáneo', 'Gran capacidad de comunicación', 'Positivo', 'Optimista', 'Comunicador nato', 'Juguetón', 'Espíritu libre'],
     strengths: ['Capacidad de inspirar a los demás', 'Pensamiento creativo', 'Adaptabilidad', 'Construcción de relaciones diversas', 'Comprensión de los valores', 'Conexión de ideas', 'Elevación de la moral del equipo', 'Pensamiento flexible', 'Capacidad de implicar a la gente'],
     weaknesses: ['Se aburre con facilidad', 'Le cuesta la rutina', 'Decisiones impulsivas', 'Estilo de última hora', 'Excesiva dispersión', 'Poca capacidad de ejecución', 'Falta de atención', 'Poco remate de los detalles', 'Evitación de la realidad'],
@@ -343,7 +343,7 @@ export const typeDataEs: Record<string, TypeInfo> = {
   INFJ: {
     name: 'Abogado',
     category: 'Diplomáticos',
-    description: 'Un tipo consejero con ideales que, a través de una pasión silenciosa y una gran perspicacia, saca a relucir el potencial de personas y organizaciones. Es uno de los tipos MBTI más raros; tiene ideales y principios, y no se conforma con una vida tranquila: quiere lograr algo. Aunque es silencioso y misterioso, resulta muy inspirador, y se le conoce por su empatía, su tacto diplomático y su idealismo apasionado.',
+    description: 'El perfil INFJ destaca la búsqueda de un significado más profundo, las decisiones guiadas por valores personales y el interés por apoyar a los demás.',
     traits: ['Perspicacia', 'Empatía', 'Orientación a un propósito', 'Pasión silenciosa', 'Intuitivo', 'Orientación a la estructura', 'Idealismo', 'Con principios', 'Misterio', 'Reflexivo', 'Introspectivo', 'Perfeccionismo'],
     strengths: ['Comprensión profunda de las personas', 'Diseño de una visión a largo plazo', 'Capacidad de dar sentido', 'Sinceridad y coherencia', 'Análisis introspectivo', 'Esfuerzo constante', 'Gran perspicacia', 'Personalidad y pensamiento singulares'],
     weaknesses: ['Límites difusos y agotamiento', 'Se hiere con facilidad ante las críticas', 'Perfeccionismo', 'Introspección excesiva', 'Tiende a guardarse las emociones', 'Se preocupa demasiado por la armonía con los demás', 'Sufre con la brecha entre realidad e ideal'],

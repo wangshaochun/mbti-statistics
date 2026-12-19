@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, BarChart3, Brain, Check, Heart, Users } from 'lucide-react';
 import Seo from '../components/Seo';
 import { OrganizationStructuredData, WebPageStructuredData } from '../components/StructuredData';
+import TrustNotice from '../components/TrustNotice';
+import seoConfig from '../config/seo.config';
 import CompatibilityPreview from '../components/CompatibilityPreview';
 import BlogPreview from '../components/BlogPreview';
 import QuickStartCard from '../components/QuickStartCard';
@@ -82,13 +84,13 @@ const HomePage = ({ latestPosts, typeNames, gridTypes, popularTypes }: HomeProps
       <Seo title={t('home.seoTitle')} description={t('home.seoDescription')} />
       <OrganizationStructuredData
         name={t('meta.organizationName')}
-        url={`https://mbti-aisho.com${localePath('/')}`}
+        url={seoConfig.siteUrl}
         description={t('meta.organizationDesc')}
       />
       <WebPageStructuredData
-        name={t('meta.webpageName')}
-        description={t('meta.webpageDesc')}
-        url={`https://mbti-aisho.com${localePath('/')}`}
+        name={t('home.seoTitle')}
+        description={t('home.seoDescription')}
+        url={`${seoConfig.siteUrl}${localePath('/')}`}
       />
 
       {/* Hero */}
@@ -210,7 +212,7 @@ const HomePage = ({ latestPosts, typeNames, gridTypes, popularTypes }: HomeProps
       <section className="pb-16 lg:pb-24">
         <div className="shell">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="g-eyebrow">Readers&apos; Choice</p>
+            <p className="g-eyebrow">{t('nav.statistics')}</p>
             <h2 className="mt-3 font-heading text-[clamp(1.9rem,3.3vw,2.75rem)] font-extrabold leading-[1.15] tracking-[-0.025em] text-[var(--ink-strong)]">
               {t('home.popularTitle')}
             </h2>
@@ -219,6 +221,7 @@ const HomePage = ({ latestPosts, typeNames, gridTypes, popularTypes }: HomeProps
             </p>
           </div>
 
+          <TrustNotice kind="statistics" compact className="mx-auto mt-6 max-w-4xl" />
           <div className="mx-auto mt-10 max-w-4xl rounded-2xl border border-[var(--surface-border)] bg-white p-3 shadow-[0_20px_45px_-32px_rgba(80,34,12,0.22),0_1px_2px_rgba(21,19,18,0.04)] sm:p-5">
             <div className="divide-y divide-[var(--surface-border)]">
               {popularTypes.map((type, index) => {

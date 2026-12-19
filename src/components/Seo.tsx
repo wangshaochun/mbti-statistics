@@ -4,6 +4,7 @@ import { useRouter } from 'next/router';
 import seoConfig from '../config/seo.config';
 import { useI18n } from '../i18n';
 import { localeMeta, localizedPath, stripLocalePrefix, type Locale } from '../i18n/config';
+import { getAlternateLanguages } from '../lib/indexing';
 
 type Props = {
   title?: string;
@@ -38,7 +39,7 @@ const Seo: React.FC<Props> = ({
   const siteName = t('common.siteName');
   const fullTitle = title ? `${title} | ${siteName}` : `${siteName} | ${t('common.siteTagline')}`;
   const metaDescription = description || t('home.seoDescription');
-  const ogImage = image ? `${seoConfig.siteUrl}${image}` : `${seoConfig.siteUrl}${seoConfig.defaultImage}`;
+  const ogImage = new URL(image || seoConfig.defaultImage, seoConfig.siteUrl).href;
 
   // Canonical: keep the same path across locales, drop query/hash for stable SEO URLs.
   const asPath = router.asPath.split('#')[0].split('?')[0];
@@ -55,14 +56,13 @@ const Seo: React.FC<Props> = ({
   if (!basePath.startsWith('/')) basePath = `/${basePath}`;
 
   const url = `${seoConfig.siteUrl}${localizedPath(basePath, locale)}`;
-  const alternates = (availableLocales ?? (Object.keys(localeMeta) as Locale[])).slice();
+  const alternates = noIndex || basePath !== pathFromAsPath ? [] : getAlternateLanguages(availableLocales);
 
   return (
     <Head>
       <title>{fullTitle}</title>
       <meta name="description" content={metaDescription} />
-      <meta name="keywords" content={t('meta.keywords').split(',').join(', ')} />
-      <meta name="author" content={article?.author || t('meta.author')} />
+      {article?.author && <meta name="author" content={article.author} />}
       <meta name="viewport" content="width=device-width, initial-scale=1" />
 
       {/* Open Graph / Facebook */}
@@ -74,9 +74,9 @@ const Seo: React.FC<Props> = ({
       <meta property="og:url" content={url} />
       <meta property="og:locale" content={localeMeta[locale].ogLocale} />
       {alternates
-        .filter((item) => item !== locale)
+        .filter((item) => item.locale !== locale && item.language !== 'x-default')
         .map((item) => (
-          <meta key={item} property="og:locale:alternate" content={localeMeta[item].ogLocale} />
+          <meta key={item.language} property="og:locale:alternate" content={localeMeta[item.locale].ogLocale} />
         ))}
 
       {/* Twitter */}
@@ -87,19 +87,10 @@ const Seo: React.FC<Props> = ({
       <meta name="twitter:image" content={ogImage} />
 
       {/* hreflang */}
-      {alternates.map((item) => (
-        <link
-          key={item}
-          rel="alternate"
-          hrefLang={localeMeta[item].htmlLang}
-          href={`${seoConfig.siteUrl}${localizedPath(basePath, item)}`}
-        />
+      {alternates.map(({ locale: alternate, language }) => (
+        <link key={language} rel="alternate" hrefLang={language}
+          href={`${seoConfig.siteUrl}${localizedPath(basePath, alternate)}`} />
       ))}
-      <link
-        rel="alternate"
-        hrefLang="x-default"
-        href={`${seoConfig.siteUrl}${localizedPath(basePath, 'ja')}`}
-      />
 
       {/* Article specific meta tags */}
       {type === 'article' && article && (
@@ -128,11 +119,9 @@ const Seo: React.FC<Props> = ({
               '@type': 'BlogPosting',
               headline: title,
               description: metaDescription,
-              image: ogImage,
-              author: {
-                '@type': 'Person',
-                name: article.author || t('meta.author'),
-              },
+              ...(image && { image: ogImage }),
+              ...(article.author && { author: { '@type': 'Organization', name: article.author,
+                url: `${seoConfig.siteUrl}${localizedPath('/editorial-policy', locale)}` } }),
               publisher: {
                 '@type': 'Organization',
                 name: siteName,
@@ -148,13 +137,13 @@ const Seo: React.FC<Props> = ({
                 '@id': url,
               },
               inLanguage: localeMeta[locale].htmlLang,
-            }),
+            }).replace(/</g, '\\u003c'),
           }}
         />
       )}
 
       <link rel="canonical" href={url} />
-      {noIndex && <meta name="robots" content="noindex,nofollow" />}
+      {noIndex && <meta name="robots" content="noindex,follow" />}
     </Head>
   );
 };

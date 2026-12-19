@@ -24,11 +24,19 @@ function renderSection(section: TrustSection, index: number) {
 
   if (section.kind === 'paragraphs') {
     return (
-      <section key={`${section.kind}-${index}`} className="space-y-5">
+      <section key={`${section.kind}-${index}`} id={section.id} className="scroll-mt-24 space-y-5">
         {heading}
         <div className="space-y-4 text-[15px] leading-[1.95] text-[var(--ink-soft)]/90">
-          {section.paragraphs.map((paragraph) => (
+          {section.paragraphs.map((paragraph) => typeof paragraph === 'string' ? (
             <p key={paragraph}>{paragraph}</p>
+          ) : (
+            <p key={paragraph.reference.url}>
+              {paragraph.before}
+              <a href={paragraph.reference.url} className="underline underline-offset-4">
+                {paragraph.reference.label}
+              </a>
+              {paragraph.after}
+            </p>
           ))}
         </div>
       </section>

@@ -162,7 +162,7 @@ INFP型として日常を生きることは、理想と現実の間でバラン�
 - [INFP タイプの詳細分析](/type/infp)
 - [INFP に向いている職業](/career/designer)
 - [INFP × ENFP の相性](/compatibility/infp-enfp)
-- [内向型のためのストレス管理術](/blog/infp-stress-management)
+- [INFPのストレス反応と対処のヒント](/type/infp)
 
 ---
 

@@ -152,7 +152,7 @@ INFP 在追求理想的过程中，容易陷入完美主义。
 - [INFP 类型详细分析](/type/infp)
 - [适合INFP的职业](/career/designer)
 - [INFP × ENFP 的相性](/compatibility/infp-enfp)
-- [内向者的压力管理术](/blog/infp-stress-management)
+- [INFP 的压力反应与应对建议](/type/infp)
 
 ---
 

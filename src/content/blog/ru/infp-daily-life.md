@@ -152,7 +152,7 @@ INFP больше всего ценит внутренние ценности, �
 - [Подробный анализ типа INFP](/type/infp)
 - [Профессии, подходящие INFP](/career/designer)
 - [Совместимость INFP и ENFP](/compatibility/infp-enfp)
-- [Управление стрессом для интровертов](/blog/infp-stress-management)
+- [Как INFP может реагировать на стресс и что можно попробовать](/type/infp)
 
 ---
 
