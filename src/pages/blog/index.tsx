@@ -5,6 +5,7 @@ import { Calendar, Clock, User, Tag, ChevronLeft, ChevronRight } from 'lucide-re
 import Seo from '../../components/Seo';
 import type { BlogPostMeta } from '../../lib/blog';
 import { normalizeLocale } from '../../i18n/config';
+import { isMergedBlogPost } from '../../lib/indexing';
 import { useI18n } from '../../i18n';
 
 type BlogPageProps = {
@@ -15,7 +16,7 @@ type BlogPageProps = {
 export async function getStaticProps({ locale }: { locale?: string }) {
   const { getAllBlogMetas, getPopularTags } = await import('../../lib/blog');
   const activeLocale = normalizeLocale(locale);
-  const posts = getAllBlogMetas(activeLocale);
+  const posts = getAllBlogMetas(activeLocale).filter((post) => !isMergedBlogPost(post.id, activeLocale));
   const popularTags = getPopularTags(activeLocale);
   return { props: { posts, popularTags } };
 }

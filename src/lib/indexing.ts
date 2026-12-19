@@ -1,13 +1,33 @@
-import { defaultLocale, localeMeta, locales, type Locale } from '../i18n/config';
+import { defaultLocale, localeMeta, type Locale } from '../i18n/config';
 
-// Editorial holds: keep existing URLs and content accessible while excluding them from search.
-const nonIndexableBlogIds = new Set(['8', '699']);
+export const localeTiers: Record<Locale, 1 | 2 | 3> = {
+  ja: 1, en: 2, ko: 3, es: 3, zh: 3, ru: 3,
+};
 
-export function isIndexableBlogPost(id: string): boolean {
-  return !nonIndexableBlogIds.has(id);
+const editorialHolds = new Set(['8', '699']);
+const japaneseEditorialHolds = new Set(['591', '658', '805', '811']);
+const reviewedEnglishBlogIds = new Set(['12', '817']);
+// Keep the production redirect sources out of recommendations and alternate URLs.
+const mergedJapaneseBlogIds = new Set(['510', '525', '526', '528', '529', '613', '615', '691', '699', '736', '756', '757', '760', '779', '787', '795', '804', '810']);
+
+export function isMergedBlogPost(id: string, locale: Locale): boolean {
+  return locale === 'ja' && mergedJapaneseBlogIds.has(id);
 }
 
-export function getAlternateLanguages(available: readonly Locale[] = locales) {
+export function isIndexableBlogPost(id: string, locale: Locale): boolean {
+  if (editorialHolds.has(id) || isMergedBlogPost(id, locale)) return false;
+  if (locale === 'ja' && japaneseEditorialHolds.has(id)) return false;
+  return localeTiers[locale] === 1 || (locale === 'en' && reviewedEnglishBlogIds.has(id));
+}
+
+export function isIndexablePath(path: string, locale: Locale): boolean {
+  if (path.startsWith('/blog/')) return isIndexableBlogPost(path.slice('/blog/'.length), locale);
+  if (localeTiers[locale] === 1) return true;
+  // Preserve existing localized core guides while the rest of Tier 3 awaits review.
+  return path === '/' || path === '/types' || path === '/compatibility' || /^\/type\/[a-z]{4}$/.test(path);
+}
+
+export function getAlternateLanguages(available: readonly Locale[]) {
   const languages = [...new Set(available)].map((locale) => ({ locale, language: localeMeta[locale].htmlLang }));
   return available.includes(defaultLocale)
     ? [...languages, { locale: defaultLocale, language: 'x-default' }]

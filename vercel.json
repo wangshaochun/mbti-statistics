@@ -1,0 +1,95 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/blog/804",
+      "destination": "/type/infj",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/699",
+      "destination": "/blog/13",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/736",
+      "destination": "/type/infj",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/810",
+      "destination": "/blog/693",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/528",
+      "destination": "/blog/709",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/529",
+      "destination": "/blog/662",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/691",
+      "destination": "/blog/709",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/510",
+      "destination": "/blog/533",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/756",
+      "destination": "/blog/808",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/757",
+      "destination": "/blog/667",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/779",
+      "destination": "/blog/667",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/525",
+      "destination": "/blog/618",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/526",
+      "destination": "/blog/618",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/613",
+      "destination": "/blog/618",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/615",
+      "destination": "/blog/618",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/760",
+      "destination": "/blog/781",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/787",
+      "destination": "/blog/781",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/795",
+      "destination": "/blog/781",
+      "statusCode": 301
+    }
+  ]
+}

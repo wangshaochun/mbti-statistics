@@ -3,8 +3,8 @@ import React from 'react';
 import { useRouter } from 'next/router';
 import seoConfig from '../config/seo.config';
 import { useI18n } from '../i18n';
-import { localeMeta, localizedPath, stripLocalePrefix, type Locale } from '../i18n/config';
-import { getAlternateLanguages } from '../lib/indexing';
+import { localeMeta, locales, localizedPath, stripLocalePrefix, type Locale } from '../i18n/config';
+import { getAlternateLanguages, isIndexablePath } from '../lib/indexing';
 
 type Props = {
   title?: string;
@@ -55,8 +55,13 @@ const Seo: React.FC<Props> = ({
   }
   if (!basePath.startsWith('/')) basePath = `/${basePath}`;
 
-  const url = `${seoConfig.siteUrl}${localizedPath(basePath, locale)}`;
-  const alternates = noIndex || basePath !== pathFromAsPath ? [] : getAlternateLanguages(availableLocales);
+  const policyHold = !isIndexablePath(basePath, locale);
+  const canonicalPath = policyHold ? pathFromAsPath : basePath;
+  const url = `${seoConfig.siteUrl}${localizedPath(canonicalPath, locale)}`;
+  const shouldNoIndex = noIndex || policyHold;
+  const alternates = shouldNoIndex || basePath !== pathFromAsPath ? [] : getAlternateLanguages(
+    (availableLocales ?? locales).filter((alternate) => isIndexablePath(basePath, alternate)),
+  );
 
   return (
     <Head>
@@ -143,7 +148,7 @@ const Seo: React.FC<Props> = ({
       )}
 
       <link rel="canonical" href={url} />
-      {noIndex && <meta name="robots" content="noindex,follow" />}
+      {shouldNoIndex && <meta name="robots" content="noindex,follow" />}
     </Head>
   );
 };

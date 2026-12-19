@@ -5,17 +5,26 @@ import TypeGrid from '../components/TypeGrid';
 import { Brain, Users, Lightbulb, Heart, LucideProps } from 'lucide-react';
 import Seo from '../components/Seo';
 import { useI18n } from '../i18n';
-import { normalizeLocale } from '../i18n/config';
-import { getTypeData, getTypeGridData, type TypeGridItem } from '../data/localized';
+import { normalizeLocale, type Locale } from '../i18n/config';
+import { getTypeGridData, type TypeGridItem } from '../data/localized';
+import { japaneseTypeGuides } from '../data/typeGuides.ja';
+
+const infpDescriptions: Partial<Record<Locale, string>> = {
+  en: 'A poetic, kind-hearted altruist known for creativity and idealism.',
+  es: 'Un altruista poético y amable, conocido por su creatividad e idealismo.',
+  ru: 'Поэтичный и добрый альтруист, творческий и идеалистичный.',
+  zh: '富有诗意、善良的利他主义者，以创造力和理想主义著称。',
+};
 
 type TypesOverviewProps = {
   gridTypes: TypeGridItem[];
-  typeNames: Record<string, string>;
-  typePercentages: Record<string, string>;
+  guideEntries: { type: string; note: string }[];
 };
 
-const TypesOverview = ({ gridTypes, typeNames, typePercentages }: TypesOverviewProps) => {
-  const { t } = useI18n();
+const TypesOverview = ({ gridTypes, guideEntries }: TypesOverviewProps) => {
+  const { locale, t } = useI18n();
+  const isJapanese = locale === 'ja';
+  const typeNames = Object.fromEntries(gridTypes.map(({ type, name }) => [type, name]));
 
   const categories = [
     {
@@ -58,17 +67,22 @@ const TypesOverview = ({ gridTypes, typeNames, typePercentages }: TypesOverviewP
   ];
 
   const popularTypes = [
-    { type: 'INFP', percentage: typePercentages.INFP ?? '16.44%', desc: t('types.popular.infpDesc'), color: 'bg-[#66BB6A]', text: 'text-[#43A047]' },
-    { type: 'ENFP', percentage: typePercentages.ENFP ?? '13.79%', desc: t('types.popular.enfpDesc'), color: 'bg-[#42A5F5]', text: 'text-[#1E88E5]' },
-    { type: 'INTJ', percentage: typePercentages.INTJ ?? '3.69%', desc: t('types.popular.intjDesc'), color: 'bg-[#AB47BC]', text: 'text-[#8E24AA]' },
-    { type: 'ISFJ', percentage: typePercentages.ISFJ ?? '6.81%', desc: t('types.popular.isfjDesc'), color: 'bg-[#FFA726]', text: 'text-[#FB8C00]' },
-    { type: 'ENFJ', percentage: typePercentages.ENFJ ?? '5.59%', desc: t('types.popular.enfjDesc'), color: 'bg-[#26A69A]', text: 'text-[#00897B]' },
-    { type: 'INTP', percentage: typePercentages.INTP ?? '7.19%', desc: t('types.popular.intpDesc'), color: 'bg-[#5C6BC0]', text: 'text-[#3949AB]' },
+    { type: 'INFP', desc: infpDescriptions[locale] ?? t('types.popular.infpDesc'), color: 'bg-[#66BB6A]' },
+    { type: 'ENFP', desc: t('types.popular.enfpDesc'), color: 'bg-[#42A5F5]' },
+    { type: 'INTJ', desc: t('types.popular.intjDesc'), color: 'bg-[#AB47BC]' },
+    { type: 'ISFJ', desc: t('types.popular.isfjDesc'), color: 'bg-[#FFA726]' },
+    { type: 'ENFJ', desc: t('types.popular.enfjDesc'), color: 'bg-[#26A69A]' },
+    { type: 'INTP', desc: t('types.popular.intpDesc'), color: 'bg-[#5C6BC0]' },
   ];
 
   return (
     <div className="min-h-screen py-12 font-sans">
-      <Seo title={t('types.seoTitle')} description={t('types.seoDescription')} />
+      <Seo
+        title={t('types.seoTitle')}
+        description={isJapanese
+          ? 'MBTIの16タイプを名前と4文字コードから探せます。特徴・強み・注意点を読み比べ、ESFJ、ESFP、ESTJ、ISFP、ISTPは恋愛・仕事の場面と似たタイプとの違いも確認できます。'
+          : t('types.seoDescription')}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div id="types-overview" className="text-center mb-16">
@@ -76,11 +90,41 @@ const TypesOverview = ({ gridTypes, typeNames, typePercentages }: TypesOverviewP
             {t('types.title')}
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed font-medium">
-            {t('types.subtitle1')}
-            <br className="hidden sm:block" />
-            {t('types.subtitle2')}
+            {isJapanese ? '4文字コードやタイプ名から特徴・強み・注意点を探せます。似たタイプで迷ったら、同じ場面で何に先に気づき、何を基準に選ぶかを比べてみましょう。' : (
+              <>
+                {t('types.subtitle1')}
+                <br className="hidden sm:block" />
+                {t('types.subtitle2')}
+              </>
+            )}
           </p>
+          {isJapanese && (
+            <nav aria-label="タイプ一覧の読み方" className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-[var(--brand-dark)]">
+              <Link href="#all-types" className="underline underline-offset-4">全16タイプから探す</Link>
+              <Link href="#type-comparisons" className="underline underline-offset-4">似たタイプを比べる</Link>
+              <Link href="/statistics#distribution-chart" className="underline underline-offset-4">タイプ分布の参考値と注意点</Link>
+            </nav>
+          )}
         </div>
+
+        {isJapanese && (
+          <section className="mb-16" aria-labelledby="type-guides-heading">
+            <h2 id="type-guides-heading" className="mb-3 text-2xl font-bold text-gray-800">恋愛・仕事の場面から読むタイプガイド</h2>
+            <p className="mb-5 text-sm leading-relaxed text-gray-600">
+              タイプは、相性や仕事の向き不向きを決めるものではありません。場面例を、自分の好みやすれ違いの理由を言葉にするヒントとして使ってみてください。
+            </p>
+            <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
+              {guideEntries.map(({ type, note }) => (
+                <li key={type} className="flex">
+                  <Link href={`/type/${type.toLowerCase()}`} className="group w-full rounded-2xl border-2 border-gray-100 bg-white p-4 hover:border-[var(--brand-line)]">
+                    <span className="block font-bold text-[var(--brand-dark)] group-hover:underline">{type}（{typeNames[type]}）</span>
+                    <span className="mt-2 block text-sm leading-relaxed text-gray-600">{note}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* Categories Overview */}
         <div id="categories" className="mb-16">
@@ -127,6 +171,14 @@ const TypesOverview = ({ gridTypes, typeNames, typePercentages }: TypesOverviewP
             <Brain className="w-6 h-6 mr-2 text-[#7E57C2]" />
             {t('types.whatIsTitle')}
           </h2>
+          {isJapanese && (
+            <p className="mb-8 text-center text-sm leading-7 text-gray-600">
+              4文字の意味をまとめて知りたい方は、<Link href="/blog/819" className="font-semibold text-[var(--brand-dark)] underline underline-offset-4">MBTIの4つの指標ガイド</Link>へ。
+              略号や主機能・補助機能の組み合わせは、<Link href="/blog/533" className="font-semibold text-[var(--brand-dark)] underline underline-offset-4">8つの心理機能の早見表</Link>で確認できます。
+              T/FのFとFe・Fiの違いは、<Link href="/blog/706" className="font-semibold text-[var(--brand-dark)] underline underline-offset-4">FeとFiの比較</Link>をご覧ください。
+              色で探している方は、<Link href="/blog/630" className="font-semibold text-[var(--brand-dark)] underline underline-offset-4">16Personalitiesの4色の対応表</Link>で出典と区分を確認できます。
+            </p>
+          )}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
               <h3 className="text-xl font-bold text-gray-800 mb-6 flex items-center">
@@ -146,6 +198,7 @@ const TypesOverview = ({ gridTypes, typeNames, typePercentages }: TypesOverviewP
                   <div>
                     <div className="font-bold text-gray-800">{t('types.dim.sn')}</div>
                     <div className="text-gray-500 text-sm font-medium">{t('types.dim.snDesc')}</div>
+                    {isJapanese && <Link href="/blog/693" className="mt-1 inline-block text-sm font-semibold text-[var(--brand-dark)] underline underline-offset-4">SとNの違いを場面で見る</Link>}
                   </div>
                 </div>
                 <div className="flex items-start space-x-4 p-4 bg-[#F0F7F4] rounded-2xl border-2 border-gray-100">
@@ -188,7 +241,7 @@ const TypesOverview = ({ gridTypes, typeNames, typePercentages }: TypesOverviewP
         </div>
 
         {/* All Types Grid */}
-        <div id="all-types" className="text-center mb-8">
+        <div id="all-types" className="text-center mb-8 scroll-mt-24">
           <h2 className="text-3xl font-bold text-gray-800 mb-4">{t('types.allTitle')}</h2>
           <p className="text-lg text-gray-600 font-medium">{t('types.allSubtitle')}</p>
         </div>
@@ -196,7 +249,7 @@ const TypesOverview = ({ gridTypes, typeNames, typePercentages }: TypesOverviewP
         <TypeGrid items={gridTypes} />
 
         {/* Type Comparisons */}
-        <div className="mb-16">
+        <div id={isJapanese ? 'type-comparisons' : undefined} className="mb-16 scroll-mt-24">
           <h2 className="text-3xl font-bold text-gray-800 mb-8 text-center">{t('types.comparisonsTitle')}</h2>
           <p className="text-center text-gray-600 mb-8 max-w-3xl mx-auto">
             {t('types.comparisonsSubtitle')}
@@ -229,28 +282,27 @@ const TypesOverview = ({ gridTypes, typeNames, typePercentages }: TypesOverviewP
         </div>
 
         {/* Related Type Recommendations */}
-        <div className="mb-16">
-          <h2 className="text-2xl font-bold text-gray-800 mb-8 text-center flex items-center justify-center">
-            <Heart className="w-6 h-6 mr-2 text-[#FF8A80]" />
-            {t('types.popularTitle')}
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {popularTypes.map((item) => (
-              <Link key={item.type} href={`/type/${item.type.toLowerCase()}`} className="bg-white rounded-3xl shadow-[0_8px_0_rgba(0,0,0,0.05)] border-2 border-gray-100 p-6 hover:border-[#4FC3F7] hover:-translate-y-1 transition-all group">
-                <div className="flex items-center mb-4">
-                  <div className={`w-12 h-8 ${item.color} rounded-lg flex items-center justify-center mr-3 shadow-sm`}>
+        {!isJapanese && (
+          <div className="mb-16">
+            <h2 className="text-2xl font-bold text-gray-800 mb-8 text-center flex items-center justify-center">
+              <Heart className="w-6 h-6 mr-2 text-[#FF8A80]" />
+              {t('types.popularTitle')}
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {popularTypes.map((item) => (
+                <Link key={item.type} href={`/type/${item.type.toLowerCase()}`} className="bg-white rounded-3xl shadow-[0_8px_0_rgba(0,0,0,0.05)] border-2 border-gray-100 p-6 hover:border-[#4FC3F7] hover:-translate-y-1 transition-all group">
+                  <div className={`w-12 h-8 ${item.color} rounded-lg flex items-center justify-center mb-4 shadow-sm`}>
                     <span className="text-white text-sm font-black">{item.type}</span>
                   </div>
-                  <div className={`${item.text} text-sm font-bold`}>{item.percentage}</div>
-                </div>
-                <h4 className="text-lg font-bold text-gray-800 mb-2 group-hover:text-[#039BE5] transition-colors">
-                  {typeNames[item.type] ?? item.type}
-                </h4>
-                <p className="text-gray-600 text-sm font-medium">{item.desc}</p>
-              </Link>
-            ))}
+                  <h3 className="text-lg font-bold text-gray-800 mb-2 group-hover:text-[#039BE5] transition-colors">
+                    {typeNames[item.type] ?? item.type}
+                  </h3>
+                  <p className="text-gray-600 text-sm font-medium">{item.desc}</p>
+                </Link>
+              ))}
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </div>
   );
@@ -260,18 +312,8 @@ export default TypesOverview;
 
 export async function getStaticProps({ locale }: { locale?: string }) {
   const activeLocale = normalizeLocale(locale);
-  const localizedTypes = getTypeData(activeLocale);
-  const typeNames: Record<string, string> = {};
-  const typePercentages: Record<string, string> = {};
-  for (const type of ['INFP', 'ENFP', 'INTJ', 'ISFJ', 'ENFJ', 'INTP']) {
-    typeNames[type] = localizedTypes[type]?.name ?? type;
-    typePercentages[type] = localizedTypes[type]?.percentage ?? '';
-  }
-  return {
-    props: {
-      gridTypes: getTypeGridData(activeLocale),
-      typeNames,
-      typePercentages,
-    },
-  };
+  const guideEntries = activeLocale === 'ja'
+    ? Object.entries(japaneseTypeGuides).map(([type, guide]) => ({ type, note: guide.directoryNote }))
+    : [];
+  return { props: { gridTypes: getTypeGridData(activeLocale), guideEntries } };
 }

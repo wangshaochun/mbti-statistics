@@ -4,9 +4,9 @@ import { allCareerSlugs } from '../../data/careers';
 import { allComparisonSlugs } from '../../data/comparisons';
 import { getAllBlogMetas } from '../../lib/blog';
 import { authoredPairSlugs } from '../../lib/compatibilitySeo';
-import { getAlternateLanguages, isIndexableBlogPost } from '../../lib/indexing';
+import { getAlternateLanguages, isIndexablePath, localeTiers } from '../../lib/indexing';
 import seoConfig from '../../config/seo.config';
-import { locales, localizedPath, type Locale } from '../../i18n/config';
+import { isLocale, locales, localizedPath, type Locale } from '../../i18n/config';
 
 const sections = {
   pages: ['/', '/faq', '/about', '/editorial-policy', '/sources', '/disclaimer'],
@@ -21,29 +21,32 @@ function escapeXml(value: string): string {
   return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 }
 
-function urlEntries(path: string, available: readonly Locale[] = locales, lastmods?: Partial<Record<Locale, string>>) {
+function urlEntries(path: string, language?: Locale, lastmods?: Partial<Record<Locale, string>>) {
+  const available = locales.filter((locale) => isIndexablePath(path, locale) && (!lastmods || lastmods[locale] !== undefined));
   const url = (locale: Locale) => escapeXml(`${seoConfig.siteUrl}${localizedPath(path, locale)}`);
   const alternates = getAlternateLanguages(available)
     .map(({ locale, language }) => `    <xhtml:link rel="alternate" hreflang="${language}" href="${url(locale)}" />`)
     .join('\n');
-  return available.map((locale) => {
+  return available.filter((locale) => !language || locale === language).map((locale) => {
     const lastmod = lastmods?.[locale];
     return `  <url>\n    <loc>${url(locale)}</loc>\n${alternates}${lastmod ? `\n    <lastmod>${escapeXml(lastmod)}</lastmod>` : ''}\n  </url>`;
   });
 }
 
-function blogEntries() {
+function blogEntries(language?: Locale) {
+  if (language && localeTiers[language] === 3) return [];
   const posts = new Map<string, Partial<Record<Locale, string>>>();
   for (const locale of locales) {
+    if (localeTiers[locale] === 3) continue;
     for (const post of getAllBlogMetas(locale)) {
-      if (!isIndexableBlogPost(post.id)) continue;
+      if (!isIndexablePath(`/blog/${post.id}`, locale)) continue;
       const dates = posts.get(post.id) ?? {};
       dates[locale] = post.updatedDate ?? post.publishDate;
       posts.set(post.id, dates);
     }
   }
   return [...posts].sort(([a], [b]) => a.localeCompare(b)).flatMap(([id, dates]) =>
-    urlEntries(`/blog/${id}`, locales.filter((locale) => dates[locale] !== undefined), dates)
+    urlEntries(`/blog/${id}`, language, dates)
   );
 }
 
@@ -58,10 +61,15 @@ export default function handler(req: NextApiRequest, res: NextApiResponse) {
     return res.status(404).end();
   }
 
+  const language = req.query.language;
+  if (language !== undefined && (typeof language !== 'string' || !isLocale(language))) {
+    return res.status(404).end();
+  }
+
   const requested = section === undefined ? keys : [section as Section];
   const entries = requested.flatMap((key) => [
-    ...sections[key].flatMap((path) => urlEntries(path)),
-    ...(key === 'blog' ? blogEntries() : []),
+    ...sections[key].flatMap((path) => urlEntries(path, language)),
+    ...(key === 'blog' ? blogEntries(language) : []),
   ]);
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join('\n')}\n</urlset>\n`;
   res.setHeader('Content-Type', 'application/xml; charset=utf-8');

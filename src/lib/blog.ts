@@ -63,7 +63,10 @@ function parseFrontmatter(data: unknown, fallbackId: string): BlogPostMeta {
 
   const id = typeof fm.id === 'string' ? fm.id : fallbackId;
   const title = typeof fm.title === 'string' ? fm.title : '';
-  const excerpt = typeof fm.excerpt === 'string' ? fm.excerpt : '';
+  // Excerpts are plain text in both cards and metadata, unlike the Markdown body.
+  const excerpt = typeof fm.excerpt === 'string'
+    ? fm.excerpt.replace(/\s+(?:\*\s+)+/g, ' ').replace(/\*{2,}|#{2,6}(?=\s)/g, '').replace(/\s+/g, ' ').trim()
+    : '';
   const author = typeof fm.author === 'string' ? fm.author : '';
   const publishDate = typeof fm.publishDate === 'string' ? fm.publishDate : '';
   const updatedDate = typeof fm.updatedDate === 'string' ? fm.updatedDate : undefined;

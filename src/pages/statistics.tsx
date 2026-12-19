@@ -83,6 +83,11 @@ const Statistics = ({ typeNames, careerStats, regionalStats }: StatisticsProps) 
             {guidance.note}{' '}
             <Link href={`/sources#${referenceDataAnchor}`} className="underline underline-offset-4">{trustContent[locale].pages.sources.navLabel}</Link>
           </p>
+          {locale === 'ja' && (
+            <p className="mt-3 text-sm text-gray-600">
+              順位を比較する前に、<Link href="/blog/13" className="font-semibold text-blue-700 underline underline-offset-4">MBTI割合とランキングの読み方</Link>で調査の対象と分母を確認してください。
+            </p>
+          )}
         </div>
 
         <nav aria-label={guidance.title} className="mb-12 flex flex-wrap justify-center gap-4 text-sm font-medium text-blue-700">

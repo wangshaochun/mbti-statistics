@@ -20,11 +20,13 @@ import {
 } from 'lucide-react';
 import { allTypes, type MBTIType, type TypeInfo, type TypeOverview } from '../../data/types';
 import { getCharacterExamples, getTypeData } from '../../data/localized';
+import { japaneseTypeGuides, type JapaneseTypeGuide } from '../../data/typeGuides.ja';
 import { typeOverviews } from '../../data/typeOverviews';
 import { locales, normalizeLocale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 import type { BlogPostMeta } from '../../lib/blog';
 import { getAuthoredPairSlug, getAuthoredPairsForType } from '../../lib/compatibilitySeo';
+import { isIndexableBlogPost } from '../../lib/indexing';
 
 type RelatedType = { type: string; name: string; desc: string; color: string };
 
@@ -34,6 +36,7 @@ type TypeDetailProps = {
   relatedBlogs: BlogPostMeta[];
   relatedTypes: RelatedType[];
   characterExamples: ReturnType<typeof getCharacterExamples>;
+  guide: JapaneseTypeGuide | null;
 };
 
 const typeTones: Record<string, { badge: string; dot: string }> = {
@@ -144,12 +147,27 @@ function TypeOverviewCards({ overview }: { overview: TypeOverview }) {
   );
 }
 
+const guideLinkClass = 'font-semibold text-[var(--brand-dark)] underline underline-offset-4';
+
+function GuideScenario({ title, example, tip }: JapaneseTypeGuide['love']) {
+  return (
+    <div className="rounded-xl bg-[var(--surface-soft)] p-5 sm:p-6">
+      <h3 className="font-heading text-[15px] font-bold leading-snug text-[var(--ink-strong)]">{title}</h3>
+      <p className="mt-3 text-[13.5px] leading-7 text-[var(--text-muted)]">{example}</p>
+      <p className="mt-2 text-[13.5px] leading-7 text-[var(--text-muted)]">
+        <strong className="text-[var(--ink-strong)]">試してみるなら：</strong>{tip}
+      </p>
+    </div>
+  );
+}
+
 export default function TypeDetailPage({
   type,
   data,
   relatedBlogs,
   relatedTypes,
   characterExamples,
+  guide,
 }: TypeDetailProps) {
   const { t, formatDate, localePath } = useI18n();
   const upperType = type ? type.toUpperCase() : undefined;
@@ -179,6 +197,8 @@ export default function TypeDetailPage({
   }
 
   const tone = getTypeTone(upperType);
+  const description = guide?.summary ?? currentType.description;
+  const hasCharacterExamples = characterExamples.real.length > 0 || characterExamples.fictional.length > 0;
 
   const authoredPairs = getAuthoredPairsForType(upperType);
   const compatibilityCards = currentType.compatibility
@@ -276,7 +296,7 @@ export default function TypeDetailPage({
     <div className="min-h-screen pb-16 pt-8 font-sans text-[var(--ink-strong)] lg:pb-24 lg:pt-10">
       <Seo
         title={t('typeDetail.seoTitle', { name: currentType.name, type: upperType ?? '' })}
-        description={currentType.description || t('typeDetail.descriptionFallback')}
+        description={description || t('typeDetail.descriptionFallback')}
       />
       <BreadcrumbStructuredData
         items={[
@@ -318,10 +338,19 @@ export default function TypeDetailPage({
             </h1>
           </div>
 
-          {currentType.description && (
+          {description && (
             <p className="mt-5 max-w-2xl text-[15.5px] leading-8 text-[var(--text-muted)]">
-              {currentType.description}
+              {description}
             </p>
+          )}
+
+          {guide && (
+            <nav aria-label="このタイプガイドの目次" className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              <Link href="#similar-types" className={guideLinkClass}>似たタイプとの違い</Link>
+              <Link href="#love" className={guideLinkClass}>恋愛の場面例</Link>
+              <Link href="#work" className={guideLinkClass}>仕事の場面例</Link>
+              {hasCharacterExamples && <Link href="#character-examples" className={guideLinkClass}>人物・キャラクター例</Link>}
+            </nav>
           )}
 
           <div className="mt-5 flex flex-wrap items-center gap-2">
@@ -339,6 +368,47 @@ export default function TypeDetailPage({
         </header>
 
         <TrustNotice kind="type" compact className="mt-8" />
+
+        {localePath('/') === '/' && upperType === 'INFJ' && (
+          <section className="mt-6 rounded-2xl border border-[var(--surface-border)] bg-white p-5 text-sm leading-7 sm:p-6">
+            <h2 className="font-heading text-lg font-extrabold">INFJは珍しい？ 割合だけでは分からないこと</h2>
+            <p className="mt-2 text-[var(--text-muted)]">
+              INFJが最も少ないかどうかは、調査の対象と判定方法を確かめずには言えません。SNSで「最も珍しい」と見かけたら、どの地域の誰を数えた数字なのかを確認してください。<Link href="/blog/13" className={guideLinkClass}>MBTI割合とランキングの読み方</Link>で確認手順を紹介しています。
+            </p>
+            <p className="mt-2 text-[var(--text-muted)]">
+              職場で話し合いが長引くと、結論の筋道に気を取られて担当や締め切りが曖昧なままになることもあります。「誰が・いつまでに・何をするか」を最後に確認してみましょう。恋人や友人との間では、相手の気持ちに気づいたつもりでも、「今は話を聞いてほしい？」と本人に聞くほうが確かです。いずれも、タイプが能力を決めるという話ではありません。
+            </p>
+            <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
+              <Link href="/blog/806" className={guideLinkClass}>INFJの4文字の意味</Link>
+              <Link href="/blog/2" className={guideLinkClass}>INFJのための伝え方ガイド</Link>
+            </div>
+          </section>
+        )}
+
+        {guide && (
+          <section id="similar-types" className="mt-8 scroll-mt-24 rounded-2xl border border-[var(--surface-border)] bg-white p-6 sm:p-8">
+            <h2 className="font-heading text-xl font-extrabold leading-snug text-[var(--ink-strong)]">
+              {upperType}と似たタイプの違い
+            </h2>
+            <p className="mt-3 text-[13.5px] leading-7 text-[var(--text-muted)]">
+              同じ場面で何に先に目が向くかを比べるための例です。一つの行動だけでタイプは決まりません。
+            </p>
+            <ul className="mt-5 grid gap-4 md:grid-cols-2">
+              {guide.contrasts.map(({ type: otherType, example, comparisonSlug }) => (
+                <li key={otherType} className="rounded-xl bg-[var(--surface-soft)] p-5">
+                  <h3 className="font-heading text-[15px] font-bold text-[var(--ink-strong)]">{otherType}との違い</h3>
+                  <p className="mt-2 text-[13.5px] leading-7 text-[var(--text-muted)]">{example}</p>
+                  <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+                    <Link href={`/type/${otherType.toLowerCase()}`} className={guideLinkClass}>{otherType}の特徴を見る</Link>
+                    {comparisonSlug && (
+                      <Link href={`/compare/${comparisonSlug}`} className={guideLinkClass}>{upperType}と{otherType}の詳しい比較</Link>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <div className="mt-12 space-y-16 lg:mt-16 lg:space-y-24">
           <TypeOverviewCards overview={currentType.overview} />
@@ -445,9 +515,14 @@ export default function TypeDetailPage({
 
           {/* Careers */}
           {currentType.careers && currentType.careers.length > 0 && (
-            <section>
-              <SectionHeader eyebrow="Career Paths" title={t('typeDetail.careersTitle')} />
+            <section id={guide ? 'work' : undefined} className={guide ? 'scroll-mt-24' : undefined}>
+              <SectionHeader eyebrow="Career Paths" title={guide ? '仕事での活かし方と職種の例' : t('typeDetail.careersTitle')} />
               <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] sm:p-8">
+                {guide && (
+                  <div className="mb-6">
+                    <GuideScenario {...guide.work} />
+                  </div>
+                )}
                 {currentType.careerReasons && (
                   <div className="mb-6 rounded-xl bg-[var(--surface-soft)] p-5 sm:p-6">
                     <h3 className="flex items-center gap-2 font-heading text-[15px] font-bold text-[var(--ink-strong)]">
@@ -534,6 +609,12 @@ export default function TypeDetailPage({
                     {t('typeDetail.noCognitive')}
                   </p>
                 )}
+                {localePath('/') === '/' && cognitiveLabels.length > 0 && (
+                  <p className="mt-3 text-[12.5px] leading-6 text-[var(--text-muted)]">
+                    タイプ・ダイナミクス上の配置で、能力の測定結果ではありません。第三機能の内向・外向はここでは固定していません。
+                    <Link href="/blog/533" className={`${guideLinkClass} block`}>8つの心理機能と配置の読み方</Link>
+                  </p>
+                )}
               </div>
 
               <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)]">
@@ -597,7 +678,7 @@ export default function TypeDetailPage({
 
           {/* Love tendencies */}
           {currentType.loveTendencies && (
-            <section>
+            <section id={guide ? 'love' : undefined} className={guide ? 'scroll-mt-24' : undefined}>
               <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] sm:p-8">
                 <div className="flex items-center gap-3">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#fdeef3] text-[#d84374]">
@@ -612,6 +693,12 @@ export default function TypeDetailPage({
                   <p className="mt-4 max-w-3xl text-[13.5px] leading-7 text-[var(--text-muted)]">
                     {currentType.loveTendencies.approach}
                   </p>
+                )}
+
+                {guide && (
+                  <div className="mt-5">
+                    <GuideScenario {...guide.love} />
+                  </div>
                 )}
 
                 <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
@@ -745,8 +832,8 @@ export default function TypeDetailPage({
           )}
 
           {/* Famous people */}
-          {(characterExamples.real.length > 0 || characterExamples.fictional.length > 0) && (
-            <section>
+          {hasCharacterExamples && (
+            <section id={guide ? 'character-examples' : undefined} className={guide ? 'scroll-mt-24' : undefined}>
               <div className="rounded-2xl border border-[var(--surface-border)] bg-white p-6 shadow-[0_1px_2px_rgba(21,19,18,0.04)] sm:p-8">
                 <div className="flex items-center gap-3">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#fff5e3] text-[#b37314]">
@@ -965,9 +1052,10 @@ export async function getStaticProps({ params, locale }: { params: { type: strin
   const overview = typeOverviews[activeLocale][key];
   const data = info && overview ? { ...info, overview } : null;
   const characterExamples = getCharacterExamples(key, activeLocale);
+  const guide = activeLocale === 'ja' ? japaneseTypeGuides[key] ?? null : null;
   const { getAllBlogMetas } = await import('../../lib/blog');
   const relatedBlogs = getAllBlogMetas(activeLocale)
-    .filter((post) => post.tags.some((tag) => tag.toUpperCase() === key))
+    .filter((post) => isIndexableBlogPost(post.id, activeLocale) && post.tags.some((tag) => tag.toUpperCase() === key))
     .slice(0, 6);
 
   const palette: Record<string, string> = {
@@ -986,5 +1074,5 @@ export async function getStaticProps({ params, locale }: { params: { type: strin
       color: palette[type] ?? 'bg-gray-500',
     }));
 
-  return { props: { type: params.type, data, relatedBlogs, relatedTypes, characterExamples } };
+  return { props: { type: params.type, data, relatedBlogs, relatedTypes, characterExamples, guide } };
 }

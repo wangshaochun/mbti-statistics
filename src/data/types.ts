@@ -78,7 +78,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '外向的感情（Fe） - 人間関係の調和を重視し、他者の感情に敏感',
       auxiliary: '内向的直観（Ni） - 将来のビジョンや可能性を洞察',
-      tertiary: '外向的感覚（Se） - 現場感覚や環境から情報を取り入れる',
+      tertiary: '感覚（S）',
       inferior: '内向的思考（Ti） - 分析的・論理的な裏付けは弱点になりやすい'
     },
     workEnvironment: ['人と関わる機会が多い職場', '価値やミッションに共感できる組織', '意思決定や調整を任されるポジション', 'チームワークが重視される環境', '成長の機会がある職場', '創造的な雰囲気'],
@@ -145,7 +145,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '内向的直観（Ni） - パターンと将来像を統合的に把握する',
       auxiliary: '外向的思考（Te） - 効率と構造化で成果を最大化',
-      tertiary: '内向的感情（Fi） - 個人的価値観を内側で精査',
+      tertiary: '感情（F）',
       inferior: '外向的感覚（Se） - 現在の詳細や感覚刺激への即時適応が課題'
     },
     workEnvironment: ['自律性が高い', '長期的課題に集中できる', '論理と成果が評価される', 'ミーティング過多でない'],
@@ -207,8 +207,8 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '内向的思考（Ti） - 構造の内部整合性を追求',
       auxiliary: '外向的直観（Ne） - 可能性と関連性を拡散的に探索',
-      tertiary: '内向的感情（Fi） - 個人的価値観を静かに熟考',
-      inferior: '外向的感覚（Se） - 物理的現実と即時行動への適応が課題'
+      tertiary: '感覚（S）',
+      inferior: '外向的感情（Fe） - 対人関係や共有されている価値を手がかりにする'
     },
     workEnvironment: ['静かで集中できる', '知的自由度が高い', '試行錯誤が許容される', '細かい管理が少ない'],
     leadershipStyle: '専門的助言やモデル設計で知的貢献する裏方型。必要以上の指揮は好まない。',
@@ -253,7 +253,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '外向的思考（Te） - 効率と成果を最大化する枠組み構築',
       auxiliary: '内向的直観（Ni） - 長期的方向性と抽象パターン洞察',
-      tertiary: '外向的感覚（Se） - 現在資源の即時活用',
+      tertiary: '感覚（S）',
       inferior: '内向的感情（Fi） - 個人感情と価値観の内省が後回し'
     },
     workEnvironment: ['明確なKPI', '意思決定が早い', '裁量権がある', '挑戦的ターゲットがある', '結果重視の文化', 'リーダーシップを発揮できる環境'],
@@ -304,7 +304,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '外向的直観（Ne） - 可能性と関連性を高速探索',
       auxiliary: '内向的思考（Ti） - 概念整合性と論理検証',
-      tertiary: '外向的感情（Fe） - 社会的雰囲気への適応',
+      tertiary: '感情（F）',
       inferior: '内向的感覚（Si） - 過去プロセスの維持継続が課題'
     },
     workEnvironment: ['変化が多い', '新規アイデア歓迎', '階層がフラット', '議論が活発'],
@@ -350,7 +350,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '外向的直観（Ne） - 可能性と関連性を広げる',
       auxiliary: '内向的感情（Fi） - 内面価値観の整合性を重視',
-      tertiary: '外向的思考（Te） - 必要時に外部構造化を行う',
+      tertiary: '思考（T）',
       inferior: '内向的感覚（Si） - 継続手順や細部維持がエネルギーを消耗'
     },
     workEnvironment: ['自由度が高い', '新規企画歓迎', '硬直したルールが少ない', '人との交流が適度にある', '創造性が発揮できる', 'チームワークが重視される', 'フレキシブルな環境'],
@@ -417,7 +417,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '内向的直観（Ni） - 意味とパターン統合',
       auxiliary: '外向的感情（Fe） - 調和と他者感情への配慮',
-      tertiary: '内向的思考（Ti） - 概念整理と体系化',
+      tertiary: '思考（T）',
       inferior: '外向的感覚（Se） - 感覚的現実への即応が負荷'
     },
     workEnvironment: ['価値ミッション共有', '静かで集中可能', '深い一対一対話', '急な方針変更が少ない', '調和のとれたチーム', '意味のある仕事', '創造的な環境', '独立性が尊重される'],
@@ -484,7 +484,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '内向的感覚（Si） - 過去の経験と蓄積された標準を参照',
       auxiliary: '外向的思考（Te） - 手順と効率の構造化',
-      tertiary: '内向的感情（Fi） - 内面の価値基準を静かに保持',
+      tertiary: '感情（F）',
       inferior: '外向的直観（Ne） - 未知の可能性探索に不安を感じやすい'
     },
     workEnvironment: ['明確な役割', '安定したプロセス', '期待が具体的', '即時変更が少ない'],
@@ -546,7 +546,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '内向的感覚（Si） - 安定した参照枠と過去経験保存',
       auxiliary: '外向的感情（Fe） - 他者のニーズと調和重視',
-      tertiary: '内向的思考（Ti） - 背後の構造理解',
+      tertiary: '思考（T）',
       inferior: '外向的直観（Ne） - 不確定な変化が負荷'
     },
     workEnvironment: ['調和的', '明確な期待', 'サポートが評価される', '急激変化が少ない', '協力的なチーム', '誠実さが重視される'],
@@ -613,7 +613,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '外向的思考（Te） - 効率と成果重視で構造化',
       auxiliary: '内向的感覚（Si） - 実績と標準手続の参照',
-      tertiary: '外向的直観（Ne） - 必要時に代替策探索',
+      tertiary: '直観（N）',
       inferior: '内向的感情（Fi） - 個人感情の扱いが不得意'
     },
     workEnvironment: ['明確なKPI', '指揮系統が整理', '迅速決定', '役割責任がはっきり', '構造化された環境', '明確な目標', '秩序のある組織', '実務的な雰囲気'],
@@ -664,7 +664,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '外向的感情（Fe） - 調和と集団規範を重視',
       auxiliary: '内向的感覚（Si） - 過去の成功パターン参照',
-      tertiary: '外向的直観（Ne） - 代替案を発想',
+      tertiary: '直観（N）',
       inferior: '内向的思考（Ti） - 論理的分解が疲労要因'
     },
     workEnvironment: ['人と接する機会が多い', '役割が明確', '感謝が可視化される', '安定的リズム'],
@@ -710,7 +710,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '内向的思考（Ti） - 構造と仕組みの論理整合性',
       auxiliary: '外向的感覚（Se） - 瞬間的な感覚情報処理',
-      tertiary: '内向的直観（Ni） - 断片的洞察の補強',
+      tertiary: '直観（N）',
       inferior: '外向的感情（Fe） - 感情的配慮と共感表現が課題'
     },
     workEnvironment: ['裁量のある現場', '実装・検証サイクル', '過度な会議が少ない', '目に見える成果'],
@@ -756,7 +756,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '内向的感情（Fi） - 個人価値観の内的整合性',
       auxiliary: '外向的感覚（Se） - 感覚的体験への没入',
-      tertiary: '内向的直観（Ni） - 背後の意味の断続的洞察',
+      tertiary: '直観（N）',
       inferior: '外向的思考（Te） - 外部構造化と効率管理が負荷'
     },
     workEnvironment: ['過度に競争的でない', '創造性を尊重', '静かな作業時間', '価値観が尊重される', '自由な発想が活かせる', '厳格なスケジュールでない', '自分のペースで働ける'],
@@ -807,7 +807,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '外向的感覚（Se） - 現在の刺激と機会を捉える',
       auxiliary: '内向的思考（Ti） - 迅速な論理検証',
-      tertiary: '外向的感情（Fe） - 社会的ダイナミクス調整',
+      tertiary: '感情（F）',
       inferior: '内向的直観（Ni） - 長期含意の読み解きが後手'
     },
     workEnvironment: ['変化が早い', '即断即決', 'インセンティブが明確', '対人交流が多い', '新しい挑戦がある', 'チームワークが重視される', '柔軟性が求められる'],
@@ -858,7 +858,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '外向的感覚（Se） - 感覚刺激と機会を享受',
       auxiliary: '内向的感情（Fi） - 個人価値観と感受性',
-      tertiary: '外向的思考（Te） - 必要時に成果構造化',
+      tertiary: '思考（T）',
       inferior: '内向的直観（Ni） - 長期的方向付けが後回し'
     },
     workEnvironment: ['人と関わる', '動きがある', '成果が即時フィードバック', '自由度あり'],
@@ -904,7 +904,7 @@ export const typeData: Record<string, TypeInfo> = {
     cognitiveFunctions: {
       dominant: '内向的感情（Fi） - 個人の価値観と内面の調和を最優先し、深い感情を持つ',
       auxiliary: '外向的直観（Ne） - 可能性や抽象的な概念を好み、豊かな想像力を広げる',
-      tertiary: '内向的感覚（Si） - 過去の経験や詳細な記憶を大切にするが、時に細部にこだわりすぎる',
+      tertiary: '感覚（S）',
       inferior: '外向的思考（Te） - 客観的な論理や効率性を追求するのが苦手で、競争的な環境にストレスを感じる'
     },
     workEnvironment: ['個人の価値観と一致する仕事', '自律性が尊重される環境', '静かで調和のとれた職場', '創造性を発揮できる場所', '競争が激しくない環境', '少人数または一対一の対話が多い環境'],

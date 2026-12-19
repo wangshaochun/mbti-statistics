@@ -20,6 +20,7 @@ import xml.etree.ElementTree as ET
 
 SITE = 'https://mbti-aisho.com'
 LANGUAGES = {'ja': 'ja', 'en': 'en', 'ko': 'ko', 'es': 'es', 'zh': 'zh-CN', 'ru': 'ru'}
+PRIORITY_TYPES = {'esfj', 'esfp', 'estj', 'isfp', 'istp'}
 SM = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
 XHTML = '{http://www.w3.org/1999/xhtml}'
 
@@ -30,6 +31,7 @@ class Page(HTMLParser):
         self.canonical = []
         self.alternates = {}
         self.links = set()
+        self.ids = set()
         self.meta = {}
         self.schemas = []
         self.h1 = 0
@@ -39,6 +41,8 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if attrs.get('id'):
+            self.ids.add(attrs['id'])
         if tag == 'html':
             self.lang = attrs.get('lang')
         elif tag == 'h1':
@@ -98,59 +102,116 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def audit(base, output):
+def audit(base, output, require_vercel_redirects=False):
     status, final, _ = fetch(base, '/')
     assert (status, final) == (200, base + '/'), (status, final)
-    try:
-        with build_opener(NoRedirect()).open(
-            Request(base + '/', headers={'Accept-Language': 'en-US,en;q=0.9'}), timeout=20
-        ) as response:
-            raise AssertionError(('expected language redirect', response.status))
-    except HTTPError as response:
-        with response:
-            assert (response.code, response.headers.get('Location')) == (307, '/en')
-    for path, language in (('/en', 'ja'), ('/type/infp', 'en')):
-        status, final, _ = fetch(base, path, {'Accept-Language': language})
-        assert (status, final) == (200, base + path), (status, final)
+    for path, language, cookie, country in (
+        ('/', 'en-US,en;q=0.9', 'NEXT_LOCALE=en', 'US'),
+        ('/en', 'ja', 'NEXT_LOCALE=ja', 'JP'),
+        ('/type/infp', 'en', 'NEXT_LOCALE=en', 'US'),
+    ):
+        with build_opener(NoRedirect()).open(Request(base + path, headers={
+            'Accept-Language': language, 'Cookie': cookie, 'X-Vercel-IP-Country': country,
+        }), timeout=20) as response:
+            assert (response.status, response.geturl()) == (200, base + path), path
     status, _, robots = fetch(base, '/robots.txt')
     assert status == 200 and 'Disallow: /_next/' not in robots and f'Sitemap: {SITE}/sitemap.xml' in robots
 
     sections = get_xml(base, '/sitemap.xml')
-    assert sections.tag == SM + 'sitemapindex' and len(sections) == 5
+    assert sections.tag == SM + 'sitemapindex'
+    children = [section.findtext(SM + 'loc') for section in sections]
+    assert children == [f'{SITE}/sitemap-{locale}.xml' for locale in LANGUAGES], children
     submitted = {}
-    for section in sections:
-        doc = get_xml(base, urlsplit(section.findtext(SM + 'loc')).path)
+    for locale, child in zip(LANGUAGES, children):
+        doc = get_xml(base, urlsplit(child).path)
         assert doc.tag == SM + 'urlset'
+        locale_paths = set()
         for entry in doc:
             url = entry.findtext(SM + 'loc')
             assert url.startswith(SITE + '/') and url not in submitted, url
+            actual_locale, unlocalized = path_locale(urlsplit(url).path)
+            assert actual_locale == locale, (locale, url)
+            locale_paths.add(unlocalized)
             alternates = {link.attrib['hreflang']: link.attrib['href'] for link in entry.findall(XHTML + 'link')}
             lastmod = entry.findtext(SM + 'lastmod') or ''
             assert not lastmod or re.fullmatch(r'\d{4}-\d{2}-\d{2}(?:T.*)?', lastmod), (url, lastmod)
             submitted[url] = (alternates, lastmod)
+        core = {'/', '/types', '/compatibility'}
+        assert core <= locale_paths
+        assert sum(path.startswith('/type/') for path in locale_paths) == 16
+        if locale != 'ja':
+            allowed_blog = {'/blog/12', '/blog/817'} if locale == 'en' else set()
+            assert {p for p in locale_paths if not p.startswith('/type/')} == core | allowed_blog, locale
     legacy = get_xml(base, '/api/sitemap.xml')
     assert {entry.findtext(SM + 'loc') for entry in legacy} == set(submitted)
+    legacy_sections = ('pages', 'types', 'compatibility', 'topics', 'blog')
+    legacy_paths = {entry.findtext(SM + 'loc') for section in legacy_sections
+                    for entry in get_xml(base, f'/sitemap-{section}.xml')}
+    assert legacy_paths == set(submitted)
     for url, (alternates, _) in submitted.items():
         assert all(target in submitted and submitted[target][0] == alternates for target in alternates.values()), url
 
     manifest = json.loads(Path('.next/prerender-manifest.json').read_text(encoding='utf-8'))
     paths = {urlsplit(url).path for url in submitted}
-    for route in manifest['routes']:
+    page_manifest = json.loads(Path('.next/server/pages-manifest.json').read_text(encoding='utf-8'))
+    static_routes = {route for route, file in page_manifest.items() if file.endswith('.html')}
+    for route in set(manifest['routes']) | static_routes:
         if route in ('/404', '/500', '/ja/404', '/ja/500') or re.fullmatch(r'/(?:ja|en|ko|es|zh|ru)/(?:404|500)', route):
             continue
         paths.add((route[3:] or '/') if route == '/ja' or route.startswith('/ja/') else route)
+
+    config = json.loads(Path('vercel.json').read_text(encoding='utf-8'))
+    with Path('SEO-REDIRECTS.csv').open(encoding='utf-8', newline='') as source:
+        redirects = list(csv.DictReader(source))
+    assert config['redirects'] == [{
+        'source': urlsplit(row['source_url']).path,
+        'destination': urlsplit(row['target_url']).path,
+        'statusCode': int(row['http_status']),
+    } for row in redirects]
+    sources = {row['source_url'] for row in redirects}
+    assert len(sources) == len(redirects) and not sources.intersection(submitted)
+    paths.update(urlsplit(source).path for source in sources)
+    redirect_source_paths = {urlsplit(source).path for source in sources}
+    for row in redirects:
+        source, target = row['source_url'], row['target_url']
+        assert row['http_status'] == '301' and target in submitted and target not in sources
+        assert path_locale(urlsplit(source).path)[0] == path_locale(urlsplit(target).path)[0] == row['locale']
 
     def inspect(path):
         locale, unlocalized = path_locale(path)
         url = SITE + path
         status, final, html = fetch(base, path)
+        if url in sources and final != base + path:
+            target = next(row['target_url'] for row in redirects if row['source_url'] == url)
+            assert (status, final) == (200, base + urlsplit(target).path)
+            try:
+                build_opener(NoRedirect()).open(Request(base + path), timeout=20).close()
+            except HTTPError as response:
+                with response:
+                    assert response.code == 301 and response.headers.get('Location') in (target, urlsplit(target).path), path
+            else:
+                raise AssertionError((path, 'expected server-side 301'))
+            return [family(unlocalized), locale, url, 301, 'redirect', target, 0, '']
+        assert not (require_vercel_redirects and url in sources), (path, 'Vercel 301 did not execute')
         assert status == 200 and final == base + path, (path, status, final)
         page = Page(html)
         assert page.lang in (locale, LANGUAGES[locale]) and page.h1 == 1, (path, page.lang, page.h1)
         assert len(page.canonical) == 1, (path, page.canonical)
         canonical = page.canonical[0]
         assert page.meta.get('description') and page.meta.get('og:url') == canonical and page.meta.get('twitter:card'), path
+        assert not redirect_source_paths.intersection(page.links), (path, 'redirect source link')
         category = family(unlocalized)
+        if locale == 'ja' and path == '/types':
+            assert 'type-guides-heading' in page.ids
+            assert {f'/type/{code}' for code in PRIORITY_TYPES} <= page.links
+        if category == 'type-detail' and unlocalized.split('/')[-1] in PRIORITY_TYPES:
+            sections = {'similar-types', 'love', 'work', 'character-examples'}
+            if locale == 'ja':
+                assert sections <= page.ids and all(
+                    f'#{id_}' in page.links or f'{path}#{id_}' in page.links for id_ in sections
+                ), path
+            else:
+                assert not sections.intersection(page.ids), path
         if url in submitted:
             alternates, lastmod = submitted[url]
             assert canonical == url and 'noindex' not in page.meta.get('robots', ''), path
@@ -165,6 +226,7 @@ def audit(base, output):
             disposition, lastmod = 'noindex', ''
         schema_types = [schema['@type'] for schema in page.schemas]
         if category == 'blog-post':
+            assert not re.search(r'\*{2,}|#{2,6}(?=\s)', page.meta['description']), path
             assert schema_types.count('BlogPosting') == 1 and 'Article' not in schema_types, path
             assert 'BreadcrumbList' in schema_types, path
         if category == 'home':
@@ -196,9 +258,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--base')
     parser.add_argument('--output')
+    parser.add_argument('--require-vercel-redirects', action='store_true', help='Require live Vercel 301s (use with --base)')
     args = parser.parse_args()
     if args.base:
-        audit(args.base.rstrip('/'), args.output)
+        audit(args.base.rstrip('/'), args.output, args.require_vercel_redirects)
         return
     with socket.socket() as sock:
         sock.bind(('127.0.0.1', 0))

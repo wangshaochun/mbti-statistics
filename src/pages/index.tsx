@@ -340,7 +340,7 @@ const HomePage = ({ latestPosts, typeNames, gridTypes, popularTypes }: HomeProps
       </section>
 
       {/* Journal */}
-      <BlogPreview limit={3} showTitle={true} posts={latestPosts} />
+      {latestPosts.length > 0 && <BlogPreview limit={3} showTitle={true} posts={latestPosts} />}
 
       {/* Final call to action */}
       <section className="pb-16 lg:pb-24">
@@ -391,7 +391,8 @@ export default HomePage;
 export async function getStaticProps({ locale }: { locale?: string }) {
   const { getAllBlogMetas } = await import('../lib/blog');
   const activeLocale = normalizeLocale(locale);
-  const latestPosts = getAllBlogMetas(activeLocale).slice(0, 6);
+  const { isIndexableBlogPost } = await import('../lib/indexing');
+  const latestPosts = getAllBlogMetas(activeLocale).filter((post) => isIndexableBlogPost(post.id, activeLocale)).slice(0, 6);
   const localizedTypes = getTypeData(activeLocale);
   const regionalStats = getRegionalStats(activeLocale);
   const popularTypes = regionalStats.countryStats.slice(0, 4).map((item) => ({

@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { Calendar, Clock, User, Tag, ArrowLeft } from 'lucide-react';
 import Seo from '../../components/Seo';
 import { BreadcrumbStructuredData } from '../../components/StructuredData';
-import { isIndexableBlogPost } from '../../lib/indexing';
+import { isIndexableBlogPost, isMergedBlogPost } from '../../lib/indexing';
 import MarkdownRenderer from '../../components/MarkdownRenderer';
 import seoConfig from '../../config/seo.config';
 
@@ -31,7 +31,6 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, relatedPosts, availab
         type="article"
         image={post.image}
         availableLocales={availableLocales}
-        noIndex={!isIndexableBlogPost(post.id)}
         article={{
           publishedTime: new Date(post.publishDate).toISOString(),
           modifiedTime: post.updatedDate ? new Date(post.updatedDate).toISOString() : undefined,
@@ -251,7 +250,7 @@ export const getStaticProps: GetStaticProps<BlogPostPageProps> = async ({ params
   if (!hasBlogPost(id, activeLocale)) return { notFound: true };
   const post = getBlogById(id, activeLocale);
   const relatedPosts = getAllBlogMetas(activeLocale)
-    .filter((candidate) => candidate.id !== post.id && isIndexableBlogPost(candidate.id))
+    .filter((candidate) => candidate.id !== post.id && isIndexableBlogPost(candidate.id, activeLocale))
     .map((candidate) => ({ candidate, overlap: candidate.tags.filter((tag) => post.tags.includes(tag)).length }))
     .filter(({ overlap }) => overlap > 0)
     .sort((a, b) => b.overlap - a.overlap)
@@ -262,7 +261,7 @@ export const getStaticProps: GetStaticProps<BlogPostPageProps> = async ({ params
     props: {
       post,
       relatedPosts,
-      availableLocales: getBlogAvailableLocales(id),
+      availableLocales: getBlogAvailableLocales(id).filter((candidate) => !isMergedBlogPost(id, candidate)),
     },
   };
 };
