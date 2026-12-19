@@ -7,7 +7,8 @@ import { ArrowLeft, Heart, Users, Briefcase, AlertTriangle, CheckCircle, Message
 import { getAuthoredPairSlug } from '../../lib/compatibilitySeo';
 import { allTypes } from '../../data/types';
 import { getCompatibilityDatabase, getTypeData } from '../../data/localized';
-import { CompatibilityDetail } from '../../data/compatibility_pairs';
+import type { CompatibilityDetail } from '../../data/compatibility_pairs';
+import { getPairGuide } from '../../data/pairGuides';
 import { locales, normalizeLocale, type Locale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 import { pairDefaultCopy } from '../../i18n/pairDefaults';
@@ -54,11 +55,12 @@ type QualitativeCompatibility = Pick<CompatibilityDetail, 'type1' | 'type2' | 'c
 
 type CompatibilityPairPageProps = {
   canonicalPair: string | null;
+  summary: string | null;
   compatibility: QualitativeCompatibility;
   typeNames: Record<string, string>;
 };
 
-export default function CompatibilityPairPage({ compatibility, typeNames, canonicalPair }: CompatibilityPairPageProps) {
+export default function CompatibilityPairPage({ compatibility, typeNames, canonicalPair, summary }: CompatibilityPairPageProps) {
   const { t, localePath } = useI18n();
   const { type1, type2 } = compatibility;
   const type1Name = typeNames[type1] ?? type1;
@@ -70,7 +72,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
     <div className="min-h-screen py-12">
       <Seo
         title={t('pair.seoTitle', { type1, type2 })}
-        description={canonicalPair ? t('pair.seoDescription', { type1, type2 }) : t('pair.generalGuide')}
+        description={summary ?? (canonicalPair ? t('pair.seoDescription', { type1, type2 }) : t('pair.generalGuide'))}
         canonical={pairPath}
         noIndex={!canonicalPair}
       />
@@ -88,7 +90,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Navigation */}
         <div className="mb-8">
-          <Link href="/compatibility" className="flex items-center text-purple-600 hover:text-purple-700 transition-colors">
+          <Link href="/compatibility#compare-types" className="flex items-center text-purple-600 hover:text-purple-700 transition-colors">
             <ArrowLeft className="w-4 h-4 mr-2" />
             {t('common.backToCompatibility')}
           </Link>
@@ -118,7 +120,13 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
             {t('pair.title', { type1, type2 })}
           </h1>
 
-          {!canonicalPair && <p className="max-w-3xl mx-auto text-gray-700">{t('pair.generalGuide')}</p>}
+          {(summary || !canonicalPair) && <p className="max-w-3xl mx-auto text-gray-700">{summary ?? t('pair.generalGuide')}</p>}
+          <div className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-purple-700">
+            <a href="#love" className="underline">{t('pair.love')}</a>
+            <a href="#friendship" className="underline">{t('pair.friendship')}</a>
+            <a href="#work" className="underline">{t('pair.work')}</a>
+            <a href="#type-profiles" className="underline">{t('pair.viewTypes')}</a>
+          </div>
         </div>
 
         <TrustNotice kind="compatibility" className="mb-8" />
@@ -129,7 +137,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
         </section>}
 
         {/* Love Compatibility */}
-        <div className="bg-gradient-to-br from-pink-50 to-red-50 rounded-2xl p-8 shadow-lg mb-8 border border-pink-200">
+        <div id="love" className="scroll-mt-24 bg-gradient-to-br from-pink-50 to-red-50 rounded-2xl p-8 shadow-lg mb-8 border border-pink-200">
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-2xl font-bold text-pink-900 flex items-center">
               <Heart className="w-6 h-6 mr-3" />
@@ -187,7 +195,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
         </div>
 
         {/* Friendship Compatibility */}
-        <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl p-8 shadow-lg mb-8 border border-blue-200">
+        <div id="friendship" className="scroll-mt-24 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl p-8 shadow-lg mb-8 border border-blue-200">
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-2xl font-bold text-blue-900 flex items-center">
               <Users className="w-6 h-6 mr-3" />
@@ -245,7 +253,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
         </div>
 
         {/* Work Compatibility */}
-        <div className="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-2xl p-8 shadow-lg mb-8 border border-purple-200">
+        <div id="work" className="scroll-mt-24 bg-gradient-to-br from-purple-50 to-indigo-50 rounded-2xl p-8 shadow-lg mb-8 border border-purple-200">
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-2xl font-bold text-purple-900 flex items-center">
               <Briefcase className="w-6 h-6 mr-3" />
@@ -314,7 +322,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
         )}
 
         {/* Related Links */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+        <div id="type-profiles" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
           <Link
             href={`/type/${type1.toLowerCase()}`}
             className="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-purple-100"
@@ -375,8 +383,9 @@ export async function getStaticProps({ params, locale }: { params: { pair: strin
 
   const canonicalPair = getAuthoredPairSlug(type1, type2) ?? null;
   const typeData = getTypeData(activeLocale);
+  const guide = canonicalPair ? getPairGuide(activeLocale, canonicalPair) : undefined;
   const compatibility = canonicalPair
-    ? getCompatibilityDatabase(activeLocale)[canonicalPair]
+    ? guide ?? getCompatibilityDatabase(activeLocale)[canonicalPair]
     : getDefaultCompatibility(type1, type2, activeLocale);
 
   const typeNames: Record<string, string> = {};
@@ -387,6 +396,7 @@ export async function getStaticProps({ params, locale }: { params: { pair: strin
   return {
     props: {
       canonicalPair,
+      summary: guide?.summary ?? null,
       compatibility,
       typeNames,
     },

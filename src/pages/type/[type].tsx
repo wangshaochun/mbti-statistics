@@ -24,7 +24,7 @@ import { typeOverviews } from '../../data/typeOverviews';
 import { locales, normalizeLocale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 import type { BlogPostMeta } from '../../lib/blog';
-import { getAuthoredPairSlug } from '../../lib/compatibilitySeo';
+import { getAuthoredPairSlug, getAuthoredPairsForType } from '../../lib/compatibilitySeo';
 
 type RelatedType = { type: string; name: string; desc: string; color: string };
 
@@ -180,6 +180,7 @@ export default function TypeDetailPage({
 
   const tone = getTypeTone(upperType);
 
+  const authoredPairs = getAuthoredPairsForType(upperType);
   const compatibilityCards = currentType.compatibility
     ? [
         {
@@ -342,6 +343,22 @@ export default function TypeDetailPage({
         <div className="mt-12 space-y-16 lg:mt-16 lg:space-y-24">
           <TypeOverviewCards overview={currentType.overview} />
 
+          {authoredPairs.length > 0 && (
+            <section>
+              <SectionHeader eyebrow={t('nav.compatibility')} title={t('compat.publishedAnalyses')} />
+              <ul className="flex flex-wrap gap-3">
+                {authoredPairs.map(({ slug, first, second }) => (
+                  <li key={slug}>
+                    <Link href={`/compatibility/${slug}`} className="inline-flex items-center gap-2 rounded-xl border border-[var(--surface-border)] bg-white px-4 py-2.5 text-sm font-semibold text-[var(--brand-dark)] hover:underline">
+                      {t('pair.title', { type1: first, type2: second })}
+                      <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           {/* Compatibility */}
           {compatibilityCards.length > 0 && (
             <section>
@@ -419,7 +436,7 @@ export default function TypeDetailPage({
           )}
           {(compatibilityCards.length > 0 || Boolean(currentType.pairHighlights?.length)) && (
             <div className="!mt-6">
-              <Link href="/compatibility" className="inline-flex items-center gap-2 text-sm font-medium text-[var(--brand-dark)] underline underline-offset-4">
+              <Link href="/compatibility#compare-types" className="inline-flex items-center gap-2 text-sm font-medium text-[var(--brand-dark)] underline underline-offset-4">
                 {t('nav.compatibility')}
                 <ArrowUpRight className="h-3.5 w-3.5" />
               </Link>
