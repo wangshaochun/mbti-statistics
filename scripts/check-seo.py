@@ -239,7 +239,11 @@ def audit(base, output, require_vercel_redirects=False):
             assert 'Organization' in schema_types and any(schema.get('isPartOf', {}).get('@type') == 'WebSite' for schema in page.schemas), path
         if category == 'compatibility-hub':
             prefix = '' if locale == 'ja' else f'/{locale}'
-            assert sum(link.startswith(f'{prefix}/compatibility/') for link in page.links) >= 8, path
+            pair_links = sum(link.startswith(f'{prefix}/compatibility/') for link in page.links)
+            if locale == 'ja':
+                assert pair_links >= 8, path
+            else:
+                assert pair_links == 0, (path, 'non-Japanese pair pages are noindex and should use non-anchor navigation')
         if category == 'blog-index':
             assert not redirect_source_paths.intersection(page.links), (path, 'redirect source link')
         return [category, locale, url, status, disposition, canonical, len(page.alternates), lastmod]
