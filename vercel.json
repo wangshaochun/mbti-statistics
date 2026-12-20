@@ -90,6 +90,11 @@
       "source": "/blog/795",
       "destination": "/blog/781",
       "statusCode": 301
+    },
+    {
+      "source": "/en/blog/8",
+      "destination": "/en/blog/817",
+      "statusCode": 301
     }
   ]
 }

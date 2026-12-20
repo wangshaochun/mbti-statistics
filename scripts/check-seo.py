@@ -177,6 +177,13 @@ def audit(base, output, require_vercel_redirects=False):
         assert row['http_status'] == '301' and target in submitted and target not in sources
         assert path_locale(urlsplit(source).path)[0] == path_locale(urlsplit(target).path)[0] == row['locale']
 
+    blog_catalogs = {}
+    for locale in LANGUAGES:
+        prefix = '' if locale == 'ja' else f'/{locale}'
+        directory = Path('src/content/blog') / ('' if locale == 'ja' else locale)
+        blog_catalogs[locale] = {f'{prefix}/blog/{post.stem}' for post in directory.glob('*.md')} - redirect_source_paths
+        assert blog_catalogs[locale], locale
+
     def inspect(path):
         locale, unlocalized = path_locale(path)
         url = SITE + path
@@ -235,8 +242,7 @@ def audit(base, output, require_vercel_redirects=False):
             prefix = '' if locale == 'ja' else f'/{locale}'
             assert sum(link.startswith(f'{prefix}/compatibility/') for link in page.links) >= 8, path
         if category == 'blog-index':
-            prefix = '' if locale == 'ja' else f'/{locale}'
-            assert sum(link.startswith(f'{prefix}/blog/') for link in page.links) >= 237, path
+            assert blog_catalogs[locale] <= page.links, (path, 'missing blog links', blog_catalogs[locale] - page.links)
         return [category, locale, url, status, disposition, canonical, len(page.alternates), lastmod]
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:

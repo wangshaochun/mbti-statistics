@@ -8,10 +8,13 @@ const editorialHolds = new Set(['8', '699']);
 const japaneseEditorialHolds = new Set(['591', '658', '805', '811']);
 const reviewedEnglishBlogIds = new Set(['12', '817']);
 // Keep the production redirect sources out of recommendations and alternate URLs.
-const mergedJapaneseBlogIds = new Set(['510', '525', '526', '528', '529', '613', '615', '691', '699', '736', '756', '757', '760', '779', '787', '795', '804', '810']);
+const mergedBlogIdsByLocale: Partial<Record<Locale, ReadonlySet<string>>> = {
+  ja: new Set(['510', '525', '526', '528', '529', '613', '615', '691', '699', '736', '756', '757', '760', '779', '787', '795', '804', '810']),
+  en: new Set(['8']),
+};
 
 export function isMergedBlogPost(id: string, locale: Locale): boolean {
-  return locale === 'ja' && mergedJapaneseBlogIds.has(id);
+  return mergedBlogIdsByLocale[locale]?.has(id) ?? false;
 }
 
 export function isIndexableBlogPost(id: string, locale: Locale): boolean {

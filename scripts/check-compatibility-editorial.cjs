@@ -1,0 +1,149 @@
+// Run from the repository root with Node 24; no Next build or generated pages.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const Module = require('node:module');
+const ts = require('typescript');
+
+process.env.__NEXT_I18N_SUPPORT = 'true';
+for (const extension of ['.ts', '.tsx']) {
+  Module._extensions[extension] = (module, filename) => {
+    const { outputText } = ts.transpileModule(fs.readFileSync(filename, 'utf8'), {
+      compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX, esModuleInterop: true },
+    });
+    module._compile(outputText, filename);
+  };
+}
+
+const { createElement: h, Fragment } = require('react');
+const { renderToStaticMarkup } = require('react-dom/server');
+const { RouterContext } = require('next/dist/shared/lib/router-context.shared-runtime');
+const { HeadManagerContext } = require('next/dist/shared/lib/head-manager-context.shared-runtime');
+const { I18nProvider } = require('../src/i18n/provider.tsx');
+const { locales, localeMeta, localizedPath, stripLocalePrefix } = require('../src/i18n/config.ts');
+const { getAllBlogIds } = require('../src/lib/blog.ts');
+const { isIndexablePath, isMergedBlogPost } = require('../src/lib/indexing.ts');
+const { getTypeData } = require('../src/data/localized.ts');
+const Header = require('../src/components/Header.tsx').default;
+const catalog = require('../src/pages/blog/index.tsx');
+const article = require('../src/pages/blog/[id].tsx');
+const hub = require('../src/pages/compatibility.tsx');
+const sitemap = require('../src/pages/api/sitemap.xml.ts').default;
+const { redirects } = require('../vercel.json');
+const site = 'https://mbti-aisho.com';
+
+function render(page, props, locale, pathname, asPath = pathname) {
+  let head;
+  const router = { locale, locales, defaultLocale: 'ja', pathname, asPath, query: {}, isReady: true, isFallback: false, basePath: '' };
+  const body = renderToStaticMarkup(h(RouterContext.Provider, { value: router },
+    h(HeadManagerContext.Provider, { value: { mountedInstances: new Set(), updateHead: (elements) => { head = elements; } } },
+      h(I18nProvider, null, h(Fragment, null, h(Header, { availableLocales: props.availableLocales }), h(page, props))))));
+  return { head: renderToStaticMarkup(h(Fragment, null, head)), body };
+}
+
+function collectSitemap(query) {
+  let xml;
+  sitemap({ method: 'GET', query }, {
+    setHeader() {}, status(code) { assert.equal(code, 200); return this; }, send(body) { xml = body; },
+  });
+  return [...xml.matchAll(/<url>\s*<loc>([^<]+)<\/loc>([\s\S]*?)<\/url>/g)].map(([, url, inner]) => [url,
+    Object.fromEntries([...inner.matchAll(/<xhtml:link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(([, lang, href]) => [lang, href])),
+  ]);
+}
+
+function links(html) {
+  return new Set([...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(([, href]) => href));
+}
+
+async function main() {
+  const submitted = new Map();
+  const expectedCounts = { ja: 269, en: 21, ko: 19, es: 19, zh: 19, ru: 19 };
+  for (const locale of locales) {
+    const entries = collectSitemap({ language: locale });
+    assert.equal(entries.length, expectedCounts[locale], locale);
+    for (const [url, alternates] of entries) {
+      const pathname = new URL(url).pathname;
+      assert.equal(pathname, localizedPath(stripLocalePrefix(pathname), locale));
+      assert.equal(alternates[localeMeta[locale].htmlLang], url);
+      assert.ok(!submitted.has(url), url);
+      submitted.set(url, alternates);
+    }
+  }
+  assert.deepEqual(new Map(collectSitemap({})), submitted);
+  for (const alternates of submitted.values()) {
+    for (const target of Object.values(alternates)) assert.deepEqual(submitted.get(target), alternates);
+  }
+
+  const sources = new Set(redirects.map(({ source }) => source));
+  assert.equal(sources.size, redirects.length);
+  for (const { source, destination, statusCode } of redirects) {
+    assert.equal(statusCode, 301);
+    assert.ok(!submitted.has(site + source) && submitted.has(site + destination) && !sources.has(destination), source);
+  }
+
+  const { paths } = await article.getStaticPaths({});
+  const localizedMerged = new Set(paths.filter(({ params, locale }) => isMergedBlogPost(params.id, locale))
+    .map(({ params, locale }) => localizedPath(`/blog/${params.id}`, locale)));
+  assert.deepEqual(localizedMerged, sources);
+  let renderedCount = 0;
+  for (const locale of locales) {
+    const { props: catalogProps } = await catalog.getStaticProps({ locale });
+    const { body: catalogHtml } = render(catalog.default, catalogProps, locale, '/blog');
+    const catalogLinks = new Set([...links(catalogHtml)].filter((target) => target.startsWith(localizedPath('/blog/', locale))));
+    assert.deepEqual(catalogLinks, new Set(getAllBlogIds(locale).filter((id) => !isMergedBlogPost(id, locale))
+      .map((id) => localizedPath(`/blog/${id}`, locale))));
+    const { props: hubProps } = await hub.getStaticProps({ locale });
+    assert.ok(render(hub.default, hubProps, locale, '/compatibility').body.includes('id="compare-types"'), locale);
+
+    for (const id of ['8', '12', '817']) {
+      const path = `/blog/${id}`;
+      const url = site + localizedPath(path, locale);
+      const { props } = await article.getStaticProps({ params: { id }, locale });
+      assert.ok(props, url);
+      const { body, head } = render(article.default, props, locale, '/blog/[id]', path);
+      renderedCount++;
+      assert.equal((body.match(/<h1\b/g) ?? []).length, 1, url);
+      assert.ok(!/\*\*|>\s*#{2,6}\s/.test(body), url);
+      assert.ok(head.includes(`<link rel="canonical" href="${url}"`), url);
+      assert.equal((head.match(/"@type":"BlogPosting"/g) ?? []).length, 1, url);
+      assert.ok(head.includes('<meta name="description"') && head.includes('<title>'), url);
+      assert.equal(head.includes('content="noindex,follow"'), !submitted.has(url), url);
+      assert.equal(isIndexablePath(path, locale), submitted.has(url), url);
+      const htmlAlternates = Object.fromEntries([...head.matchAll(/<link rel="alternate" hrefLang="([^"]+)" href="([^"]+)"/g)]
+        .map(([, lang, href]) => [lang, href]));
+      assert.deepEqual(htmlAlternates, submitted.get(url) ?? {}, url);
+      assert.ok(![...links(body)].some((link) => sources.has(link)), url);
+      assert.ok(!props.relatedPosts.some((post) => isMergedBlogPost(post.id, locale)), url);
+      if (id === '8') {
+        assert.ok(!props.availableLocales.includes('en'), url);
+        if (!['ja', 'en'].includes(locale)) {
+          assert.ok(!body.includes('mbti-matching-chart.png'), url);
+          assert.ok(links(body).has(localizedPath('/blog/817', locale)), url);
+        }
+      }
+      if (locale !== 'ja' && id !== '8') {
+        const published = id === '12' ? '2025-12-12' : '2026-12-17';
+        assert.equal(props.post.publishDate, published, url);
+        assert.equal(props.post.updatedDate, '2026-12-19', url);
+        assert.ok(links(body).has(localizedPath('/sources', locale)), url);
+        assert.ok(links(body).has(localizedPath(id === '12' ? '/blog/817' : '/blog/12', locale)), url);
+        assert.ok(links(body).has(localizedPath(id === '12' ? '/compatibility' : '/compatibility#compare-types', locale)), url);
+      }
+      if (locale !== 'ja' && id === '817') {
+        const rows = [...props.post.content.matchAll(/^\| \[([A-Z]{4})\]\(\/type\/([a-z]{4})\) \| (.*?) \| (.*?) \|$/gm)];
+        const localTypes = getTypeData(locale);
+        assert.equal(rows.length, 16, url);
+        assert.equal(new Set(rows.map(([, type]) => type)).size, 16, url);
+        for (const [, type, slug, excellent, challenging] of rows) {
+          assert.equal(slug, type.toLowerCase());
+          assert.ok(links(body).has(localizedPath(`/type/${slug}`, locale)), url);
+          assert.deepEqual(excellent.match(/[A-Z]{4}/g), localTypes[type].compatibility.excellent, url);
+          assert.deepEqual(challenging.match(/[A-Z]{4}/g), localTypes[type].compatibility.challenging, url);
+        }
+        assert.ok((body.match(/<table\b/g) ?? []).length >= 4, url);
+      }
+    }
+  }
+  console.log(`${renderedCount} article renders, six catalogs and sitemaps, ${redirects.length} redirect sources: passed.`);
+}
+
+main().catch((error) => { console.error(error); process.exitCode = 1; });

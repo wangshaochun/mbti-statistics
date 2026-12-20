@@ -1,6 +1,6 @@
 # 全站 Google SEO 审计与改动记录｜2026-12-19
 
-**历史基线快照：下方数量、策略和 HTTP 结果来自相性工具改进之前的本地构建。** 第一批止血策略见 [SEO-PHASE-1.md](SEO-PHASE-1.md)，第二批比例与稀有性治理见 [SEO-PHASE-2.md](SEO-PHASE-2.md)，第三批偏好与心理功能治理见 [SEO-PHASE-3.md](SEO-PHASE-3.md)，第四批八功能总览治理见 [SEO-PHASE-4.md](SEO-PHASE-4.md)，第五批日文昵称、四色与本土化治理见 [SEO-PHASE-5.md](SEO-PHASE-5.md)，第六批日文 Keirsey／气质与压力稿治理见 [SEO-PHASE-6.md](SEO-PHASE-6.md)，第七批日文 16Personalities 后缀治理见 [SEO-PHASE-7.md](SEO-PHASE-7.md)。Sitemap 是索引建议，不是 Google 收录结果。
+**历史基线快照：下方数量、策略和 HTTP 结果来自相性工具改进之前的本地构建。** 第一批止血策略见 [SEO-PHASE-1.md](SEO-PHASE-1.md)，第二批比例与稀有性治理见 [SEO-PHASE-2.md](SEO-PHASE-2.md)，第三批偏好与心理功能治理见 [SEO-PHASE-3.md](SEO-PHASE-3.md)，第四批八功能总览治理见 [SEO-PHASE-4.md](SEO-PHASE-4.md)，第五批日文昵称、四色与本土化治理见 [SEO-PHASE-5.md](SEO-PHASE-5.md)，第六批日文 Keirsey／气质与压力稿治理见 [SEO-PHASE-6.md](SEO-PHASE-6.md)，第七批日文 16Personalities 后缀治理见 [SEO-PHASE-7.md](SEO-PHASE-7.md)，非日文第一批相性查表与排名解读见 [SEO-MULTILINGUAL-COMPATIBILITY.md](SEO-MULTILINGUAL-COMPATIBILITY.md)。Sitemap 是索引建议，不是 Google 收录结果。
 
 ### 相性工具后续改动（未重新静态生成）
 
