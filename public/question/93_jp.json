@@ -23,15 +23,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "相手が遅れてくると、とても不愉快になります"
+        "answerName": "かなりいらいらします"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "自分もよく遅れるので、全く気にしません"
+        "answerName": "自分もよく遅れるので、まったく気にしません"
       }
     ],
-    "questionName": "友人と会う約束をしたとき、"
+    "questionName": "友人と会う約束をして、相手が遅れてきたらどう感じますか？"
   },
   {
     "questionDescription": "",
@@ -40,7 +40,7 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "自分の直接的な観察やこれまでの経験"
+        "answerName": "自分の目で確かめたことや、これまでの経験"
       },
       {
         "answerCode": "B",
@@ -48,7 +48,7 @@
         "answerName": "自分の直感"
       }
     ],
-    "questionName": "どちらを信じる傾向がありますか？"
+    "questionName": "どちらを頼りにすることが多いですか？"
   },
   {
     "questionDescription": "",
@@ -62,10 +62,10 @@
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "アインシュタイン"
+        "answerName": "アルベルト・アインシュタイン"
       }
     ],
-    "questionName": "どちらをより高く評価しますか？"
+    "questionName": "どちらにより敬意を抱きますか？"
   },
   {
     "questionDescription": "",
@@ -74,15 +74,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "現実的で具体的な「今ここ」のこと。例えば、これから行く旅行の話など"
+        "answerName": "今度の旅行の話など、身近で具体的な話題"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "未来のことや、物事や生活を改善・発明する可能性について。例えば、新しい科学的発明の話など"
+        "answerName": "新しい発明の話など、将来の暮らしをよりよくしたり、新しいものを生み出したりする可能性についての話題"
       }
     ],
-    "questionName": "友人とリラックスして話しているとき、どのような話題を好みますか？"
+    "questionName": "友人と気楽に話しているとき、どんな話題が好きですか？"
   },
   {
     "questionDescription": "",
@@ -91,15 +91,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "はい、相手が誰であっても仲良くできます"
+        "answerName": "はい、誰とでも仲良くなれます"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "全員と友達になる必要はなく、数人の本当の親友がいれば十分です"
+        "answerName": "誰とでも仲良くなる必要はなく、本当に親しい友人が数人いれば十分です"
       }
     ],
-    "questionName": "他人とすぐに友達になれる方ですか？"
+    "questionName": "人とすぐに友達になれる方ですか？"
   },
   {
     "questionDescription": "",
@@ -108,15 +108,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "自分は時間通りに来たのに、他の人が遅れてくる"
+        "answerName": "自分は時間どおりに着くのに、ほかの人が遅れてきます"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "他の人は時間通りに来たのに、自分だけ遅れる"
+        "answerName": "ほかの人は時間どおりに着くのに、自分だけが遅れます"
       }
     ],
-    "questionName": "どちらの状況がより多いですか？"
+    "questionName": "どちらの方がよくありますか？"
   },
   {
     "questionDescription": "",
@@ -133,7 +133,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "心の中で冒険を求めていますか？"
+    "questionName": "心のどこかで冒険を求めていますか？"
   },
   {
     "questionDescription": "",
@@ -159,7 +159,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "はい、綺麗で可愛らしく、華やかなものが好きです"
+        "answerName": "はい、きれいなものやかわいいもの、華やかなものが好きです"
       },
       {
         "answerCode": "B",
@@ -167,7 +167,7 @@
         "answerName": "いいえ、服はTシャツとジーンズがあれば十分です"
       }
     ],
-    "questionName": "装飾やおしゃれは好きですか？"
+    "questionName": "飾り付けやおしゃれは好きですか？"
   },
   {
     "questionDescription": "",
@@ -176,15 +176,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "事前に予定を知っておくこと：どこへ行くか、誰が来るか、どのくらい滞在するか"
+        "answerName": "行き先や参加者、滞在時間を前もって知っておくこと"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "事前の計画はあまり立てず、その場の流れに任せること"
+        "answerName": "前もって細かく決めず、その場の流れに任せること"
       }
     ],
-    "questionName": "どちらを好みますか？"
+    "questionName": "どちらが好きですか？"
   },
   {
     "questionDescription": "",
@@ -201,7 +201,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "机やデスクは、いつも整理整頓されていますか？"
+    "questionName": "机の上はいつも整理整頓されていますか？"
   },
   {
     "questionDescription": "",
@@ -210,15 +210,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "相手の邪魔にならないか少し心配になります"
+        "answerName": "迷惑ではないかと少し心配になります"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "自信を持ってリラックスして接します"
+        "answerName": "気負わず、堂々と話しかけられます"
       }
     ],
-    "questionName": "見知らぬ人に自分から話しかけなければならないとき、あなたは"
+    "questionName": "初対面の人に自分から話しかけなければならないとき、どう感じますか？"
   },
   {
     "questionDescription": "",
@@ -227,15 +227,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "物事に対して論理的で体系的な説明がないと、よく分からず曖昧な感じがします"
+        "answerName": "物事を筋道立てて説明してもらえないと、よく分からず、曖昧に感じます"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "生活や現実を楽しみます。何にでも抽象的な解釈や説明を加えるのは疲れます"
+        "answerName": "目の前の暮らしを楽しみたいです。何にでも抽象的な解釈や説明を加えるのは疲れます"
       }
     ],
-    "questionName": "どちらの記述がより自分に当てはまりますか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -244,15 +244,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "まず論理に従い、その次に自分の気持ちに従います"
+        "answerName": "まず筋が通っているかを考え、そのあとで自分の気持ちを考えます"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "まず自分の気持ちに従い、その次に論理に従います"
+        "answerName": "まず自分の気持ちを考え、そのあとで筋が通っているかを考えます"
       }
     ],
-    "questionName": "どのように決断を下す傾向がありますか？"
+    "questionName": "何かを決めるとき、どちらを先に考えますか？"
   },
   {
     "questionDescription": "",
@@ -266,10 +266,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "それらは自分にとって重要ではなく、ただ今この瞬間を大切にしたいです"
+        "answerName": "そうしたことは自分には重要ではなく、今この瞬間を大切にしたいです"
       }
     ],
-    "questionName": "推測、予測、分析することが好きですか？"
+    "questionName": "物事を推測したり、予測したり、分析したりするのが好きですか？"
   },
   {
     "questionDescription": "",
@@ -295,15 +295,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "言動が衝動的で、あまり冷静な方ではありません"
+        "answerName": "衝動的に話したり行動したりするので、あまり落ち着いている方ではありません"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "はい、口数が少なく、非常に冷静な性格です"
+        "answerName": "はい、もともと口数が少なく、とても落ち着いています"
       }
     ],
-    "questionName": "周りの友人から、あなたはとても冷静な人だと言われますか？"
+    "questionName": "友人から、とても落ち着いていると言われますか？"
   },
   {
     "questionDescription": "",
@@ -312,15 +312,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "人々が非論理的であるとき"
+        "answerName": "相手の言動に筋が通っていないこと"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "人々が感情的なサポートを必要としているとき"
+        "answerName": "相手が心の支えを必要としていること"
       }
     ],
-    "questionName": "どちらに気づきやすい傾向がありますか？"
+    "questionName": "どちらに気づきやすいですか？"
   },
   {
     "questionDescription": "",
@@ -334,7 +334,7 @@
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "誰かと話したり、娯楽活動に参加したりする方が好きです"
+        "answerName": "誰かと話したり、楽しい催しに参加したりする方が好きです"
       }
     ],
     "questionName": "一人で行動する方が心地よいですか？"
@@ -346,12 +346,12 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "はい、そうです"
+        "answerName": "はい"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "いいえ、そうではありません"
+        "answerName": "いいえ"
       }
     ],
     "questionName": "強い感情に影響されやすいですか？"
@@ -363,32 +363,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "友人"
+        "answerName": "友人との交流"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "自分の考え"
+        "answerName": "自分の考えを巡らせる時間"
       }
     ],
-    "questionName": "どこからエネルギーを得る傾向がありますか？"
-  },
-  {
-    "questionDescription": "",
-    "questionAttribute": "記述式",
-    "options": [
-      {
-        "answerCode": "A",
-        "characterType": "I",
-        "answerName": "はい、そうです"
-      },
-      {
-        "answerCode": "B",
-        "characterType": "E",
-        "answerName": "いいえ、そうではありません"
-      }
-    ],
-    "questionName": "自分の感情について話すのは難しいと感じますか？"
+    "questionName": "どちらから元気をもらうことが多いですか？"
   },
   {
     "questionDescription": "",
@@ -405,58 +388,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "全体的に見て、あなたはコミュニケーションにおいて少し控えめで距離を置くタイプですか？"
-  },
-  {
-    "questionDescription": "",
-    "questionAttribute": "記述式",
-    "options": [
-      {
-        "answerCode": "A",
-        "characterType": "J",
-        "answerName": "まず自分のスケジュールを確認しなければなりません"
-      },
-      {
-        "answerCode": "B",
-        "characterType": "P",
-        "answerName": "すぐに荷物をまとめます"
-      }
-    ],
-    "questionName": "時間とお金があるときに、友人が前日に海外旅行に誘ってきたら、あなたはどうしますか？"
-  },
-  {
-    "questionDescription": "",
-    "questionAttribute": "記述式",
-    "options": [
-      {
-        "answerCode": "A",
-        "characterType": "S",
-        "answerName": "現在の状況に対する現実的な認識"
-      },
-      {
-        "answerCode": "B",
-        "characterType": "N",
-        "answerName": "起こりうる可能性に対する想像や期待"
-      }
-    ],
-    "questionName": "どのような方法で情報を集める傾向がありますか？"
-  },
-  {
-    "questionDescription": "",
-    "questionAttribute": "記述式",
-    "options": [
-      {
-        "answerCode": "A",
-        "characterType": "S",
-        "answerName": "はい、友人が指輪を変えただけでもすぐに気づきます"
-      },
-      {
-        "answerCode": "B",
-        "characterType": "N",
-        "answerName": "いいえ、相手がどんな服に着替えたか気づかないこともあります"
-      }
-    ],
-    "questionName": "周りの人の変化に敏感ですか？"
+    "questionName": "自分の気持ちを言葉にするのは苦手ですか？"
   },
   {
     "questionDescription": "",
@@ -470,10 +402,78 @@
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "いいえ、賑やかな方が好きです"
+        "answerName": "いいえ"
       }
     ],
-    "questionName": "外界の喧騒から離れている方が好きですか？"
+    "questionName": "人と接するときは、やや控えめで、距離を置く方ですか？"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "記述式",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "J",
+        "answerName": "まず自分の予定を確認します"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "P",
+        "answerName": "すぐに荷物をまとめます"
+      }
+    ],
+    "questionName": "時間にもお金にも余裕があるとき、友人から出発前日に海外旅行に誘われたら、どうしますか？"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "記述式",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "今の状況を現実的に把握すること"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "これから何が起こり得るかを想像し、先を見通すこと"
+      }
+    ],
+    "questionName": "情報を集めるとき、どちらに意識を向けることが多いですか？"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "記述式",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "S",
+        "answerName": "はい、友人が指輪を変えただけでもすぐに気づきます"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "N",
+        "answerName": "いいえ、服が変わっていても気づかないことがあります"
+      }
+    ],
+    "questionName": "周りの人のちょっとした変化に気づきやすいですか？"
+  },
+  {
+    "questionDescription": "",
+    "questionAttribute": "記述式",
+    "options": [
+      {
+        "answerCode": "A",
+        "characterType": "I",
+        "answerName": "はい"
+      },
+      {
+        "answerCode": "B",
+        "characterType": "E",
+        "answerName": "いいえ、にぎやかな場所が好きです"
+      }
+    ],
+    "questionName": "外の喧騒から離れて過ごす方が好きですか？"
   },
   {
     "questionDescription": "",
@@ -487,10 +487,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "時間を計画する習慣はなく、気の向くままに過ごすのが好きです"
+        "answerName": "時間の使い方を計画する習慣はなく、気の向くままに過ごすのが好きです"
       }
     ],
-    "questionName": "一分一秒を有意義に使う方法を知っていますか？"
+    "questionName": "一分一秒も無駄にせず、時間を使うのが得意ですか？"
   },
   {
     "questionDescription": "",
@@ -524,7 +524,7 @@
         "answerName": "選べるなら、一人で静かに過ごす方がいいです"
       }
     ],
-    "questionName": "広い交友関係を持つことを好みますか？"
+    "questionName": "交友関係を広げるのが好きですか？"
   },
   {
     "questionDescription": "",
@@ -533,15 +533,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "とても嬉しく、その明るさに影響されて好感を持ちます"
+        "answerName": "とてもうれしくなり、温かく接してくれた相手に好感を持ちます"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "愛想よく応じますが、なぜこんなに親切なのか、何か目的があるのではないかと少し疑ってしまいます"
+        "answerName": "丁寧に応じますが、なぜそこまで親切なのか、何か裏があるのではと少し疑ってしまいます"
       }
     ],
-    "questionName": "パーティーなどで初めて会った人がとても親切に接してくれたとき、どうしますか？"
+    "questionName": "パーティーで初めて会った人がとても親切にしてくれたら、どう感じますか？"
   },
   {
     "questionDescription": "",
@@ -575,7 +575,7 @@
         "answerName": "パーティーに参加するのが好きです"
       }
     ],
-    "questionName": "多くの場合、パーティーに行くよりも家で本を読んでいる方がいいですか？"
+    "questionName": "パーティーに行くより、家で本を読んでいたいと思うことがよくありますか？"
   },
   {
     "questionDescription": "",
@@ -584,15 +584,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "はい、そうです"
+        "answerName": "はい"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "いいえ、将来の可能性について推測することの方が多いです"
+        "answerName": "いいえ、将来どんな可能性があるかを考えることの方が多いです"
       }
     ],
-    "questionName": "物事を考えるとき、将来の可能性よりも、現在の目的に集中することが多いですか？"
+    "questionName": "物事を考えるとき、将来の可能性よりも目の前の目的に意識を向けることが多いですか？"
   },
   {
     "questionDescription": "",
@@ -601,7 +601,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "論理, 分析, 批判的思考を用いて問題を解決すること"
+        "answerName": "筋道を立てて分析し、前提を吟味しながら問題を解決すること"
       },
       {
         "answerCode": "B",
@@ -660,7 +660,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "事前の計画よりも、その瞬間の感覚に基づいて決断することが多いですか？"
+    "questionName": "前もって立てた計画よりも、その場の感覚で決めることが多いですか？"
   },
   {
     "questionDescription": "",
@@ -691,10 +691,10 @@
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "そのような経験はありません"
+        "answerName": "いいえ、一度もそう感じたことはありません"
       }
     ],
-    "questionName": "長時間の社交の後、その場を離れて一人になりたいと感じますか？"
+    "questionName": "長い時間、人と交流したあと、その場を離れて一人になりたいと思いますか？"
   },
   {
     "questionDescription": "",
@@ -703,7 +703,7 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "臨機応変に、その場で対応します"
+        "answerName": "その場で臨機応変に対応します"
       },
       {
         "answerCode": "B",
@@ -720,15 +720,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "外見は静かだが、内面は情熱的（または意外な一面がある）と言われる"
+        "answerName": "物静かに見えるけれど内面は情熱的だ（あるいは意外な一面がある）と言われます"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "明るく活発で、賑やかすぎると言われる"
+        "answerName": "明るく活発で、少しにぎやかすぎるくらいだと言われます"
       }
     ],
-    "questionName": "友人からの評価として、どちらが近いですか？"
+    "questionName": "友人からは、どちらのように言われることが多いですか？"
   },
   {
     "questionDescription": "",
@@ -737,15 +737,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "写真"
+        "answerName": "写真集"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "哲学的な思索"
+        "answerName": "哲学的な思索を深める本"
       }
     ],
-    "questionName": "暇なとき、どのような本を読みたいですか？"
+    "questionName": "時間があるとき、どんな本を読むのが好きですか？"
   },
   {
     "questionDescription": "",
@@ -754,15 +754,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "論理的で明快"
+        "answerName": "論理的で、考えが明快な人"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "情熱的で感受性が豊か"
+        "answerName": "情熱的で、感受性が豊かな人"
       }
     ],
-    "questionName": "あなたを知っている人は、あなたをどのように表現する傾向がありますか？"
+    "questionName": "自分をよく知る人から、どのような人だと言われることが多いですか？"
   },
   {
     "questionDescription": "",
@@ -788,12 +788,12 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "出発直前に慌てて準備し、駅に着く頃には出発間際...のんびり屋なので"
+        "answerName": "出発直前に慌てて準備し、駅に着くのは出発ぎりぎりです。もともとのんびりした性格です"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "早めに荷物をまとめ、当日はかなり早く駅に着いて、一番乗りで待っている"
+        "answerName": "早めに荷造りをし、当日はかなり早く駅に着いて、一番乗りで待っています"
       }
     ],
     "questionName": "遠出の準備をするとき、どちらが自分に近いですか？"
@@ -805,15 +805,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "抽象的すぎて、必要な行動が非現実的になりがち"
+        "answerName": "考えが抽象的になりすぎて、いざ行動に移そうとすると現実的でないことがあります"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "細部にこだわりすぎて、視野が狭くなりがち"
+        "answerName": "細かいところに気を取られすぎて、全体が見えなくなりがちです"
       }
     ],
-    "questionName": "どちらが自分に近いですか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -830,7 +830,7 @@
         "answerName": "感情を大切にする人"
       }
     ],
-    "questionName": "どちらだと思われやすいですか？"
+    "questionName": "周りから、どちらのような人だと思われることが多いですか？"
   },
   {
     "questionDescription": "",
@@ -839,15 +839,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "感情的な相性：相手の感情的なニーズに敏感であること"
+        "answerName": "気持ちの面で気が合い、相手がどんな心の支えを必要としているかに気づけること"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "知的な相性：重要な考えを共有し、客観的に議論できること"
+        "answerName": "考え方の面で気が合い、大切な考えを共有して客観的に話し合えること"
       }
     ],
-    "questionName": "友人と付き合うとき、何を重視する傾向がありますか？"
+    "questionName": "友人と過ごすとき、どちらを重視しますか？"
   },
   {
     "questionDescription": "",
@@ -856,12 +856,12 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "はい、一人が自分に合っています"
+        "answerName": "はい、一人でいる方が性に合っています"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "いいえ、一人ぼっちにしないでください"
+        "answerName": "いいえ、一人きりにはなりたくありません"
       }
     ],
     "questionName": "一人で行動するのが好きですか？"
@@ -873,15 +873,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "外見は伝統的だが、内面は開放的で情熱的。自分に挑戦したいと思っている"
+        "answerName": "見た目は保守的かもしれませんが、内面は開放的で情熱的です。自分の限界に挑戦したいです"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "外見は開放的だが、ただ自分らしくいたいだけで、内面は保守的で伝統的"
+        "answerName": "見た目は開放的かもしれませんが、自分らしくいたいだけで、内面は保守的で昔ながらの考え方を好みます"
       }
     ],
-    "questionName": "どちらが自分に近いですか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -890,15 +890,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "すぐに親しくなるのに内面は冷めているような関係は理解できず、受け入れられません"
+        "answerName": "すぐに打ち解けたように見えても、実はよそよそしい関係は理解できず、受け入れられません"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "社交の目的が何であるかによります。目的が有益であれば、気になりません"
+        "answerName": "何のために付き合うかによります。付き合うことで得るものがあるなら、気になりません"
       }
     ],
-    "questionName": "社交の場で世渡り上手で如才ない人について、どう思いますか？"
+    "questionName": "人付き合いをそつなくこなす人をどう思いますか？"
   },
   {
     "questionDescription": "",
@@ -907,15 +907,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "サプライズが好きで、直前の変更にも適応できる"
+        "answerName": "サプライズが好きで、直前に予定が変わっても対応できます"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "変化を好まず、安定と着実さを求める"
+        "answerName": "変化はあまり好きではなく、安定して落ち着いている方がいいです"
       }
     ],
-    "questionName": "どちらが自分に近いですか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -924,15 +924,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "実務的な人"
+        "answerName": "実際に役立つことを重視する人"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "想像力豊かでインスピレーションを大切にする人"
+        "answerName": "想像力が豊かで、ひらめきを大切にする人"
       }
     ],
-    "questionName": "どちらに見られたいですか？"
+    "questionName": "周りから、どちらのような人だと思われたいですか？"
   },
   {
     "questionDescription": "",
@@ -941,15 +941,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "多くの知り合いと、多くの親しい友人"
+        "answerName": "知り合いも親しい友人も多いです"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "少数の親しい友人と、少数の知り合い"
+        "answerName": "親しい友人も知り合いも少人数です"
       }
     ],
-    "questionName": "どのような人間関係を持つ傾向がありますか？"
+    "questionName": "普段の交友関係はどちらに近いですか？"
   },
   {
     "questionDescription": "",
@@ -963,10 +963,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "美しいものを見つけたり体験したりする方が好きです"
+        "answerName": "美しいものを見つけたり、実際に触れたりする方が好きです"
       }
     ],
-    "questionName": "あなたにとって、問題を解決すること自体が楽しみですか？"
+    "questionName": "問題を解くこと自体が楽しいですか？"
   },
   {
     "questionDescription": "",
@@ -975,15 +975,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "人と接しない環境にいるとき、生命の喜びを感じます"
+        "answerName": "誰とも接せずに過ごせると、生活の楽しさを感じます"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "多少騒がしくても、一人ぼっちでいるよりはましです"
+        "answerName": "多少騒がしくても、独りきりでいるよりはいいです"
       }
     ],
-    "questionName": "どちらが自分に近いですか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -997,10 +997,10 @@
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "いいえ、新しい体験を求めています"
+        "answerName": "いいえ、新しいことを体験したいです"
       }
     ],
-    "questionName": "伝統的なライフスタイルの方が心地よいと感じますか？"
+    "questionName": "昔ながらの暮らし方の方が落ち着きますか？"
   },
   {
     "questionDescription": "",
@@ -1017,7 +1017,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "電話が突然鳴るなどの突発的な出来事に対して、真っ先に反応する方ですか？"
+    "questionName": "急に電話が鳴るなど、思いがけないことが起きると真っ先に反応する方ですか？"
   },
   {
     "questionDescription": "",
@@ -1026,15 +1026,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "自分がリラックスできるまで、比較的静かに控えめにしています"
+        "answerName": "その場に慣れて気が楽になるまでは、あまり話さず控えめにしています"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "全体的に見て、とてもおしゃべりです"
+        "answerName": "たいてい、よくしゃべります"
       }
     ],
-    "questionName": "同窓会などでは、通常どのように過ごしますか？"
+    "questionName": "同窓会などでは、普段どのように過ごしますか？"
   },
   {
     "questionDescription": "",
@@ -1048,10 +1048,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "多くの場合、つい流されてしまいます"
+        "answerName": "つい流されてしまうことがよくあります"
       }
     ],
-    "questionName": "自分の欲求や外部の誘惑をうまくコントロールできますか？"
+    "questionName": "自分の欲求を抑えたり、誘惑に負けずにいたりできますか？"
   },
   {
     "questionDescription": "",
@@ -1085,7 +1085,7 @@
         "answerName": "いいえ、どちらかというと感性的です"
       }
     ],
-    "questionName": "何事に対しても科学的な態度を持つ傾向がありますか？"
+    "questionName": "何事にも科学的な姿勢で向き合う方ですか？"
   },
   {
     "questionDescription": "",
@@ -1102,7 +1102,7 @@
         "answerName": "感情をあまり表に出しません"
       }
     ],
-    "questionName": "自分の感覚や感情を素直に表に出したり、言葉にしたりしやすいですか？"
+    "questionName": "自分の気持ちを態度に出したり、言葉にしたりする方ですか？"
   },
   {
     "questionDescription": "",
@@ -1111,15 +1111,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "時間厳守"
+        "answerName": "時間をきっちり守る"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "のんびり、悠々自適"
+        "answerName": "のんびりしていて気まま"
       }
     ],
-    "questionName": "自分により当てはまる言葉を選んでください"
+    "questionName": "どちらの言葉が自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -1153,7 +1153,7 @@
         "answerName": "まず細部を把握したいタイプ"
       }
     ],
-    "questionName": "多くの場合、あなたはどのようなタイプですか？"
+    "questionName": "普段はどちらのタイプですか？"
   },
   {
     "questionDescription": "",
@@ -1162,15 +1162,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "物事の解決策について、常にもっと良い方法があるはずだと感じます"
+        "answerName": "問題を解くには、いつももっといい方法があるはずだと思います"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "現実の人や物に注目し、空想にふけるのはあまり好きではありません"
+        "answerName": "実際の人や物事に目を向け、空想にふけるのはあまり好きではありません"
       }
     ],
-    "questionName": "どちらが自分に近いですか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -1179,15 +1179,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "何事にも個性を求め、自分の興味のままに行動し、決まった形式を持ちません"
+        "answerName": "何事にも自分らしさを求め、興味の赴くままに行動します。決まったやり方はありません"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "伝統的で保守的。奇をてらうことは好みません"
+        "answerName": "昔ながらのやり方を好む保守的な方で、わざと人と違うことをするのは好きではありません"
       }
     ],
-    "questionName": "どちらが自分に近いですか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -1201,10 +1201,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "いいえ、自由で気ままな方が慣れています"
+        "answerName": "いいえ、自由に気ままに過ごす方が性に合っています"
       }
     ],
-    "questionName": "物事を整理整頓すると、嬉しくなりますか？"
+    "questionName": "物を整理したり片付けたりすると、うれしくなりますか？"
   },
   {
     "questionDescription": "",
@@ -1213,7 +1213,7 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "はい、周りの人が気にかけてくれると、やはり気分が良いです"
+        "answerName": "はい、周りの人が気にかけてくれるとうれしいです"
       },
       {
         "answerCode": "B",
@@ -1221,7 +1221,7 @@
         "answerName": "いいえ、あまり構わないでほしいです"
       }
     ],
-    "questionName": "他人から気にかけられるのが好きですか？"
+    "questionName": "周りの人に気にかけてもらうのが好きですか？"
   },
   {
     "questionDescription": "",
@@ -1264,7 +1264,7 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "多少なりとも気が進まない感じがします"
+        "answerName": "少し気が進みません"
       },
       {
         "answerCode": "B",
@@ -1272,7 +1272,7 @@
         "answerName": "特に気後れしません"
       }
     ],
-    "questionName": "見知らぬ人に会うとき、通常どのように感じますか？"
+    "questionName": "初対面の人と会うとき、普段はどう感じますか？"
   },
   {
     "questionDescription": "",
@@ -1289,7 +1289,7 @@
         "answerName": "お人好しにはなりたくありません。他人の間違いに気づいたら、はっきりと指摘します"
       }
     ],
-    "questionName": "どちらが自分に近いですか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -1298,7 +1298,7 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "計画的でリズムのある仕事"
+        "answerName": "予定が決まっていて、一定のペースで進められる仕事"
       },
       {
         "answerCode": "B",
@@ -1349,15 +1349,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "臨機応変に対応する"
+        "answerName": "その場に合わせて柔軟に対応します"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "事前に計画を立てる"
+        "answerName": "前もって計画を立てます"
       }
     ],
-    "questionName": "多くの場合、どちらの傾向がありますか？"
+    "questionName": "普段はどちらの方が多いですか？"
   },
   {
     "questionDescription": "",
@@ -1383,15 +1383,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "自然な流れと柔軟性"
+        "answerName": "自然な流れに任せ、柔軟に過ごす暮らし"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "スケジュールと組織化"
+        "answerName": "予定を立て、きちんと段取りを組む暮らし"
       }
     ],
-    "questionName": "あなたが選ぶ生活は、どのようなものに満ちていますか？"
+    "questionName": "どちらのような暮らしを選びますか？"
   },
   {
     "questionDescription": "",
@@ -1405,7 +1405,7 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "急に言われると思い出せません！まさか、友達がこんなに少ないなんて..."
+        "answerName": "急に聞かれると一人も思い出せません。もっと友人はいるはずなのですが……"
       }
     ],
     "questionName": "すぐに5人の友人の名前を言えますか？"
@@ -1425,7 +1425,7 @@
         "answerName": "「自分の世界から少し出てきてくれない？」"
       }
     ],
-    "questionName": "親友はあなたに何と言いがちですか？"
+    "questionName": "親しい友人から、どちらのように言われることが多いですか？"
   },
   {
     "questionDescription": "",
@@ -1442,7 +1442,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "新しいもの探しや、新しい概念を理解することに熱中しますか？"
+    "questionName": "新しいものを探したり、新しい考え方を理解したりすることに夢中になりますか？"
   },
   {
     "questionDescription": "",
@@ -1451,15 +1451,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "一定期間、一つのことに集中して完成させるのが好き"
+        "answerName": "一定の期間は一つのことに集中し、最後までやり遂げるのが好きです"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "複数のことを同時に進めるのが楽しい"
+        "answerName": "いくつかのことを同時に進めるのが好きです"
       }
     ],
-    "questionName": "あなたはどちらのタイプですか？"
+    "questionName": "どちらのタイプですか？"
   },
   {
     "questionDescription": "",
@@ -1468,15 +1468,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "できるだけ相手の感情を傷つけないようにします。傷つける可能性があるなら、言いません"
+        "answerName": "相手の気持ちをできるだけ傷つけないようにします。傷つけそうなら言いません"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "通常、包み隠さず話します。正しいことは正しいので、友人にもはっきり言います"
+        "answerName": "たいてい率直に話します。正しいことは正しいと思うので、友人にもはっきり言います"
       }
     ],
-    "questionName": "友人の考えに同意できないとき、どうしますか？"
+    "questionName": "友人と意見が合わないとき、どうしますか？"
   },
   {
     "questionDescription": "",
@@ -1485,15 +1485,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "傷つきはしますが、納得すればすぐに立ち直れます"
+        "answerName": "傷つきはしますが、気持ちの整理がつけばすぐに立ち直れます"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "感情に深く沈み込んでしまい、なかなか立ち直れません"
+        "answerName": "落ち込んだ気持ちを引きずって、なかなか立ち直れません"
       }
     ],
-    "questionName": "感情的に傷ついたり挫折したりしたとき、どうなりますか？"
+    "questionName": "傷ついたり、気持ちがくじけたりしたとき、どうなりますか？"
   },
   {
     "questionDescription": "",
@@ -1502,7 +1502,7 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "はい、そうです"
+        "answerName": "はい"
       },
       {
         "answerCode": "B",
@@ -1510,7 +1510,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "一人で自由な時間を楽しんだり、静かな家庭環境でリラックスしたりするのが好きですか？"
+    "questionName": "一人で自由な時間を楽しんだり、家で静かにくつろいだりするのが好きですか？"
   },
   {
     "questionDescription": "",
@@ -1519,12 +1519,12 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "そうは思いません。愛し合っていても、物事には限度があります"
+        "answerName": "そうは思いません。愛し合っていても、許せることには限度があります"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "そう思います。愛はすべての不快なことを忘れさせてくれます"
+        "answerName": "そう思います。愛があれば、嫌なことは何でも忘れられます"
       }
     ],
     "questionName": "愛さえあれば、何でも許せると思いますか？"
@@ -1544,7 +1544,7 @@
         "answerName": "そういうことで泣くことはめったにありません。自分に本当に悲しいことが起きたときだけ泣きます"
       }
     ],
-    "questionName": "感動的なテレビや映画のシーンを見て、涙が止まらなくなることがよくありますか？"
+    "questionName": "テレビ番組や映画で感動的な場面を見ると、涙が止まらなくなることがよくありますか？"
   },
   {
     "questionDescription": "",
@@ -1553,12 +1553,12 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "はい、気楽な人生が好きです"
+        "answerName": "はい、気楽に暮らすのが好きです"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "挑戦的な人生が好きで、常に高い目標を自分に課しています"
+        "answerName": "挑戦のある人生が好きで、いつも自分に高い目標を設定します"
       }
     ],
     "questionName": "のんびりした生活が好きですか？"
@@ -1575,7 +1575,7 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "カバンを放り出して、そのままベッドに倒れ込んで寝ます"
+        "answerName": "かばんを放り出し、そのままベッドに倒れ込みます"
       }
     ],
     "questionName": "仕事で疲れて帰宅したとき、どちらが自分に近いですか？"

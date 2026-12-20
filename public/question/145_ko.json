@@ -6,15 +6,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "특정한 사람과 대화를 시작하거나 이어 가기가 어렵다"
+        "answerName": "한 사람과 대화를 시작하거나 이어 가기가 어렵다"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "많은 사람과 오랜 시간 쉽게 대화할 수 있다"
+        "answerName": "여러 사람과 오랫동안 편하게 이야기할 수 있다"
       }
     ],
-    "questionName": "사교 자리에서 당신은 보통 어떻게 느끼나요?"
+    "questionName": "사람들과 어울리는 자리에서는 보통 어떤가요?"
   },
   {
     "questionDescription": "",
@@ -28,10 +28,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "작가가 자신의 생각을 정확하게 표현하는 것을 선호한다"
+        "answerName": "작가가 자기 생각을 정확하게 전달하는 것을 선호한다"
       }
     ],
-    "questionName": "여가로 책을 읽을 때 당신은"
+    "questionName": "여가 시간에 책을 읽을 때 어느 쪽을 선호하나요?"
   },
   {
     "questionDescription": "",
@@ -40,15 +40,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "감정이 이성을 앞서게 한다"
+        "answerName": "감정이 이성보다 앞선다"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "이성이 감정을 앞서게 한다"
+        "answerName": "이성이 감정보다 앞선다"
       }
     ],
-    "questionName": "당신은 어느 쪽인 경우가 더 많나요?"
+    "questionName": "어느 경우가 더 자주 있나요?"
   },
   {
     "questionDescription": "",
@@ -65,7 +65,7 @@
         "answerName": "현실적인 사람"
       }
     ],
-    "questionName": "보통 어떤 유형의 사람과 잘 어울리나요?"
+    "questionName": "보통 어떤 사람과 잘 어울리나요?"
   },
   {
     "questionDescription": "",
@@ -74,15 +74,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "자신의 감정을 자유롭게 표현한다"
+        "answerName": "감정을 거리낌 없이 표현한다"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "내면의 감정을 겉으로 드러내지 않는다"
+        "answerName": "속마음을 드러내지 않는다"
       }
     ],
-    "questionName": "당신은 보통 어느 쪽인가요?"
+    "questionName": "대체로 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -91,15 +91,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "이해받는 데 오랜 시간이 걸린다"
+        "answerName": "나를 이해하기까지 오래 걸린다"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "짧은 시간 안에 이해받을 수 있다"
+        "answerName": "나를 금방 이해하는 편이다"
       }
     ],
-    "questionName": "다른 사람이 당신을 이해하는 데 보통 얼마나 걸린다고 생각하나요?"
+    "questionName": "다른 사람이 자신을 이해하기까지 보통 얼마나 걸린다고 생각하나요?"
   },
   {
     "questionDescription": "",
@@ -108,15 +108,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "성격은 좋지만 말과 행동이 일관되지 않은 경우가 많다"
+        "answerName": "마음씨는 좋지만 말과 행동이 일치하지 않을 때가 많다"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "말은 엄격하지만 항상 논리적이다"
+        "answerName": "말투는 엄격하지만 항상 논리적이다"
       }
     ],
-    "questionName": "다음과 같은 성격의 상사(또는 교사) 밑에서 일한다면 어느 쪽이 좋나요?"
+    "questionName": "어떤 상사나 선생님의 지도를 받는 편이 더 좋나요?"
   },
   {
     "questionDescription": "",
@@ -125,15 +125,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "항상 새로운 아이디어를 가진 사람"
+        "answerName": "늘 새로운 아이디어를 떠올리는 사람"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "매우 실무적인 사람"
+        "answerName": "매우 실용적인 사람"
       }
     ],
-    "questionName": "어떤 사람이 친구가 되어 주었으면 하나요?"
+    "questionName": "어떤 사람과 친구가 되고 싶나요?"
   },
   {
     "questionDescription": "",
@@ -142,15 +142,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "그룹 전체의 대화에 참여한다"
+        "answerName": "모두가 함께하는 대화에 끼고 싶다"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "친한 사람과 일대일로 대화한다"
+        "answerName": "친한 사람과 둘이 이야기하고 싶다"
       }
     ],
-    "questionName": "많은 사람과 함께 있을 때 보통 어떻게 하고 싶나요?"
+    "questionName": "여러 사람과 함께 있을 때 보통 어떻게 하고 싶나요?"
   },
   {
     "questionDescription": "",
@@ -159,15 +159,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "미리 준비할 수 있어서 좋다고 생각한다"
+        "answerName": "미리 준비할 수 있어서 좋다"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "구속받는 것 같아 조금 불쾌하게 느낀다"
+        "answerName": "얽매이는 것 같아 조금 불편하다"
       }
     ],
-    "questionName": "특정 시간에 무엇을 하기로 미리 정해져 있을 때 어떻게 느끼나요?"
+    "questionName": "무언가를 할 시간이 미리 정해져 있으면 어떻게 느끼나요?"
   },
   {
     "questionDescription": "",
@@ -176,15 +176,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "많이 말하는 편이다"
+        "answerName": "말을 많이 하는 편이다"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "주로 듣는 역할을 맡는 편이다"
+        "answerName": "주로 듣는 편이다"
       }
     ],
-    "questionName": "파티 같은 모임에서 당신은"
+    "questionName": "파티 같은 모임에서 보통 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -193,15 +193,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "소수의 사람과 깊은 우정을 쌓는다"
+        "answerName": "몇몇 사람과 깊은 우정을 쌓는다"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "많은 다양한 사람과 폭넓고 얕은 교류를 한다"
+        "answerName": "다양한 사람과 폭넓게 교류하지만 깊게 사귀지는 않는다"
       }
     ],
-    "questionName": "당신은 보통 어느 쪽인가요?"
+    "questionName": "대체로 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -210,15 +210,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "루틴은 실수를 막기 위한 이상적인 방법이다"
+        "answerName": "실수를 막기에 더없이 좋은 방법이다"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "루틴에 얽매이느니 차라리 실수를 하는 편이 낫다"
+        "answerName": "루틴에 얽매이느니 차라리 실수하는 편이 낫다"
       }
     ],
-    "questionName": "'루틴(정해진 절차)'에 대해 어떻게 생각하나요?"
+    "questionName": "루틴(정해진 절차)에 대해 어떻게 생각하나요?"
   },
   {
     "questionDescription": "",
@@ -227,7 +227,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "개념과 원칙을 가르치는 수업"
+        "answerName": "개념과 원리를 가르치는 수업"
       },
       {
         "answerCode": "B",
@@ -244,15 +244,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "깊이 생각하지 않고 그 자리에서 바로 시작한다"
+        "answerName": "너무 오래 생각하지 않고 바로 뛰어든다"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "계획에 따라 끝까지 완수한다"
+        "answerName": "계획에 따라 끝까지 해낸다"
       }
     ],
-    "questionName": "많은 일을 할 때 어느 방식을 선호하나요?"
+    "questionName": "여러 가지 일을 할 때 어느 방식을 선호하나요?"
   },
   {
     "questionDescription": "",
@@ -269,7 +269,7 @@
         "answerName": "창의적인 재능이 있는 사람"
       }
     ],
-    "questionName": "어떻게 보이고 싶나요?"
+    "questionName": "어떤 사람으로 보이고 싶나요?"
   },
   {
     "questionDescription": "",
@@ -286,7 +286,7 @@
         "answerName": "상식이 있다"
       }
     ],
-    "questionName": "사람에 대한 평가로 더 높은 칭찬은 어느 쪽이라고 생각하나요?"
+    "questionName": "사람을 두고 하는 말 중 어느 쪽이 더 큰 칭찬이라고 생각하나요?"
   },
   {
     "questionDescription": "",
@@ -300,10 +300,10 @@
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "내가 특히 전하고 싶다고 생각할 때만 내 감정을 이해한다"
+        "answerName": "내가 마음먹고 털어놓을 때만 내 감정을 안다"
       }
     ],
-    "questionName": "당신과 친한 사람은 당신을 어떻게 생각한다고 보나요?"
+    "questionName": "가까운 사람들은 평소 자신의 감정을 얼마나 잘 아나요?"
   },
   {
     "questionDescription": "",
@@ -312,15 +312,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "항상 즐기고 있다"
+        "answerName": "늘 즐겁게 지낸다"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "때때로 지루하게 느낀다"
+        "answerName": "때로 지루하다"
       }
     ],
-    "questionName": "파티 같은 모임에서 당신은"
+    "questionName": "파티 같은 모임에서 보통 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -329,15 +329,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "시작하기 전에 세세하게 계획을 세운다"
+        "answerName": "시작하기 전에 자세한 계획을 세운다"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "하면서 필요한 것을 파악해 간다"
+        "answerName": "일을 하면서 무엇이 필요한지 파악한다"
       }
     ],
-    "questionName": "특별한 임무를 수행해야 할 때 어느 쪽을 선호하나요?"
+    "questionName": "특별한 일을 맡았을 때 어느 방식을 선호하나요?"
   },
   {
     "questionDescription": "",
@@ -354,7 +354,7 @@
         "answerName": "끊임없는 변화"
       }
     ],
-    "questionName": "어느 상황에 적응하기가 더 어렵나요?"
+    "questionName": "어느 쪽에 적응하기가 더 어렵나요?"
   },
   {
     "questionDescription": "",
@@ -371,7 +371,7 @@
         "answerName": "매우 조용하고 내향적인 사람"
       }
     ],
-    "questionName": "당신은 보통 어느 쪽인가요?"
+    "questionName": "대체로 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -380,15 +380,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "일찍 시작해 일찍 끝내고 여유를 두는 것"
+        "answerName": "일찍 시작해 일찍 끝내고 여유를 둔다"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "마감 직전에 한 번에 몰아서 끝내는 것"
+        "answerName": "마감 직전에 몰아서 끝낸다"
       }
     ],
-    "questionName": "일을 끝낼 때 어느 쪽에 의존하나요?"
+    "questionName": "일을 끝낼 때 주로 어느 방식을 쓰나요?"
   },
   {
     "questionDescription": "",
@@ -397,12 +397,12 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "즐겁거나 적어도 편안하다"
+        "answerName": "즐겁거나 적어도 불편하지는 않다"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "상당한 노력(기력)이 필요하다"
+        "answerName": "상당히 많은 에너지가 든다"
       }
     ],
     "questionName": "낯선 사람을 만나야 할 때 어떻게 느끼나요?"
@@ -419,10 +419,10 @@
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "세심하게 짜인 계획을 실행할 때"
+        "answerName": "꼼꼼하게 짠 계획을 실행할 때"
       }
     ],
-    "questionName": "어떤 상황에서 자신의 능력을 최대한 발휘할 수 있나요?"
+    "questionName": "어떤 상황에서 능력을 가장 잘 발휘하나요?"
   },
   {
     "questionDescription": "",
@@ -431,12 +431,12 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "약속이나 모임 등을 미리 정해 두는 것"
+        "answerName": "약속이나 모임 일정을 미리 정해 두는 것"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "그때가 되어 재미있다고 생각한 일을 자유롭게 하는 것"
+        "answerName": "그때그때 재미있어 보이는 일을 자유롭게 하는 것"
       }
     ],
     "questionName": "어느 쪽을 선호하나요?"
@@ -448,12 +448,12 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "나에게 편안하게 임무를 수행할 수 있는 방법이다"
+        "answerName": "일을 한결 편하게 해낼 수 있는 방법이다"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "필요하더라도 고통스럽게 느낀다"
+        "answerName": "필요하더라도 따르기가 괴롭다"
       }
     ],
     "questionName": "매일 정해진 루틴을 따르는 것에 대해 어떻게 생각하나요?"
@@ -465,12 +465,12 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "어떤 상황에서 가능성을 찾아내는 것"
+        "answerName": "주어진 상황에서 가능성을 찾아내는 것"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "실제 상황에 맞춰 조정하는 것"
+        "answerName": "눈앞의 실제 상황에 적응하는 것"
       }
     ],
     "questionName": "어느 쪽이 더 중요하다고 생각하나요?"
@@ -482,7 +482,7 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "사실을 비교 검토하는 것"
+        "answerName": "사실을 비교하고 검토하는 것"
       },
       {
         "answerCode": "B",
@@ -490,7 +490,7 @@
         "answerName": "사람들의 감정과 의견을 고려하는 것"
       }
     ],
-    "questionName": "결정을 내릴 때 어느 쪽이 더 중요하나요?"
+    "questionName": "결정을 내릴 때 어느 쪽이 더 중요한가요?"
   },
   {
     "questionDescription": "",
@@ -499,12 +499,12 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "무슨 일이 일어나는지 지켜본 뒤 계획을 세운다"
+        "answerName": "상황을 지켜본 뒤 계획을 세운다"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "일찍 계획을 세운다"
+        "answerName": "일찍부터 계획을 세운다"
       }
     ],
     "questionName": "어느 쪽을 선호하나요?"
@@ -516,15 +516,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "마감 전에 일을 끝내는 데 진정한 만족감을 느낀다"
+        "answerName": "마감 전에 일을 끝내면 뿌듯하다"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "마감 직전의 속도감과 효율을 즐긴다"
+        "answerName": "마감 직전에 빠르고 효율적으로 일하는 재미가 있다"
       }
     ],
-    "questionName": "당신은 어느 쪽인가요?"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -533,12 +533,12 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "할 일과 시간을 미리 계획해 둔다"
+        "answerName": "무엇을 언제 할지 미리 계획한다"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "가서 결정한다"
+        "answerName": "도착한 뒤에 결정한다"
       }
     ],
     "questionName": "하루 종일 외출할 때 어느 쪽을 선호하나요?"
@@ -550,15 +550,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "무슨 일이 일어나는지 마지막에 알게 되는 편이다"
+        "answerName": "무슨 일이 있는지 가장 늦게 아는 편이다"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "모두의 상황을 잘 파악하고 있는 편이다"
+        "answerName": "친구들 각자의 상황을 잘 아는 편이다"
       }
     ],
-    "questionName": "친구들 사이에서 당신은"
+    "questionName": "친구들 사이에서 대체로 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -572,10 +572,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "내키지 않는다(싫다)"
+        "answerName": "내키지 않는다"
       }
     ],
-    "questionName": "주말에 할 일을 목록으로 정리하는 생각에 대해 어떻게 생각하나요?"
+    "questionName": "주말에 할 일의 목록을 만드는 것을 어떻게 생각하나요?"
   },
   {
     "questionDescription": "",
@@ -589,10 +589,10 @@
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "압박 속에서 일하지 않도록 보통 계획을 세운다"
+        "answerName": "시간에 쫓기지 않도록 대개 미리 계획을 세운다"
       }
     ],
-    "questionName": "일상 업무에서 당신은"
+    "questionName": "평소 일을 할 때 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -601,15 +601,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "나에게 바람직하다"
+        "answerName": "일정에 맞춰 지내는 편이 더 좋다"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "나를 제한하는 것처럼 느낀다"
+        "answerName": "일정에 얽매이는 기분이 든다"
       }
     ],
-    "questionName": "일정을 지키는 것"
+    "questionName": "정해진 일정에 맞춰 지내는 것을 어떻게 느끼나요?"
   },
   {
     "questionDescription": "",
@@ -618,15 +618,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "때로는 필요하지만 보통은 바람직하지 않다"
+        "answerName": "필요할 때도 있지만 대체로 좋아하지 않는다"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "대부분 도움이 되고 바람직하다"
+        "answerName": "대체로 도움이 되고 그편이 좋다"
       }
     ],
-    "questionName": "계획대로 일을 진행하는 것에 대해 어떻게 생각하나요?"
+    "questionName": "계획대로 일을 진행하는 것을 어떻게 생각하나요?"
   },
   {
     "questionDescription": "",
@@ -640,10 +640,10 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "특정한 사람이나 특정한 상황에서만 많이 이야기한다"
+        "answerName": "일부 사람과 이야기하거나 특정한 상황에서만 말이 많아진다"
       }
     ],
-    "questionName": "당신은"
+    "questionName": "사람들과 이야기할 때 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -652,15 +652,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "마감 직전에 일을 끝내는 것을 선호한다"
+        "answerName": "마감 직전에 일을 끝내는 편이 좋다"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "마감 직전에 일을 끝내는 것은 불안하게 느낀다"
+        "answerName": "마감 직전에 일을 끝내면 불안하다"
       }
     ],
-    "questionName": "당신은 어느 쪽인가요?"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -686,15 +686,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "더 즉흥적인(그 자리에서 떠오르는 대로 움직이는) 사람"
+        "answerName": "그때그때 떠오르는 대로 움직이는 즉흥적인 사람"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "더 조직적이고 계획적인 사람"
+        "answerName": "체계적으로 계획을 세워 움직이는 사람"
       }
     ],
-    "questionName": "자신을 어떻게 생각하나요?"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -703,12 +703,12 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "사교 일정을 미리 세워 둔다"
+        "answerName": "사람들과 만날 일정을 미리 잡아 둔다"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "깊이 생각하지 않고 그 자리 기분에 따라 한다"
+        "answerName": "깊이 생각하지 않고 그때그때 기분에 따라 움직인다"
       }
     ],
     "questionName": "보통 어느 쪽을 선호하나요?"
@@ -720,12 +720,12 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "매우 전통적이고 결코 눈에 띄려 하지 않는 사람"
+        "answerName": "매우 전통적이고 굳이 눈에 띄려 하지 않는 사람"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "매우 독특하고 개성적이며 눈에 띄는지 신경 쓰지 않는 사람"
+        "answerName": "개성이 강하고 눈에 띄는지 신경 쓰지 않는 사람"
       }
     ],
     "questionName": "어떤 사람을 더 존경하나요?"
@@ -737,15 +737,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "독창성을 가지는 것"
+        "answerName": "나만의 독창적인 방식으로 사는 것"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "관습(루틴)을 따르는 것"
+        "answerName": "관습이나 정해진 방식을 따르는 것"
       }
     ],
-    "questionName": "자신의 생활 방식에서 어느 쪽을 선호하나요?"
+    "questionName": "생활 방식에서는 어느 쪽을 선호하나요?"
   },
   {
     "questionDescription": "",
@@ -754,15 +754,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "즉시"
+        "answerName": "바로 알아차릴 수 있다"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "그들이 정말 나를 이해한 뒤에야 알 수 있다"
+        "answerName": "나를 제대로 이해한 뒤에야 알 수 있다"
       }
     ],
-    "questionName": "처음 만난 사람은 당신이 무엇에 관심이 있는지 얼마나 빨리 알 수 있나요?"
+    "questionName": "처음 만난 사람이 자신의 관심사를 얼마나 빨리 알아차릴 수 있나요?"
   },
   {
     "questionDescription": "",
@@ -771,12 +771,12 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "기존의 좋은 방식을 지지하는 것"
+        "answerName": "이미 잘 통하는 방식을 지지하는 것"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "남아 있는 오류를 분석하고 미해결 문제를 다루는 것"
+        "answerName": "아직 남아 있는 오류를 분석하고 풀리지 않은 문제를 해결하는 것"
       }
     ],
     "questionName": "어느 쪽을 선호하나요?"
@@ -788,7 +788,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "성실한 사람"
+        "answerName": "진실한 사람"
       },
       {
         "answerCode": "B",
@@ -796,7 +796,7 @@
         "answerName": "항상 이성적인 사람"
       }
     ],
-    "questionName": "어떤 말로 불리는 것이 당신에게 더 큰 칭찬인가요?"
+    "questionName": "어떤 사람이라는 말을 들으면 더 큰 칭찬으로 느껴지나요?"
   },
   {
     "questionDescription": "",
@@ -805,15 +805,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "일반인보다 일에 더 열정적이다"
+        "answerName": "다른 사람들에 비해 매사에 더 열정적이다"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "일반인보다 일에 대한 열정이 낮다"
+        "answerName": "다른 사람들에 비해 매사에 덜 열정적이다"
       }
     ],
-    "questionName": "자신을 어떻게 생각하나요?"
+    "questionName": "자신이 어느 쪽이라고 생각하나요?"
   },
   {
     "questionDescription": "",
@@ -827,10 +827,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "동정심이 많다"
+        "answerName": "다른 사람의 어려움에 마음을 쓴다"
       }
     ],
-    "questionName": "어떤 특징이 더 높은 칭찬이라고 생각하나요?"
+    "questionName": "어느 쪽이 더 큰 칭찬이라고 생각하나요?"
   },
   {
     "questionDescription": "",
@@ -847,7 +847,7 @@
         "answerName": "대부분의 시간을 혼자 보낸다"
       }
     ],
-    "questionName": "당신은 보통 어느 쪽인가요?"
+    "questionName": "대체로 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -856,15 +856,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "하면서 필요한 것을 찾아간다"
+        "answerName": "일을 하면서 무엇이 필요한지 파악한다"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "처음부터 필요한 작업을 단계별로 나눈다"
+        "answerName": "시작부터 해야 할 일을 단계별로 나눈다"
       }
     ],
-    "questionName": "전체적으로 볼 때 큰 임무를 수행할 때 당신은 보통 어느 쪽인가요?"
+    "questionName": "큰일을 맡았을 때 보통 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -873,15 +873,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "의견을 말하지 않는다"
+        "answerName": "내 의견을 말하지 않는다"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "반론한다"
+        "answerName": "반박한다"
       }
     ],
-    "questionName": "다른 사람의 말에 동의할 수 없을 때 보통 어떻게 하나요?"
+    "questionName": "다른 사람의 말에 동의하지 않을 때 보통 어떻게 하나요?"
   },
   {
     "questionDescription": "",
@@ -890,12 +890,12 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "일반적으로 받아들여지는 방식으로 한다"
+        "answerName": "대체로 통용되는 방식으로 한다"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "스스로 새로운 방법을 고안한다"
+        "answerName": "스스로 새로운 방법을 생각해 낸다"
       }
     ],
     "questionName": "많은 사람이 하는 일을 할 때 어느 쪽을 선호하나요?"
@@ -907,15 +907,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "사실을 전하는 수업"
+        "answerName": "사실을 가르치는 수업"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "이론에 관한 수업"
+        "answerName": "이론을 가르치는 수업"
       }
     ],
-    "questionName": "만약 당신이 교사라면 어느 쪽을 가르치고 싶나요?"
+    "questionName": "선생님이라면 어떤 수업을 하고 싶나요?"
   },
   {
     "questionDescription": "",
@@ -924,15 +924,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "이벤트 운영을 돕는 것"
+        "answerName": "행사 진행을 돕는 것"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "다른 사람이 좋아하는 대로 즐기는 것을 지켜보는 것"
+        "answerName": "다른 사람들이 저마다 즐기는 모습을 지켜보는 것"
       }
     ],
-    "questionName": "파티에 참석할 때 무엇을 좋아하나요?"
+    "questionName": "파티에서는 어느 쪽을 선호하나요?"
   },
   {
     "questionDescription": "",
@@ -949,7 +949,7 @@
         "answerName": "매우 밝고 사교적인 사람"
       }
     ],
-    "questionName": "많은 사람은 당신을 뭐라고 말한다고 생각하나요?"
+    "questionName": "사람들은 대체로 자신을 어떤 사람이라고 하나요?"
   },
   {
     "questionDescription": "",
@@ -958,15 +958,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "다른 사람의 감정을 상하게 한다면 결코 사용해서는 안 된다"
+        "answerName": "다른 사람의 기분을 상하게 한다면 절대 써서는 안 된다"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "매우 효과적인 표현 방법이므로 버려서는 안 된다"
+        "answerName": "효과적인 표현 방식이므로 아예 쓰지 않을 필요는 없다"
       }
     ],
-    "questionName": "'빈정거림'에 대해 어떻게 생각하나요?"
+    "questionName": "빈정대는 말에 대해 어떻게 생각하나요?"
   },
   {
     "questionDescription": "",
@@ -975,15 +975,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "에너지가 솟아난다"
+        "answerName": "활력이 솟는다"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "많은 에너지가 소모된다"
+        "answerName": "기운이 많이 빠진다"
       }
     ],
-    "questionName": "많은 사람 속에 있을 때 어떻게 느끼나요?"
+    "questionName": "많은 사람과 함께 있으면 어떻게 느끼나요?"
   },
   {
     "questionDescription": "",
@@ -1000,7 +1000,7 @@
         "answerName": "거의 모든 사람과"
       }
     ],
-    "questionName": "다음과 같은 유형의 사람과 계속 대화를 이어갈 수 있나요?"
+    "questionName": "어떤 사람과 오래도록 대화를 이어 갈 수 있나요?"
   },
   {
     "questionDescription": "",
@@ -1014,10 +1014,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "상식이 풍부한 현실적인 사람"
+        "answerName": "상식이 있고 현실적인 사람"
       }
     ],
-    "questionName": "어떤 사람에게 더 흥미를 느끼나요?"
+    "questionName": "어떤 사람에게 더 관심이 가나요?"
   },
   {
     "questionDescription": "",
@@ -1026,15 +1026,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "다른 사람을 소개한다"
+        "answerName": "다른 사람을 소개하는 편이다"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "다른 사람에게 자신을 소개받는다"
+        "answerName": "다른 사람이 나를 소개해 주는 편이다"
       }
     ],
-    "questionName": "많은 사람과 함께 있을 때 어느 쪽인 경우가 더 많나요?"
+    "questionName": "여러 사람과 함께 있을 때 어느 쪽이 더 자주 있나요?"
   },
   {
     "questionDescription": "",
@@ -1043,7 +1043,7 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "흐름에 맡긴다"
+        "answerName": "상황이 흘러가는 대로 움직인다"
       },
       {
         "answerCode": "B",
@@ -1051,7 +1051,7 @@
         "answerName": "계획에 따라 행동한다"
       }
     ],
-    "questionName": "대부분의 경우 어느 쪽을 선호하나요?"
+    "questionName": "대체로 어느 쪽을 선호하나요?"
   },
   {
     "questionDescription": "",
@@ -1060,15 +1060,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "시간을 들여 작업을 나열하고 진행 순서를 정한다"
+        "answerName": "시간을 들여 할 일의 목록을 만들고 할 순서를 정한다"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "즉시 착수한다"
+        "answerName": "곧바로 시작한다"
       }
     ],
-    "questionName": "일주일 뒤 마감인 큰 프로젝트를 시작할 때 당신은"
+    "questionName": "마감까지 일주일 남은 큰 프로젝트를 시작할 때 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -1077,15 +1077,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "이해받기 쉬운 사람"
+        "answerName": "다른 사람이 나를 쉽게 이해하는 편이다"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "이해받기 어려운 사람"
+        "answerName": "다른 사람이 나를 이해하기 어려워하는 편이다"
       }
     ],
-    "questionName": "당신은 어느 쪽인가요?"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1094,15 +1094,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "사람의 감정"
+        "answerName": "사람들의 감정"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "사람의 권리"
+        "answerName": "사람들의 권리"
       }
     ],
-    "questionName": "어느 쪽에 더 주의를 기울이나요?"
+    "questionName": "어느 쪽에 더 신경을 쓰나요?"
   },
   {
     "questionDescription": "",
@@ -1111,12 +1111,12 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "대부분의 시간을 그날 하고 싶은 일에 쓴다"
+        "answerName": "여행 중에는 그날그날 하고 싶은 일을 하며 대부분의 시간을 보낸다"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "그날 해야 할 일을 미리 파악해 둔다"
+        "answerName": "그날 할 일을 미리 알아 둔다"
       }
     ],
     "questionName": "여행 계획을 세울 때 어느 쪽을 선호하나요?"
@@ -1128,15 +1128,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "즉시 원래 자리에 돌려놓는다"
+        "answerName": "바로 제자리에 돌려놓는다"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "주요 작업이 끝날 때까지 일단 옆에 둔다"
+        "answerName": "하던 작업이 끝날 때까지 옆에 둔다"
       }
     ],
-    "questionName": "특정 도구나 장비, 참고서 등을 다 쓴 뒤 보통 어떻게 하나요?"
+    "questionName": "도구나 장비, 참고 자료 등을 다 쓰고 나면 보통 어떻게 하나요?"
   },
   {
     "questionDescription": "",
@@ -1153,7 +1153,7 @@
         "answerName": "다른 사람과 함께 지내는 것"
       }
     ],
-    "questionName": "보통 어느 쪽에 더 많은 시간을 보내나요?"
+    "questionName": "보통 어느 쪽에 시간을 더 많이 쓰나요?"
   },
   {
     "questionDescription": "",
@@ -1170,7 +1170,7 @@
         "answerName": "감정보다 논리를 중시한다"
       }
     ],
-    "questionName": "어느 쪽 경향이 있나요?"
+    "questionName": "대체로 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -1187,7 +1187,7 @@
         "answerName": "성급한 사람"
       }
     ],
-    "questionName": "사람들은 당신을 더 자주 어떻게 표현하나요?"
+    "questionName": "사람들은 자신을 어느 쪽으로 보는 편인가요?"
   },
   {
     "questionDescription": "",
@@ -1196,15 +1196,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "자신이 좋아하는 사람과 이야기하려 한다"
+        "answerName": "내가 좋아하는 사람과 이야기하려고 한다"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "모두와 함께 어울린다"
+        "answerName": "모두와 두루 어울린다"
       }
     ],
-    "questionName": "사교 자리에서 당신은"
+    "questionName": "사람들과 어울리는 자리에서는 보통 어느 쪽인가요?"
   },
   {
     "questionDescription": "",
@@ -1213,7 +1213,7 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "누구에게도 비밀을 털어놓지 않거나, 많아야 한 사람에게만 털어놓는다"
+        "answerName": "비밀을 아무에게도 털어놓지 않거나, 많아야 한 사람에게만 털어놓는다"
       },
       {
         "answerCode": "B",
@@ -1221,7 +1221,7 @@
         "answerName": "친한 친구가 많다"
       }
     ],
-    "questionName": "어느 쪽 습관이 있나요?"
+    "questionName": "친한 사람들과의 관계는 어느 쪽에 더 가까운가요?"
   },
   {
     "questionDescription": "",
@@ -1230,15 +1230,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "익숙한 것"
+        "answerName": "이미 아는 것"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "미지의 것"
+        "answerName": "아직 모르는 것"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1255,7 +1255,7 @@
         "answerName": "감상적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1269,10 +1269,10 @@
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "토론"
+        "answerName": "논쟁"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1289,7 +1289,7 @@
         "answerName": "말"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1306,7 +1306,7 @@
         "answerName": "개념을 이해하는 것"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1323,7 +1323,7 @@
         "answerName": "평가자"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1340,7 +1340,7 @@
         "answerName": "현실적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1354,10 +1354,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "우연한"
+        "answerName": "되는 대로 하는"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1366,7 +1366,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "비판하지 않는"
+        "answerName": "비판 없이 받아들이는"
       },
       {
         "answerCode": "B",
@@ -1374,7 +1374,7 @@
         "answerName": "비판적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1391,7 +1391,7 @@
         "answerName": "관점"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1405,10 +1405,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "실무적인"
+        "answerName": "실용적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1417,7 +1417,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "동정"
+        "answerName": "동정심"
       },
       {
         "answerCode": "B",
@@ -1425,7 +1425,7 @@
         "answerName": "선견지명"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1442,7 +1442,7 @@
         "answerName": "설계"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1451,15 +1451,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "온순함"
+        "answerName": "온화함"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "힘"
+        "answerName": "강인함"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1476,7 +1476,7 @@
         "answerName": "계획적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1493,7 +1493,7 @@
         "answerName": "학자"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1510,7 +1510,7 @@
         "answerName": "감상적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1527,7 +1527,7 @@
         "answerName": "관습적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1544,7 +1544,7 @@
         "answerName": "열정적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1561,7 +1561,7 @@
         "answerName": "밝은"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1575,10 +1575,10 @@
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "회의"
+        "answerName": "회의적인 태도"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1595,7 +1595,7 @@
         "answerName": "엄격한"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1604,7 +1604,7 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "질서 있는"
+        "answerName": "질서 정연한"
       },
       {
         "answerCode": "B",
@@ -1612,7 +1612,7 @@
         "answerName": "자유분방한"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1629,7 +1629,7 @@
         "answerName": "창작"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1638,15 +1638,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "납득시키는"
+        "answerName": "설득하기"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "감동시키는"
+        "answerName": "감화를 주기"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1660,10 +1660,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "애정이 깊은"
+        "answerName": "다정한"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1677,10 +1677,10 @@
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "공정한"
+        "answerName": "편견 없는"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1697,7 +1697,7 @@
         "answerName": "확고한"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1706,15 +1706,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "온화함"
+        "answerName": "온화한"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "엄격함"
+        "answerName": "엄한"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1723,15 +1723,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "건설"
+        "answerName": "만들기"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "창조"
+        "answerName": "창조하기"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1748,7 +1748,7 @@
         "answerName": "열정적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1765,7 +1765,7 @@
         "answerName": "마음이 따뜻한"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1782,7 +1782,7 @@
         "answerName": "매력적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1799,7 +1799,7 @@
         "answerName": "찬성"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1816,7 +1816,7 @@
         "answerName": "객관적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1833,7 +1833,7 @@
         "answerName": "혁신적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1847,10 +1847,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "계획 없는"
+        "answerName": "계획을 세우지 않는"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1859,15 +1859,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "실효성을 추구하는"
+        "answerName": "결과를 중시하는"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "이론적인"
+        "answerName": "이론을 중시하는"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1876,15 +1876,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "솔직함"
+        "answerName": "거리낌 없이 말하는"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "사생활 중시"
+        "answerName": "사생활을 중시하는"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1898,10 +1898,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "확정"
+        "answerName": "확실성"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1915,10 +1915,10 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "초연한"
+        "answerName": "거리를 두는"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1935,7 +1935,7 @@
         "answerName": "행복"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1944,7 +1944,7 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "소극적인"
+        "answerName": "말수가 적은"
       },
       {
         "answerCode": "B",
@@ -1952,7 +1952,7 @@
         "answerName": "수다스러운"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1969,7 +1969,7 @@
         "answerName": "극장"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -1986,7 +1986,7 @@
         "answerName": "친절한"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2003,7 +2003,7 @@
         "answerName": "친근한"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2012,7 +2012,7 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "공정"
+        "answerName": "공정함"
       },
       {
         "answerCode": "B",
@@ -2020,7 +2020,7 @@
         "answerName": "연민"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2029,7 +2029,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "동정심이 많은"
+        "answerName": "연민이 많은"
       },
       {
         "answerCode": "B",
@@ -2037,7 +2037,7 @@
         "answerName": "논리적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2051,10 +2051,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "확실한 것"
+        "answerName": "확실성"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2071,7 +2071,7 @@
         "answerName": "추상적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2085,10 +2085,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "동정"
+        "answerName": "동정심"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2097,15 +2097,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "공개"
+        "answerName": "공개적인"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "사생활"
+        "answerName": "사적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2122,7 +2122,7 @@
         "answerName": "상징적 의미"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2139,7 +2139,7 @@
         "answerName": "지적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2153,10 +2153,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "익숙한"
+        "answerName": "이미 알려진"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2165,7 +2165,7 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "온화한"
+        "answerName": "차분한"
       },
       {
         "answerCode": "B",
@@ -2173,7 +2173,7 @@
         "answerName": "활발한"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2190,7 +2190,7 @@
         "answerName": "조용한"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2199,7 +2199,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "화기애애한"
+        "answerName": "조화로운"
       },
       {
         "answerCode": "B",
@@ -2207,7 +2207,7 @@
         "answerName": "효과적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2221,10 +2221,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "신뢰하는"
+        "answerName": "남을 잘 믿는"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2241,7 +2241,7 @@
         "answerName": "관용"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2258,7 +2258,7 @@
         "answerName": "사실"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2275,7 +2275,7 @@
         "answerName": "열정적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2289,10 +2289,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "자발적인"
+        "answerName": "즉흥적인"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2306,10 +2306,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "근거 있는"
+        "answerName": "현실에 발을 딛고 있는"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2326,7 +2326,7 @@
         "answerName": "글쓰기"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2335,15 +2335,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "시간 엄수"
+        "answerName": "시간을 잘 지키는"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "자유분방함"
+        "answerName": "자유분방한"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2360,7 +2360,7 @@
         "answerName": "협력"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2377,7 +2377,7 @@
         "answerName": "바꾸기"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2386,15 +2386,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "관념"
+        "answerName": "아이디어"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "현실"
+        "answerName": "현 상태"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2411,7 +2411,7 @@
         "answerName": "결정"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2420,15 +2420,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "사상"
+        "answerName": "생각"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "감각"
+        "answerName": "감정"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   },
   {
     "questionDescription": "",
@@ -2437,14 +2437,14 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "소수의 친구"
+        "answerName": "친구가 적음"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "많은 친구"
+        "answerName": "친구가 많음"
       }
     ],
-    "questionName": "당신을 더 잘 표현하는 단어를 선택하세요"
+    "questionName": "어느 쪽이 자신에게 더 잘 맞나요?"
   }
 ]

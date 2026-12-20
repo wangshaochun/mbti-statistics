@@ -23,7 +23,7 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "I get very annoyed when the other person is late"
+        "answerName": "I get very annoyed"
       },
       {
         "answerCode": "B",
@@ -31,7 +31,7 @@
         "answerName": "I'm often late myself, so I don't mind at all"
       }
     ],
-    "questionName": "When you make plans to meet a friend:"
+    "questionName": "When you've arranged to meet a friend, how do you feel if they're late?"
   },
   {
     "questionDescription": "",
@@ -40,12 +40,12 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Your own direct observations and past experience"
+        "answerName": "My own observations and past experience"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "Your own intuition"
+        "answerName": "My intuition"
       }
     ],
     "questionName": "Which do you tend to trust?"
@@ -57,7 +57,7 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "The businessman Rockefeller"
+        "answerName": "Rockefeller, the businessman"
       },
       {
         "answerCode": "B",
@@ -74,15 +74,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Concrete, realistic \"here and now\" matters—for example, an upcoming trip"
+        "answerName": "Concrete, everyday things, like an upcoming trip"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "The future and the possibilities for improving or inventing things and ways of living—for example, new scientific inventions"
+        "answerName": "Future possibilities, like new inventions or ways to improve everyday life"
       }
     ],
-    "questionName": "When you're relaxing and talking with friends, what topics do you prefer?"
+    "questionName": "When you're chatting with friends, what do you prefer to talk about?"
   },
   {
     "questionDescription": "",
@@ -91,12 +91,12 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Yes, I can get along well with anyone"
+        "answerName": "Yes, I get along with just about anyone"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "You don't need to be friends with everyone; a few truly close friends are enough"
+        "answerName": "I don't need to be friends with everyone. A few close friends are enough for me"
       }
     ],
     "questionName": "Do you make friends easily?"
@@ -113,7 +113,7 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Others arrive on time, but I'm the only one late"
+        "answerName": "Other people arrive on time, and I'm the only one who's late"
       }
     ],
     "questionName": "Which situation happens more often?"
@@ -133,7 +133,7 @@
         "answerName": "No"
       }
     ],
-    "questionName": "Do you seek adventure in your heart?"
+    "questionName": "Deep down, do you crave adventure?"
   },
   {
     "questionDescription": "",
@@ -150,7 +150,7 @@
         "answerName": "No"
       }
     ],
-    "questionName": "Are you good at seeing the universal principles behind specific events?"
+    "questionName": "Are you good at spotting general principles behind specific events?"
   },
   {
     "questionDescription": "",
@@ -159,7 +159,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "Yes, I like things that are beautiful, cute, and glamorous"
+        "answerName": "Yes, I like pretty, cute, or glamorous outfits"
       },
       {
         "answerCode": "B",
@@ -167,7 +167,7 @@
         "answerName": "No, a T-shirt and jeans are enough for me"
       }
     ],
-    "questionName": "Do you like decorations and dressing up?"
+    "questionName": "Do you like dressing up?"
   },
   {
     "questionDescription": "",
@@ -176,12 +176,12 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Knowing the plan in advance: where you'll go, who's coming, and how long you'll stay"
+        "answerName": "Knowing the plan in advance: where we're going, who's coming, and how long we'll stay"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Not planning much ahead and going with the flow"
+        "answerName": "Making few plans and going with the flow"
       }
     ],
     "questionName": "Which do you prefer?"
@@ -210,15 +210,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "Worry a little about whether you're bothering them"
+        "answerName": "I worry a little that I might be bothering them"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "Approach them confidently and at ease"
+        "answerName": "I feel relaxed and confident"
       }
     ],
-    "questionName": "When you have to start a conversation with a stranger, you:"
+    "questionName": "How do you feel when you have to start a conversation with a stranger?"
   },
   {
     "questionDescription": "",
@@ -227,12 +227,12 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "Without a logical and systematic explanation of things, I find them unclear and vague"
+        "answerName": "Things seem vague to me unless I can explain them logically and systematically"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "I enjoy life and reality. Adding abstract interpretations and explanations to everything is exhausting"
+        "answerName": "I enjoy life as it is. Trying to find an abstract explanation for everything wears me out"
       }
     ],
     "questionName": "Which statement describes you better?"
@@ -266,10 +266,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "These things aren't important to me; I just want to appreciate the present moment"
+        "answerName": "That doesn't matter much to me. I'd rather enjoy the moment"
       }
     ],
-    "questionName": "Do you like to speculate, predict, and analyze?"
+    "questionName": "Do you enjoy analyzing situations and speculating about what might happen?"
   },
   {
     "questionDescription": "",
@@ -278,15 +278,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Life is like a journey; the scenery along the way and how you feel matter more than the destination"
+        "answerName": "Life is a journey. What you see and how you feel along the way matter more than the destination"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "In life, you need to set goals and work hard. When you're focused on a goal, you don't have room to enjoy the scenery along the way"
+        "answerName": "You need to set goals in life and work toward them. When you're focused on a goal, there's little room to enjoy the scenery along the way"
       }
     ],
-    "questionName": "Which way of thinking suits you better?"
+    "questionName": "Which outlook on life is closer to yours?"
   },
   {
     "questionDescription": "",
@@ -295,7 +295,7 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "I'm impulsive in what I say and do, and not very calm"
+        "answerName": "I'm impulsive in what I say and do, so I'm not especially calm"
       },
       {
         "answerCode": "B",
@@ -320,7 +320,7 @@
         "answerName": "When people need emotional support"
       }
     ],
-    "questionName": "Which do you tend to notice more easily?"
+    "questionName": "Which do you notice more readily?"
   },
   {
     "questionDescription": "",
@@ -334,7 +334,7 @@
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "I prefer talking with someone or joining in fun activities"
+        "answerName": "I'd rather talk with someone or join in a group activity"
       }
     ],
     "questionName": "Do you feel more comfortable doing things alone?"
@@ -346,12 +346,12 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Yes, I am"
+        "answerName": "Yes"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "No, I'm not"
+        "answerName": "No"
       }
     ],
     "questionName": "Are you easily influenced by strong emotions?"
@@ -371,7 +371,7 @@
         "answerName": "My own thoughts"
       }
     ],
-    "questionName": "Where do you tend to get your energy from?"
+    "questionName": "Where do you tend to draw your energy from?"
   },
   {
     "questionDescription": "",
@@ -380,12 +380,12 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "Yes, I do"
+        "answerName": "Yes"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "No, I don't"
+        "answerName": "No"
       }
     ],
     "questionName": "Do you find it hard to talk about your feelings?"
@@ -405,7 +405,7 @@
         "answerName": "No"
       }
     ],
-    "questionName": "Overall, are you somewhat reserved and distant in communication?"
+    "questionName": "Do you tend to come across as somewhat reserved and distant in conversation?"
   },
   {
     "questionDescription": "",
@@ -422,7 +422,7 @@
         "answerName": "I pack my bags right away"
       }
     ],
-    "questionName": "If you have time and money and a friend invites you on an overseas trip the day before, what do you do?"
+    "questionName": "A friend invites you on a trip abroad that leaves tomorrow. If you have the time and money, what do you do?"
   },
   {
     "questionDescription": "",
@@ -431,15 +431,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "A realistic grasp of the current situation"
+        "answerName": "The facts I can observe right now"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "Imagination and anticipation of the possibilities that may arise"
+        "answerName": "What I can imagine or anticipate might happen"
       }
     ],
-    "questionName": "How do you tend to gather information?"
+    "questionName": "When you're trying to understand a situation, what do you rely on more?"
   },
   {
     "questionDescription": "",
@@ -448,15 +448,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Yes, I notice right away even if a friend just changes their ring"
+        "answerName": "Yes, I'd notice right away if a friend switched to a different ring"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "No, I sometimes don't even notice when someone has changed clothes"
+        "answerName": "No, I sometimes don't even notice when someone has changed outfits"
       }
     ],
-    "questionName": "Are you sensitive to changes in the people around you?"
+    "questionName": "Do you tend to notice small changes in the people around you?"
   },
   {
     "questionDescription": "",
@@ -473,7 +473,7 @@
         "answerName": "No, I like lively places"
       }
     ],
-    "questionName": "Do you prefer being away from the noise of the outside world?"
+    "questionName": "Do you prefer to get away from the hustle and bustle?"
   },
   {
     "questionDescription": "",
@@ -487,7 +487,7 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "I have no habit of planning my time; I like to spend it as I please"
+        "answerName": "I don't usually plan my time. I like spending it however I want"
       }
     ],
     "questionName": "Do you know how to make every minute count?"
@@ -507,7 +507,7 @@
         "answerName": "No"
       }
     ],
-    "questionName": "Are you the type who is always punctual?"
+    "questionName": "Are you always on time?"
   },
   {
     "questionDescription": "",
@@ -533,15 +533,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "I'm very happy, and their warmth makes me feel warmly toward them"
+        "answerName": "I'm delighted. Their warmth makes me like them right away"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "I respond politely, but I can't help wondering a little why they're being so kind—whether they have some ulterior motive"
+        "answerName": "I'm friendly in return, but I can't help wondering whether they have an ulterior motive"
       }
     ],
-    "questionName": "When someone you've just met at a party is very kind to you, what do you do?"
+    "questionName": "How do you react when someone you've just met at a party is especially friendly toward you?"
   },
   {
     "questionDescription": "",
@@ -558,7 +558,7 @@
         "answerName": "Drawing pictures and putting what I saw into words"
       }
     ],
-    "questionName": "As a child, which were you more absorbed in?"
+    "questionName": "As a child, which did you get more absorbed in?"
   },
   {
     "questionDescription": "",
@@ -584,15 +584,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Yes, that's right"
+        "answerName": "Yes"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "No, I more often speculate about future possibilities"
+        "answerName": "No, I tend to think more about what might happen next"
       }
     ],
-    "questionName": "When you think about things, do you often focus on your present purpose rather than future possibilities?"
+    "questionName": "When thinking about a situation, do you focus more on the goal at hand than on what might happen next?"
   },
   {
     "questionDescription": "",
@@ -606,7 +606,7 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "Solving problems by making use of personal relationships"
+        "answerName": "Solving problems by drawing on my relationships with others"
       }
     ],
     "questionName": "Which are you better at?"
@@ -626,7 +626,7 @@
         "answerName": "Someone calm and steady"
       }
     ],
-    "questionName": "What kind of people do you find attractive?"
+    "questionName": "What kind of person do you find more appealing?"
   },
   {
     "questionDescription": "",
@@ -660,7 +660,7 @@
         "answerName": "No"
       }
     ],
-    "questionName": "Do you often make decisions based on the feeling of the moment rather than on prior plans?"
+    "questionName": "Do you often decide based on how you feel in the moment rather than sticking to a plan?"
   },
   {
     "questionDescription": "",
@@ -694,7 +694,7 @@
         "answerName": "I've never felt that way"
       }
     ],
-    "questionName": "After a long period of socializing, do you feel like leaving and being alone?"
+    "questionName": "After socializing for a long time, do you feel like leaving to spend time alone?"
   },
   {
     "questionDescription": "",
@@ -703,15 +703,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "I adapt and handle things on the spot"
+        "answerName": "I take things as they come"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "I feel anxious unless I prepare thoroughly"
+        "answerName": "I feel anxious unless I've prepared thoroughly in advance"
       }
     ],
-    "questionName": "When you have an appointment or a meeting, are you the type to handle things on the spot, or to prepare thoroughly in advance?"
+    "questionName": "How do you usually handle appointments or meetings?"
   },
   {
     "questionDescription": "",
@@ -720,15 +720,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "People say I'm quiet on the outside but passionate inside (or that I have a surprising side)"
+        "answerName": "They say I seem quiet but have a passionate side that can surprise people"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "People say I'm cheerful, energetic, and maybe a bit too loud"
+        "answerName": "They say I'm cheerful, energetic, and maybe a bit too loud"
       }
     ],
-    "questionName": "Which is closer to how your friends describe you?"
+    "questionName": "Which sounds more like how your friends describe you?"
   },
   {
     "questionDescription": "",
@@ -737,15 +737,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Photography"
+        "answerName": "Books on photography"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "Philosophical reflection"
+        "answerName": "Books on philosophy"
       }
     ],
-    "questionName": "When you have free time, what kind of books do you like to read?"
+    "questionName": "What kind of books would you rather read in your spare time?"
   },
   {
     "questionDescription": "",
@@ -788,15 +788,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "I scramble to get ready right before departure, and by the time I reach the station it's almost time to leave... I'm just a laid-back person"
+        "answerName": "I scramble to pack at the last minute and get to the station just before departure. I'm pretty laid-back about it"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "I pack early, arrive at the station well ahead of time on the day, and wait there as the first one"
+        "answerName": "I pack early and get to the station well ahead of time. I'm usually the first one there"
       }
     ],
-    "questionName": "When preparing for a long trip, which is closer to you?"
+    "questionName": "Which sounds more like you when you're getting ready for a long trip?"
   },
   {
     "questionDescription": "",
@@ -805,15 +805,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "I'm too abstract, so the actions I need to take tend to be unrealistic"
+        "answerName": "I think so abstractly that my next steps can be impractical"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "I get too caught up in details and tend to lose perspective"
+        "answerName": "I get so caught up in details that I lose sight of the big picture"
       }
     ],
-    "questionName": "Which is closer to you?"
+    "questionName": "Which describes you better?"
   },
   {
     "questionDescription": "",
@@ -830,7 +830,7 @@
         "answerName": "A person who values feelings"
       }
     ],
-    "questionName": "Which are you more often seen as?"
+    "questionName": "How do others tend to see you?"
   },
   {
     "questionDescription": "",
@@ -847,7 +847,7 @@
         "answerName": "Intellectual compatibility: sharing important ideas and being able to discuss them objectively"
       }
     ],
-    "questionName": "When spending time with friends, what do you tend to value?"
+    "questionName": "When spending time with friends, which do you value more?"
   },
   {
     "questionDescription": "",
@@ -873,15 +873,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "I may look traditional on the outside, but inside I'm open and passionate. I want to challenge myself"
+        "answerName": "I may seem traditional, but I'm open and passionate on the inside, and I want to challenge myself"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "I may look open on the outside, but I just want to be myself; inside I'm conservative and traditional"
+        "answerName": "I may seem open, but I just want to be myself. Deep down, I'm conservative and traditional"
       }
     ],
-    "questionName": "Which is closer to you?"
+    "questionName": "Which describes you better?"
   },
   {
     "questionDescription": "",
@@ -890,15 +890,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "I can't understand or accept relationships that seem immediately close but are cold underneath"
+        "answerName": "I don't understand or feel comfortable with people acting like close friends right away when there's no real warmth behind it"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "It depends on the purpose of the socializing. If the purpose is beneficial, I don't mind"
+        "answerName": "It depends on the point of the gathering. If it serves a worthwhile purpose, I don't mind"
       }
     ],
-    "questionName": "What do you think of people who are socially adept and smooth?"
+    "questionName": "What do you think of people who put on a friendly front at social events?"
   },
   {
     "questionDescription": "",
@@ -912,10 +912,10 @@
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "I don't like change; I want stability and steadiness"
+        "answerName": "I don't like change. I'd rather keep things steady and predictable"
       }
     ],
-    "questionName": "Which is closer to you?"
+    "questionName": "Which describes you better?"
   },
   {
     "questionDescription": "",
@@ -941,12 +941,12 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Many acquaintances and many close friends"
+        "answerName": "I have many acquaintances and many close friends"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "A few close friends and a few acquaintances"
+        "answerName": "I have a few close friends and a few acquaintances"
       }
     ],
     "questionName": "What kind of relationships do you tend to have?"
@@ -966,7 +966,7 @@
         "answerName": "I prefer finding and experiencing beautiful things"
       }
     ],
-    "questionName": "For you, is solving problems itself enjoyable?"
+    "questionName": "Do you enjoy solving problems for its own sake?"
   },
   {
     "questionDescription": "",
@@ -975,15 +975,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "I feel the joy of life when I'm in an environment with no contact with people"
+        "answerName": "I enjoy life most when I can spend time away from other people"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "Even if it's somewhat noisy, it's better than being all alone"
+        "answerName": "I'd rather be around people, even if it's a little noisy, than be all alone"
       }
     ],
-    "questionName": "Which is closer to you?"
+    "questionName": "Which describes you better?"
   },
   {
     "questionDescription": "",
@@ -997,7 +997,7 @@
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "No, I'm seeking new experiences"
+        "answerName": "No, I look for new experiences"
       }
     ],
     "questionName": "Do you feel more comfortable with a traditional lifestyle?"
@@ -1017,7 +1017,7 @@
         "answerName": "No"
       }
     ],
-    "questionName": "When something sudden happens, such as the phone suddenly ringing, are you the first to react?"
+    "questionName": "When something unexpected happens, like the phone ringing, are you the first to react?"
   },
   {
     "questionDescription": "",
@@ -1026,15 +1026,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "I stay relatively quiet and reserved until I feel relaxed"
+        "answerName": "I stay fairly quiet until I've had time to relax"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "Overall, I'm very talkative"
+        "answerName": "I'm generally very talkative"
       }
     ],
-    "questionName": "At events like class reunions, how do you usually spend your time?"
+    "questionName": "How do you usually behave at gatherings like class reunions?"
   },
   {
     "questionDescription": "",
@@ -1051,7 +1051,7 @@
         "answerName": "I often get carried away"
       }
     ],
-    "questionName": "Can you control your own desires and outside temptations well?"
+    "questionName": "Are you good at controlling your impulses and resisting temptation?"
   },
   {
     "questionDescription": "",
@@ -1068,7 +1068,7 @@
         "answerName": "No"
       }
     ],
-    "questionName": "Do you often think so much from the other person's perspective that your own position becomes unclear?"
+    "questionName": "Do you often get so caught up in someone else's point of view that you lose sight of your own?"
   },
   {
     "questionDescription": "",
@@ -1082,10 +1082,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "No, I'm more of an emotional type"
+        "answerName": "No, I tend to go more by how I feel"
       }
     ],
-    "questionName": "Do you tend to take a scientific attitude toward everything?"
+    "questionName": "Do you tend to take a scientific approach to everything?"
   },
   {
     "questionDescription": "",
@@ -1102,7 +1102,7 @@
         "answerName": "I don't show my emotions much"
       }
     ],
-    "questionName": "Do you readily show your feelings and emotions and put them into words?"
+    "questionName": "Do you readily show your feelings and talk about them?"
   },
   {
     "questionDescription": "",
@@ -1119,7 +1119,7 @@
         "answerName": "Easygoing and carefree"
       }
     ],
-    "questionName": "Choose the word that fits you better"
+    "questionName": "Which description fits you better?"
   },
   {
     "questionDescription": "",
@@ -1145,15 +1145,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "The type who wants to grasp the big picture first"
+        "answerName": "The big picture"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "The type who wants to grasp the details first"
+        "answerName": "The details"
       }
     ],
-    "questionName": "In most cases, what type are you?"
+    "questionName": "Which do you usually want to understand first?"
   },
   {
     "questionDescription": "",
@@ -1162,15 +1162,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "I always feel there must be a better way to solve things"
+        "answerName": "I always feel there must be a better way to solve a problem"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "I focus on real people and things, and I don't much like losing myself in daydreams"
+        "answerName": "I focus on real people and things and don't like getting lost in daydreams"
       }
     ],
-    "questionName": "Which is closer to you?"
+    "questionName": "Which describes you better?"
   },
   {
     "questionDescription": "",
@@ -1179,7 +1179,7 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "I seek individuality in everything, act on my own interests, and have no fixed pattern"
+        "answerName": "I like to do things my own way, following my interests rather than a set routine"
       },
       {
         "answerCode": "B",
@@ -1187,7 +1187,7 @@
         "answerName": "I'm traditional and conservative. I don't like doing things just to be different"
       }
     ],
-    "questionName": "Which is closer to you?"
+    "questionName": "Which describes you better?"
   },
   {
     "questionDescription": "",
@@ -1201,7 +1201,7 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "No, I'm more used to being free and carefree"
+        "answerName": "No, I'm more comfortable taking things as they come"
       }
     ],
     "questionName": "Does organizing and tidying things make you happy?"
@@ -1213,7 +1213,7 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Yes, it does feel good when people around me care about me"
+        "answerName": "Yes, it feels good when people show they care"
       },
       {
         "answerCode": "B",
@@ -1221,7 +1221,7 @@
         "answerName": "No, I'd prefer people not to fuss over me"
       }
     ],
-    "questionName": "Do you like having others care about you?"
+    "questionName": "Do you like it when people show they care about you?"
   },
   {
     "questionDescription": "",
@@ -1264,15 +1264,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "I feel somewhat reluctant"
+        "answerName": "I'm somewhat reluctant"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "I don't feel particularly hesitant"
+        "answerName": "I don't feel especially hesitant"
       }
     ],
-    "questionName": "How do you usually feel when you meet a stranger?"
+    "questionName": "How do you usually feel when you're about to meet someone you don't know?"
   },
   {
     "questionDescription": "",
@@ -1281,7 +1281,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "I rarely interrogate or blame others; I want to be gentle and tolerant"
+        "answerName": "I rarely challenge or blame others. I try to be gentle and understanding"
       },
       {
         "answerCode": "B",
@@ -1289,7 +1289,7 @@
         "answerName": "I don't want to be a pushover. If I notice someone's mistake, I point it out clearly"
       }
     ],
-    "questionName": "Which is closer to you?"
+    "questionName": "Which describes you better?"
   },
   {
     "questionDescription": "",
@@ -1298,12 +1298,12 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Work that is planned and has a steady rhythm"
+        "answerName": "Work with a plan and a steady pace"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Work that is flexible and relatively free"
+        "answerName": "Work that gives me flexibility and freedom"
       }
     ],
     "questionName": "Which do you prefer?"
@@ -1357,7 +1357,7 @@
         "answerName": "Planning in advance"
       }
     ],
-    "questionName": "Which do you tend toward in most cases?"
+    "questionName": "Which approach do you usually prefer?"
   },
   {
     "questionDescription": "",
@@ -1374,7 +1374,7 @@
         "answerName": "No, I feel more comfortable spending time alone"
       }
     ],
-    "questionName": "On days off, do you often socialize with lots of people, attend parties, or go shopping?"
+    "questionName": "On days off, do you often spend time with groups of people, go to parties, or go shopping?"
   },
   {
     "questionDescription": "",
@@ -1383,15 +1383,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "Natural flow and flexibility"
+        "answerName": "A spontaneous, flexible life"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "Schedules and organization"
+        "answerName": "A structured life with clear schedules"
       }
     ],
-    "questionName": "What is the life you choose full of?"
+    "questionName": "What kind of life would you choose?"
   },
   {
     "questionDescription": "",
@@ -1405,7 +1405,7 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "If you spring it on me, I can't remember any! Surely I have more friends than that..."
+        "answerName": "Put me on the spot and I can't think of a single name! Surely I have more friends than that..."
       }
     ],
     "questionName": "Can you name five friends right away?"
@@ -1422,7 +1422,7 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "\"Could you come out of your own world a little?\""
+        "answerName": "\"Could you come out of your own world for a bit?\""
       }
     ],
     "questionName": "What do your close friends tend to say to you?"
@@ -1451,7 +1451,7 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "I like focusing on one thing for a set period and finishing it"
+        "answerName": "I like to focus on one thing for a while and see it through"
       },
       {
         "answerCode": "B",
@@ -1459,7 +1459,7 @@
         "answerName": "I enjoy working on several things at once"
       }
     ],
-    "questionName": "Which type are you?"
+    "questionName": "How do you prefer to work?"
   },
   {
     "questionDescription": "",
@@ -1468,12 +1468,12 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "I try my best not to hurt their feelings. If it might hurt them, I don't say it"
+        "answerName": "I try not to hurt their feelings. If saying what I think might hurt them, I keep it to myself"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "I usually speak openly. What's right is right, so I say it clearly even to a friend"
+        "answerName": "I usually say what I think, even to a friend. What's right is right"
       }
     ],
     "questionName": "What do you do when you disagree with a friend's opinion?"
@@ -1485,15 +1485,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "I get hurt, but once I come to terms with it, I recover quickly"
+        "answerName": "I feel hurt, but I bounce back quickly once I've come to terms with it"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "I sink deeply into my emotions and find it hard to recover"
+        "answerName": "I get caught up in my feelings and find it hard to bounce back"
       }
     ],
-    "questionName": "What happens when you are emotionally hurt or discouraged?"
+    "questionName": "How do you respond when you feel hurt or discouraged?"
   },
   {
     "questionDescription": "",
@@ -1502,7 +1502,7 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "Yes, I do"
+        "answerName": "Yes"
       },
       {
         "answerCode": "B",
@@ -1510,7 +1510,7 @@
         "answerName": "No"
       }
     ],
-    "questionName": "Do you like enjoying free time alone or relaxing in a quiet home environment?"
+    "questionName": "Do you enjoy spending your free time alone or relaxing at home in peace and quiet?"
   },
   {
     "questionDescription": "",
@@ -1524,7 +1524,7 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "I do. Love makes us forget all unpleasant things"
+        "answerName": "I do. Love makes us forget the unpleasant things"
       }
     ],
     "questionName": "Do you think that as long as there is love, anything can be forgiven?"
@@ -1544,7 +1544,7 @@
         "answerName": "I rarely cry over things like that. I only cry when something truly sad happens to me"
       }
     ],
-    "questionName": "Do you often find tears won't stop when you watch moving scenes in TV shows or movies?"
+    "questionName": "Do you often find yourself unable to stop crying during moving scenes in TV shows or movies?"
   },
   {
     "questionDescription": "",
@@ -1578,6 +1578,6 @@
         "answerName": "I drop my bag and fall straight into bed"
       }
     ],
-    "questionName": "When you come home exhausted from work, which is closer to you?"
+    "questionName": "What do you usually do when you come home exhausted from work?"
   }
 ]

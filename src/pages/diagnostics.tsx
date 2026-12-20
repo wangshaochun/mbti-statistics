@@ -28,8 +28,27 @@ type Props = {
   availableVersions: string[];
 };
 
+const TYPE_GRADIENTS: Record<string, [string, string]> = {
+  ENFJ: ['#22C55E', '#059669'],
+  INFP: ['#3B82F6', '#0891B2'],
+  ENTJ: ['#A855F7', '#4F46E5'],
+  ENFP: ['#4ADE80', '#3B82F6'],
+  INTJ: ['#9333EA', '#2563EB'],
+  INFJ: ['#6366F1', '#A855F7'],
+  ENTP: ['#F97316', '#EF4444'],
+  INTP: ['#6B7280', '#3B82F6'],
+  ESTJ: ['#2563EB', '#4F46E5'],
+  ISTJ: ['#4B5563', '#2563EB'],
+  ESFJ: ['#EC4899', '#F43F5E'],
+  ISFJ: ['#14B8A6', '#22C55E'],
+  ESTP: ['#EA580C', '#EAB308'],
+  ISTP: ['#4B5563', '#16A34A'],
+  ESFP: ['#DB2777', '#A855F7'],
+  ISFP: ['#16A34A', '#14B8A6'],
+};
+
 const Diagnostics = ({ typeDescriptions, availableVersions }: Props) => {
-  const { t, locale } = useI18n();
+  const { t, locale, localePath } = useI18n();
   const [testMode, setTestMode] = useState<'selection' | 'testing' | 'result'>('selection');
   const [selectedVersion, setSelectedVersion] = useState<string | null>(null);
   const [questions, setQuestions] = useState<MbtiQuestion[]>([]);
@@ -102,6 +121,180 @@ const Diagnostics = ({ typeDescriptions, availableVersions }: Props) => {
       delete newAnswers[currentQuestion];
       setAnswers(newAnswers);
       setCurrentQuestion(currentQuestion - 1);
+    }
+  };
+
+  const handleShareTwitter = () => {
+    const type = showResult as string;
+    if (!type) return;
+    const name = typeDescriptions[type]?.name ?? '';
+    const text = `${t('diag.resultSeoDesc', { type, name })} ${t('common.footerSiteName')}`;
+    const url = `${window.location.origin}${localePath(`/type/${type.toLowerCase()}`)}`;
+    const shareUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
+    window.open(shareUrl, '_blank', 'noopener,noreferrer,width=550,height=420');
+  };
+
+  const handleSaveImage = () => {
+    const type = showResult as string;
+    if (!type) return;
+    const result = typeDescriptions[type];
+    const canvas = document.createElement('canvas');
+    canvas.width = 1080;
+    canvas.height = 1350;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    const [colorStart, colorEnd] = TYPE_GRADIENTS[type] ?? ['#3B82F6', '#8B5CF6'];
+    const fontFamily = '"PingFang SC", "Hiragino Sans", "Microsoft YaHei", "Malgun Gothic", "Noto Sans JP", "Noto Sans KR", "Noto Sans", sans-serif';
+    const setFont = (size: number, weight = 'normal') => {
+      ctx.font = `${weight} ${size}px ${fontFamily}`;
+    };
+    const roundedRect = (x: number, y: number, w: number, h: number, r: number) => {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+      ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+    };
+    const wrapLines = (text: string, maxWidth: number) => {
+      const lines: string[] = [];
+      text.split('\n').forEach((paragraph) => {
+        let line = '';
+        for (const char of paragraph) {
+          const test = line + char;
+          if (line && ctx.measureText(test).width > maxWidth) {
+            const lastSpace = line.lastIndexOf(' ');
+            if (lastSpace > 0 && /[A-Za-z0-9]/.test(char)) {
+              lines.push(line.slice(0, lastSpace));
+              line = `${line.slice(lastSpace + 1)}${char}`;
+            } else {
+              lines.push(line);
+              line = char;
+            }
+          } else {
+            line = test;
+          }
+        }
+        lines.push(line);
+      });
+      return lines;
+    };
+
+    // Background
+    ctx.fillStyle = '#F1F5F9';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    // Card with shadow
+    const cardX = 54;
+    const cardY = 54;
+    const cardW = 972;
+    const cardH = 1242;
+    ctx.save();
+    ctx.shadowColor = 'rgba(15, 23, 42, 0.12)';
+    ctx.shadowBlur = 40;
+    ctx.shadowOffsetY = 16;
+    ctx.fillStyle = '#FFFFFF';
+    roundedRect(cardX, cardY, cardW, cardH, 48);
+    ctx.fill();
+    ctx.restore();
+
+    // Top accent bar
+    const gradient = ctx.createLinearGradient(cardX, 0, cardX + cardW, 0);
+    gradient.addColorStop(0, colorStart);
+    gradient.addColorStop(1, colorEnd);
+    ctx.save();
+    roundedRect(cardX, cardY, cardW, cardH, 48);
+    ctx.clip();
+    ctx.fillStyle = gradient;
+    ctx.fillRect(cardX, cardY, cardW, 28);
+    ctx.restore();
+
+    // Header caption
+    setFont(32, 'bold');
+    ctx.fillStyle = '#64748B';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(t('diag.resultTitle'), canvas.width / 2, 168);
+
+    // Type badge
+    const badgeSize = 300;
+    const badgeX = (canvas.width - badgeSize) / 2;
+    const badgeY = 210;
+    ctx.save();
+    ctx.shadowColor = 'rgba(15, 23, 42, 0.18)';
+    ctx.shadowBlur = 30;
+    ctx.shadowOffsetY = 14;
+    roundedRect(badgeX, badgeY, badgeSize, badgeSize, 64);
+    ctx.fillStyle = gradient;
+    ctx.fill();
+    ctx.restore();
+    setFont(132, '900');
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillText(type, canvas.width / 2, badgeY + badgeSize / 2 + 8);
+
+    // Type name
+    setFont(62, 'bold');
+    ctx.fillStyle = '#1E293B';
+    const nameLines = wrapLines(result?.name ?? type, 820);
+    let cursorY = 612;
+    nameLines.forEach((line) => {
+      ctx.fillText(line, canvas.width / 2, cursorY);
+      cursorY += 76;
+    });
+
+    // Description
+    setFont(36);
+    ctx.fillStyle = '#475569';
+    const descLines = wrapLines(result?.description ?? '', 800);
+    cursorY += 14;
+    descLines.slice(0, 5).forEach((line) => {
+      ctx.fillText(line, canvas.width / 2, cursorY);
+      cursorY += 54;
+    });
+
+    // Divider
+    const dividerY = 1080;
+    const dividerWidth = 120;
+    ctx.fillStyle = gradient;
+    roundedRect((canvas.width - dividerWidth) / 2, dividerY, dividerWidth, 8, 4);
+    ctx.fill();
+
+    // Footer
+    setFont(34, 'bold');
+    ctx.fillStyle = '#334155';
+    ctx.fillText(t('common.footerSiteName'), canvas.width / 2, 1168);
+    setFont(26);
+    ctx.fillStyle = '#94A3B8';
+    ctx.fillText(window.location.host, canvas.width / 2, 1224);
+
+    const filename = `mbti-${type.toLowerCase()}.png`;
+    const triggerDownload = (href: string) => {
+      const link = document.createElement('a');
+      link.href = href;
+      link.download = filename;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    };
+
+    if (typeof canvas.toBlob === 'function') {
+      canvas.toBlob((blob) => {
+        if (!blob) {
+          triggerDownload(canvas.toDataURL('image/png'));
+          return;
+        }
+        const blobUrl = URL.createObjectURL(blob);
+        triggerDownload(blobUrl);
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 1000);
+      }, 'image/png');
+    } else {
+      triggerDownload(canvas.toDataURL('image/png'));
     }
   };
 
@@ -275,10 +468,18 @@ const Diagnostics = ({ typeDescriptions, availableVersions }: Props) => {
                   {t('diag.shareTitle')}
                 </h3>
                 <div className="space-y-4">
-                  <button className="w-full p-5 bg-[#42A5F5] text-white font-bold rounded-2xl shadow-[0_4px_0_#1E88E5] border-2 border-[#1E88E5] hover:bg-[#64B5F6] active:shadow-none active:translate-y-[4px] transition-all">
+                  <button
+                    type="button"
+                    onClick={handleShareTwitter}
+                    className="w-full p-5 bg-[#42A5F5] text-white font-bold rounded-2xl shadow-[0_4px_0_#1E88E5] border-2 border-[#1E88E5] hover:bg-[#64B5F6] active:shadow-none active:translate-y-[4px] transition-all"
+                  >
                     {t('diag.shareTwitter')}
                   </button>
-                  <button className="w-full p-5 bg-white text-gray-700 font-bold rounded-2xl border-2 border-gray-200 shadow-[0_4px_0_#E0E0E0] hover:bg-gray-50 active:shadow-none active:translate-y-[4px] transition-all">
+                  <button
+                    type="button"
+                    onClick={handleSaveImage}
+                    className="w-full p-5 bg-white text-gray-700 font-bold rounded-2xl border-2 border-gray-200 shadow-[0_4px_0_#E0E0E0] hover:bg-gray-50 active:shadow-none active:translate-y-[4px] transition-all"
+                  >
                     {t('diag.saveImage')}
                   </button>
                 </div>

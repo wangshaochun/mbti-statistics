@@ -6,12 +6,12 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "Me cuesta iniciar o mantener una conversación con determinadas personas"
+        "answerName": "Me cuesta iniciar o mantener una conversación con algunas personas"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "Puedo conversar fácilmente con muchas personas durante largos períodos"
+        "answerName": "Puedo conversar con facilidad durante mucho tiempo con personas muy distintas"
       }
     ],
     "questionName": "En situaciones sociales, ¿cómo te sientes normalmente?"
@@ -23,12 +23,12 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "Prefiero formas de expresión originales o novedosas"
+        "answerName": "Las formas de expresión originales o novedosas"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "Prefiero que el autor exprese sus ideas con precisión"
+        "answerName": "Que quien escribe exprese sus ideas con precisión"
       }
     ],
     "questionName": "Cuando lees por placer, ¿qué prefieres?"
@@ -57,15 +57,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "Una persona imaginativa"
+        "answerName": "Con personas imaginativas"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "Una persona realista"
+        "answerName": "Con personas realistas"
       }
     ],
-    "questionName": "Normalmente, ¿con qué tipo de personas te llevas bien?"
+    "questionName": "¿Con qué tipo de personas sueles llevarte bien?"
   },
   {
     "questionDescription": "",
@@ -74,15 +74,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Expreso mis emociones con libertad"
+        "answerName": "Expreso mis emociones abiertamente"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "No muestro mis emociones internas"
+        "answerName": "Me guardo lo que siento"
       }
     ],
-    "questionName": "Normalmente, ¿cuál de las dos opciones te describe?"
+    "questionName": "¿Cuál de estas opciones te describe mejor?"
   },
   {
     "questionDescription": "",
@@ -91,15 +91,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "Tardo mucho en que los demás me entiendan"
+        "answerName": "Suelen tardar mucho en entenderme"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "Los demás me entienden rápidamente"
+        "answerName": "Suelen entenderme enseguida"
       }
     ],
-    "questionName": "¿Cuánto tiempo suele necesitar la gente para entenderte?"
+    "questionName": "¿Cuánto crees que suelen tardar los demás en entenderte?"
   },
   {
     "questionDescription": "",
@@ -108,15 +108,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Tiene buen carácter, pero a menudo sus palabras y acciones no son coherentes"
+        "answerName": "Alguien de buen corazón, pero que a menudo hace cosas que no coinciden con lo que dice"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "Habla con dureza, pero siempre es lógico"
+        "answerName": "Alguien que habla con dureza, pero cuyo razonamiento siempre tiene lógica"
       }
     ],
-    "questionName": "Si trabajaras bajo un jefe (o profesor) con la siguiente personalidad, ¿cuál preferirías?"
+    "questionName": "Si pudieras elegir a tu jefe o a tu profesor, ¿qué tipo de persona preferirías?"
   },
   {
     "questionDescription": "",
@@ -133,7 +133,7 @@
         "answerName": "Alguien muy práctico"
       }
     ],
-    "questionName": "¿Qué tipo de persona te gustaría que fuera tu amigo?"
+    "questionName": "¿Qué tipo de persona te gustaría tener como amiga?"
   },
   {
     "questionDescription": "",
@@ -142,15 +142,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Participo en la conversación de todo el grupo"
+        "answerName": "Participar en la conversación del grupo"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Hablo cara a cara con personas cercanas"
+        "answerName": "Hablar a solas con alguien de confianza"
       }
     ],
-    "questionName": "Cuando estás con mucha gente, ¿qué sueles preferir hacer?"
+    "questionName": "Cuando estás en un grupo grande, ¿qué sueles preferir?"
   },
   {
     "questionDescription": "",
@@ -159,15 +159,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Me parece bien porque puedo organizarlo con antelación"
+        "answerName": "Me gusta porque puedo organizarme con antelación"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Me siento un poco incómodo, como si estuviera atado"
+        "answerName": "Me incomoda un poco porque siento que me quita libertad"
       }
     ],
-    "questionName": "Cuando tienes algo programado con antelación para una hora concreta, ¿cómo te sientes?"
+    "questionName": "Cuando se fija con tiempo la hora a la que tienes que hacer algo, ¿cómo te sientes?"
   },
   {
     "questionDescription": "",
@@ -181,7 +181,7 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Suelo adoptar el papel de oyente"
+        "answerName": "Suelo escuchar más que hablar"
       }
     ],
     "questionName": "En una fiesta u otra reunión, ¿qué sueles hacer?"
@@ -193,15 +193,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "Construyo amistades profundas con pocas personas"
+        "answerName": "Entablo amistades profundas con pocas personas"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "Tengo relaciones amplias (y superficiales) con muchas personas diferentes"
+        "answerName": "Tengo un círculo amplio y variado de relaciones más bien superficiales"
       }
     ],
-    "questionName": "Normalmente, ¿cuál de las dos opciones te describe?"
+    "questionName": "¿Cuál de estas opciones te describe mejor?"
   },
   {
     "questionDescription": "",
@@ -210,15 +210,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "La rutina es la forma ideal de evitar errores"
+        "answerName": "Las rutinas son una forma ideal de evitar errores"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Prefiero cometer errores antes que estar atado a una rutina"
+        "answerName": "Prefiero cometer errores antes que tener que seguir una rutina"
       }
     ],
-    "questionName": "¿Qué opinas de las rutinas (los procedimientos establecidos)?"
+    "questionName": "¿Qué opinas de seguir rutinas o procedimientos fijos?"
   },
   {
     "questionDescription": "",
@@ -244,15 +244,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "Actúo sin pensarlo demasiado, sobre la marcha"
+        "answerName": "Empiezo sin pensarlo demasiado y decido sobre la marcha"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "Lo termino siguiendo un plan"
+        "answerName": "Hago las cosas siguiendo un plan hasta terminarlas"
       }
     ],
-    "questionName": "Cuando tienes que hacer muchas cosas, ¿qué método prefieres?"
+    "questionName": "Cuando tienes muchas cosas que hacer, ¿cómo prefieres organizarte?"
   },
   {
     "questionDescription": "",
@@ -261,15 +261,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Una persona realista"
+        "answerName": "Como una persona realista"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "Alguien con talento creativo"
+        "answerName": "Como alguien con talento creativo"
       }
     ],
-    "questionName": "¿Cómo te gustaría que te vieran los demás?"
+    "questionName": "¿Cómo te gustaría que te vieran?"
   },
   {
     "questionDescription": "",
@@ -278,15 +278,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "Tiene visión de futuro"
+        "answerName": "Tener visión de futuro"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "Tiene sentido común"
+        "answerName": "Tener sentido común"
       }
     ],
-    "questionName": "¿Cuál de estas dos palabras consideras un elogio mayor hacia una persona?"
+    "questionName": "¿Cuál de estas dos cualidades te parece un mayor elogio?"
   },
   {
     "questionDescription": "",
@@ -295,15 +295,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Sabe cómo me siento ante la mayoría de las cosas"
+        "answerName": "Saben cómo me siento ante la mayoría de las cosas"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "Solo entiende mis sentimientos cuando decido expresarlos"
+        "answerName": "Solo saben cómo me siento cuando decido contárselo"
       }
     ],
-    "questionName": "¿Qué crees que piensan de ti las personas cercanas a ti?"
+    "questionName": "¿Hasta qué punto crees que quienes te conocen bien saben lo que sientes?"
   },
   {
     "questionDescription": "",
@@ -312,15 +312,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Siempre me estoy divirtiendo"
+        "answerName": "Siempre me divierto"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "A veces me siento aburrido"
+        "answerName": "A veces me aburro"
       }
     ],
-    "questionName": "En una fiesta u otra reunión, ¿qué sueles hacer?"
+    "questionName": "En una fiesta u otra reunión, ¿cómo te sueles sentir?"
   },
   {
     "questionDescription": "",
@@ -334,10 +334,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Descubro lo necesario a medida que avanzo"
+        "answerName": "Voy viendo qué hace falta a medida que avanzo"
       }
     ],
-    "questionName": "Cuando tienes que llevar a cabo una tarea especial, ¿qué prefieres?"
+    "questionName": "Cuando tienes que hacer una tarea especial, ¿qué prefieres?"
   },
   {
     "questionDescription": "",
@@ -346,15 +346,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "La rutina (los procedimientos establecidos)"
+        "answerName": "A la rutina o a los procedimientos fijos"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "El cambio constante"
+        "answerName": "A los cambios constantes"
       }
     ],
-    "questionName": "¿A cuál de las dos situaciones te resulta más difícil adaptarte?"
+    "questionName": "¿A qué te cuesta más adaptarte?"
   },
   {
     "questionDescription": "",
@@ -371,7 +371,7 @@
         "answerName": "Una persona muy callada e introvertida"
       }
     ],
-    "questionName": "Normalmente, ¿cuál de las dos opciones te describe?"
+    "questionName": "¿Cuál de estas opciones te describe mejor?"
   },
   {
     "questionDescription": "",
@@ -380,15 +380,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Empezar pronto, terminar pronto y tener margen de tiempo"
+        "answerName": "Empiezo y termino pronto para tener margen"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Terminarlo todo de golpe justo antes de la fecha límite"
+        "answerName": "Lo hago todo de una vez justo antes de que venza el plazo"
       }
     ],
-    "questionName": "A la hora de completar un trabajo, ¿en qué te apoyas?"
+    "questionName": "¿Cómo sueles organizarte para terminar un trabajo?"
   },
   {
     "questionDescription": "",
@@ -397,15 +397,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Es divertido, o al menos relajado"
+        "answerName": "Lo disfruto o, al menos, me siento a gusto"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Requiere bastante esfuerzo (energía)"
+        "answerName": "Me supone bastante esfuerzo"
       }
     ],
-    "questionName": "Cuando tienes que conocer a desconocidos, ¿cómo te sientes?"
+    "questionName": "Cuando tienes que conocer a gente nueva, ¿cómo te sientes?"
   },
   {
     "questionDescription": "",
@@ -419,10 +419,10 @@
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "Cuando ejecuto un plan cuidadosamente elaborado"
+        "answerName": "Cuando pongo en práctica un plan bien preparado"
       }
     ],
-    "questionName": "¿En qué tipo de situación puedes desarrollar al máximo tus capacidades?"
+    "questionName": "¿En qué situación rindes mejor?"
   },
   {
     "questionDescription": "",
@@ -436,10 +436,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Hacer libremente lo que me apetece cuando llega el momento"
+        "answerName": "Hacer lo que me apetezca en el momento"
       }
     ],
-    "questionName": "¿Cuál prefieres?"
+    "questionName": "¿Qué prefieres?"
   },
   {
     "questionDescription": "",
@@ -448,12 +448,12 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Es una forma cómoda para mí de realizar las tareas"
+        "answerName": "Me facilita hacer las tareas"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Aunque sea necesario, me resulta doloroso"
+        "answerName": "Me cuesta soportarla, aunque sea necesaria"
       }
     ],
     "questionName": "¿Qué te parece seguir una rutina fija todos los días?"
@@ -470,10 +470,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "Adaptarme a la situación real"
+        "answerName": "Adaptarme a la situación tal como es"
       }
     ],
-    "questionName": "¿Cuál de las dos cosas consideras más importante?"
+    "questionName": "¿Qué te parece más importante?"
   },
   {
     "questionDescription": "",
@@ -507,7 +507,7 @@
         "answerName": "Planificar con antelación"
       }
     ],
-    "questionName": "¿Cuál prefieres?"
+    "questionName": "¿Qué prefieres?"
   },
   {
     "questionDescription": "",
@@ -516,15 +516,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Terminar el trabajo antes del plazo me produce una satisfacción real"
+        "answerName": "Me da mucha satisfacción terminar el trabajo antes de que venza el plazo"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Disfruto de la velocidad y la eficiencia de los últimos momentos antes del plazo"
+        "answerName": "Disfruto de la rapidez y la eficiencia con que trabajo justo antes de que venza el plazo"
       }
     ],
-    "questionName": "¿Cuál de las dos opciones eres tú?"
+    "questionName": "¿Cuál de estas opciones te describe mejor?"
   },
   {
     "questionDescription": "",
@@ -533,15 +533,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Planificar lo que hay que hacer y cuándo"
+        "answerName": "Planificar lo que voy a hacer y a qué hora"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Decidir sobre la marcha"
+        "answerName": "Decidir qué hacer cuando llegue"
       }
     ],
-    "questionName": "Cuando sales todo el día, ¿qué prefieres?"
+    "questionName": "Cuando vas a pasar el día fuera, ¿qué prefieres?"
   },
   {
     "questionDescription": "",
@@ -550,15 +550,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "Suelo ser de los últimos en enterarme de lo que pasa"
+        "answerName": "Suelo enterarme al final"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "Suelo estar bien informado de la situación de todos"
+        "answerName": "Suelo estar al tanto de lo que le pasa a cada persona"
       }
     ],
-    "questionName": "Entre tus amigos, ¿cómo eres?"
+    "questionName": "¿Sueles estar al tanto de lo que pasa entre tus amigos?"
   },
   {
     "questionDescription": "",
@@ -567,15 +567,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Me parece deseable"
+        "answerName": "Me parece una buena idea"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "No me apetece (lo detesto)"
+        "answerName": "No me apetece; no me gusta hacerlo"
       }
     ],
-    "questionName": "¿Qué te parece la idea de hacer una lista de las cosas que debes hacer el fin de semana?"
+    "questionName": "¿Qué te parece hacer una lista de lo que hay que hacer el fin de semana?"
   },
   {
     "questionDescription": "",
@@ -601,7 +601,7 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Me resulta agradable"
+        "answerName": "Es lo que prefiero"
       },
       {
         "answerCode": "B",
@@ -609,7 +609,7 @@
         "answerName": "Siento que me limita"
       }
     ],
-    "questionName": "Cumplir los horarios"
+    "questionName": "¿Qué te parece ajustarte a un horario?"
   },
   {
     "questionDescription": "",
@@ -618,12 +618,12 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "A veces es necesario, pero por lo general no es deseable"
+        "answerName": "A veces es necesario, pero por lo general prefiero no hacerlo"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "En la mayoría de los casos ayuda y es deseable"
+        "answerName": "Normalmente me ayuda y es lo que prefiero"
       }
     ],
     "questionName": "¿Qué opinas de hacer las cosas según lo planeado?"
@@ -635,15 +635,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Puedo hablar con casi cualquiera con toda la soltura que quiera"
+        "answerName": "Puedo conversar con facilidad con casi cualquiera durante tanto tiempo como quiera"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Solo hablo mucho con determinadas personas o en determinadas situaciones"
+        "answerName": "Solo hablo mucho con ciertas personas o en ciertas situaciones"
       }
     ],
-    "questionName": "¿Cómo eres tú?"
+    "questionName": "¿Cuál de estas opciones te describe mejor?"
   },
   {
     "questionDescription": "",
@@ -652,15 +652,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "Prefiero terminar el trabajo justo antes del plazo"
+        "answerName": "Prefiero terminar el trabajo justo antes de que venza el plazo"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "Terminar el trabajo justo antes del plazo me genera ansiedad"
+        "answerName": "Me da ansiedad terminar el trabajo justo antes de que venza el plazo"
       }
     ],
-    "questionName": "¿Cuál de las dos opciones eres tú?"
+    "questionName": "¿Cuál de estas opciones te describe mejor?"
   },
   {
     "questionDescription": "",
@@ -677,7 +677,7 @@
         "answerName": "Según un plan establecido"
       }
     ],
-    "questionName": "¿De cuál de las dos maneras prefieres hacer la mayoría de las cosas?"
+    "questionName": "¿Cómo prefieres hacer la mayoría de las cosas?"
   },
   {
     "questionDescription": "",
@@ -686,15 +686,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "Soy una persona más espontánea (que actúa según le surge)"
+        "answerName": "Soy más bien una persona espontánea: actúo según lo que surja"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "Soy una persona más organizada y planificadora"
+        "answerName": "Soy más bien una persona organizada: me gusta planificar"
       }
     ],
-    "questionName": "¿Qué piensas de ti mismo?"
+    "questionName": "¿Cómo te describirías?"
   },
   {
     "questionDescription": "",
@@ -703,15 +703,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Planificar con antelación los compromisos sociales"
+        "answerName": "Hacer planes para ver a otras personas con antelación"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Actuar sin pensarlo mucho, según el ánimo del momento"
+        "answerName": "Hacer lo que me apetezca en el momento sin darle muchas vueltas"
       }
     ],
-    "questionName": "Normalmente, ¿cuál prefieres?"
+    "questionName": "¿Qué sueles preferir?"
   },
   {
     "questionDescription": "",
@@ -725,7 +725,7 @@
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "Una persona muy original y peculiar a la que no le importa destacar"
+        "answerName": "Una persona muy original a la que no le preocupa si destaca o no"
       }
     ],
     "questionName": "¿A qué tipo de persona respetas más?"
@@ -737,15 +737,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "Tener originalidad"
+        "answerName": "Hacer las cosas con originalidad"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "Seguir las convenciones (la rutina)"
+        "answerName": "Seguir las convenciones y la rutina"
       }
     ],
-    "questionName": "En tu estilo de vida, ¿qué prefieres?"
+    "questionName": "¿Qué prefieres en tu forma de vivir?"
   },
   {
     "questionDescription": "",
@@ -759,10 +759,10 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Solo se sabe después de que realmente me conozcan"
+        "answerName": "No se da cuenta hasta que me conoce bien"
       }
     ],
-    "questionName": "¿Con qué rapidez puede saber alguien que acaba de conocerte qué te interesa?"
+    "questionName": "¿Cuánto tarda alguien que acaba de conocerte en saber lo que te interesa?"
   },
   {
     "questionDescription": "",
@@ -771,15 +771,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Apoyar los buenos métodos ya existentes"
+        "answerName": "Respaldar las buenas prácticas que ya existen"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "Analizar los errores que quedan y abordar los problemas pendientes"
+        "answerName": "Analizar los errores que persisten y abordar los problemas que aún no se han resuelto"
       }
     ],
-    "questionName": "¿Cuál prefieres?"
+    "questionName": "¿Qué prefieres?"
   },
   {
     "questionDescription": "",
@@ -788,15 +788,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Una persona sincera"
+        "answerName": "Que me digan que soy una persona sincera"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "Una persona siempre racional"
+        "answerName": "Que me digan que siempre actúo de forma racional"
       }
     ],
-    "questionName": "¿Cuál de estas palabras te halaga más que te digan?"
+    "questionName": "¿Qué te parece un mayor elogio?"
   },
   {
     "questionDescription": "",
@@ -805,15 +805,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Soy más apasionado que la mayoría de la gente"
+        "answerName": "Vivo las cosas con más pasión que la mayoría de la gente"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Soy menos apasionado que la mayoría de la gente"
+        "answerName": "Vivo las cosas con menos pasión que la mayoría de la gente"
       }
     ],
-    "questionName": "¿Qué piensas de ti mismo?"
+    "questionName": "¿Cómo te describirías?"
   },
   {
     "questionDescription": "",
@@ -830,7 +830,7 @@
         "answerName": "Ser compasivo"
       }
     ],
-    "questionName": "¿Cuál de estas dos características consideras un elogio mayor?"
+    "questionName": "¿Cuál de estas cualidades te parece un mayor elogio?"
   },
   {
     "questionDescription": "",
@@ -839,15 +839,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Estar con otras personas"
+        "answerName": "Suelo estar en compañía de otras personas"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Pasar la mayor parte del tiempo solo"
+        "answerName": "Suelo pasar la mayor parte del tiempo a solas"
       }
     ],
-    "questionName": "Normalmente, ¿cuál de las dos opciones te describe?"
+    "questionName": "¿Cuál de estas opciones te describe mejor?"
   },
   {
     "questionDescription": "",
@@ -856,15 +856,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "Descubrir lo necesario sobre la marcha"
+        "answerName": "Voy viendo qué hace falta sobre la marcha"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "Dividir las tareas necesarias en pasos desde el principio"
+        "answerName": "Desde el principio divido el trabajo en pasos"
       }
     ],
-    "questionName": "En general, cuando llevas a cabo una gran tarea, ¿cuál suele ser tu actitud?"
+    "questionName": "Cuando tienes que hacer una tarea de gran envergadura, ¿qué sueles hacer?"
   },
   {
     "questionDescription": "",
@@ -873,12 +873,12 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "No dar mi opinión"
+        "answerName": "Me guardo mi opinión"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "Rebatir"
+        "answerName": "Respondo con argumentos en contra"
       }
     ],
     "questionName": "Cuando no estás de acuerdo con algo que dice otra persona, ¿qué sueles hacer?"
@@ -890,15 +890,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Hacerlo de la forma generalmente aceptada"
+        "answerName": "Hacerlo de la manera habitual"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "Idear mi propio método nuevo"
+        "answerName": "Inventar una forma nueva de hacerlo"
       }
     ],
-    "questionName": "Cuando haces lo que hace la mayoría, ¿qué prefieres?"
+    "questionName": "Cuando haces algo que mucha gente hace, ¿qué prefieres?"
   },
   {
     "questionDescription": "",
@@ -907,15 +907,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Clases que transmiten hechos"
+        "answerName": "Una centrada en hechos"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "Clases sobre teoría"
+        "answerName": "Una centrada en la teoría"
       }
     ],
-    "questionName": "Si fueras profesor, ¿qué preferirías enseñar?"
+    "questionName": "Si te dedicaras a la enseñanza, ¿qué tipo de clase preferirías dar?"
   },
   {
     "questionDescription": "",
@@ -929,7 +929,7 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Dejar que los demás disfruten como quieran"
+        "answerName": "Ver cómo los demás disfrutan a su manera"
       }
     ],
     "questionName": "Cuando vas a una fiesta, ¿qué prefieres?"
@@ -941,15 +941,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "Una persona introvertida"
+        "answerName": "Como una persona introvertida"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "Una persona muy alegre (sociable)"
+        "answerName": "Como una persona muy alegre y sociable"
       }
     ],
-    "questionName": "¿Qué crees que dice la mayoría sobre ti?"
+    "questionName": "¿Cómo dirías que te ve la mayoría de la gente?"
   },
   {
     "questionDescription": "",
@@ -980,10 +980,10 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Consume mucha energía"
+        "answerName": "Me deja con mucha menos energía"
       }
     ],
-    "questionName": "Cuando estás entre mucha gente, ¿cómo te sientes?"
+    "questionName": "Cuando estás con mucha gente, ¿cómo te sientes?"
   },
   {
     "questionDescription": "",
@@ -992,7 +992,7 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "Solo con personas que comparten mis aficiones e intereses"
+        "answerName": "Solo con quienes comparten mis aficiones e intereses"
       },
       {
         "answerCode": "B",
@@ -1000,7 +1000,7 @@
         "answerName": "Con casi todo el mundo"
       }
     ],
-    "questionName": "¿Podrías mantener una conversación durante mucho tiempo con el siguiente tipo de persona?"
+    "questionName": "¿Con quién podrías conversar durante horas?"
   },
   {
     "questionDescription": "",
@@ -1009,7 +1009,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "Una persona rápida de mente y con talento"
+        "answerName": "Una persona ingeniosa y con talento"
       },
       {
         "answerCode": "B",
@@ -1026,15 +1026,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Presento a los demás"
+        "answerName": "Presentar a otras personas"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Dejo que los demás me presenten"
+        "answerName": "Dejar que otras personas me presenten"
       }
     ],
-    "questionName": "Cuando estás con mucha gente, ¿cuál de las dos cosas haces más?"
+    "questionName": "Cuando estás con mucha gente, ¿qué te toca hacer más a menudo?"
   },
   {
     "questionDescription": "",
@@ -1043,15 +1043,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "Dejarme llevar"
+        "answerName": "Adaptarme a lo que surja"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "Actuar según el plan"
+        "answerName": "Seguir un plan"
       }
     ],
-    "questionName": "En la mayoría de los casos, ¿cuál prefieres?"
+    "questionName": "En general, ¿qué prefieres?"
   },
   {
     "questionDescription": "",
@@ -1065,10 +1065,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Me pongo manos a la obra de inmediato"
+        "answerName": "Me pongo a trabajar de inmediato"
       }
     ],
-    "questionName": "Cuando empiezas un proyecto importante con plazo dentro de una semana, ¿qué haces?"
+    "questionName": "Cuando empiezas un proyecto importante que debes entregar en una semana, ¿qué haces?"
   },
   {
     "questionDescription": "",
@@ -1085,7 +1085,7 @@
         "answerName": "Una persona difícil de entender"
       }
     ],
-    "questionName": "¿Cuál de las dos opciones eres tú?"
+    "questionName": "¿Cuál de estas opciones te describe mejor?"
   },
   {
     "questionDescription": "",
@@ -1094,15 +1094,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Los sentimientos de las personas"
+        "answerName": "A los sentimientos de las personas"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "Los derechos de las personas"
+        "answerName": "A los derechos de las personas"
       }
     ],
-    "questionName": "¿A cuál de las dos cosas prestas más atención?"
+    "questionName": "¿A qué le prestas más atención?"
   },
   {
     "questionDescription": "",
@@ -1111,15 +1111,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "Dedico la mayor parte del tiempo a lo que me apetece hacer ese día"
+        "answerName": "Dedicar la mayor parte del tiempo a lo que me apetezca hacer ese día"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "Tengo claro de antemano lo que hay que hacer ese día"
+        "answerName": "Saber de antemano qué voy a hacer cada día"
       }
     ],
-    "questionName": "Cuando planificas un viaje, ¿qué prefieres?"
+    "questionName": "Cuando preparas un viaje, ¿qué prefieres?"
   },
   {
     "questionDescription": "",
@@ -1128,15 +1128,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Lo devuelvo a su sitio de inmediato"
+        "answerName": "Los devuelvo a su sitio enseguida"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Lo dejo a un lado hasta terminar el trabajo principal"
+        "answerName": "Los dejo a un lado hasta terminar el trabajo principal"
       }
     ],
-    "questionName": "Cuando terminas de usar una herramienta, un equipo o un libro de referencia, ¿qué haces normalmente?"
+    "questionName": "Cuando terminas de usar herramientas, equipos o libros de consulta, ¿qué sueles hacer?"
   },
   {
     "questionDescription": "",
@@ -1145,15 +1145,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "Pasar tiempo solo"
+        "answerName": "A solas"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "Pasar tiempo con otras personas"
+        "answerName": "En compañía de otras personas"
       }
     ],
-    "questionName": "Normalmente, ¿a cuál de las dos cosas dedicas más tiempo?"
+    "questionName": "¿Cómo sueles pasar más tiempo?"
   },
   {
     "questionDescription": "",
@@ -1162,15 +1162,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Valoro más los sentimientos que la lógica"
+        "answerName": "A los sentimientos por encima de la lógica"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "Valoro más la lógica que los sentimientos"
+        "answerName": "A la lógica por encima de los sentimientos"
       }
     ],
-    "questionName": "¿Cuál de las dos tendencias tienes?"
+    "questionName": "¿A qué le das más importancia al decidir?"
   },
   {
     "questionDescription": "",
@@ -1179,15 +1179,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "Una persona que deja las cosas para después"
+        "answerName": "Como una persona que deja las cosas para más adelante"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "Una persona impaciente"
+        "answerName": "Como una persona impaciente"
       }
     ],
-    "questionName": "¿Cómo suele describirte la gente con más frecuencia?"
+    "questionName": "¿Cómo suelen describirte los demás?"
   },
   {
     "questionDescription": "",
@@ -1204,7 +1204,7 @@
         "answerName": "Paso el tiempo con todos"
       }
     ],
-    "questionName": "En situaciones sociales, ¿qué haces?"
+    "questionName": "En una reunión social, ¿qué sueles hacer?"
   },
   {
     "questionDescription": "",
@@ -1221,7 +1221,7 @@
         "answerName": "Tengo muchos amigos íntimos"
       }
     ],
-    "questionName": "¿Cuál de estos hábitos tienes?"
+    "questionName": "¿Cuál de estas opciones te describe mejor?"
   },
   {
     "questionDescription": "",
@@ -1238,7 +1238,7 @@
         "answerName": "Lo desconocido"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1255,7 +1255,7 @@
         "answerName": "Sentimental"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1264,15 +1264,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Estar de acuerdo"
+        "answerName": "Acuerdo"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "Discutir"
+        "answerName": "Discusión"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1281,15 +1281,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Las cosas"
+        "answerName": "Cosas"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "Las palabras"
+        "answerName": "Palabras"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1306,7 +1306,7 @@
         "answerName": "Comprender conceptos"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1320,10 +1320,10 @@
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "Perito"
+        "answerName": "Tasador"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1332,15 +1332,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "Imaginario"
+        "answerName": "Lo imaginario"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "Realista"
+        "answerName": "Lo real"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1354,10 +1354,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Fortuito"
+        "answerName": "Desorganizado"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1366,7 +1366,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "No crítico"
+        "answerName": "Poco crítico"
       },
       {
         "answerCode": "B",
@@ -1374,7 +1374,7 @@
         "answerName": "Crítico"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1388,10 +1388,10 @@
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "Punto de vista"
+        "answerName": "Puntos de vista"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1408,7 +1408,7 @@
         "answerName": "Práctico"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1425,7 +1425,7 @@
         "answerName": "Visión de futuro"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1442,7 +1442,7 @@
         "answerName": "Diseño"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1451,7 +1451,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Dócil"
+        "answerName": "Amabilidad"
       },
       {
         "answerCode": "B",
@@ -1459,7 +1459,7 @@
         "answerName": "Fuerza"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1473,10 +1473,10 @@
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "Planificador"
+        "answerName": "Prefiere planificar"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1485,7 +1485,7 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Ejecutivo (alto directivo)"
+        "answerName": "Directivo"
       },
       {
         "answerCode": "B",
@@ -1493,7 +1493,7 @@
         "answerName": "Erudito"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1510,7 +1510,7 @@
         "answerName": "Sentimental"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1527,7 +1527,7 @@
         "answerName": "Convencional"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1544,7 +1544,7 @@
         "answerName": "Entusiasta"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1561,7 +1561,7 @@
         "answerName": "Alegre"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1570,7 +1570,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Estar de acuerdo"
+        "answerName": "Acuerdo"
       },
       {
         "answerCode": "B",
@@ -1578,7 +1578,7 @@
         "answerName": "Escepticismo"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1587,7 +1587,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Tranquilo"
+        "answerName": "Amable"
       },
       {
         "answerCode": "B",
@@ -1595,7 +1595,7 @@
         "answerName": "Estricto"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1609,10 +1609,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Libre"
+        "answerName": "De espíritu libre"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1626,10 +1626,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Creación artística"
+        "answerName": "Creación"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1638,15 +1638,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "Convencer"
+        "answerName": "Persuadir"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "Conmover"
+        "answerName": "Inspirar"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1663,7 +1663,7 @@
         "answerName": "Afectuoso"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1677,10 +1677,10 @@
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "Justo"
+        "answerName": "Imparcial"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1697,7 +1697,7 @@
         "answerName": "Firme"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1711,10 +1711,10 @@
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "Riguroso"
+        "answerName": "Severo"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1723,15 +1723,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Construcción"
+        "answerName": "Construir"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "Creación"
+        "answerName": "Crear"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1748,7 +1748,7 @@
         "answerName": "Apasionado"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1757,7 +1757,7 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "De gran voluntad"
+        "answerName": "De voluntad firme"
       },
       {
         "answerCode": "B",
@@ -1765,7 +1765,7 @@
         "answerName": "De buen corazón"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1779,10 +1779,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "Atractivo"
+        "answerName": "Encantador"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1796,10 +1796,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "Apoyo"
+        "answerName": "Aprobación"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1808,7 +1808,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "Dedicado"
+        "answerName": "Entusiasta"
       },
       {
         "answerCode": "B",
@@ -1816,7 +1816,7 @@
         "answerName": "Objetivo"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1833,7 +1833,7 @@
         "answerName": "Innovador"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1842,7 +1842,7 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Planificador"
+        "answerName": "Con planificación"
       },
       {
         "answerCode": "B",
@@ -1850,7 +1850,7 @@
         "answerName": "Sin planificación"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1859,7 +1859,7 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Busca resultados prácticos"
+        "answerName": "Orientado a los resultados"
       },
       {
         "answerCode": "B",
@@ -1867,7 +1867,7 @@
         "answerName": "Teórico"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1881,10 +1881,10 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Valora la privacidad"
+        "answerName": "Reservado"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1898,10 +1898,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "Definitivo"
+        "answerName": "Certeza"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1918,7 +1918,7 @@
         "answerName": "Distante"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1935,7 +1935,7 @@
         "answerName": "Felicidad"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1944,7 +1944,7 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "Discreto"
+        "answerName": "Reservado"
       },
       {
         "answerCode": "B",
@@ -1952,7 +1952,7 @@
         "answerName": "Hablador"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1969,7 +1969,7 @@
         "answerName": "Teatro"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -1986,7 +1986,7 @@
         "answerName": "Amable"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2003,7 +2003,7 @@
         "answerName": "Amistoso"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2012,7 +2012,7 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "Justo"
+        "answerName": "Imparcialidad"
       },
       {
         "answerCode": "B",
@@ -2020,7 +2020,7 @@
         "answerName": "Lástima"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2037,7 +2037,7 @@
         "answerName": "Lógico"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2054,7 +2054,7 @@
         "answerName": "Certeza"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2071,7 +2071,7 @@
         "answerName": "Abstracto"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2088,7 +2088,7 @@
         "answerName": "Compasión"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2102,10 +2102,10 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "Privacidad"
+        "answerName": "Privado"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2114,7 +2114,7 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "Indicio"
+        "answerName": "Indicios"
       },
       {
         "answerCode": "B",
@@ -2122,7 +2122,7 @@
         "answerName": "Significado simbólico"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2131,7 +2131,7 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Activo"
+        "answerName": "Animado"
       },
       {
         "answerCode": "B",
@@ -2139,7 +2139,7 @@
         "answerName": "Intelectual"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2148,7 +2148,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "Novedoso"
+        "answerName": "Lo novedoso"
       },
       {
         "answerCode": "B",
@@ -2156,7 +2156,7 @@
         "answerName": "Lo conocido"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2170,10 +2170,10 @@
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "Activo"
+        "answerName": "Animado"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2182,7 +2182,7 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "Dedicado"
+        "answerName": "Entusiasta"
       },
       {
         "answerCode": "B",
@@ -2190,7 +2190,7 @@
         "answerName": "Callado"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2207,7 +2207,7 @@
         "answerName": "Eficaz"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2221,10 +2221,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "Confiar"
+        "answerName": "Confiado"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2241,7 +2241,7 @@
         "answerName": "Tolerancia"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2258,7 +2258,7 @@
         "answerName": "Hechos"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2272,10 +2272,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "Dedicado"
+        "answerName": "Entusiasta"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2292,7 +2292,7 @@
         "answerName": "Espontáneo"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2306,10 +2306,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "Fundamentado"
+        "answerName": "Basado en hechos"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2326,7 +2326,7 @@
         "answerName": "Escribir"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2335,15 +2335,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "Puntualidad"
+        "answerName": "Puntual"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "Despreocupado"
+        "answerName": "De espíritu libre"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2360,7 +2360,7 @@
         "answerName": "Cooperación"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2377,7 +2377,7 @@
         "answerName": "Cambiar"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2386,7 +2386,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "Idea"
+        "answerName": "Ideas"
       },
       {
         "answerCode": "B",
@@ -2394,7 +2394,7 @@
         "answerName": "Situación actual"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2411,7 +2411,7 @@
         "answerName": "Decisión"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2425,10 +2425,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "Sensación"
+        "answerName": "Sentimiento"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   },
   {
     "questionDescription": "",
@@ -2445,6 +2445,6 @@
         "answerName": "Muchos amigos"
       }
     ],
-    "questionName": "Elige la palabra que mejor te describa"
+    "questionName": "Elige la opción que mejor te describa."
   }
 ]

@@ -11,7 +11,7 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "开放的有无限可能的生活"
+        "answerName": "充满无限可能的生活"
       }
     ],
     "questionName": "你更喜欢："
@@ -23,15 +23,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "想到为什么独独只有这一棵?是否远徙的鸟儿带来的物种..诸如此类问题"
+        "answerName": "琢磨为什么这里只有这一棵，种子是不是鸟儿从远处带来的，诸如此类"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "仔细观察和触摸这棵不寻常的树，若有条件拍下来作为纪录"
+        "answerName": "仔细看看这棵树，伸手摸一摸，如果可以，就拍张照片留作记录"
       }
     ],
-    "questionName": "郊游时发现一棵不常见的树时，你会"
+    "questionName": "郊游时发现一棵不常见的树，你会怎么做？"
   },
   {
     "questionDescription": "",
@@ -40,15 +40,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "首先依我的逻辑，然后依我的心意"
+        "answerName": "先按逻辑判断，再考虑自己的感受"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "首先依我的心意，然后依我的逻辑"
+        "answerName": "先考虑自己的感受，再按逻辑判断"
       }
     ],
-    "questionName": "你倾向如此做决定："
+    "questionName": "做决定时，你通常会怎么做？"
   },
   {
     "questionDescription": "",
@@ -62,7 +62,7 @@
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "纪实片《难以忽视的真相》"
+        "answerName": "纪录片《难以忽视的真相》"
       }
     ],
     "questionName": "你更喜欢的电影："
@@ -74,15 +74,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "前者"
+        "answerName": "直接采用已经证明有效的方法"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "后者"
+        "answerName": "分析问题出在哪儿，还有哪些难题没解决"
       }
     ],
-    "questionName": "你是习惯直接应用一些证明有效的方法，还是习惯分析还有什么毛病，及尚未解决的难题?"
+    "questionName": "遇到问题时，你通常会怎么做？"
   },
   {
     "questionDescription": "",
@@ -96,7 +96,7 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "很享受这种闲暇的情致"
+        "answerName": "很享受这段闲暇时光"
       }
     ],
     "questionName": "无所事事的时候，你会："
@@ -113,10 +113,10 @@
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "不会，我就很喜欢热闹"
+        "answerName": "不是，我就很喜欢热闹"
       }
     ],
-    "questionName": "你常常会觉得一些聚会或者其他社交活动没有必要"
+    "questionName": "你是不是常觉得有些聚会或其他社交活动没什么必要？"
   },
   {
     "questionDescription": "",
@@ -125,15 +125,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "感觉很惬意"
+        "answerName": "听了觉得很开心"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "我喜欢听反面意见，这对我更有益"
+        "answerName": "我更愿意听不同意见，那对我更有帮助"
       }
     ],
-    "questionName": "对于被赞美:"
+    "questionName": "面对别人的表扬，你更符合哪种反应？"
   },
   {
     "questionDescription": "",
@@ -142,15 +142,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "相处和睦而舒服"
+        "answerName": "大家相处融洽，让人觉得自在"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "有竟争有挑战"
+        "answerName": "既有竞争，也有挑战"
       }
     ],
-    "questionName": "你更喜欢怎样的氛围下工作："
+    "questionName": "你更喜欢在怎样的氛围中工作？"
   },
   {
     "questionDescription": "",
@@ -159,12 +159,12 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "创造性问题"
+        "answerName": "需要发挥创造力的问题"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "常规性问题"
+        "answerName": "常规问题"
       }
     ],
     "questionName": "你更愿意面对："
@@ -210,7 +210,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "聪明而反应敏捷的人"
+        "answerName": "聪明、反应快的人"
       },
       {
         "answerCode": "B",
@@ -235,7 +235,7 @@
         "answerName": "觉得不说话尴尬，但是又不知道说什么好"
       }
     ],
-    "questionName": "在宴席中，你会："
+    "questionName": "在宴会上，你会："
   },
   {
     "questionDescription": "",
@@ -252,7 +252,7 @@
         "answerName": "爱迪生"
       }
     ],
-    "questionName": "选择相对更喜欢的人"
+    "questionName": "下面两个人，你更喜欢谁？"
   },
   {
     "questionDescription": "",
@@ -261,15 +261,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "充满热忱，有很多想法且很有灵性"
+        "answerName": "充满热情，点子多，也常有灵感"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "心思细腻，完美精确，而且为人可靠"
+        "answerName": "做事细致、追求精确，而且为人可靠"
       }
     ],
-    "questionName": "在工作上，你表现出来更多的是："
+    "questionName": "工作时，你更多表现出哪一面？"
   },
   {
     "questionDescription": "",
@@ -283,7 +283,7 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "常识性结果"
+        "answerName": "符合常理、看得见的结果"
       }
     ],
     "questionName": "你更关注"
@@ -295,12 +295,12 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "对于传统的东西，我遵循弃其糟粕，取其精华的原则"
+        "answerName": "对待传统，我会取其精华，去其糟粕"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "必须承认潜意识中我还是会受到传统观念的束缚，但也会因此而受益"
+        "answerName": "我得承认，自己不知不觉中还是会受传统观念的束缚，但也会从中受益"
       }
     ],
     "questionName": "哪种情形更符合你"
@@ -312,15 +312,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "(这)是什么"
+        "answerName": "这是什么"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "为什么(会是这样)"
+        "answerName": "为什么会这样"
       }
     ],
-    "questionName": "你习惯投入更多的注意力在..上"
+    "questionName": "你通常更关注什么？"
   },
   {
     "questionDescription": "",
@@ -329,15 +329,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "感觉良好，日程表满满的才有充实感。"
+        "answerName": "感觉很好，日程排得满满的才觉得充实。"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "感觉难受，有一种束缚感。"
+        "answerName": "觉得不舒服，有种被束缚的感觉。"
       }
     ],
-    "questionName": "如果生活中充满着时间表，你会："
+    "questionName": "如果每天的日程都排得很满，你会有什么感受？"
   },
   {
     "questionDescription": "",
@@ -354,7 +354,7 @@
         "answerName": "不是，我更喜欢着眼将来"
       }
     ],
-    "questionName": "你认为只有把握住现在的人才是明智的人"
+    "questionName": "你认为只有懂得把握当下的人才是明智的吗？"
   },
   {
     "questionDescription": "",
@@ -363,15 +363,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "以独创新鲜的表达方式"
+        "answerName": "作者用新颖独到的方式来表达"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "作者明确地说明他的意思"
+        "answerName": "作者把自己的意思说得清楚明白"
       }
     ],
-    "questionName": "选择阅读闲书时，你喜欢"
+    "questionName": "休闲阅读时，你更喜欢哪种写法？"
   },
   {
     "questionDescription": "",
@@ -380,12 +380,12 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "随兴直接出门"
+        "answerName": "想出门就出门"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "先想好去哪，多长时间回，要带什么东西之类，然后动身"
+        "answerName": "先想好去哪儿、什么时候回来、要带什么，再出门"
       }
     ],
     "questionName": "想出去走走的时候，你通常："
@@ -397,15 +397,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "擅于把气氛营造出来的人"
+        "answerName": "擅长活跃气氛的人"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "不多说话，更像以“观察者\"身份参与的人"
+        "answerName": "话不多，更多时候像个观察者"
       }
     ],
-    "questionName": "在一群人中，你是那个："
+    "questionName": "和一群人在一起时，你更像是哪一类人？"
   },
   {
     "questionDescription": "",
@@ -431,15 +431,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "前者"
+        "answerName": "这个主意正合我意"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "后者"
+        "answerName": "我提不起劲"
       }
     ],
-    "questionName": "“把在周末期间要完成的事列成清单“这个主意是合你意，还是使你提不起劲?"
+    "questionName": "你觉得把周末要做的事列成清单这个主意怎么样？"
   },
   {
     "questionDescription": "",
@@ -456,7 +456,7 @@
         "answerName": "踏踏实实地工作和学习"
       }
     ],
-    "questionName": "一个人应该"
+    "questionName": "你认为一个人应该："
   },
   {
     "questionDescription": "",
@@ -487,10 +487,10 @@
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "已经基本完成任务，我习惯提早启动"
+        "answerName": "任务已经基本完成了，我习惯早早开始"
       }
     ],
-    "questionName": "在Deadline(最后期限)快到的时候"
+    "questionName": "快到截止日期时，你通常是什么状态？"
   },
   {
     "questionDescription": "",
@@ -499,15 +499,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "鹰派(谈判时主张采取明确而强有力的态度)"
+        "answerName": "鹰派（主张在谈判中采取明确而强硬的立场）"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "鸽派(谈判时主张采取柔性温和的态度)"
+        "answerName": "鸽派（主张在谈判中采取灵活而温和的立场）"
       }
     ],
-    "questionName": "鹰派和鸽派让你选择，你会倾向于："
+    "questionName": "如果要在鹰派和鸽派之间选一个，你更倾向哪一派？"
   },
   {
     "questionDescription": "",
@@ -521,10 +521,10 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "没什么，我本来不喜欢参加一些活动"
+        "answerName": "没什么，我本来也不喜欢参加这类活动"
       }
     ],
-    "questionName": "要是事后知道某活动你没有被邀请,你会"
+    "questionName": "如果事后才知道自己没被邀请参加某个活动，你会："
   },
   {
     "questionDescription": "",
@@ -533,15 +533,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "前者"
+        "answerName": "思维敏捷、非常聪明的人"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "后者"
+        "answerName": "实事求是、常识丰富的人"
       }
     ],
-    "questionName": "哪些人会更吸引你:是思维敏捷、非常聪明的人，还是实事求是、具丰富常识的人?"
+    "questionName": "哪类人更吸引你？"
   },
   {
     "questionDescription": "",
@@ -555,10 +555,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "我直接的观察和现成的经验"
+        "answerName": "我的亲身观察和已有的经验"
       }
     ],
-    "questionName": "你倾向相信："
+    "questionName": "你更倾向于相信什么？"
   },
   {
     "questionDescription": "",
@@ -567,7 +567,7 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "据法律或制度衡量"
+        "answerName": "法律或制度的规定"
       },
       {
         "answerCode": "B",
@@ -575,7 +575,7 @@
         "answerName": "人们的感受和意见"
       }
     ],
-    "questionName": "下决定时你更多考虑的是："
+    "questionName": "做决定时，你更看重什么？"
   },
   {
     "questionDescription": "",
@@ -584,15 +584,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "分析派-在问题未发生之前，就该想好所有的可能"
+        "answerName": "分析派：问题还没出现，就该把各种可能性都想清楚"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "无忧派-每天的生活开心快乐最重要"
+        "answerName": "无忧派：每天过得开心最重要"
       }
     ],
-    "questionName": "面对生活，你更像"
+    "questionName": "面对生活，你更像哪一派？"
   },
   {
     "questionDescription": "",
@@ -606,7 +606,7 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "喜欢仔细观察一些事物"
+        "answerName": "仔细观察周围的事物"
       }
     ],
     "questionName": "闲暇的时候，你会"
@@ -618,15 +618,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "以一般人所接受的方式进行"
+        "answerName": "按大家普遍认可的方式做"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "以自创的方式进行"
+        "answerName": "按自己想出来的方式做"
       }
     ],
-    "questionName": "在做某些很多人在做的事情时，你比较喜欢"
+    "questionName": "做一件很多人都在做的事时，你更喜欢怎么做？"
   },
   {
     "questionDescription": "",
@@ -640,10 +640,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "睡前想到明天有哪些哪些事情要做会让我感到紧迫，会睡不好"
+        "answerName": "睡前一想到明天要做的事，就会觉得有压力，睡不好"
       }
     ],
-    "questionName": "你倾向："
+    "questionName": "下面哪种情况更符合你？"
   },
   {
     "questionDescription": "",
@@ -660,7 +660,7 @@
         "answerName": "非常气恼"
       }
     ],
-    "questionName": "当人们批评你古怪不正常时，你"
+    "questionName": "别人批评你古怪、不正常时，你会："
   },
   {
     "questionDescription": "",
@@ -669,15 +669,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "搞一些小刺绣、小雕塑"
+        "answerName": "做点刺绣或小雕塑之类的手工"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "搞一些小发明"
+        "answerName": "做些小发明"
       }
     ],
-    "questionName": "选择你较喜欢的业余爱好"
+    "questionName": "你更喜欢哪种业余爱好？"
   },
   {
     "questionDescription": "",
@@ -686,15 +686,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "丰富跃动，不喜欢制度和约束，倾向于快速反应"
+        "answerName": "思维活跃，不喜欢规章和约束，遇事往往反应很快"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "慢条斯理，办事稳重，能与周围的人协调一致"
+        "answerName": "不慌不忙，做事稳当，能和周围的人协调配合"
       }
     ],
-    "questionName": "你认为自己的基本特点是："
+    "questionName": "你觉得哪一项更符合自己的性格？"
   },
   {
     "questionDescription": "",
@@ -703,12 +703,12 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "随性，自在的时候"
+        "answerName": "可以随心发挥时"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "在作业指导书的指导下"
+        "answerName": "可以按操作说明做事时"
       }
     ],
     "questionName": "在下面哪种情况下你的工作状态更好？"
@@ -720,12 +720,12 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "过于抽象，因此可能在必要的后续行动上不切实际"
+        "answerName": "想法过于抽象，到了需要采取行动时，可能不太实际"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "谨小慎微，可能导致视野不开阔"
+        "answerName": "做事过于谨慎，可能会因此看不清全局"
       }
     ],
     "questionName": "哪种更符合你"
@@ -742,7 +742,7 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "洞察秋毫"
+        "answerName": "明察秋毫"
       }
     ],
     "questionName": "你更看重的能力"
@@ -754,7 +754,7 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "确定而有形的事物"
+        "answerName": "确定无疑、实实在在的事物"
       },
       {
         "answerCode": "B",
@@ -788,15 +788,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "当人们需要情感上的支持时"
+        "answerName": "别人需要情感支持"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "当人们不合逻辑时"
+        "answerName": "别人说话或做事不合逻辑"
       }
     ],
-    "questionName": "你倾向比较能够察觉到："
+    "questionName": "你更容易察觉到哪种情况？"
   },
   {
     "questionDescription": "",
@@ -813,7 +813,7 @@
         "answerName": "后者"
       }
     ],
-    "questionName": "在大部分时间里，你通常是一个人独处，还是和别人在一起?"
+    "questionName": "大部分时间里，你通常是独处，还是和别人在一起？"
   },
   {
     "questionDescription": "",
@@ -827,10 +827,10 @@
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "也会早早起床，保持一日三餐的规律性"
+        "answerName": "照样早早起床，按时吃一日三餐"
       }
     ],
-    "questionName": "周末或者假期，你一般:"
+    "questionName": "周末或假期，你一般怎么过？"
   },
   {
     "questionDescription": "",
@@ -864,7 +864,7 @@
         "answerName": "特立独行的人"
       }
     ],
-    "questionName": "你比较钦羡"
+    "questionName": "你更羡慕哪类人？"
   },
   {
     "questionDescription": "",
@@ -873,12 +873,12 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "二辩或三辩(根据对方观点做出敏捷反应)"
+        "answerName": "二辩或三辩（针对对方的观点迅速作出回应）"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "一辩，为己方树立一个论点进行陈词"
+        "answerName": "一辩（阐明己方立场并陈述主要论点）"
       }
     ],
     "questionName": "参加辩论比赛时，你更愿意当："
@@ -898,7 +898,7 @@
         "answerName": "全面了解并掌控当下"
       }
     ],
-    "questionName": "哪种描述更符合你："
+    "questionName": "下面哪种做法更符合你？"
   },
   {
     "questionDescription": "",
@@ -907,15 +907,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "主动介绍他们互相认识"
+        "answerName": "主动介绍两人认识"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "不会，我一般都是被动引见，很少主动引见别人认识"
+        "answerName": "我一般等别人先开口，很少主动介绍别人认识"
       }
     ],
-    "questionName": "你正在和朋友逛街，这时迎面遇到你的另一个朋友，你会："
+    "questionName": "你正和一个朋友逛街，碰巧迎面遇到另一个朋友。你会怎么做？"
   },
   {
     "questionDescription": "",
@@ -929,10 +929,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "偶尔会采取圆滑策略，比如“善意的谎言"
+        "answerName": "偶尔也会委婉处理，比如说个“善意的谎言”"
       }
     ],
-    "questionName": "你习惯以一贯的诚实面对所有情况"
+    "questionName": "无论在什么情况下，你都会坦诚相待吗？"
   },
   {
     "questionDescription": "",
@@ -941,12 +941,12 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "带来实际效用的、改善生活质量的物质财富"
+        "answerName": "能派上用场、改善生活质量的物质财富"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "学识、修养、人生境界等精神世界的财富"
+        "answerName": "学识、修养、人生境界等精神财富"
       }
     ],
     "questionName": "如果只能二选一，你更愿意选择"
@@ -958,12 +958,12 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "一个不注意小事情的人，永远不会成功大事业"
+        "answerName": "不留心小事的人，永远成不了大事"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "要在人世间取得成功必须大智若愚"
+        "answerName": "要想在世上有所成就，就得大智若愚"
       }
     ],
     "questionName": "你更欣赏哪句格言"
@@ -975,12 +975,12 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "大部分时间我都活在此时此刻，不总回忆过去或考虑很远的未来"
+        "answerName": "大部分时候我都活在当下，不常回想过去，也不常考虑遥远的未来"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "大部分时间我都在思考诸如“人生意义是什么“等一些本质性的问题"
+        "answerName": "大部分时候我都在想“人生的意义是什么”这类根本性的问题"
       }
     ],
     "questionName": "哪种更像你"
@@ -1000,7 +1000,7 @@
         "answerName": "令人感动的"
       }
     ],
-    "questionName": "哪一个词更合你心意?"
+    "questionName": "下面哪个说法更合你心意？"
   },
   {
     "questionDescription": "",
@@ -1009,7 +1009,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "常常有新的想法的人"
+        "answerName": "常有新点子的人"
       },
       {
         "answerCode": "B",
@@ -1031,7 +1031,7 @@
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "坚决的，不轻易心软的人"
+        "answerName": "做事坚决、不轻易心软的人"
       }
     ],
     "questionName": "你更喜欢被认为是一个："
@@ -1043,7 +1043,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "首先尝试它的人之一"
+        "answerName": "最早尝试的人之一"
       },
       {
         "answerCode": "B",
@@ -1068,7 +1068,7 @@
         "answerName": "后者"
       }
     ],
-    "questionName": "你倾向重视情感多于逻辑，还是重视逻辑多于情感?"
+    "questionName": "你更看重情感，还是更看重逻辑？"
   },
   {
     "questionDescription": "",
@@ -1077,15 +1077,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "智慧上的相容性:沟通重要的想法;客观地讨论和辩论事情"
+        "answerName": "思想上合得来：能交流重要的想法，也能客观地讨论和辩论"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "情感上的相容性"
+        "answerName": "情感上合得来"
       }
     ],
-    "questionName": "当与朋友交往时，你倾向于看重："
+    "questionName": "和朋友相处时，你更看重什么？"
   },
   {
     "questionDescription": "",
@@ -1094,7 +1094,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "天性淳良，但常常前后不一的人"
+        "answerName": "本性善良，但常常前后不一致的人"
       },
       {
         "answerCode": "B",
@@ -1111,15 +1111,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "别出心裁"
+        "answerName": "想些与众不同的办法"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "根据惯例"
+        "answerName": "按惯例做事"
       }
     ],
-    "questionName": "在你的生活方式中，你比较喜欢"
+    "questionName": "在生活中，你更喜欢怎么做？"
   },
   {
     "questionDescription": "",
@@ -1128,15 +1128,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "灵活的"
+        "answerName": "灵活安排"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "按部就班的"
+        "answerName": "按部就班"
       }
     ],
-    "questionName": "无论是居家还是工作，你都希望是"
+    "questionName": "无论在家还是在工作中，你更希望怎么安排事情？"
   },
   {
     "questionDescription": "",
@@ -1145,15 +1145,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "察察为明(形容追求极致，细枝未节也不放过)"
+        "answerName": "察察为明（连细枝末节也要辨察清楚）"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "察今知古(事物总是循着时间的先后演变。观察现在可以推知它的本来面目)"
+        "answerName": "察今知古（通过观察现在的情况，推知事物从前的样子）"
       }
     ],
-    "questionName": "你更欣赏的成语"
+    "questionName": "你更欣赏哪个成语所体现的思路？"
   },
   {
     "questionDescription": "",
@@ -1167,10 +1167,10 @@
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "(苹果)乔布斯"
+        "answerName": "史蒂夫·乔布斯（苹果公司）"
       }
     ],
-    "questionName": "选择你较喜欢人"
+    "questionName": "下面两个人，你更喜欢谁？"
   },
   {
     "questionDescription": "",
@@ -1201,7 +1201,7 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "踏实、脚踏实地走好每一步"
+        "answerName": "踏实地走好每一步"
       }
     ],
     "questionName": "你认为更重要的是"
@@ -1221,7 +1221,7 @@
         "answerName": "后者"
       }
     ],
-    "questionName": "与很多人一起会令你活力倍增，还是常常令你心力交瘁?"
+    "questionName": "和很多人在一起时，你会活力倍增，还是常常感到心力交瘁？"
   },
   {
     "questionDescription": "",
@@ -1230,15 +1230,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "会把手机调成静音，专心完成手头的工作，如果被电话打断，我会觉得不舒服"
+        "answerName": "我会把手机调成静音，专心做手头的事，不喜欢被电话打断"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "我会时不时看看微信，看看知乎，适当调节一下自己，不想太紧绷"
+        "answerName": "我会时不时看看微信或知乎，放松一下，不想让自己太紧绷"
       }
     ],
-    "questionName": "在工作时，你"
+    "questionName": "工作时，哪种做法更像你？"
   },
   {
     "questionDescription": "",
@@ -1247,15 +1247,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "我常常会有一些新的点子冒出来，对一些事情的解决总觉得有更好的办法"
+        "answerName": "我经常冒出新点子，总觉得遇到的事情还有更好的解决办法"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "关注实实在在的人和物"
+        "answerName": "我更关注眼前具体的人和事"
       }
     ],
-    "questionName": "你会："
+    "questionName": "平时你更倾向于哪一种？"
   },
   {
     "questionDescription": "",
@@ -1264,12 +1264,12 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "锐利简洁，口头禅“我认为”"
+        "answerName": "说话犀利简洁，常说“我认为……”"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "感性，“我希望”"
+        "answerName": "说话偏感性，常说“我希望……”"
       }
     ],
     "questionName": "哪种说话方式更像你："
@@ -1289,7 +1289,7 @@
         "answerName": "反应超快，智力超群的人"
       }
     ],
-    "questionName": "你更喜欢:"
+    "questionName": "你更喜欢："
   },
   {
     "questionDescription": "",
@@ -1303,10 +1303,10 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "顺其自然，不温不火，相对被动"
+        "answerName": "顺其自然，不太热络，也比较被动"
       }
     ],
-    "questionName": "在人际交往时，你："
+    "questionName": "和别人相处时，你通常是怎样的？"
   },
   {
     "questionDescription": "",
@@ -1315,15 +1315,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "不是的"
+        "answerName": "否"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "是的"
+        "answerName": "是"
       }
     ],
-    "questionName": "你需要有挑战的，高技术含量的工作"
+    "questionName": "你是否需要一份有挑战性、技术含量高的工作？"
   },
   {
     "questionDescription": "",
@@ -1332,15 +1332,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "好胜而理性的"
+        "answerName": "好胜而理性的人"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "和蔼的"
+        "answerName": "和蔼的人"
       }
     ],
-    "questionName": "在同事眼中你是一个怎样的人?"
+    "questionName": "在同事眼中，你是怎样的人？"
   },
   {
     "questionDescription": "",
@@ -1349,12 +1349,12 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "崇尚现实主义与常识"
+        "answerName": "重视现实和常识"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "崇尚想象力和新事物"
+        "answerName": "重视想象力和新鲜事物"
       }
     ],
     "questionName": "通常情况下，你"
@@ -1383,15 +1383,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "前者"
+        "answerName": "很快就能跟别人熟络起来"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "后者"
+        "answerName": "比较安静、矜持"
       }
     ],
-    "questionName": "你通常与人容易混熟还是比较沉静和矜持?"
+    "questionName": "和别人相处时，哪种情况更像你？"
   },
   {
     "questionDescription": "",
@@ -1405,7 +1405,7 @@
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "凡事追求个性，完全凭自己的兴趣，没有同定的程式"
+        "answerName": "凡事追求个性，完全凭自己的兴趣行事，没有固定的套路"
       }
     ],
     "questionName": "哪种更符合你"
@@ -1417,15 +1417,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "让我感到一些负面的压力"
+        "answerName": "会有些压力，让我不太舒服"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "这种压力会让我做得更好"
+        "answerName": "这份压力会让我做得更好"
       }
     ],
-    "questionName": "看进度表做事会："
+    "questionName": "按进度表做事会给你带来什么影响？"
   },
   {
     "questionDescription": "",
@@ -1434,12 +1434,12 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "根据我的经验"
+        "answerName": "“根据我的经验……”"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "据我推理......"
+        "answerName": "“根据我的推理……”"
       }
     ],
     "questionName": "在和别人合作做事的时候，你最怕别人说"
@@ -1456,10 +1456,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "务实的，脚踏实地的人"
+        "answerName": "务实、脚踏实地的人"
       }
     ],
-    "questionName": "你更愿意自己是一个："
+    "questionName": "你更希望自己成为怎样的人？"
   },
   {
     "questionDescription": "",
@@ -1473,7 +1473,7 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "应付现实情况"
+        "answerName": "应对眼前的情况"
       }
     ],
     "questionName": "你更容易"
@@ -1502,15 +1502,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "假设"
+        "answerName": "“假设……”"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "经验表明"
+        "answerName": "“经验表明……”"
       }
     ],
-    "questionName": "你更常用的口头语:"
+    "questionName": "你更常用哪句口头语？"
   },
   {
     "questionDescription": "",
@@ -1524,7 +1524,7 @@
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "常会忘记它们，但是在重要的事情上从不含糊"
+        "answerName": "常忘记这些小事，但在重要的事情上从不含糊"
       }
     ],
     "questionName": "在日常生活中，对一些要做的小事，你通常"
@@ -1578,7 +1578,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你是那种有无限热情，热忱对待生命的人"
+    "questionName": "你对生活充满了无尽的热情"
   },
   {
     "questionDescription": "",
@@ -1595,7 +1595,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "在某些心境下，你常常因为困惑陷入空想而将工作搁置下来"
+    "questionName": "在某些心境下，你常常因为困惑而陷入空想，把工作搁在一边"
   },
   {
     "questionDescription": "",
@@ -1646,7 +1646,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你习惯凡事刨根问底，持怀疑态度"
+    "questionName": "你习惯对凡事持怀疑态度，非要刨根问底"
   },
   {
     "questionDescription": "",
@@ -1680,7 +1680,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你常常怀疑那些出乎意料的，对你过于友善的人的诚实动机"
+    "questionName": "如果有人出乎意料地对你过分友善，你往往会怀疑对方是不是真心的"
   },
   {
     "questionDescription": "",
@@ -1697,7 +1697,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "相对解决问题的结果，你更注重解决的过程和方法"
+    "questionName": "比起最后的结果，你更在意解决问题的过程和方法"
   },
   {
     "questionDescription": "",
@@ -1714,7 +1714,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你喜欢对趋势进行预测："
+    "questionName": "你喜欢预测趋势"
   },
   {
     "questionDescription": "",
@@ -1731,7 +1731,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "当你考虑一件事情时，你很少想到事情可能的发展，而是更多关注现在的情况"
+    "questionName": "考虑一件事时，你很少去想它接下来可能怎么发展，而是更关注眼下的情况"
   },
   {
     "questionDescription": "",
@@ -1816,7 +1816,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "只有在人多的时候才会感觉很舒服"
+    "questionName": "你只有在人多的时候才会觉得很自在"
   },
   {
     "questionDescription": "",
@@ -1833,7 +1833,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "宁静对你而言很重要，喧器的环境不适合你"
+    "questionName": "安静对你很重要，喧闹的环境不适合你"
   },
   {
     "questionDescription": "",
@@ -1850,7 +1850,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "喜欢谈论局势与形势等宏观话题"
+    "questionName": "你喜欢谈论大局、形势走向这类宏观话题"
   },
   {
     "questionDescription": "",
@@ -1867,7 +1867,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "内心觉得自己比常人聪明,不把一般人放眼里"
+    "questionName": "你心里觉得自己比一般人聪明，不把他们放在眼里"
   },
   {
     "questionDescription": "",
@@ -1884,7 +1884,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你认为凡是无法用理智来解决的问题，有时就不得不靠权力处理"
+    "questionName": "你认为，无法用理性解决的问题，有时不得不借助权力来处理"
   },
   {
     "questionDescription": "",
@@ -1901,7 +1901,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "大部分时候，你都能做到理智不被情感支配"
+    "questionName": "大多数时候，你都能保持理智，不被情绪左右"
   },
   {
     "questionDescription": "",
@@ -1918,7 +1918,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你愿意做一个社会科学家，而不愿意做一个机械工程师"
+    "questionName": "比起机械工程师，你更愿意当社会科学家"
   },
   {
     "questionDescription": "",
@@ -1952,7 +1952,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你容易陷入情绪化不能自拔吗"
+    "questionName": "你很容易陷入强烈的情绪，难以自拔"
   },
   {
     "questionDescription": "",
@@ -1969,7 +1969,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你是一个容易被看懂和了解的人"
+    "questionName": "别人很容易看懂你、了解你"
   },
   {
     "questionDescription": "",
@@ -1986,7 +1986,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "就是在不顺利的情况下你仍能保持精神振奋"
+    "questionName": "即使事情不顺利，你也能保持振作"
   },
   {
     "questionDescription": "",
@@ -2003,7 +2003,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你希望是一个与众不同的人"
+    "questionName": "你希望自己是个与众不同的人"
   },
   {
     "questionDescription": "",
@@ -2020,7 +2020,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你会时不时有一些感伤"
+    "questionName": "你时不时会觉得有些感伤"
   },
   {
     "questionDescription": "",
@@ -2037,7 +2037,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你是一个目的性(结果导向)很强的人"
+    "questionName": "你做事目的性很强，很看重结果"
   },
   {
     "questionDescription": "",
@@ -2054,7 +2054,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "和刚交的朋友聊天时会让人以为你们认识了很久"
+    "questionName": "你和刚认识的朋友聊天时，会让旁人以为你们已经认识很久了"
   },
   {
     "questionDescription": "",
@@ -2088,7 +2088,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "相对推测，你更愿意统计数据资料"
+    "questionName": "比起靠推测，你更愿意依据统计数据作判断"
   },
   {
     "questionDescription": "",
@@ -2105,7 +2105,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "既然”变化总比计划来得快”，所以你并不倾向作计划"
+    "questionName": "你觉得“计划赶不上变化”，所以不太爱做计划"
   },
   {
     "questionDescription": "",
@@ -2122,7 +2122,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你能够在不和谐中专注于工作"
+    "questionName": "即使周围气氛不和睦，你也能专心工作"
   },
   {
     "questionDescription": "",
@@ -2139,7 +2139,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "在很熟悉的朋友眼中你是一个“聒噪”的人"
+    "questionName": "在熟悉你的朋友眼里，你是个话多到有点吵的人"
   },
   {
     "questionDescription": "",
@@ -2156,7 +2156,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "真心觉得“人际交往”费心费力"
+    "questionName": "你真心觉得和人打交道既费心又费力"
   },
   {
     "questionDescription": "",
@@ -2190,7 +2190,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "相对理论与规律，那些看得见，摸得着的东西让你感觉更实在"
+    "questionName": "比起理论和规律，你觉得看得见、摸得着的东西更实在"
   },
   {
     "questionDescription": "",
@@ -2207,7 +2207,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "常有朋友会好奇你为什么精力那么充沛?"
+    "questionName": "朋友常好奇你为什么精力这么充沛"
   },
   {
     "questionDescription": "",
@@ -2224,7 +2224,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你有某种一眼看出问题的本质的天赋"
+    "questionName": "你有一眼看出问题本质的天赋"
   },
   {
     "questionDescription": "",
@@ -2241,7 +2241,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你常常鼓励失落的朋友，给予他们一种正面的能量"
+    "questionName": "你常常鼓励心情低落的朋友，帮他们振作起来"
   },
   {
     "questionDescription": "",
@@ -2258,7 +2258,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你时常因为生命中遇到的某些复杂情况而迷惑不解"
+    "questionName": "生活中遇到的一些复杂情况，常常让你想不明白"
   },
   {
     "questionDescription": "",
@@ -2275,7 +2275,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "当朋友周末不出门时，你总是设法怂恿他同你一起去外面活动"
+    "questionName": "朋友周末不打算出门时，你总会想办法说动对方跟你一起出去活动"
   },
   {
     "questionDescription": "",
@@ -2360,7 +2360,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你有一种刨根问底的习惯。不懂了就想办法弄懂，否则就一直有一种悬而未决的不适感。"
+    "questionName": "你习惯刨根问底。遇到不懂的事，就会想办法弄明白；弄不明白，心里就一直不踏实。"
   },
   {
     "questionDescription": "",
@@ -2377,7 +2377,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你不会为了你所在的群体利益而牺牲自己的利益"
+    "questionName": "你不会为了自己所在的集体而牺牲个人利益"
   },
   {
     "questionDescription": "",
@@ -2411,7 +2411,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你善于控制你的表情"
+    "questionName": "你善于控制自己的表情"
   },
   {
     "questionDescription": "",
@@ -2428,7 +2428,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "是否觉得大部分人际交往非常费心费力，需要留出时间来休息充电?"
+    "questionName": "你觉得大多数时候和人打交道都很耗费心力，需要留出时间休息、充充电"
   },
   {
     "questionDescription": "",
@@ -2445,7 +2445,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "要是让你一个人在家呆一整天，你会觉得了无生趣"
+    "questionName": "如果要一个人待在家里一整天，你会觉得无聊透顶"
   },
   {
     "questionDescription": "",
@@ -2462,7 +2462,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "相对随性的生活，你更喜欢一种有序的生活"
+    "questionName": "比起随性的生活，你更喜欢井然有序的生活"
   },
   {
     "questionDescription": "",
@@ -2479,7 +2479,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你习惯从身边的环境中获得精力，能吸收旁人的好“气氛”，所以需要很多很多的社交。"
+    "questionName": "周围的气氛和身边人的好心情能给你带来活力，所以你需要大量的社交活动"
   },
   {
     "questionDescription": "",
@@ -2496,7 +2496,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "常有朋友打电话来倾诉烦恼"
+    "questionName": "朋友常打电话来向你倾诉烦恼"
   },
   {
     "questionDescription": "",
@@ -2530,7 +2530,7 @@
         "answerName": "否"
       }
     ],
-    "questionName": "你是常常往返于聚会、舞会或其他社交场合的人："
+    "questionName": "你经常参加聚会、舞会或其他社交活动"
   },
   {
     "questionDescription": "",
@@ -2564,7 +2564,7 @@
         "answerName": "健谈、坦率开放"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2573,15 +2573,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "某些概念性的事物"
+        "answerName": "抽象概念"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "某些现存的具体的事物"
+        "answerName": "实际存在的具体事物"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2590,15 +2590,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "换位思考，感受他人体会"
+        "answerName": "换位思考，体会别人的感受"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "理智和判断力"
+        "answerName": "理性分析，作出判断"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2615,7 +2615,7 @@
         "answerName": "鼓励"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2632,7 +2632,7 @@
         "answerName": "亲切的"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2641,15 +2641,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "我很难专注只做某一件事情"
+        "answerName": "我很难只专注于一件事"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "我可以专注做某件事情，且不希望受到任何干扰"
+        "answerName": "我能专心做一件事，而且不希望受到任何打扰"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2658,15 +2658,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "认识我的人，一般都知道什么对我来说是重要的"
+        "answerName": "认识我的人通常都知道我看重什么"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "除了我感觉亲近的人，我不会对人说出什么对我来说是重要的"
+        "answerName": "我只会告诉亲近的人，我看重什么"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2675,15 +2675,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "爱交际的"
+        "answerName": "喜欢交际"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "保持距离的"
+        "answerName": "和人保持距离"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2700,7 +2700,7 @@
         "answerName": "亲切随和的"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2717,7 +2717,7 @@
         "answerName": "外部世界"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2734,7 +2734,7 @@
         "answerName": "热心"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2748,10 +2748,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "与时俱变"
+        "answerName": "随机应变"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2768,7 +2768,7 @@
         "answerName": "执行"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2785,7 +2785,7 @@
         "answerName": "不拘小节"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2794,7 +2794,7 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "条理的"
+        "answerName": "有条理的"
       },
       {
         "answerCode": "B",
@@ -2802,7 +2802,7 @@
         "answerName": "随意的"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2819,7 +2819,7 @@
         "answerName": "恬静的"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2828,15 +2828,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "富有饱满的热情和亲和力，但偶尔会情绪化"
+        "answerName": "热情又有亲和力，但偶尔会情绪化"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "不常表现明显的热情，也极少情绪化"
+        "answerName": "很少表现得特别热情，也极少情绪化"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2850,10 +2850,10 @@
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "融入都市圈子"
+        "answerName": "融入城市里的人群"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2862,7 +2862,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "提前预知"
+        "answerName": "预见事情的发展"
       },
       {
         "answerCode": "B",
@@ -2870,7 +2870,7 @@
         "answerName": "亲身体验"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2879,15 +2879,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "新鲜而冒进的"
+        "answerName": "新鲜却冒进的"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "永恒而呆板的"
+        "answerName": "一成不变、显得呆板的"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2896,15 +2896,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "我通常边说话，边思考"
+        "answerName": "我通常边说边想"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "我在说话前，通常会思考要说的话"
+        "answerName": "我通常先想好要说什么，再开口"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2913,15 +2913,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "守时但新意不多的"
+        "answerName": "守时，但点子不多"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "常有灵感迸发但没有时间概念的"
+        "answerName": "常常灵感迸发，却没有时间观念"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2938,7 +2938,7 @@
         "answerName": "令人信服的"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2947,15 +2947,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "我会突然尝试做某些事，看看会有什么事情发生"
+        "answerName": "我会心血来潮试试某件事，看看会发生什么"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "我尝试做任何事前，都想事先知道可能有什么事情发生"
+        "answerName": "无论尝试什么，我都想先知道可能会发生什么"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2972,7 +2972,7 @@
         "answerName": "细致入微"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2989,7 +2989,7 @@
         "answerName": "探索、冒险"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -2998,15 +2998,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "习惯追求极致的完美"
+        "answerName": "习惯追求尽善尽美"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "更注重对大方向的把握"
+        "answerName": "更注重把握大方向"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3023,7 +3023,7 @@
         "answerName": "擅长交际的人"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3040,7 +3040,7 @@
         "answerName": "冷静"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3057,7 +3057,7 @@
         "answerName": "概念"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3066,15 +3066,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "温和而重视友情的"
+        "answerName": "温和，而且看重友情"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "坚定而重视大局观的"
+        "answerName": "坚定，而且看重大局"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3091,7 +3091,7 @@
         "answerName": "忠诚"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3100,15 +3100,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "常出席各种应酬并表现很活跃"
+        "answerName": "常参加各种社交活动，而且表现得很活跃"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "我更喜欢沉静而低调的生活状态"
+        "answerName": "更喜欢安静低调的生活"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3125,7 +3125,7 @@
         "answerName": "未知"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3134,15 +3134,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "有部署的"
+        "answerName": "事先安排好的"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "偶然的"
+        "answerName": "偶然发生的"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3151,15 +3151,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "探讨其它新的方案"
+        "answerName": "探讨其他新方案"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "希望能依计行事"
+        "answerName": "希望按原计划行事"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3176,7 +3176,7 @@
         "answerName": "革新"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3193,7 +3193,7 @@
         "answerName": "车水马龙"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3210,7 +3210,7 @@
         "answerName": "以人为本"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3227,7 +3227,7 @@
         "answerName": "看书"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3236,15 +3236,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "照字义的"
+        "answerName": "按字面意思表达"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "用比喻的"
+        "answerName": "用比喻表达"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3261,7 +3261,7 @@
         "answerName": "机动灵活"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3278,7 +3278,7 @@
         "answerName": "聪明"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3292,10 +3292,10 @@
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "习惯一步一个脚印稳步前行"
+        "answerName": "习惯一步一个脚印地前进"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3309,10 +3309,10 @@
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "擅长表达的，愿意沟通的"
+        "answerName": "善于表达，也愿意沟通"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3329,7 +3329,7 @@
         "answerName": "探寻生命的意义与真谛"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3346,7 +3346,7 @@
         "answerName": "抽象"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3355,15 +3355,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "渴望具灵活性、能带来激情的工作"
+        "answerName": "渴望一份灵活、能激发热情的工作"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "渴望循序渐进、有条理的工作"
+        "answerName": "渴望一份有条理、能按步骤推进的工作"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3380,7 +3380,7 @@
         "answerName": "有魅力的"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   },
   {
     "questionDescription": "",
@@ -3397,6 +3397,6 @@
         "answerName": "原则"
       }
     ],
-    "questionName": "请选择更合适描述你的词语"
+    "questionName": "以下哪一项更符合你？"
   }
 ]

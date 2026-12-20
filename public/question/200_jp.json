@@ -6,15 +6,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "目標のある生活"
+        "answerName": "目標のある暮らし"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "無限の可能性に開かれた生活"
+        "answerName": "可能性をいくらでも広げられる暮らし"
       }
     ],
-    "questionName": "どちらを好みますか？"
+    "questionName": "どちらが好きですか？"
   },
   {
     "questionDescription": "",
@@ -23,15 +23,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "なぜこの一本だけがあるのか、遠くから鳥が運んできた種なのか、といったことを考える"
+        "answerName": "なぜこの一本だけなのか、鳥が遠くから種を運んできたのかと考える"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "その珍しい木を詳しく観察したり触れたりし、可能であれば記録として写真を撮る"
+        "answerName": "近くでじっくり観察したり触れてみたりして、できれば記録に写真を撮る"
       }
     ],
-    "questionName": "ピクニックで珍しい木を見つけたとき、あなたならどうしますか？"
+    "questionName": "ピクニックで珍しい木を見つけたら、どうしますか？"
   },
   {
     "questionDescription": "",
@@ -40,15 +40,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "まず論理に従い、次に自分の気持ちに従う"
+        "answerName": "まず筋が通っているかを考え、そのあとで自分の気持ちを考える"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "まず自分の気持ちに従い、次に論理に従う"
+        "answerName": "まず自分の気持ちを考え、そのあとで筋が通っているかを考える"
       }
     ],
-    "questionName": "あなたはどのように決断を下す傾向がありますか？"
+    "questionName": "何かを決めるとき、どちらを先に考えますか？"
   },
   {
     "questionDescription": "",
@@ -57,7 +57,7 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "『ゴースト/ニューヨークの幻』"
+        "answerName": "『ゴースト／ニューヨークの幻』"
       },
       {
         "answerCode": "B",
@@ -65,7 +65,7 @@
         "answerName": "ドキュメンタリー映画『不都合な真実』"
       }
     ],
-    "questionName": "より好みの映画はどちらですか？"
+    "questionName": "どちらの映画が好きですか？"
   },
   {
     "questionDescription": "",
@@ -74,15 +74,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "有効だと証明されている方法を直接適用する"
+        "answerName": "効果が確かめられている方法をそのまま使う"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "何が問題なのか、未解決の難題は何かを分析する"
+        "answerName": "何が問題で、どんな課題がまだ解決していないかを分析する"
       }
     ],
-    "questionName": "あなたは、有効だと証明されている方法を直接適用する習慣がありますか、それとも何が問題なのか、未解決の難題は何かを分析する習慣がありますか？"
+    "questionName": "問題に取り組むとき、どちらのやり方をとることが多いですか？"
   },
   {
     "questionDescription": "",
@@ -91,15 +91,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "退屈に感じ、人生を無駄にしているような気がする"
+        "answerName": "退屈で、人生を無駄にしている気がする"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "その暇な時間を楽しむ"
+        "answerName": "自由な時間を楽しむ"
       }
     ],
-    "questionName": "何もすることがないとき、あなたならどうしますか？"
+    "questionName": "何もすることがないとき、どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -108,15 +108,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "はい、なぜ人々がそれに熱中するのか理解できない"
+        "answerName": "はい、なぜみんなが夢中になるのか分からない"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "いいえ、賑やかなのが好きだ"
+        "answerName": "いいえ、にぎやかな集まりが好きだ"
       }
     ],
-    "questionName": "パーティーやその他の社交活動が不必要だと感じることがよくありますか？"
+    "questionName": "パーティーなど、人が集まる催しは必要ないと感じることがよくありますか？"
   },
   {
     "questionDescription": "",
@@ -125,15 +125,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "とても心地よく感じる"
+        "answerName": "褒められるととてもうれしい"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "反対意見を聞く方が自分にとって有益なので好きだ"
+        "answerName": "反対意見を聞く方が自分のためになるので、そちらが好きだ"
       }
     ],
-    "questionName": "褒められることについて："
+    "questionName": "褒められることについて、どう思いますか？"
   },
   {
     "questionDescription": "",
@@ -147,7 +147,7 @@
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "競争があり挑戦的な雰囲気"
+        "answerName": "競争があり、挑戦しがいのある雰囲気"
       }
     ],
     "questionName": "どのような雰囲気の中で働くのが好きですか？"
@@ -159,15 +159,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "創造的な問題"
+        "answerName": "工夫や発想力が求められる課題"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "日常的な問題"
+        "answerName": "日常の身近な課題"
       }
     ],
-    "questionName": "どちらに向き合いたいですか？"
+    "questionName": "どちらの課題に取り組みたいですか？"
   },
   {
     "questionDescription": "",
@@ -176,12 +176,12 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "その時になったら考える"
+        "answerName": "そのときになったら考える"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "準備をしなければならない"
+        "answerName": "準備しておかないと"
       }
     ],
     "questionName": "あなたの口癖に近いのはどちらですか？"
@@ -193,15 +193,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "抽象的で概括的な視点"
+        "answerName": "抽象的で、全体を見渡す視点"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "具体的で真実味のある記述"
+        "answerName": "具体的で、現実に即した説明"
       }
     ],
-    "questionName": "相対的に見て、どちらを好みますか？"
+    "questionName": "どちらが好きですか？"
   },
   {
     "questionDescription": "",
@@ -210,7 +210,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "知的で反応が速い人"
+        "answerName": "知的で機転が利く人"
       },
       {
         "answerCode": "B",
@@ -218,7 +218,7 @@
         "answerName": "落ち着いていて地に足がついた人"
       }
     ],
-    "questionName": "あなたにとってより魅力的な人はどちらですか？"
+    "questionName": "どちらのような人により魅力を感じますか？"
   },
   {
     "questionDescription": "",
@@ -227,15 +227,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "自然に隣の人と話し始める"
+        "answerName": "自然に隣の人に話しかける"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "話さないのは気まずいが、何を話せばいいかわからない"
+        "answerName": "黙っていると気まずいが、何を話せばいいか分からない"
       }
     ],
-    "questionName": "宴会の席で、あなたならどうしますか？"
+    "questionName": "宴会の席では、どうしますか？"
   },
   {
     "questionDescription": "",
@@ -244,7 +244,7 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "イオ・ミン・ペイ（建築家）"
+        "answerName": "I・M・ペイ（建築家）"
       },
       {
         "answerCode": "B",
@@ -252,7 +252,7 @@
         "answerName": "エジソン"
       }
     ],
-    "questionName": "相対的により好きな人を選んでください"
+    "questionName": "どちらの人物が好きですか？"
   },
   {
     "questionDescription": "",
@@ -261,15 +261,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "情熱にあふれ、多くのアイデアを持ち、霊感に満ちている"
+        "answerName": "情熱があり、アイデアやひらめきが豊富だ"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "細やかで完璧かつ正確、そして信頼できる"
+        "answerName": "仕事が細やかで正確で、完璧に仕上げるので頼りになる"
       }
     ],
-    "questionName": "仕事において、あなたはどちらの面をより多く見せますか？"
+    "questionName": "仕事では、どちらの面がよく出ますか？"
   },
   {
     "questionDescription": "",
@@ -283,7 +283,7 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "常識的な結果"
+        "answerName": "常識にかなった具体的な結果"
       }
     ],
     "questionName": "どちらをより重視しますか？"
@@ -295,15 +295,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "伝統的なものに対しては、悪い部分を捨て、良い部分を取り入れる原則に従う"
+        "answerName": "伝統の良いところを取り入れ、良くないところは手放す"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "潜在意識の中で伝統的な考え方に縛られていることを認めざるを得ないが、それによって恩恵も受けている"
+        "answerName": "知らず知らずのうちに伝統的な考え方に縛られているとは思うが、そのおかげで得るものもある"
       }
     ],
-    "questionName": "どちらの状況があなたにより当てはまりますか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -312,15 +312,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "（これは）何か"
+        "answerName": "そもそも何なのか"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "なぜ（こうなるのか）"
+        "answerName": "なぜそうなるのか"
       }
     ],
-    "questionName": "どちらにより多くの注意を向ける習慣がありますか？"
+    "questionName": "物事について、どちらがより気になりますか？"
   },
   {
     "questionDescription": "",
@@ -329,15 +329,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "気分が良い。スケジュールが詰まっている方が充実感がある。"
+        "answerName": "気分がいい。予定が詰まっている方が充実していると感じる。"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "気分が悪い。束縛されているように感じる。"
+        "answerName": "気分がよくない。縛られているように感じる。"
       }
     ],
-    "questionName": "もし生活がタイムスケジュールでいっぱいだったら、あなたならどうしますか？"
+    "questionName": "毎日の予定がぎっしり詰まっていたら、どう感じますか？"
   },
   {
     "questionDescription": "",
@@ -351,10 +351,10 @@
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "いいえ、将来を見据える方が好きだ"
+        "answerName": "いいえ、将来に目を向ける方が好きだ"
       }
     ],
-    "questionName": "現在を把握している人だけが賢明な人だと思いますか？"
+    "questionName": "今を大切にできる人こそ、賢いと思いますか？"
   },
   {
     "questionDescription": "",
@@ -363,15 +363,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "独創的で新鮮な表現方法"
+        "answerName": "独創的で新鮮な言い回し"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "著者が自分の意図を明確に説明していること"
+        "answerName": "著者の意図がはっきり伝わる書き方"
       }
     ],
-    "questionName": "娯楽のための読書をするとき、どちらを好みますか？"
+    "questionName": "趣味で本を読むとき、どちらが好きですか？"
   },
   {
     "questionDescription": "",
@@ -385,10 +385,10 @@
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "どこへ行くか、いつ戻るか、何を持っていくかなどを考えてから出発する"
+        "answerName": "行き先や帰る時間、持ち物などを考えてから出かける"
       }
     ],
-    "questionName": "散歩に出かけたいとき、通常どうしますか？"
+    "questionName": "散歩に行きたくなったら、普段はどうしますか？"
   },
   {
     "questionDescription": "",
@@ -397,15 +397,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "雰囲気を盛り上げるのが得意な人"
+        "answerName": "場を盛り上げるのが得意な人"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "あまり話さず、むしろ「観察者」として参加する人"
+        "answerName": "あまり話さず、周りを見ていることが多い人"
       }
     ],
-    "questionName": "大勢の人の中で、あなたはどのような人ですか？"
+    "questionName": "大勢で集まっているとき、どちらのタイプですか？"
   },
   {
     "questionDescription": "",
@@ -414,12 +414,12 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "即興でこなすこと"
+        "answerName": "その場で工夫してこなすこと"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "規則に従って行うこと"
+        "answerName": "決まりに沿って進めること"
       }
     ],
     "questionName": "どちらが得意ですか？"
@@ -431,7 +431,7 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "気に入っている"
+        "answerName": "いいと思う"
       },
       {
         "answerCode": "B",
@@ -439,7 +439,7 @@
         "answerName": "気が進まない"
       }
     ],
-    "questionName": "「週末にやるべきことをリストアップする」という考えは、あなたに合っていますか、それとも気が進みませんか？"
+    "questionName": "週末にやることをリストにするのは、どう思いますか？"
   },
   {
     "questionDescription": "",
@@ -470,10 +470,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "現実を重視し伝統的で保守的な人"
+        "answerName": "現実を重視し、昔ながらの考え方を大切にする保守的な人"
       }
     ],
-    "questionName": "あなたとうまく付き合える人は、通常どのような人ですか？"
+    "questionName": "どんな人と気が合うことが多いですか？"
   },
   {
     "questionDescription": "",
@@ -482,15 +482,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "その時になって慌てて始めることが多い"
+        "answerName": "ぎりぎりになって、慌てて取りかかることが多い"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "基本的にタスクを完了させている。早めに始める習慣がある"
+        "answerName": "早めに取りかかる習慣があるので、だいたい終わっている"
       }
     ],
-    "questionName": "締め切りが近づいているとき、あなたはどうですか？"
+    "questionName": "締め切りが近づいたとき、どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -499,15 +499,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "タカ派（交渉時に明確で強力な態度をとることを主張する）"
+        "answerName": "タカ派（交渉では立場を明確にし、強気で臨むべきだと考える）"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "ハト派（交渉時に柔軟で穏やかな態度をとることを主張する）"
+        "answerName": "ハト派（交渉では柔軟に、穏やかな態度で臨むべきだと考える）"
       }
     ],
-    "questionName": "タカ派とハト派のどちらかを選ぶなら、どちらに傾倒しますか？"
+    "questionName": "タカ派とハト派のどちらに近いですか？"
   },
   {
     "questionDescription": "",
@@ -516,15 +516,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "とても不快に感じる"
+        "answerName": "とても嫌な気分になる"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "何とも思わない。もともとイベントに参加するのは好きではない"
+        "answerName": "気にしない。もともとイベントに参加するのは好きではない"
       }
     ],
-    "questionName": "あるイベントに自分が招待されていなかったことを後で知ったとき、どう感じますか？"
+    "questionName": "あるイベントに自分が招かれていなかったとあとで知ったら、どう感じますか？"
   },
   {
     "questionDescription": "",
@@ -533,15 +533,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "思考が鋭く、非常に賢い人"
+        "answerName": "物事の見方が鋭く、とても頭のいい人"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "実務的で、豊かな常識を持つ人"
+        "answerName": "現実的で、常識をよくわきまえた人"
       }
     ],
-    "questionName": "どのような人がよりあなたを惹きつけますか？"
+    "questionName": "どちらのような人により魅力を感じますか？"
   },
   {
     "questionDescription": "",
@@ -555,10 +555,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "自分の直接の観察と既存の経験"
+        "answerName": "自分の目で確かめたことや、これまでの経験"
       }
     ],
-    "questionName": "どちらを信じる傾向がありますか？"
+    "questionName": "どちらを頼りにすることが多いですか？"
   },
   {
     "questionDescription": "",
@@ -567,15 +567,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "法律や制度に照らして判断する"
+        "answerName": "法律や規則に照らして判断すること"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "人々の感情や意見を考慮する"
+        "answerName": "その場に関わる人の気持ちや意見を考えること"
       }
     ],
-    "questionName": "決断を下す際、どちらをより多く考慮しますか？"
+    "questionName": "何かを決めるとき、どちらを重視しますか？"
   },
   {
     "questionDescription": "",
@@ -584,15 +584,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "分析派 - 問題が起こる前に、すべての可能性を考えておくべきだ"
+        "answerName": "分析派。問題が起こる前に、あり得ることをすべて考えておくべきだ"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "楽天派 - 毎日の生活を楽しく過ごすことが最も重要だ"
+        "answerName": "楽天派。毎日を楽しく過ごすのが何より大切だ"
       }
     ],
-    "questionName": "人生に対して、あなたはどちらに近いですか？"
+    "questionName": "生き方について、どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -601,15 +601,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "思考を巡らせ、自由奔放な連想をする"
+        "answerName": "思いつくままに考えを巡らせる"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "物事を詳しく観察するのが好きだ"
+        "answerName": "物事を細かく観察する"
       }
     ],
-    "questionName": "暇なとき、あなたならどうしますか？"
+    "questionName": "時間があるとき、どちらをすることが多いですか？"
   },
   {
     "questionDescription": "",
@@ -618,15 +618,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "一般的に受け入れられている方法で行う"
+        "answerName": "一般的に受け入れられているやり方でする"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "独自の方法で行う"
+        "answerName": "自分なりのやり方でする"
       }
     ],
-    "questionName": "多くの人が行っていることをするとき、どちらを好みますか？"
+    "questionName": "多くの人がやっていることに取り組むとき、どちらのやり方が好きですか？"
   },
   {
     "questionDescription": "",
@@ -635,15 +635,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "寝る前に明日の予定を考えておくと、安心して眠れる"
+        "answerName": "安心して眠れる"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "寝る前に明日やるべきことを考えると、プレッシャーを感じてよく眠れない"
+        "answerName": "プレッシャーを感じてよく眠れない"
       }
     ],
-    "questionName": "どちらの傾向がありますか？"
+    "questionName": "寝る前に翌日の予定を考えると、どうなりますか？"
   },
   {
     "questionDescription": "",
@@ -657,10 +657,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "非常に腹が立つ"
+        "answerName": "とても腹が立つ"
       }
     ],
-    "questionName": "人から「変わっている」「普通ではない」と批判されたとき、あなたはどうですか？"
+    "questionName": "「変わっている」「普通ではない」と批判されたら、どう感じますか？"
   },
   {
     "questionDescription": "",
@@ -677,7 +677,7 @@
         "answerName": "ちょっとした発明"
       }
     ],
-    "questionName": "より好みの趣味を選んでください"
+    "questionName": "どちらの趣味が好きですか？"
   },
   {
     "questionDescription": "",
@@ -686,15 +686,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "豊かで躍動的、制度や束縛を嫌い、素早い反応を好む"
+        "answerName": "発想が活発で、規則や束縛を好まず、何かあったときの反応が速い"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "落ち着いていて、仕事が着実で、周囲の人と協調できる"
+        "answerName": "落ち着いて着実に仕事を進め、周りの人と協力できる"
       }
     ],
-    "questionName": "自分の基本的な特徴は何だと思いますか？"
+    "questionName": "性格について、どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -703,15 +703,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "自由で気ままなとき"
+        "answerName": "縛られず、自由に仕事ができるとき"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "作業指示書に従っているとき"
+        "answerName": "決められた手順に沿って仕事をするとき"
       }
     ],
-    "questionName": "どのような状況で仕事の状態がより良くなりますか？"
+    "questionName": "どちらのときに、より力を発揮できますか？"
   },
   {
     "questionDescription": "",
@@ -720,15 +720,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "抽象的すぎて、必要な後続行動において非現実的になる可能性がある"
+        "answerName": "考えが抽象的になりすぎて、いざ行動に移そうとすると現実的でないことがある"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "慎重すぎて、視野が狭くなる可能性がある"
+        "answerName": "慎重になりすぎて、全体が見えなくなることがある"
       }
     ],
-    "questionName": "どちらがあなたにより当てはまりますか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -737,12 +737,12 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "一つのことから他を推測し、応用すること"
+        "answerName": "一つのことから他のことを推し量り、応用する力"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "細部まで見抜くこと"
+        "answerName": "細かいところまで見抜く力"
       }
     ],
     "questionName": "どちらの能力をより重視しますか？"
@@ -759,10 +759,10 @@
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "インスピレーションと推論"
+        "answerName": "ひらめきや推論"
       }
     ],
-    "questionName": "相対的に見て、どちらをより信じますか？"
+    "questionName": "どちらの方を信頼しますか？"
   },
   {
     "questionDescription": "",
@@ -771,7 +771,7 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "実務的な人"
+        "answerName": "実際に役立つことを重視する人"
       },
       {
         "answerCode": "B",
@@ -779,7 +779,7 @@
         "answerName": "知的な人"
       }
     ],
-    "questionName": "どのように見られたいですか？"
+    "questionName": "周りから、どのような人だと思われたいですか？"
   },
   {
     "questionDescription": "",
@@ -788,15 +788,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "人々が感情的なサポートを必要としているとき"
+        "answerName": "相手が心の支えを必要としていること"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "人々が非論理的であるとき"
+        "answerName": "相手の言動に筋が通っていないこと"
       }
     ],
-    "questionName": "どちらをより察知しやすい傾向がありますか？"
+    "questionName": "どちらに気づきやすいですか？"
   },
   {
     "questionDescription": "",
@@ -813,7 +813,7 @@
         "answerName": "誰かと一緒に過ごす"
       }
     ],
-    "questionName": "ほとんどの時間、通常はどちらですか？"
+    "questionName": "普段はどちらの過ごし方が多いですか？"
   },
   {
     "questionDescription": "",
@@ -822,15 +822,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "昼まで寝て、一日に二食しか食べないことが多い"
+        "answerName": "昼まで寝て、一日二食で済ませることが多い"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "早起きして、一日三食の規則正しさを保つ"
+        "answerName": "早起きして一日三食をとり、規則正しく過ごす"
       }
     ],
-    "questionName": "週末や休暇中、通常どう過ごしますか？"
+    "questionName": "週末や休暇は、普段どう過ごしますか？"
   },
   {
     "questionDescription": "",
@@ -839,7 +839,7 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "実際的な人"
+        "answerName": "実際に役立つことを重視する人"
       },
       {
         "answerCode": "B",
@@ -847,7 +847,7 @@
         "answerName": "才能あふれる人"
       }
     ],
-    "questionName": "どのように思われたいですか？"
+    "questionName": "周りから、どのような人だと思われたいですか？"
   },
   {
     "questionDescription": "",
@@ -861,10 +861,10 @@
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "独自路線を行く人"
+        "answerName": "自分の道を行く人"
       }
     ],
-    "questionName": "どちらをより羨ましく思いますか？"
+    "questionName": "どちらのような人をよりうらやましいと思いますか？"
   },
   {
     "questionDescription": "",
@@ -873,15 +873,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "第二または第三弁士（相手の意見に対して素早く反応する）"
+        "answerName": "第2または第3スピーカー（相手側の主張にすぐに応じる）"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "第一弁士（自方の論点を立てて陳述する）"
+        "answerName": "第1スピーカー（自分たちの主張を組み立てて発表する）"
       }
     ],
-    "questionName": "討論大会に参加するとき、どちらの役割をやりたいですか？"
+    "questionName": "ディベート大会に出るなら、どちらの役割を担当したいですか？"
   },
   {
     "questionDescription": "",
@@ -895,10 +895,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "現状を全面的に理解しコントロールする"
+        "answerName": "今の状況をよく把握し、思いどおりに進める"
       }
     ],
-    "questionName": "どちらの記述があなたにより当てはまりますか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -912,10 +912,10 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "いいえ、通常は受動的に紹介されるだけで、自分から進んで紹介することはめったにない"
+        "answerName": "たいていは紹介してもらうのを待つ方で、自分から人を紹介することはめったにない"
       }
     ],
-    "questionName": "友人と街を歩いているとき、向こうから別の友人がやってきました。あなたならどうしますか？"
+    "questionName": "友人と街を歩いているとき、別の友人が向こうから来たら、どうしますか？"
   },
   {
     "questionDescription": "",
@@ -929,10 +929,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "たまに「優しい嘘」のような、世渡り上手な戦略をとることがある"
+        "answerName": "ときには、場を丸く収めるために悪意のないうそをつくこともある"
       }
     ],
-    "questionName": "あらゆる状況に対して、常に誠実に向き合う習慣がありますか？"
+    "questionName": "どんな場面でも、いつも正直に対応しますか？"
   },
   {
     "questionDescription": "",
@@ -941,15 +941,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "実際の効用をもたらし、生活の質を向上させる物質的な富"
+        "answerName": "暮らしに役立ち、生活の質を高める物質的な豊かさ"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "学識、教養、人生の境地などの精神世界の富"
+        "answerName": "知識や教養、人生を深く味わう境地といった精神的な豊かさ"
       }
     ],
-    "questionName": "もし二者択一なら、どちらを選びたいですか？"
+    "questionName": "どちらか一つを選ぶなら、どちらがいいですか？"
   },
   {
     "questionDescription": "",
@@ -958,15 +958,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "小さなことに注意を払わない人は、決して大きな事業を成し遂げることはできない"
+        "answerName": "小さなことをおろそかにする人は、大きなことを成し遂げられない"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "世の中で成功するためには、大いなる知恵を持ちながら愚かさを装う必要がある"
+        "answerName": "世の中でうまくやるには、知恵があってもそれをひけらかさず、愚かに見せる方がいい"
       }
     ],
-    "questionName": "どちらの格言をより好みますか？"
+    "questionName": "どちらの格言が好きですか？"
   },
   {
     "questionDescription": "",
@@ -975,15 +975,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "ほとんどの時間、私は「今この瞬間」を生きており、過去を振り返ったり遠い未来を考えたりすることはあまりない"
+        "answerName": "たいていは目の前のことを大切にして過ごし、過去を振り返ったり遠い将来を考えたりすることはめったにない"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "ほとんどの時間、私は「人生の意味とは何か」といった本質的な問題を考えている"
+        "answerName": "普段から、人生の意味とは何かといった根本的な問いをよく考える"
       }
     ],
-    "questionName": "どちらがあなたに近いですか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -992,12 +992,12 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "納得させるもの"
+        "answerName": "説得力のある言葉"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "感動させるもの"
+        "answerName": "心を動かす言葉"
       }
     ],
     "questionName": "どちらの言葉がより心に響きますか？"
@@ -1009,7 +1009,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "常に新しいアイデアを持っている人"
+        "answerName": "次々と新しいアイデアを思いつく人"
       },
       {
         "answerCode": "B",
@@ -1017,7 +1017,7 @@
         "answerName": "地に足がついた人"
       }
     ],
-    "questionName": "どのような友人をより好みますか？"
+    "questionName": "どんな人と友達になりたいですか？"
   },
   {
     "questionDescription": "",
@@ -1034,7 +1034,7 @@
         "answerName": "毅然としていて、簡単には妥協しない人"
       }
     ],
-    "questionName": "どのように見られたいですか？"
+    "questionName": "周りから、どのような人だと思われたいですか？"
   },
   {
     "questionDescription": "",
@@ -1043,7 +1043,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "最初にそれを試す人の一人"
+        "answerName": "いち早く試してみる"
       },
       {
         "answerCode": "B",
@@ -1051,7 +1051,7 @@
         "answerName": "あまり興味を持たない"
       }
     ],
-    "questionName": "あるものが流行し始めたとき、あなたは通常どうですか？"
+    "questionName": "何かが流行し始めたら、普段はどうしますか？"
   },
   {
     "questionDescription": "",
@@ -1068,7 +1068,7 @@
         "answerName": "感情よりも論理を重視する"
       }
     ],
-    "questionName": "どちらの傾向がありますか？"
+    "questionName": "どちらを優先しがちですか？"
   },
   {
     "questionDescription": "",
@@ -1077,15 +1077,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "知的な相性：重要なアイデアの共有、客観的な議論や討論"
+        "answerName": "考え方の面で気が合い、大切な考えを共有して客観的に議論できること"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "感情的な相性"
+        "answerName": "気持ちの面で気が合うこと"
       }
     ],
-    "questionName": "友人と付き合うとき、どちらを重視する傾向がありますか？"
+    "questionName": "友人と過ごすとき、どちらを重視しますか？"
   },
   {
     "questionDescription": "",
@@ -1094,12 +1094,12 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "根は良いが、言動が一致しないことが多い人"
+        "answerName": "根は優しいが、言動に一貫性がないことが多い人"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "言葉は鋭いが、常に論理的な人"
+        "answerName": "言い方はきついが、いつも筋が通っている人"
       }
     ],
     "questionName": "どのような人と一緒に働きたいですか？"
@@ -1111,7 +1111,7 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "独創的であること"
+        "answerName": "自分なりの工夫をすること"
       },
       {
         "answerCode": "B",
@@ -1119,7 +1119,7 @@
         "answerName": "慣習に従うこと"
       }
     ],
-    "questionName": "ライフスタイルにおいて、どちらを好みますか？"
+    "questionName": "暮らし方として、どちらが好きですか？"
   },
   {
     "questionDescription": "",
@@ -1128,15 +1128,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "柔軟なもの"
+        "answerName": "状況に応じて柔軟に進める"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "計画的なもの"
+        "answerName": "前もって計画を立てて進める"
       }
     ],
-    "questionName": "家庭でも職場でも、どのようであってほしいですか？"
+    "questionName": "家庭でも職場でも、どちらの進め方が好きですか？"
   },
   {
     "questionDescription": "",
@@ -1145,15 +1145,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "察察為明（細部まで厳しく追及すること）"
+        "answerName": "細かいところまで徹底して調べる"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "察今知古（現在を観察して過去や未来を知ること）"
+        "answerName": "今を観察して、過去や未来を読み解く"
       }
     ],
-    "questionName": "どちらの考え方をより好みますか？"
+    "questionName": "どちらの考え方が好きですか？"
   },
   {
     "questionDescription": "",
@@ -1170,7 +1170,7 @@
         "answerName": "スティーブ・ジョブズ"
       }
     ],
-    "questionName": "より好きな人を選んでください"
+    "questionName": "どちらの人物が好きですか？"
   },
   {
     "questionDescription": "",
@@ -1179,7 +1179,7 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "時間を自由に配分できるフリーランス"
+        "answerName": "時間の使い方を自由に決められるフリーランスの仕事"
       },
       {
         "answerCode": "B",
@@ -1187,7 +1187,7 @@
         "answerName": "勤務時間が決まっている仕事"
       }
     ],
-    "questionName": "どちらを好みますか？"
+    "questionName": "どちらが好きですか？"
   },
   {
     "questionDescription": "",
@@ -1196,12 +1196,12 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "進取的で、常に新しい挑戦をすること"
+        "answerName": "積極的に、いつも新しいことに挑戦すること"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "着実で、一歩一歩確実に進むこと"
+        "answerName": "一歩ずつ着実に進むこと"
       }
     ],
     "questionName": "どちらがより重要だと思いますか？"
@@ -1213,7 +1213,7 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "活力が湧いてくる"
+        "answerName": "元気が湧いてくる"
       },
       {
         "answerCode": "B",
@@ -1221,7 +1221,7 @@
         "answerName": "心身ともに疲れ果てることが多い"
       }
     ],
-    "questionName": "大勢の人と一緒にいると、どう感じますか？"
+    "questionName": "大勢の人の中にいるとき、どう感じますか？"
   },
   {
     "questionDescription": "",
@@ -1230,15 +1230,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "スマホをマナーモードにして、目の前の仕事に集中する。電話で中断されると不快に感じる"
+        "answerName": "スマホをマナーモードにして、目の前の仕事に集中する。電話で作業を中断されるのが嫌だ"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "時々SNSを見たりして、適度に自分を調整する。あまり張り詰めすぎたくない"
+        "answerName": "ときどきSNSを見て、気分転換する。あまり気を張り詰めたくない"
       }
     ],
-    "questionName": "仕事をしているとき、あなたはどちらですか？"
+    "questionName": "仕事中はどちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -1247,15 +1247,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "常に新しいアイデアが浮かび、物事の解決にはもっと良い方法があるはずだと考える"
+        "answerName": "新しいアイデアが次々に浮かび、もっといい解決方法があるはずだと思う"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "実在する人や物に注目する"
+        "answerName": "目の前の人や現実の物事に目を向ける"
       }
     ],
-    "questionName": "あなたならどうしますか？"
+    "questionName": "物事に向き合うとき、どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -1264,15 +1264,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "鋭く簡潔で、口癖は「私は〜と思う」"
+        "answerName": "要点を鋭く簡潔に述べ、「〜だと思う」とよく言う"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "感性的で、「私は〜を望む」"
+        "answerName": "気持ちを込めて話し、「〜したい」とよく言う"
       }
     ],
-    "questionName": "どちらの話し方があなたに近いですか？"
+    "questionName": "どちらの話し方が自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -1281,15 +1281,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "豊かな常識と経験を持つ人"
+        "answerName": "常識があり、経験が豊富な人"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "反応が非常に速く、知能が非常に高い人"
+        "answerName": "とても頭の回転が速く、知的な人"
       }
     ],
-    "questionName": "どちらを好みますか？"
+    "questionName": "どちらのような人が好きですか？"
   },
   {
     "questionDescription": "",
@@ -1298,15 +1298,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "対人関係において主導的な立場に立ちたい"
+        "answerName": "自分が主導する立場にいたい"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "流れに任せ、控えめで、比較的受動的である"
+        "answerName": "流れに任せる方で、控えめでどちらかといえば受け身だ"
       }
     ],
-    "questionName": "対人関係において、あなたはどちらですか？"
+    "questionName": "人付き合いでは、どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -1323,7 +1323,7 @@
         "answerName": "はい"
       }
     ],
-    "questionName": "挑戦的で高度な技術を要する仕事が必要ですか？"
+    "questionName": "やりがいがあり、高い技術が求められる仕事が必要だと思いますか？"
   },
   {
     "questionDescription": "",
@@ -1340,7 +1340,7 @@
         "answerName": "穏やかな人"
       }
     ],
-    "questionName": "同僚の目から見て、あなたはどのような人ですか？"
+    "questionName": "同僚から、どのような人だと思われていると思いますか？"
   },
   {
     "questionDescription": "",
@@ -1349,15 +1349,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "現実主義と常識を尊ぶ"
+        "answerName": "現実や常識"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "想像力と新しいものを尊ぶ"
+        "answerName": "想像力や目新しさ"
       }
     ],
-    "questionName": "通常、あなたはどちらですか？"
+    "questionName": "普段はどちらを重視しますか？"
   },
   {
     "questionDescription": "",
@@ -1374,7 +1374,7 @@
         "answerName": "李嘉誠（実業家）"
       }
     ],
-    "questionName": "どちらの人をより尊敬しますか？"
+    "questionName": "どちらの人物をより尊敬しますか？"
   },
   {
     "questionDescription": "",
@@ -1383,15 +1383,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "すぐに打ち解ける"
+        "answerName": "人とすぐに打ち解ける"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "静かで控えめである"
+        "answerName": "物静かで控えめだ"
       }
     ],
-    "questionName": "通常、あなたはどちらですか？"
+    "questionName": "普段はどちらのタイプですか？"
   },
   {
     "questionDescription": "",
@@ -1400,15 +1400,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "伝統的で保守的、奇をてらうことを好まない"
+        "answerName": "昔ながらのやり方を好む保守的な方で、わざと人と違うことをするのは好きではない"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "何事も個性を追求し、完全に自分の興味に従い、決まった形式を持たない"
+        "answerName": "何事にも自分らしさを求め、興味の赴くままに行動する。決まったやり方はない"
       }
     ],
-    "questionName": "どちらがあなたにより当てはまりますか？"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -1417,15 +1417,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "負のプレッシャーを感じる"
+        "answerName": "プレッシャーが負担になる"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "そのプレッシャーによってより良い仕事ができる"
+        "answerName": "プレッシャーがある方が、いい仕事ができる"
       }
     ],
-    "questionName": "進捗表に従って仕事をすることは、あなたにとってどうですか？"
+    "questionName": "工程表に沿って仕事を進めると、どう感じますか？"
   },
   {
     "questionDescription": "",
@@ -1434,15 +1434,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "私の経験によれば……"
+        "answerName": "経験から言うと……"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "私の推論によれば……"
+        "answerName": "筋道を立てて考えると……"
       }
     ],
-    "questionName": "他人と協力して仕事をするとき、どちらの言い方をされるのが嫌ですか？"
+    "questionName": "人と一緒に仕事をするとき、どちらの言い方をされるのが嫌ですか？"
   },
   {
     "questionDescription": "",
@@ -1456,10 +1456,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "実務的で、地に足がついた人"
+        "answerName": "実用性を重視し、地に足がついた人"
       }
     ],
-    "questionName": "どのような人でありたいですか？"
+    "questionName": "どのような人になりたいですか？"
   },
   {
     "questionDescription": "",
@@ -1468,15 +1468,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "起ころうとしていることを予見すること"
+        "answerName": "これから起こりそうなことを予測すること"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "現実の状況に対処すること"
+        "answerName": "実際に起きていることに対処すること"
       }
     ],
-    "questionName": "どちらの方が得意ですか？"
+    "questionName": "どちらが得意ですか？"
   },
   {
     "questionDescription": "",
@@ -1485,7 +1485,7 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "成功は優れた時間管理にかかっている"
+        "answerName": "成功の鍵は、時間をうまく使うこと"
       },
       {
         "answerCode": "B",
@@ -1493,7 +1493,7 @@
         "answerName": "急がば回れ"
       }
     ],
-    "questionName": "どちらの格言をより好みますか？"
+    "questionName": "どちらの格言が好きですか？"
   },
   {
     "questionDescription": "",
@@ -1502,15 +1502,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "仮に〜とすると"
+        "answerName": "仮に〜だとしたら……"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "経験が示すところによれば"
+        "answerName": "経験から言うと……"
       }
     ],
-    "questionName": "よく使う口癖はどちらですか？"
+    "questionName": "どちらをよく口にしますか？"
   },
   {
     "questionDescription": "",
@@ -1519,15 +1519,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "はっきりと覚えている"
+        "answerName": "細かい用事もよく覚えている"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "忘れがちだが、重要なことについては決して曖昧にしない"
+        "answerName": "細かい用事は忘れがちだが、大事なことははっきり覚えている"
       }
     ],
-    "questionName": "日常生活において、やるべき小さなことに対して、通常どうですか？"
+    "questionName": "普段、ちょっとした用事をどのくらい覚えていますか？"
   },
   {
     "questionDescription": "",
@@ -1561,7 +1561,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "あなたは将来を計画するのが好きな人ですか？"
+    "questionName": "将来の計画を立てるのが好きですか？"
   },
   {
     "questionDescription": "",
@@ -1578,7 +1578,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "あなたは無限の情熱を持ち、人生に対して熱心な人ですか？"
+    "questionName": "人生に対して尽きることのない熱意を持っていますか？"
   },
   {
     "questionDescription": "",
@@ -1595,7 +1595,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "ある種の心境のとき、困惑して空想にふけり、仕事を放置してしまうことがよくありますか？"
+    "questionName": "気分によっては、どうしていいか分からなくなり、空想にふけって仕事を放ってしまうことがよくありますか？"
   },
   {
     "questionDescription": "",
@@ -1612,7 +1612,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "ほとんどの人は基本的に善意を持っていると思いますか？"
+    "questionName": "たいていの人は、基本的に善意で行動していると思いますか？"
   },
   {
     "questionDescription": "",
@@ -1646,7 +1646,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "何事も徹底的に究明し、懐疑的な態度をとる習慣がありますか？"
+    "questionName": "何事もすぐには信じず、徹底的に調べる方ですか？"
   },
   {
     "questionDescription": "",
@@ -1680,7 +1680,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "予期せず自分に対してあまりにも親切にしてくれる人の誠実な動機を疑うことがよくありますか？"
+    "questionName": "思いがけず親切にしてくれた人に、何か裏があるのではと疑うことがよくありますか？"
   },
   {
     "questionDescription": "",
@@ -1697,7 +1697,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "問題解決の結果よりも、解決のプロセスや方法を重視しますか？"
+    "questionName": "問題解決の結果よりも、その過程や方法を重視しますか？"
   },
   {
     "questionDescription": "",
@@ -1731,7 +1731,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "あることを考えるとき、その後の展開を考えることはめったになく、むしろ現在の状況に注目することが多いですか？"
+    "questionName": "物事を考えるとき、今後の展開はあまり考えず、今の状況に目を向けることの方が多いですか？"
   },
   {
     "questionDescription": "",
@@ -1748,7 +1748,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "静かな郊外よりも、賑やかな繁華街に住みたいですか？"
+    "questionName": "静かな郊外より、にぎやかな繁華街に住みたいですか？"
   },
   {
     "questionDescription": "",
@@ -1765,7 +1765,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "軍隊のような秩序や規範が好きですか？"
+    "questionName": "軍隊のような規律や秩序が好きですか？"
   },
   {
     "questionDescription": "",
@@ -1782,7 +1782,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "常に「是非善悪」を問題処理の原則としていますか？"
+    "questionName": "問題に対処するときは、いつも正しいか間違っているかを基準にしますか？"
   },
   {
     "questionDescription": "",
@@ -1816,7 +1816,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "人が多いときだけ、とても心地よく感じますか？"
+    "questionName": "周りに大勢の人がいるときにだけ、とても居心地よく感じますか？"
   },
   {
     "questionDescription": "",
@@ -1833,7 +1833,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "静寂はあなたにとって非常に重要であり、騒がしい環境はあなたには向いていませんか？"
+    "questionName": "静けさをとても大切にしていて、騒がしい場所は自分に向かないと思いますか？"
   },
   {
     "questionDescription": "",
@@ -1850,7 +1850,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "情勢や形勢などのマクロな話題について話すのが好きですか？"
+    "questionName": "世の中の情勢や動向など、大きな話題について話すのが好きですか？"
   },
   {
     "questionDescription": "",
@@ -1867,7 +1867,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "内心、自分は普通の人よりも賢いと思っており、一般の人を眼中に置いていませんか？"
+    "questionName": "内心では自分は人並み以上に頭がいいと思い、ほかの人を見下していますか？"
   },
   {
     "questionDescription": "",
@@ -1884,7 +1884,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "理屈で解決できない問題は、時には権力に頼って処理せざるを得ないと思いますか？"
+    "questionName": "理屈で解決できない問題は、ときには権限のある人や組織の力を借りるしかないと思いますか？"
   },
   {
     "questionDescription": "",
@@ -1952,7 +1952,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "感情的になって抜け出せなくなることがよくありますか？"
+    "questionName": "感情が高ぶって、なかなか気持ちを切り替えられないことがよくありますか？"
   },
   {
     "questionDescription": "",
@@ -1969,7 +1969,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "あなたは人から見て分かりやすく、理解しやすい人ですか？"
+    "questionName": "周りの人から見て、考えや気持ちが分かりやすい方ですか？"
   },
   {
     "questionDescription": "",
@@ -1986,7 +1986,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "うまくいかない状況でも、精神的な活力を保つことができますか？"
+    "questionName": "物事がうまくいかないときでも、気力を保てますか？"
   },
   {
     "questionDescription": "",
@@ -2037,7 +2037,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "あなたは目的意識（結果重視）が強い人ですか？"
+    "questionName": "目的意識が強く、結果を重視する方ですか？"
   },
   {
     "questionDescription": "",
@@ -2054,7 +2054,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "知り合ったばかりの友人と話しているとき、周りからは長い付き合いだと思われることがありますか？"
+    "questionName": "知り合ったばかりの人と話しているのに、周りからは長い付き合いだと思われることがありますか？"
   },
   {
     "questionDescription": "",
@@ -2071,7 +2071,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "人や物に対する興味が変わりやすいですか？"
+    "questionName": "関心を持つ人や物事が変わりやすいですか？"
   },
   {
     "questionDescription": "",
@@ -2088,7 +2088,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "推測するよりも、統計データや資料を好みますか？"
+    "questionName": "推測よりも、統計や資料を頼りにする方ですか？"
   },
   {
     "questionDescription": "",
@@ -2105,7 +2105,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "「変化は常に計画よりも速い」ので、計画を立てる傾向はありませんか？"
+    "questionName": "計画を立てても状況の変化の方が早いと思い、あまり計画を立てない方ですか？"
   },
   {
     "questionDescription": "",
@@ -2122,7 +2122,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "不調和の中でも仕事に集中できますか？"
+    "questionName": "周りの雰囲気がぎくしゃくしていても、仕事に集中できますか？"
   },
   {
     "questionDescription": "",
@@ -2139,7 +2139,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "親しい友人の目から見て、あなたは「おしゃべり」な人ですか？"
+    "questionName": "親しい友人から見ると、おしゃべりな方ですか？"
   },
   {
     "questionDescription": "",
@@ -2156,7 +2156,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "「対人関係」は心身ともに疲れるものだと心から感じていますか？"
+    "questionName": "人付き合いは心身ともに疲れるものだとつくづく感じますか？"
   },
   {
     "questionDescription": "",
@@ -2173,7 +2173,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "公共の場で、突然みんなの注目の的になると、落ち着かなくなりますか？"
+    "questionName": "人前で急に注目を浴びると、落ち着かなくなりますか？"
   },
   {
     "questionDescription": "",
@@ -2207,7 +2207,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "なぜそんなにエネルギーが充満しているのかと友人に不思議がられることがよくありますか？"
+    "questionName": "友人から「どうしてそんなに元気なの？」とよく不思議がられますか？"
   },
   {
     "questionDescription": "",
@@ -2224,7 +2224,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "問題の本質を一目で見抜くような才能がありますか？"
+    "questionName": "問題の本質を一目で見抜くのが得意ですか？"
   },
   {
     "questionDescription": "",
@@ -2241,7 +2241,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "落ち込んでいる友人を励まし、ポジティブなエネルギーを与えることがよくありますか？"
+    "questionName": "落ち込んでいる友人を励まして、元気づけることがよくありますか？"
   },
   {
     "questionDescription": "",
@@ -2258,7 +2258,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "人生で遭遇する複雑な状況に戸惑うことがよくありますか？"
+    "questionName": "生活の中で複雑な状況に出くわすと、どうしていいか戸惑うことがよくありますか？"
   },
   {
     "questionDescription": "",
@@ -2275,7 +2275,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "友人が週末に外出しないとき、いつも一緒に外で活動するようにそそのかしますか？"
+    "questionName": "友人が週末に出かける予定がないときは、いつも一緒に出かけようと誘いますか？"
   },
   {
     "questionDescription": "",
@@ -2292,7 +2292,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "自分から進んで他人を褒めることがよくありますか？"
+    "questionName": "自分から人を褒めることがよくありますか？"
   },
   {
     "questionDescription": "",
@@ -2343,7 +2343,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "事実に基づいた雰囲気の中で働くのが好きで、曖昧な対人関係を嫌いますか？"
+    "questionName": "事実を重視する職場で働くのが好きで、曖昧な人間関係が苦手ですか？"
   },
   {
     "questionDescription": "",
@@ -2360,7 +2360,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "徹底的に究明する習慣がありますか？わからないことがあれば何とかして理解しようとし、そうでなければ未解決の不快感がずっと残りますか？"
+    "questionName": "分からないことがあると、分かるまでとことん調べ、分からないままだとずっとすっきりしない方ですか？"
   },
   {
     "questionDescription": "",
@@ -2377,7 +2377,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "所属するグループの利益のために自分の利益を犠牲にすることはありませんか？"
+    "questionName": "所属するグループのためでも、自分の利益を犠牲にするのは避けますか？"
   },
   {
     "questionDescription": "",
@@ -2394,7 +2394,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "感情的な要因があなたの決断を左右することはめったにありませんか？"
+    "questionName": "何かを決めるとき、気持ちに左右されることはめったにありませんか？"
   },
   {
     "questionDescription": "",
@@ -2428,7 +2428,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "ほとんどの対人関係は非常に心身を消耗させるものであり、休息や充電のための時間を確保する必要があると感じますか？"
+    "questionName": "たいていの人付き合いで心身ともにひどく疲れるので、休んで元気を取り戻す時間が必要だと感じますか？"
   },
   {
     "questionDescription": "",
@@ -2445,7 +2445,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "もし一人で一日中家にいなければならないとしたら、退屈でたまらないと感じますか？"
+    "questionName": "一日中、一人で家にいなければならないとしたら、退屈でたまらなくなりますか？"
   },
   {
     "questionDescription": "",
@@ -2462,7 +2462,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "気ままな生活よりも、秩序ある生活を好みますか？"
+    "questionName": "気ままな暮らしより、きちんと整った暮らしの方が好きですか？"
   },
   {
     "questionDescription": "",
@@ -2479,7 +2479,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "周囲の環境からエネルギーを得る習慣があり、他人の良い「雰囲気」を吸収できるため、多くの社交を必要としますか？"
+    "questionName": "周りの人の明るい雰囲気に触れると元気が出るので、人と交流する機会がたくさん必要だと感じますか？"
   },
   {
     "questionDescription": "",
@@ -2496,7 +2496,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "友人から悩みを打ち明ける電話がよくかかってきますか？"
+    "questionName": "友人がよく電話で悩みを打ち明けてきますか？"
   },
   {
     "questionDescription": "",
@@ -2513,7 +2513,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "決められた規程に縛られるよりも、自由な生活に憧れますか？"
+    "questionName": "決められたルールに縛られるより、自由な暮らしに憧れますか？"
   },
   {
     "questionDescription": "",
@@ -2530,7 +2530,7 @@
         "answerName": "いいえ"
       }
     ],
-    "questionName": "あなたはパーティーやダンスパーティー、その他の社交の場によく出入りする人ですか？"
+    "questionName": "パーティーやダンスなど、人が集まる催しによく出かけますか？"
   },
   {
     "questionDescription": "",
@@ -2556,15 +2556,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "控えめ、個人の空間を尊重する"
+        "answerName": "控えめで、相手との距離を大切にする"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "おしゃべり、率直で開放的"
+        "answerName": "話好きで、率直に何でも話す"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2573,15 +2573,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "概念的な事柄"
+        "answerName": "概念や考え方"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "現存する具体的な事柄"
+        "answerName": "実際にある具体的な物事"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2590,15 +2590,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "共感、他人の立場に立つ"
+        "answerName": "相手の立場に立って共感する"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "理知と判断力"
+        "answerName": "知性と判断力を働かせる"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2607,15 +2607,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "鞭撻"
+        "answerName": "厳しく指摘して奮起を促す"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "励まし"
+        "answerName": "励ます"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2632,7 +2632,7 @@
         "answerName": "親切"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2641,15 +2641,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "一つのことに集中するのが難しい"
+        "answerName": "一つのことに集中しづらい"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "一つのことに集中でき、邪魔されたくない"
+        "answerName": "一つのことに集中できるが、中断されるのは嫌だ"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2658,15 +2658,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "私を知る人は、通常何が私にとって重要かを知っている"
+        "answerName": "自分を知っている人なら、何を大切にしているかたいてい知っている"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "親しい人以外には、何が自分にとって重要かを話さない"
+        "answerName": "自分が何を大切にしているかは、親しい人にしか話さない"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2680,10 +2680,10 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "距離を置く"
+        "answerName": "人と距離を置く"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2700,7 +2700,7 @@
         "answerName": "親しみやすい"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2709,15 +2709,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "内面世界"
+        "answerName": "自分の内面の世界"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "外部世界"
+        "answerName": "外の世界"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2726,15 +2726,15 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "厳謹"
+        "answerName": "自分に厳しく、規律を守る"
       },
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "熱心"
+        "answerName": "熱心に取り組む"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2743,15 +2743,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "運籌帷幄（作戦を練ること）"
+        "answerName": "作戦を練る"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "時勢に応じる"
+        "answerName": "状況に合わせて対応する"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2765,10 +2765,10 @@
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "執行"
+        "answerName": "実行"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2777,15 +2777,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "一糸乱れぬ"
+        "answerName": "何事もきちんと整える"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "こだわらない"
+        "answerName": "細かいことにはこだわらない"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2794,15 +2794,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "秩序ある"
+        "answerName": "きちんとしている"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "気ままな"
+        "answerName": "気まま"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2816,10 +2816,10 @@
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "恬静"
+        "answerName": "落ち着いている"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2828,15 +2828,15 @@
       {
         "answerCode": "A",
         "characterType": "F",
-        "answerName": "情熱と親和力にあふれるが、たまに情緒的になる"
+        "answerName": "情熱的で親しみやすいが、ときには感情的になる"
       },
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "情熱をあまり表に出さず、情緒的になることもめったにない"
+        "answerName": "情熱を表に出すことは少なく、感情的になることもめったにない"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2845,15 +2845,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "大自然の音に耳を傾ける"
+        "answerName": "自然の音に耳を傾ける"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "都会の輪に溶け込む"
+        "answerName": "都会の人混みに溶け込む"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2862,15 +2862,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "予知"
+        "answerName": "先を見通す力"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "体験"
+        "answerName": "経験"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2879,15 +2879,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "新鮮で冒険的"
+        "answerName": "新しいことや冒険を好む"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "不変で堅実"
+        "answerName": "変わらず堅実でいる"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2896,15 +2896,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "通常、話しながら考える"
+        "answerName": "普段は話しながら考える"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "通常、話す前に考える"
+        "answerName": "普段は考えてから話す"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2913,15 +2913,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "時間は守るが新味に欠ける"
+        "answerName": "時間は守るが、目新しい発想は少ない"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "インスピレーションは湧くが時間の概念がない"
+        "answerName": "ひらめきは多いが、時間に無頓着だ"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2938,7 +2938,7 @@
         "answerName": "説得力がある"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2947,15 +2947,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "突然何かを試してみて、何が起こるか見てみる"
+        "answerName": "思いつきで試してみて、どうなるかを見る"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "何かを試す前に、何が起こるか知っておきたい"
+        "answerName": "試す前に、どうなるかを知っておきたい"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2964,15 +2964,15 @@
       {
         "answerCode": "A",
         "characterType": "N",
-        "answerName": "高瞻遠矚（遠い将来まで見通すこと）"
+        "answerName": "遠い先まで見通す"
       },
       {
         "answerCode": "B",
         "characterType": "S",
-        "answerName": "細致入微（細部まで行き届いていること）"
+        "answerName": "細かいところまで気を配る"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2981,15 +2981,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "効用の最大化"
+        "answerName": "実用性を最大限に高める"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "探索、冒険"
+        "answerName": "探求や冒険をする"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -2998,15 +2998,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "究極の完璧を追求する習慣"
+        "answerName": "とことん完璧を求める"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "大まかな方向性の把握を重視する"
+        "answerName": "大まかな方向性をつかむことを重視する"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3015,7 +3015,7 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "静かで控えめな人"
+        "answerName": "物静かで控えめな人"
       },
       {
         "answerCode": "B",
@@ -3023,7 +3023,7 @@
         "answerName": "社交的な人"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3040,7 +3040,7 @@
         "answerName": "冷静"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3049,7 +3049,7 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "陳述"
+        "answerName": "物事を述べること"
       },
       {
         "answerCode": "B",
@@ -3057,7 +3057,7 @@
         "answerName": "概念"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3071,10 +3071,10 @@
       {
         "answerCode": "B",
         "characterType": "T",
-        "answerName": "堅実で大局観を重視する"
+        "answerName": "堅実で、物事の全体像を重視する"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3083,15 +3083,15 @@
       {
         "answerCode": "A",
         "characterType": "J",
-        "answerName": "堅定"
+        "answerName": "意志の固さ"
       },
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "忠誠"
+        "answerName": "忠誠心"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3100,15 +3100,15 @@
       {
         "answerCode": "A",
         "characterType": "E",
-        "answerName": "社交の場によく出席し、活発に振る舞う"
+        "answerName": "人が集まる場によく出かけ、積極的に交流する"
       },
       {
         "answerCode": "B",
         "characterType": "I",
-        "answerName": "静かで控えめな生活状態を好む"
+        "answerName": "静かで控えめな暮らしを好む"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3117,15 +3117,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "既知"
+        "answerName": "すでに知っていること"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "未知"
+        "answerName": "まだ知らないこと"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3139,10 +3139,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "偶然"
+        "answerName": "行き当たりばったり"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3151,15 +3151,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "他の新しい案を検討する"
+        "answerName": "ほかに新しい案がないか考える"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "計画通りに進むことを望む"
+        "answerName": "計画どおりに進めたい"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3168,7 +3168,7 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "執行"
+        "answerName": "実行"
       },
       {
         "answerCode": "B",
@@ -3176,7 +3176,7 @@
         "answerName": "革新"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3185,15 +3185,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "万籟俱寂（物音が絶えて静まり返っていること）"
+        "answerName": "物音一つせず静まり返っている様子"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "車水馬龍（車や馬の往来が激しく賑やかなこと）"
+        "answerName": "車や人が行き交ってにぎわう様子"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3207,10 +3207,10 @@
       {
         "answerCode": "B",
         "characterType": "F",
-        "answerName": "人間性を重視する"
+        "answerName": "人情を大切にする"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3227,7 +3227,7 @@
         "answerName": "読書"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3236,15 +3236,15 @@
       {
         "answerCode": "A",
         "characterType": "S",
-        "answerName": "字義通り"
+        "answerName": "言葉どおり"
       },
       {
         "answerCode": "B",
         "characterType": "N",
-        "answerName": "比喩的"
+        "answerName": "たとえを使う"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3258,10 +3258,10 @@
       {
         "answerCode": "B",
         "characterType": "P",
-        "answerName": "機動的で柔軟"
+        "answerName": "軽やかに、柔軟に動く"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3278,7 +3278,7 @@
         "answerName": "聡明"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3287,15 +3287,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "変化の中に挑戦を求めるのが得意"
+        "answerName": "変化の中で挑戦の機会を見つけるのが得意だ"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "一歩一歩着実に進む習慣がある"
+        "answerName": "一歩ずつ着実に進める習慣がある"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3304,15 +3304,15 @@
       {
         "answerCode": "A",
         "characterType": "I",
-        "answerName": "慎重に話し行動する"
+        "answerName": "発言も行動も慎重にする"
       },
       {
         "answerCode": "B",
         "characterType": "E",
-        "answerName": "表現が得意で、進んでコミュニケーションをとる"
+        "answerName": "自分の考えを伝えるのが得意で、進んで人と話す"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3329,7 +3329,7 @@
         "answerName": "人生の意味と真理を探求する"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3346,7 +3346,7 @@
         "answerName": "抽象的"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3355,15 +3355,15 @@
       {
         "answerCode": "A",
         "characterType": "P",
-        "answerName": "柔軟性があり、情熱をもたらす仕事を望む"
+        "answerName": "柔軟に進められ、夢中になれる仕事がしたい"
       },
       {
         "answerCode": "B",
         "characterType": "J",
-        "answerName": "順序立てられた、秩序ある仕事を望む"
+        "answerName": "手順や段取りがきちんと決まった仕事がしたい"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3372,7 +3372,7 @@
       {
         "answerCode": "A",
         "characterType": "T",
-        "answerName": "明智"
+        "answerName": "賢明"
       },
       {
         "answerCode": "B",
@@ -3380,7 +3380,7 @@
         "answerName": "魅力的"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   },
   {
     "questionDescription": "",
@@ -3397,6 +3397,6 @@
         "answerName": "原則"
       }
     ],
-    "questionName": "あなたをより適切に表す言葉を選んでください"
+    "questionName": "どちらが自分に当てはまりますか？"
   }
 ]
