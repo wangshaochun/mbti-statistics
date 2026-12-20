@@ -19,4 +19,4 @@
 
 **未采用** blanket `robots.txt Disallow` 或 `410`：既有交接规则要求暂缓页保持 `200` + `noindex,follow` 且不通过 robots 禁止抓取；robots 屏蔽会阻止 Google 读取 `noindex`，已索引 URL 可能残留为无摘要结果。现在做的是不让可索引页面向 noindex 目标输出抓取链接，减少发现路径；若未来要彻底阻止已知 URL 再抓取，应在 GSC 确认已退出索引后按页面价值评估 `410`，或按用户后续明确指示逐段收紧 robots。
 
-源码级验证脚本断言：提交页面的渲染 HTML 中没有指向非可索引路径的 `<a href>`；浏览目录中的 noindex 文章改为按钮；合并源不在 `getStaticPaths` 输出；sitemap 与 alternates 不变（日文 269、英语 21、其余各 19）。这不是线上抓取日志或 GSC 结果。
+源码级验证脚本断言：28 个文章模板、六语首页/`/types`/全部 16 个类型页/`/compatibility` 的渲染 HTML 中没有指向非可索引路径的 `<a href>`；浏览目录中的 noindex 文章改为按钮；合并源不在 `getStaticPaths` 输出；sitemap 与 alternates 不变（日文 269、英语 21、其余各 19）。这不是线上抓取日志或 GSC 结果。

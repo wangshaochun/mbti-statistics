@@ -23,6 +23,7 @@ const { locales, localeMeta, localizedPath, stripLocalePrefix } = require('../sr
 const { getAllBlogIds } = require('../src/lib/blog.ts');
 const { isIndexableBlogPost, isIndexablePath, isMergedBlogPost } = require('../src/lib/indexing.ts');
 const { getTypeData } = require('../src/data/localized.ts');
+const { allTypes } = require('../src/data/types.ts');
 const Header = require('../src/components/Header.tsx').default;
 const Footer = require('../src/components/Footer.tsx').default;
 const catalog = require('../src/pages/blog/index.tsx');
@@ -111,23 +112,31 @@ async function main() {
     const hubHtml = render(hub.default, hubProps, locale, '/compatibility').body;
     assert.ok(hubHtml.includes('id="compare-types"'), locale);
     assertCrawlSafe(hubHtml, locale, site + localizedPath('/compatibility', locale));
-    for (const surface of [
+    const surfaces = [
       { page: Home.default, props: (await Home.getStaticProps({ locale })).props, pathname: '/', asPath: '/' },
       { page: Types.default, props: (await Types.getStaticProps({ locale })).props, pathname: '/types', asPath: '/types' },
-      { page: TypePage.default, props: (await TypePage.getStaticProps({ params: { type: 'infp' }, locale })).props, pathname: '/type/[type]', asPath: '/type/infp' },
-    ]) {
+    ];
+    for (const type of allTypes) {
+      surfaces.push({
+        page: TypePage.default,
+        props: (await TypePage.getStaticProps({ params: { type }, locale })).props,
+        pathname: '/type/[type]',
+        asPath: `/type/${type}`,
+      });
+    }
+    for (const surface of surfaces) {
       const rendered = render(surface.page, surface.props, locale, surface.pathname, surface.asPath);
       const surfaceUrl = site + localizedPath(surface.asPath, locale);
       assert.equal((rendered.body.match(/<h1\b/g) ?? []).length, 1, surfaceUrl);
       assertCrawlSafe(rendered.body, locale, surfaceUrl);
     }
 
-    for (const id of ['8', '12', '817']) {
+    for (const id of ['8', '12', '13', '699', '817']) {
       const path = `/blog/${id}`;
       const url = site + localizedPath(path, locale);
       const { props } = await article.getStaticProps({ params: { id }, locale });
-      if (id === '8' && locale === 'en') {
-        assert.equal(props, undefined, 'English merged source must not render');
+      if (isMergedBlogPost(id, locale)) {
+        assert.equal(props, undefined, `${url} merged source must not render`);
         continue;
       }
       assert.ok(props, url);
@@ -153,7 +162,7 @@ async function main() {
           assert.ok(!links(body).has(localizedPath('/blog/817', locale)), url);
         }
       }
-      if (locale !== 'ja' && id !== '8') {
+      if (locale !== 'ja' && ['12', '817'].includes(id)) {
         const published = id === '12' ? '2025-12-12' : '2026-12-17';
         assert.equal(props.post.publishDate, published, url);
         assert.equal(props.post.updatedDate, '2026-12-19', url);
@@ -164,6 +173,18 @@ async function main() {
           assert.ok(links(body).has(localizedPath(id === '12' ? '/blog/817' : '/blog/12', locale)), url);
         }
         assert.ok(links(body).has(localizedPath(id === '12' ? '/compatibility' : '/compatibility#compare-types', locale)), url);
+      }
+      if (id === '13') {
+        assert.equal(props.post.publishDate, '2025-12-12', url);
+        assert.equal(props.post.updatedDate, '2026-12-19', url);
+        assert.ok(props.post.content.includes('/statistics#distribution-chart'), url);
+        assert.ok(body.includes('https://aapor.org/standards-and-ethics/transparency-initiative/'), url);
+      }
+      if (id === '699') {
+        assert.equal(props.post.publishDate, '2025-12-30', url);
+        assert.equal(props.post.updatedDate, '2026-12-19', url);
+        assert.equal(props.post.image, undefined, url);
+        assert.ok(props.post.content.includes('/blog/13'), url);
       }
       if (locale !== 'ja' && id === '817') {
         const rows = [...props.post.content.matchAll(/^\| \[([A-Z]{4})\]\(\/type\/([a-z]{4})\) \| (.*?) \| (.*?) \|$/gm)];

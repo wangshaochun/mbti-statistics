@@ -72,7 +72,7 @@ const Header = ({ availableLocales }: { availableLocales?: Locale[] }) => {
           return (
             <Link
               key={item}
-              href={target}
+              href={`${unlocalizedTarget}${suffix}`}
               locale={item}
               lang={localeMeta[item].htmlLang}
               prefetch={false}

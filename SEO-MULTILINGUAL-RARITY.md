@@ -29,4 +29,4 @@ locale,source_url,target_url,http_status,action,reason
 
 ### 源码验证记录
 
-`check-compatibility-editorial.cjs` 现在同时检查：合并源页面不再静态生成；17 个可渲染文章模板含 H1、唯一 `BlogPosting`、无裸 Markdown、canonical/alternates、索引策略和目录输出；六语 sitemap 与累计 19 条 redirect 一致；所有提交页面对内部 noindex 目标不输出可抓取 `<a href>`。`audit-blog.mjs` 重新生成并通过 `--check`（1,434 条），TypeScript、lint 与 `git diff --check` 见总验收记录。未运行构建，未刷新 HTTP 清单。
+`check-compatibility-editorial.cjs` 现在同时检查：合并源页面不再静态生成；28 个可渲染文章模板含 H1、唯一 `BlogPosting`、无裸 Markdown、canonical/alternates、索引策略和目录输出；六语首页、`/types`、全部 16 个类型页与 `/compatibility` 的渲染；六语 sitemap 与累计 19 条 redirect 一致；所有提交页面对内部 noindex 目标不输出可抓取 `<a href>`。`audit-blog.mjs` 重新生成并通过 `--check`（1,434 条），TypeScript、lint 与 `git diff --check` 见总验收记录。未运行构建，未刷新 HTTP 清单。
