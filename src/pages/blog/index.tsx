@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '../../components/CrawlSafeLink';
 import { useRouter } from 'next/router';
 import { Calendar, Clock, User, Tag, ChevronLeft, ChevronRight } from 'lucide-react';
 import Seo from '../../components/Seo';

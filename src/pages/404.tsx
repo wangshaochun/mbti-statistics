@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '../components/CrawlSafeLink';
 import Seo from '../components/Seo';
 import { useI18n } from '../i18n';
 

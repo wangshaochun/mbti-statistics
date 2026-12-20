@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import Link from 'next/link';
+import Link from '../components/CrawlSafeLink';
 import { Target, ArrowRight, RotateCcw, Heart, CheckCircle, Zap, Award, Crown, Brain, Sparkles, Info } from 'lucide-react';
 import Seo from '../components/Seo';
 import TrustNotice from '../components/TrustNotice';

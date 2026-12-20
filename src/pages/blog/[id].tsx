@@ -1,6 +1,6 @@
 import React from 'react';
 import { GetStaticProps, GetStaticPaths } from 'next';
-import Link from 'next/link';
+import Link from '../../components/CrawlSafeLink';
 import { Calendar, Clock, User, Tag, ArrowLeft } from 'lucide-react';
 import Seo from '../../components/Seo';
 import { BreadcrumbStructuredData } from '../../components/StructuredData';
@@ -231,7 +231,9 @@ export const getStaticPaths: GetStaticPaths = async ({ locales: buildLocales }) 
   const { getAllBlogIds } = await import('../../lib/blog');
   const paths: Array<{ params: { id: string }; locale: string }> = [];
   for (const locale of buildLocales ?? locales) {
-    for (const id of getAllBlogIds(normalizeLocale(locale))) {
+    const activeLocale = normalizeLocale(locale);
+    for (const id of getAllBlogIds(activeLocale)) {
+      if (isMergedBlogPost(id, activeLocale)) continue;
       paths.push({ params: { id }, locale });
     }
   }
@@ -247,7 +249,7 @@ export const getStaticProps: GetStaticProps<BlogPostPageProps> = async ({ params
   const id = params?.id as string;
   const activeLocale = normalizeLocale(locale);
   const { getBlogById, getAllBlogMetas, getBlogAvailableLocales, hasBlogPost } = await import('../../lib/blog');
-  if (!hasBlogPost(id, activeLocale)) return { notFound: true };
+  if (!hasBlogPost(id, activeLocale) || isMergedBlogPost(id, activeLocale)) return { notFound: true };
   const post = getBlogById(id, activeLocale);
   const relatedPosts = getAllBlogMetas(activeLocale)
     .filter((candidate) => candidate.id !== post.id && isIndexableBlogPost(candidate.id, activeLocale))

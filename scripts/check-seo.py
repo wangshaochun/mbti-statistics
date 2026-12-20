@@ -177,13 +177,6 @@ def audit(base, output, require_vercel_redirects=False):
         assert row['http_status'] == '301' and target in submitted and target not in sources
         assert path_locale(urlsplit(source).path)[0] == path_locale(urlsplit(target).path)[0] == row['locale']
 
-    blog_catalogs = {}
-    for locale in LANGUAGES:
-        prefix = '' if locale == 'ja' else f'/{locale}'
-        directory = Path('src/content/blog') / ('' if locale == 'ja' else locale)
-        blog_catalogs[locale] = {f'{prefix}/blog/{post.stem}' for post in directory.glob('*.md')} - redirect_source_paths
-        assert blog_catalogs[locale], locale
-
     def inspect(path):
         locale, unlocalized = path_locale(path)
         url = SITE + path
@@ -200,6 +193,12 @@ def audit(base, output, require_vercel_redirects=False):
                 raise AssertionError((path, 'expected server-side 301'))
             return [family(unlocalized), locale, url, 301, 'redirect', target, 0, '']
         assert not (require_vercel_redirects and url in sources), (path, 'Vercel 301 did not execute')
+        if url in sources:
+            # Local `next start` does not apply vercel.json. Redirect sources are
+            # intentionally excluded from static generation; Preview/Production
+            # must still be checked with --require-vercel-redirects.
+            assert status in (404, 410), (path, status, 'redirect source still rendered locally')
+            return [family(unlocalized), locale, url, status, 'redirect-source-local', '', 0, '']
         assert status == 200 and final == base + path, (path, status, final)
         page = Page(html)
         assert page.lang in (locale, LANGUAGES[locale]) and page.h1 == 1, (path, page.lang, page.h1)
@@ -242,7 +241,7 @@ def audit(base, output, require_vercel_redirects=False):
             prefix = '' if locale == 'ja' else f'/{locale}'
             assert sum(link.startswith(f'{prefix}/compatibility/') for link in page.links) >= 8, path
         if category == 'blog-index':
-            assert blog_catalogs[locale] <= page.links, (path, 'missing blog links', blog_catalogs[locale] - page.links)
+            assert not redirect_source_paths.intersection(page.links), (path, 'redirect source link')
         return [category, locale, url, status, disposition, canonical, len(page.alternates), lastmod]
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:

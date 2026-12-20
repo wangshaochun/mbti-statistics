@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from './CrawlSafeLink';
 import { useI18n } from '../i18n';
 import { trustContent, trustSlugs } from '../data/trustPages';
 

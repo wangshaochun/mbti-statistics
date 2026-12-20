@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from './CrawlSafeLink';
 import type { TypeGridItem } from '../data/localized';
 
 type TypeTileGridProps = {

@@ -1,5 +1,5 @@
 // React automatic JSX runtime is enabled; no default React import needed
-import Link from 'next/link';
+import Link from '../components/CrawlSafeLink';
 import { ArrowRight, ArrowUpRight, BarChart3, Brain, Check, Heart, Users } from 'lucide-react';
 import Seo from '../components/Seo';
 import { OrganizationStructuredData, WebPageStructuredData } from '../components/StructuredData';

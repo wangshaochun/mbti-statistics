@@ -1,6 +1,6 @@
 // React automatic JSX runtime is enabled; import React for types
 import React from 'react';
-import Link from 'next/link';
+import Link from '../components/CrawlSafeLink';
 import TypeGrid from '../components/TypeGrid';
 import { Brain, Users, Lightbulb, Heart, LucideProps } from 'lucide-react';
 import Seo from '../components/Seo';

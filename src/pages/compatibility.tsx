@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import Link from 'next/link';
+import Link from '../components/CrawlSafeLink';
 import { Heart, Users, Briefcase, Star, Shield, Zap, Brain, Sparkles, Activity, Flower } from 'lucide-react';
 import Seo from '../components/Seo';
 import TrustNotice from '../components/TrustNotice';

@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '../components/CrawlSafeLink';
 import { BarChart3, Target } from 'lucide-react';
 import Seo from '../components/Seo';
 import { referenceDataAnchor, statisticsGuidance, trustContent } from '../data/trustPages';

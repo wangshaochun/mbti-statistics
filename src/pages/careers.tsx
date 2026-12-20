@@ -1,5 +1,5 @@
 import Seo from '../components/Seo';
-import Link from 'next/link';
+import Link from '../components/CrawlSafeLink';
 import {
   ArrowLeft,
   ArrowRight,

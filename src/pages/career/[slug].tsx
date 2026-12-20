@@ -1,6 +1,6 @@
 import Seo from '../../components/Seo';
 import { BreadcrumbStructuredData } from '../../components/StructuredData';
-import Link from 'next/link';
+import Link from '../../components/CrawlSafeLink';
 import { ArrowLeft, Briefcase, Star, TrendingUp, Target, Users, Award, BookOpen, ArrowRight } from 'lucide-react';
 import { allCareerSlugs } from '../../data/careers';
 import { careerGuidance } from '../../data/trustPages';

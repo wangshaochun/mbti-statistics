@@ -1,4 +1,5 @@
 import { defaultLocale, localeMeta, type Locale } from '../i18n/config';
+import { getAuthoredPairSlug } from './compatibilitySeo';
 
 export const localeTiers: Record<Locale, 1 | 2 | 3> = {
   ja: 1, en: 2, ko: 3, es: 3, zh: 3, ru: 3,
@@ -25,9 +26,18 @@ export function isIndexableBlogPost(id: string, locale: Locale): boolean {
 
 export function isIndexablePath(path: string, locale: Locale): boolean {
   if (path.startsWith('/blog/')) return isIndexableBlogPost(path.slice('/blog/'.length), locale);
+  if (path.startsWith('/compatibility/')) {
+    const match = /^\/compatibility\/([a-z]{4})-([a-z]{4})$/.exec(path);
+    return localeTiers[locale] === 1 && Boolean(match && getAuthoredPairSlug(match[1], match[2]) === `${match[1]}-${match[2]}`);
+  }
   if (localeTiers[locale] === 1) return true;
   // Preserve existing localized core guides while the rest of Tier 3 awaits review.
   return path === '/' || path === '/types' || path === '/compatibility' || /^\/type\/[a-z]{4}$/.test(path);
+}
+
+export function isIndexableHref(href: string, locale: Locale): boolean {
+  const path = href.split(/[?#]/, 1)[0] || '/';
+  return path.startsWith('/') && !path.startsWith('//') && isIndexablePath(path, locale);
 }
 
 export function getAlternateLanguages(available: readonly Locale[]) {

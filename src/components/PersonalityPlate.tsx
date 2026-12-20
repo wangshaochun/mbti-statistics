@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from './CrawlSafeLink';
 import { ArrowUpRight } from 'lucide-react';
 
 type PersonalityPlateProps = {

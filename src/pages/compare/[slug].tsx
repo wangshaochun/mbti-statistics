@@ -1,6 +1,6 @@
 import Seo from '../../components/Seo';
 import { BreadcrumbStructuredData } from '../../components/StructuredData';
-import Link from 'next/link';
+import Link from '../../components/CrawlSafeLink';
 import { ArrowLeft, GitCompare, CheckCircle, XCircle, Brain, Briefcase, Heart, HelpCircle } from 'lucide-react';
 import { allComparisonSlugs } from '../../data/comparisons';
 import { getComparisonDatabase, getTypeData } from '../../data/localized';

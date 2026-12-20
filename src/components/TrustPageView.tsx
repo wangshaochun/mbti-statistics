@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from './CrawlSafeLink';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import Seo from './Seo';
 import { BreadcrumbStructuredData, WebPageStructuredData } from './StructuredData';

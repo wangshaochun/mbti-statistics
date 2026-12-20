@@ -1,5 +1,5 @@
 import React from 'react';
-import Link from 'next/link';
+import Link from './CrawlSafeLink';
 import { ArrowUpRight } from 'lucide-react';
 import type { TypeGridItem } from '../data/localized';
 

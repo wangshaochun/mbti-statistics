@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import Link from 'next/link';
+import Link from '../components/CrawlSafeLink';
 import { useRouter } from 'next/router';
 import { Gamepad2, Tv, Star, Search } from 'lucide-react';
 import Seo from '../components/Seo';

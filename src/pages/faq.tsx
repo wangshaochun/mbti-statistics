@@ -1,6 +1,6 @@
 import Seo from '../components/Seo';
 import { FAQStructuredData, BreadcrumbStructuredData } from '../components/StructuredData';
-import Link from 'next/link';
+import Link from '../components/CrawlSafeLink';
 import { ArrowLeft, HelpCircle, ChevronDown, ChevronUp, Search } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { getFaqData } from '../data/localized';

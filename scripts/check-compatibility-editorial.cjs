@@ -21,10 +21,14 @@ const { HeadManagerContext } = require('next/dist/shared/lib/head-manager-contex
 const { I18nProvider } = require('../src/i18n/provider.tsx');
 const { locales, localeMeta, localizedPath, stripLocalePrefix } = require('../src/i18n/config.ts');
 const { getAllBlogIds } = require('../src/lib/blog.ts');
-const { isIndexablePath, isMergedBlogPost } = require('../src/lib/indexing.ts');
+const { isIndexableBlogPost, isIndexablePath, isMergedBlogPost } = require('../src/lib/indexing.ts');
 const { getTypeData } = require('../src/data/localized.ts');
 const Header = require('../src/components/Header.tsx').default;
+const Footer = require('../src/components/Footer.tsx').default;
 const catalog = require('../src/pages/blog/index.tsx');
+const Home = require('../src/pages/index.tsx');
+const Types = require('../src/pages/types.tsx');
+const TypePage = require('../src/pages/type/[type].tsx');
 const article = require('../src/pages/blog/[id].tsx');
 const hub = require('../src/pages/compatibility.tsx');
 const sitemap = require('../src/pages/api/sitemap.xml.ts').default;
@@ -33,10 +37,10 @@ const site = 'https://mbti-aisho.com';
 
 function render(page, props, locale, pathname, asPath = pathname) {
   let head;
-  const router = { locale, locales, defaultLocale: 'ja', pathname, asPath, query: {}, isReady: true, isFallback: false, basePath: '' };
+  const router = { locale, locales, defaultLocale: 'ja', pathname, asPath, query: {}, isReady: true, isFallback: false, basePath: '', push() {} };
   const body = renderToStaticMarkup(h(RouterContext.Provider, { value: router },
     h(HeadManagerContext.Provider, { value: { mountedInstances: new Set(), updateHead: (elements) => { head = elements; } } },
-      h(I18nProvider, null, h(Fragment, null, h(Header, { availableLocales: props.availableLocales }), h(page, props))))));
+      h(I18nProvider, null, h(Fragment, null, h(Header, { availableLocales: props.availableLocales }), h(page, props), h(Footer))))));
   return { head: renderToStaticMarkup(h(Fragment, null, head)), body };
 }
 
@@ -52,6 +56,15 @@ function collectSitemap(query) {
 
 function links(html) {
   return new Set([...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(([, href]) => href));
+}
+
+function assertCrawlSafe(body, locale, url) {
+  for (const link of links(body)) {
+    const linkPath = link.split(/[?#]/, 1)[0];
+    if (!linkPath.startsWith('/') || linkPath.startsWith('//')) continue;
+    const unlocalized = stripLocalePrefix(linkPath);
+    assert.ok(isIndexablePath(unlocalized, locale), `${url} links to noindex ${link}`);
+  }
 }
 
 async function main() {
@@ -81,23 +94,42 @@ async function main() {
   }
 
   const { paths } = await article.getStaticPaths({});
-  const localizedMerged = new Set(paths.filter(({ params, locale }) => isMergedBlogPost(params.id, locale))
-    .map(({ params, locale }) => localizedPath(`/blog/${params.id}`, locale)));
-  assert.deepEqual(localizedMerged, sources);
+  const generatedPaths = new Set(paths.map(({ params, locale }) => localizedPath(`/blog/${params.id}`, locale)));
+  assert.ok([...sources].every((source) => !generatedPaths.has(source)), 'merged source is still generated');
+  assert.equal(generatedPaths.size, 1434 - sources.size, 'unexpected generated blog count');
+  assert.equal(isIndexablePath('/compatibility/infp-enfp', 'ja'), true);
+  assert.equal(isIndexablePath('/compatibility/enfp-inpf', 'ja'), false);
+  assert.equal(isIndexablePath('/compatibility/infp-enfp', 'en'), false);
   let renderedCount = 0;
   for (const locale of locales) {
     const { props: catalogProps } = await catalog.getStaticProps({ locale });
     const { body: catalogHtml } = render(catalog.default, catalogProps, locale, '/blog');
     const catalogLinks = new Set([...links(catalogHtml)].filter((target) => target.startsWith(localizedPath('/blog/', locale))));
-    assert.deepEqual(catalogLinks, new Set(getAllBlogIds(locale).filter((id) => !isMergedBlogPost(id, locale))
+    assert.deepEqual(catalogLinks, new Set(getAllBlogIds(locale).filter((id) => !isMergedBlogPost(id, locale) && isIndexableBlogPost(id, locale))
       .map((id) => localizedPath(`/blog/${id}`, locale))));
     const { props: hubProps } = await hub.getStaticProps({ locale });
-    assert.ok(render(hub.default, hubProps, locale, '/compatibility').body.includes('id="compare-types"'), locale);
+    const hubHtml = render(hub.default, hubProps, locale, '/compatibility').body;
+    assert.ok(hubHtml.includes('id="compare-types"'), locale);
+    assertCrawlSafe(hubHtml, locale, site + localizedPath('/compatibility', locale));
+    for (const surface of [
+      { page: Home.default, props: (await Home.getStaticProps({ locale })).props, pathname: '/', asPath: '/' },
+      { page: Types.default, props: (await Types.getStaticProps({ locale })).props, pathname: '/types', asPath: '/types' },
+      { page: TypePage.default, props: (await TypePage.getStaticProps({ params: { type: 'infp' }, locale })).props, pathname: '/type/[type]', asPath: '/type/infp' },
+    ]) {
+      const rendered = render(surface.page, surface.props, locale, surface.pathname, surface.asPath);
+      const surfaceUrl = site + localizedPath(surface.asPath, locale);
+      assert.equal((rendered.body.match(/<h1\b/g) ?? []).length, 1, surfaceUrl);
+      assertCrawlSafe(rendered.body, locale, surfaceUrl);
+    }
 
     for (const id of ['8', '12', '817']) {
       const path = `/blog/${id}`;
       const url = site + localizedPath(path, locale);
       const { props } = await article.getStaticProps({ params: { id }, locale });
+      if (id === '8' && locale === 'en') {
+        assert.equal(props, undefined, 'English merged source must not render');
+        continue;
+      }
       assert.ok(props, url);
       const { body, head } = render(article.default, props, locale, '/blog/[id]', path);
       renderedCount++;
@@ -113,19 +145,24 @@ async function main() {
       assert.deepEqual(htmlAlternates, submitted.get(url) ?? {}, url);
       assert.ok(![...links(body)].some((link) => sources.has(link)), url);
       assert.ok(!props.relatedPosts.some((post) => isMergedBlogPost(post.id, locale)), url);
+      if (submitted.has(url)) assertCrawlSafe(body, locale, url);
       if (id === '8') {
         assert.ok(!props.availableLocales.includes('en'), url);
         if (!['ja', 'en'].includes(locale)) {
           assert.ok(!body.includes('mbti-matching-chart.png'), url);
-          assert.ok(links(body).has(localizedPath('/blog/817', locale)), url);
+          assert.ok(!links(body).has(localizedPath('/blog/817', locale)), url);
         }
       }
       if (locale !== 'ja' && id !== '8') {
         const published = id === '12' ? '2025-12-12' : '2026-12-17';
         assert.equal(props.post.publishDate, published, url);
         assert.equal(props.post.updatedDate, '2026-12-19', url);
-        assert.ok(links(body).has(localizedPath('/sources', locale)), url);
-        assert.ok(links(body).has(localizedPath(id === '12' ? '/blog/817' : '/blog/12', locale)), url);
+        if (locale === 'en' || id === '12') {
+          assert.ok(body.includes('Myers &amp; Briggs Foundation'), url);
+        }
+        if (locale === 'en') {
+          assert.ok(links(body).has(localizedPath(id === '12' ? '/blog/817' : '/blog/12', locale)), url);
+        }
         assert.ok(links(body).has(localizedPath(id === '12' ? '/compatibility' : '/compatibility#compare-types', locale)), url);
       }
       if (locale !== 'ja' && id === '817') {

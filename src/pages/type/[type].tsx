@@ -2,7 +2,7 @@ import Seo from '../../components/Seo';
 import TrustNotice from '../../components/TrustNotice';
 import { BreadcrumbStructuredData } from '../../components/StructuredData';
 import seoConfig from '../../config/seo.config';
-import Link from 'next/link';
+import Link from '../../components/CrawlSafeLink';
 import {
   AlertTriangle,
   ArrowLeft,
