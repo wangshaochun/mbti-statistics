@@ -74,7 +74,6 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
         title={t('pair.seoTitle', { type1, type2 })}
         description={summary ?? (canonicalPair ? t('pair.seoDescription', { type1, type2 }) : t('pair.generalGuide'))}
         canonical={pairPath}
-        noIndex={!canonicalPair}
       />
       <BreadcrumbStructuredData
         items={[

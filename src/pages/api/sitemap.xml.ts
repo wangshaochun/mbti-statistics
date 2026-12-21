@@ -3,15 +3,27 @@ import { allTypes } from '../../data/types';
 import { allCareerSlugs } from '../../data/careers';
 import { allComparisonSlugs } from '../../data/comparisons';
 import { getAllBlogMetas } from '../../lib/blog';
-import { authoredPairSlugs } from '../../lib/compatibilitySeo';
-import { getAlternateLanguages, isIndexablePath, localeTiers } from '../../lib/indexing';
+import { getAuthoredPairSlug } from '../../lib/compatibilitySeo';
+import { getAlternateLanguages, isIndexablePath } from '../../lib/indexing';
 import seoConfig from '../../config/seo.config';
 import { isLocale, locales, localizedPath, type Locale } from '../../i18n/config';
+
+const orderedPairSlugs = allTypes.flatMap((first) =>
+  allTypes
+    .filter((second) => second !== first)
+    .map((second) => `${first.toLowerCase()}-${second.toLowerCase()}`)
+);
+// Reverse aliases canonicalize to the authored pair URL, so list only self-canonical pairs.
+const canonicalPairSlugs = orderedPairSlugs.filter((slug) => {
+  const [first, second] = slug.split('-');
+  const authored = getAuthoredPairSlug(first, second);
+  return !authored || authored === slug;
+});
 
 const sections = {
   pages: ['/', '/faq', '/about', '/editorial-policy', '/sources', '/disclaimer'],
   types: ['/types', ...allTypes.map((type) => `/type/${type}`), ...allComparisonSlugs.map((slug) => `/compare/${slug}`)],
-  compatibility: ['/compatibility', ...authoredPairSlugs.map((slug) => `/compatibility/${slug}`)],
+  compatibility: ['/compatibility', ...canonicalPairSlugs.map((slug) => `/compatibility/${slug}`)],
   topics: ['/diagnostics', '/statistics', '/characters', '/careers', ...allCareerSlugs.map((slug) => `/career/${slug}`)],
   blog: ['/blog'],
 };
@@ -34,10 +46,8 @@ function urlEntries(path: string, language?: Locale, lastmods?: Partial<Record<L
 }
 
 function blogEntries(language?: Locale) {
-  if (language && localeTiers[language] === 3) return [];
   const posts = new Map<string, Partial<Record<Locale, string>>>();
   for (const locale of locales) {
-    if (localeTiers[locale] === 3) continue;
     for (const post of getAllBlogMetas(locale)) {
       if (!isIndexablePath(`/blog/${post.id}`, locale)) continue;
       const dates = posts.get(post.id) ?? {};

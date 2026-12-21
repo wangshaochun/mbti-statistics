@@ -4,7 +4,7 @@ import { useRouter } from 'next/router';
 import seoConfig from '../config/seo.config';
 import { useI18n } from '../i18n';
 import { localeMeta, locales, localizedPath, stripLocalePrefix, type Locale } from '../i18n/config';
-import { getAlternateLanguages, isIndexablePath } from '../lib/indexing';
+import { getAlternateLanguages } from '../lib/indexing';
 
 type Props = {
   title?: string;
@@ -55,12 +55,10 @@ const Seo: React.FC<Props> = ({
   }
   if (!basePath.startsWith('/')) basePath = `/${basePath}`;
 
-  const policyHold = !isIndexablePath(basePath, locale);
-  const canonicalPath = policyHold ? pathFromAsPath : basePath;
-  const url = `${seoConfig.siteUrl}${localizedPath(canonicalPath, locale)}`;
-  const shouldNoIndex = noIndex || policyHold;
+  const url = `${seoConfig.siteUrl}${localizedPath(basePath, locale)}`;
+  const shouldNoIndex = Boolean(noIndex);
   const alternates = shouldNoIndex || basePath !== pathFromAsPath ? [] : getAlternateLanguages(
-    (availableLocales ?? locales).filter((alternate) => isIndexablePath(basePath, alternate)),
+    availableLocales ?? locales,
   );
 
   return (

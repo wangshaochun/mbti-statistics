@@ -70,7 +70,7 @@ function assertCrawlSafe(body, locale, url) {
 
 async function main() {
   const submitted = new Map();
-  const expectedCounts = { ja: 269, en: 21, ko: 19, es: 19, zh: 19, ru: 19 };
+  const expectedCounts = { ja: 494, en: 511, ko: 512, es: 512, zh: 512, ru: 512 };
   for (const locale of locales) {
     const entries = collectSitemap({ language: locale });
     assert.equal(entries.length, expectedCounts[locale], locale);
@@ -99,8 +99,8 @@ async function main() {
   assert.ok([...sources].every((source) => !generatedPaths.has(source)), 'merged source is still generated');
   assert.equal(generatedPaths.size, 1434 - sources.size, 'unexpected generated blog count');
   assert.equal(isIndexablePath('/compatibility/infp-enfp', 'ja'), true);
-  assert.equal(isIndexablePath('/compatibility/enfp-inpf', 'ja'), false);
-  assert.equal(isIndexablePath('/compatibility/infp-enfp', 'en'), false);
+  assert.equal(isIndexablePath('/compatibility/enfp-inpf', 'ja'), true);
+  assert.equal(isIndexablePath('/compatibility/infp-enfp', 'en'), true);
   let renderedCount = 0;
   for (const locale of locales) {
     const { props: catalogProps } = await catalog.getStaticProps({ locale });
@@ -147,7 +147,7 @@ async function main() {
       assert.ok(head.includes(`<link rel="canonical" href="${url}"`), url);
       assert.equal((head.match(/"@type":"BlogPosting"/g) ?? []).length, 1, url);
       assert.ok(head.includes('<meta name="description"') && head.includes('<title>'), url);
-      assert.equal(head.includes('content="noindex,follow"'), !submitted.has(url), url);
+      assert.ok(!head.includes('content="noindex,follow"'), url);
       assert.equal(isIndexablePath(path, locale), submitted.has(url), url);
       const htmlAlternates = Object.fromEntries([...head.matchAll(/<link rel="alternate" hrefLang="([^"]+)" href="([^"]+)"/g)]
         .map(([, lang, href]) => [lang, href]));
@@ -159,7 +159,7 @@ async function main() {
         assert.ok(!props.availableLocales.includes('en'), url);
         if (!['ja', 'en'].includes(locale)) {
           assert.ok(!body.includes('mbti-matching-chart.png'), url);
-          assert.ok(!links(body).has(localizedPath('/blog/817', locale)), url);
+          assert.ok(links(body).has(localizedPath('/blog/817', locale)), url);
         }
       }
       if (locale !== 'ja' && ['12', '817'].includes(id)) {

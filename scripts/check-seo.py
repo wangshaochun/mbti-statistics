@@ -139,9 +139,6 @@ def audit(base, output, require_vercel_redirects=False):
         core = {'/', '/types', '/compatibility'}
         assert core <= locale_paths
         assert sum(path.startswith('/type/') for path in locale_paths) == 16
-        if locale != 'ja':
-            allowed_blog = {'/blog/12', '/blog/817'} if locale == 'en' else set()
-            assert {p for p in locale_paths if not p.startswith('/type/')} == core | allowed_blog, locale
     legacy = get_xml(base, '/api/sitemap.xml')
     assert {entry.findtext(SM + 'loc') for entry in legacy} == set(submitted)
     legacy_sections = ('pages', 'types', 'compatibility', 'topics', 'blog')
@@ -240,10 +237,7 @@ def audit(base, output, require_vercel_redirects=False):
         if category == 'compatibility-hub':
             prefix = '' if locale == 'ja' else f'/{locale}'
             pair_links = sum(link.startswith(f'{prefix}/compatibility/') for link in page.links)
-            if locale == 'ja':
-                assert pair_links >= 8, path
-            else:
-                assert pair_links == 0, (path, 'non-Japanese pair pages are noindex and should use non-anchor navigation')
+            assert pair_links >= 8, path
         if category == 'blog-index':
             assert not redirect_source_paths.intersection(page.links), (path, 'redirect source link')
         return [category, locale, url, status, disposition, canonical, len(page.alternates), lastmod]
