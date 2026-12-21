@@ -25,7 +25,7 @@ import { typeOverviews } from '../../data/typeOverviews';
 import { locales, normalizeLocale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 import type { BlogPostMeta } from '../../lib/blog';
-import { getAuthoredPairSlug, getAuthoredPairsForType } from '../../lib/compatibilitySeo';
+import { getIndexablePairSlug, getIndexablePairsForType } from '../../lib/compatibilitySeo';
 import { isIndexableBlogPost } from '../../lib/indexing';
 
 type RelatedType = { type: string; name: string; desc: string; color: string };
@@ -169,7 +169,7 @@ export default function TypeDetailPage({
   characterExamples,
   guide,
 }: TypeDetailProps) {
-  const { t, formatDate, localePath } = useI18n();
+  const { t, formatDate, locale, localePath } = useI18n();
   const upperType = type ? type.toUpperCase() : undefined;
   const currentType = data;
   const safeRelatedBlogs = relatedBlogs ?? [];
@@ -200,7 +200,8 @@ export default function TypeDetailPage({
   const description = guide?.summary ?? currentType.description;
   const hasCharacterExamples = characterExamples.real.length > 0 || characterExamples.fictional.length > 0;
 
-  const authoredPairs = getAuthoredPairsForType(upperType);
+  const authoredPairs = getIndexablePairsForType(upperType, locale);
+  const pairSlug = (partner: string) => getIndexablePairSlug(upperType, partner, locale);
   const compatibilityCards = currentType.compatibility
     ? [
         {
@@ -446,7 +447,7 @@ export default function TypeDetailPage({
                       {card.items.map((item) => (
                         <Link
                           key={item}
-                          href={getAuthoredPairSlug(upperType, item) ? `/compatibility/${getAuthoredPairSlug(upperType, item)}` : `/type/${item.toLowerCase()}`}
+                          href={pairSlug(item) ? `/compatibility/${pairSlug(item)}` : `/type/${item.toLowerCase()}`}
                           prefetch={false}
                           className={`rounded-full border px-3 py-1 font-heading text-[12px] font-bold leading-5 transition-colors ${card.chip}`}
                         >
@@ -486,8 +487,8 @@ export default function TypeDetailPage({
                       {pair.description}
                     </p>
                     <div className="mt-6 flex flex-wrap gap-2.5">
-                      {getAuthoredPairSlug(upperType, pair.partner) && (
-                        <Link href={`/compatibility/${getAuthoredPairSlug(upperType, pair.partner)}`} className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--brand-dark)] underline">
+                      {pairSlug(pair.partner) && (
+                        <Link href={`/compatibility/${pairSlug(pair.partner)}`} className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--brand-dark)] underline">
                           {t('pair.title', { type1: upperType ?? '', type2: pair.partner })}
                         </Link>
                       )}

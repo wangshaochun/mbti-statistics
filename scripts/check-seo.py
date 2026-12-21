@@ -139,6 +139,7 @@ def audit(base, output, require_vercel_redirects=False):
         core = {'/', '/types', '/compatibility'}
         assert core <= locale_paths
         assert sum(path.startswith('/type/') for path in locale_paths) == 16
+        assert sum(path.startswith('/compatibility/') for path in locale_paths) == (10 if locale == 'ja' else 0), locale
     legacy = get_xml(base, '/api/sitemap.xml')
     assert {entry.findtext(SM + 'loc') for entry in legacy} == set(submitted)
     legacy_sections = ('pages', 'types', 'compatibility', 'topics', 'blog')
@@ -236,8 +237,8 @@ def audit(base, output, require_vercel_redirects=False):
             assert 'Organization' in schema_types and any(schema.get('isPartOf', {}).get('@type') == 'WebSite' for schema in page.schemas), path
         if category == 'compatibility-hub':
             prefix = '' if locale == 'ja' else f'/{locale}'
-            pair_links = sum(link.startswith(f'{prefix}/compatibility/') for link in page.links)
-            assert pair_links >= 8, path
+            pair_links = {urlsplit(link).path for link in page.links if link.startswith(f'{prefix}/compatibility/')}
+            assert len(pair_links) == (10 if locale == 'ja' else 0), path
         if category == 'blog-index':
             assert not redirect_source_paths.intersection(page.links), (path, 'redirect source link')
         return [category, locale, url, status, disposition, canonical, len(page.alternates), lastmod]

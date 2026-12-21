@@ -32,6 +32,8 @@ const Types = require('../src/pages/types.tsx');
 const TypePage = require('../src/pages/type/[type].tsx');
 const article = require('../src/pages/blog/[id].tsx');
 const hub = require('../src/pages/compatibility.tsx');
+const pairPage = require('../src/pages/compatibility/[pair].tsx');
+const { pairDefaultCopy } = require('../src/i18n/pairDefaults.ts');
 const sitemap = require('../src/pages/api/sitemap.xml.ts').default;
 const { redirects } = require('../vercel.json');
 const site = 'https://mbti-aisho.com';
@@ -64,13 +66,16 @@ function assertCrawlSafe(body, locale, url) {
     const linkPath = link.split(/[?#]/, 1)[0];
     if (!linkPath.startsWith('/') || linkPath.startsWith('//')) continue;
     const unlocalized = stripLocalePrefix(linkPath);
-    assert.ok(isIndexablePath(unlocalized, locale), `${url} links to noindex ${link}`);
+    const targetLocale = locales.find((candidate) => localizedPath(unlocalized, candidate) === linkPath) ?? locale;
+    assert.ok(isIndexablePath(unlocalized, targetLocale), `${url} links to noindex ${link}`);
   }
 }
 
 async function main() {
   const submitted = new Map();
-  const expectedCounts = { ja: 494, en: 511, ko: 512, es: 512, zh: 512, ru: 512 };
+  const expectedCounts = { ja: 274, en: 281, ko: 282, es: 282, zh: 282, ru: 282 };
+  const approvedPairs = ['infp-enfp', 'infp-intj', 'infj-enfp', 'intj-entp', 'istj-esfj', 'intp-entj', 'enfp-intj', 'isfp-esfj', 'estp-isfj', 'infp-enfj'];
+  const aliases = approvedPairs.map((slug) => slug.split('-').reverse().join('-'));
   for (const locale of locales) {
     const entries = collectSitemap({ language: locale });
     assert.equal(entries.length, expectedCounts[locale], locale);
@@ -98,11 +103,48 @@ async function main() {
   const generatedPaths = new Set(paths.map(({ params, locale }) => localizedPath(`/blog/${params.id}`, locale)));
   assert.ok([...sources].every((source) => !generatedPaths.has(source)), 'merged source is still generated');
   assert.equal(generatedPaths.size, 1434 - sources.size, 'unexpected generated blog count');
-  assert.equal(isIndexablePath('/compatibility/infp-enfp', 'ja'), true);
-  assert.equal(isIndexablePath('/compatibility/enfp-inpf', 'ja'), true);
-  assert.equal(isIndexablePath('/compatibility/infp-enfp', 'en'), true);
+  const pairPath = (slug) => `/compatibility/${slug}`;
+  const pairUrls = [...submitted.keys()].filter((url) => url.startsWith(site + '/compatibility/') || /\/[a-z]{2}\/compatibility\//.test(url));
+  assert.deepEqual(new Set(pairUrls), new Set(approvedPairs.map((slug) => site + pairPath(slug))));
+  assert.deepEqual(new Set(collectSitemap({ section: 'compatibility' }).map(([url]) => url)), new Set([
+    ...locales.map((locale) => site + localizedPath('/compatibility', locale)), ...pairUrls,
+  ]));
+  const pairPaths = await pairPage.getStaticPaths();
+  assert.equal(pairPaths.fallback, 'blocking');
+  assert.equal(pairPaths.paths.length, 230 * locales.length);
+  assert.ok(pairPaths.paths.every(({ params }) => !aliases.includes(params.pair)));
+
+  function assertPairRender(props, slug, locale, indexable) {
+    const path = pairPath(slug);
+    const url = site + localizedPath(path, locale);
+    assert.equal(isIndexablePath(path, locale), indexable, url);
+    const { body, head } = render(pairPage.default, props, locale, '/compatibility/[pair]', path);
+    assert.ok(head.includes(`<link rel="canonical" href="${url}"`), url);
+    assert.equal(head.includes('content="noindex,follow"'), !indexable, url);
+    const alternates = Object.fromEntries([...head.matchAll(/<link rel="alternate" hrefLang="([^"]+)" href="([^"]+)"/g)]
+      .map(([, lang, href]) => [lang, href]));
+    assert.deepEqual(alternates, indexable ? { ja: url, 'x-default': url } : {}, url);
+    assert.deepEqual(alternates, submitted.get(url) ?? {}, url);
+    assertCrawlSafe(body, locale, url);
+  }
   let renderedCount = 0;
   for (const locale of locales) {
+    for (const [index, slug] of approvedPairs.entries()) {
+      const { props } = await pairPage.getStaticProps({ params: { pair: slug }, locale });
+      assertPairRender(props, slug, locale, locale === 'ja');
+      const alias = aliases[index];
+      assert.deepEqual(await pairPage.getStaticProps({ params: { pair: alias }, locale }), {
+        redirect: { destination: localizedPath(pairPath(slug), locale), statusCode: 301 },
+      });
+      assert.equal(isIndexablePath(pairPath(alias), locale), false);
+    }
+    for (const slug of ['istj-infp', 'infp-istj']) {
+      const { props } = await pairPage.getStaticProps({ params: { pair: slug }, locale });
+      assertPairRender(props, slug, locale, false);
+    }
+    for (const slug of ['infp-infp', 'enfp-inpf', 'infp-enfp-extra']) {
+      assert.deepEqual(await pairPage.getStaticProps({ params: { pair: slug }, locale }), { notFound: true });
+    }
     const { props: catalogProps } = await catalog.getStaticProps({ locale });
     const { body: catalogHtml } = render(catalog.default, catalogProps, locale, '/blog');
     const catalogLinks = new Set([...links(catalogHtml)].filter((target) => target.startsWith(localizedPath('/blog/', locale))));
@@ -111,6 +153,14 @@ async function main() {
     const { props: hubProps } = await hub.getStaticProps({ locale });
     const hubHtml = render(hub.default, hubProps, locale, '/compatibility').body;
     assert.ok(hubHtml.includes('id="compare-types"'), locale);
+    const hubPairLinks = [...links(hubHtml)].filter((link) => stripLocalePrefix(link).startsWith('/compatibility/'));
+    assert.equal(new Set(hubPairLinks.map((link) => link.split('#')[0])).size, locale === 'ja' ? 10 : 0, locale);
+    const genericHub = render(hub.default, { popularPairs: [] }, locale, '/compatibility').body;
+    if (locale !== 'ja') {
+      assert.ok(genericHub.includes('data-pair-result'), locale);
+      const genericAdvice = renderToStaticMarkup(h('li', null, pairDefaultCopy[locale].love.advice[0]));
+      assert.ok(genericHub.includes(genericAdvice), locale);
+    }
     assertCrawlSafe(hubHtml, locale, site + localizedPath('/compatibility', locale));
     const surfaces = [
       { page: Home.default, props: (await Home.getStaticProps({ locale })).props, pathname: '/', asPath: '/' },
@@ -201,7 +251,7 @@ async function main() {
       }
     }
   }
-  console.log(`${renderedCount} article renders, six catalogs and sitemaps, ${redirects.length} redirect sources: passed.`);
+  console.log(`${renderedCount} article renders, six catalogs and sitemaps, ${redirects.length} blog redirects, and compatibility index/redirect checks: passed.`);
 }
 
 main().catch((error) => { console.error(error); process.exitCode = 1; });

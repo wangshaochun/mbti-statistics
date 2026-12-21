@@ -4,12 +4,12 @@ import { BreadcrumbStructuredData } from '../../components/StructuredData';
 import seoConfig from '../../config/seo.config';
 import Link from '../../components/CrawlSafeLink';
 import { ArrowLeft, Heart, Users, Briefcase, AlertTriangle, CheckCircle, MessageCircle } from 'lucide-react';
-import { getAuthoredPairSlug } from '../../lib/compatibilitySeo';
+import { getAuthoredPairSlug, getIndexablePairLocales } from '../../lib/compatibilitySeo';
 import { allTypes } from '../../data/types';
 import { getCompatibilityDatabase, getTypeData } from '../../data/localized';
 import type { CompatibilityDetail } from '../../data/compatibility_pairs';
 import { getPairGuide } from '../../data/pairGuides';
-import { locales, normalizeLocale, type Locale } from '../../i18n/config';
+import { locales, localizedPath, normalizeLocale, type Locale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 import { pairDefaultCopy } from '../../i18n/pairDefaults';
 
@@ -58,10 +58,11 @@ type CompatibilityPairPageProps = {
   summary: string | null;
   compatibility: QualitativeCompatibility;
   typeNames: Record<string, string>;
+  availableLocales: Locale[];
 };
 
-export default function CompatibilityPairPage({ compatibility, typeNames, canonicalPair, summary }: CompatibilityPairPageProps) {
-  const { t, localePath } = useI18n();
+export default function CompatibilityPairPage({ compatibility, typeNames, canonicalPair, summary, availableLocales }: CompatibilityPairPageProps) {
+  const { t, locale, localePath } = useI18n();
   const { type1, type2 } = compatibility;
   const type1Name = typeNames[type1] ?? type1;
   const type2Name = typeNames[type2] ?? type2;
@@ -74,6 +75,8 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
         title={t('pair.seoTitle', { type1, type2 })}
         description={summary ?? (canonicalPair ? t('pair.seoDescription', { type1, type2 }) : t('pair.generalGuide'))}
         canonical={pairPath}
+        noIndex={!availableLocales.includes(locale)}
+        availableLocales={availableLocales}
       />
       <BreadcrumbStructuredData
         items={[
@@ -369,18 +372,28 @@ export async function getStaticPaths() {
         if (i === j) continue;
         const type1 = allTypes[i];
         const type2 = allTypes[j];
-        pairs.push({ params: { pair: `${type1.toLowerCase()}-${type2.toLowerCase()}` }, locale });
+        const pair = `${type1}-${type2}`;
+        const authored = getAuthoredPairSlug(type1, type2);
+        if (authored && authored !== pair) continue;
+        pairs.push({ params: { pair }, locale });
       }
     }
   }
-  return { paths: pairs, fallback: false };
+  // Let legacy aliases (but not unknown pairs) return an HTTP redirect on demand.
+  return { paths: pairs, fallback: 'blocking' as const };
 }
 
 export async function getStaticProps({ params, locale }: { params: { pair: string }; locale?: string }) {
   const activeLocale = normalizeLocale(locale);
-  const [type1, type2] = params.pair.split('-');
-
+  const match = /^([a-z]{4})-([a-z]{4})$/.exec(params.pair);
+  if (!match || match[1] === match[2] || ![match[1], match[2]].every((type) => allTypes.some((valid) => valid === type))) {
+    return { notFound: true as const };
+  }
+  const [, type1, type2] = match;
   const canonicalPair = getAuthoredPairSlug(type1, type2) ?? null;
+  if (canonicalPair && canonicalPair !== params.pair) {
+    return { redirect: { destination: localizedPath(`/compatibility/${canonicalPair}`, activeLocale), statusCode: 301 as const } };
+  }
   const typeData = getTypeData(activeLocale);
   const guide = canonicalPair ? getPairGuide(activeLocale, canonicalPair) : undefined;
   const compatibility = canonicalPair
@@ -395,6 +408,7 @@ export async function getStaticProps({ params, locale }: { params: { pair: strin
   return {
     props: {
       canonicalPair,
+      availableLocales: canonicalPair ? getIndexablePairLocales(canonicalPair) : [],
       summary: guide?.summary ?? null,
       compatibility,
       typeNames,

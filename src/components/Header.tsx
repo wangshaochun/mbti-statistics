@@ -32,6 +32,7 @@ const Header = ({ availableLocales }: { availableLocales?: Locale[] }) => {
   function languageTarget(nextLocale: Locale) {
     if (router.pathname === '/404') return '/';
     if (router.pathname === '/blog/[id]' && !availableLocales?.includes(nextLocale)) return '/blog';
+    if (router.pathname === '/compatibility/[pair]' && !availableLocales?.includes(nextLocale)) return '/compatibility#compare-types';
     return router.asPath.split(/[?#]/, 1)[0];
   }
 

@@ -1,6 +1,6 @@
 ---
 title: "Preparación de entrevistas para el INTJ: cómo aprovechar las fortalezas y compensar las debilidades"
-excerpt: "Consejos prácticos para que el tipo INTJ tenga éxito en las entrevistas. Cómo aprovechar el pensamiento estratégico y superar la dificultad para expresar emociones o mantener conversaciones informales."
+excerpt: "Si te identificas con el INTJ, aprovecha tu capacidad de análisis en las entrevistas de trabajo. Aquí encontrarás ejemplos para responder con claridad, mostrar interés y manejar la charla informal."
 author: "Equipo de análisis MBTI"
 publishDate: "2025-01-06"
 image: "/images/blog/intj-interview.jpg"
@@ -10,23 +10,23 @@ readTime: 5
 
 # Preparación de entrevistas para el INTJ: cómo aprovechar las fortalezas y compensar las debilidades
 
-¿Te preocupa cómo responder a preguntas de entrevista como «háblame de ti» o «¿cuáles son tus puntos débiles»?
+¿Te cuesta saber qué decir en una entrevista cuando te preguntan «¿Puedes contarme algo sobre ti?» o «¿Cuáles son tus puntos débiles?»?
 
-Los INTJ tenemos pensamiento estratégico y una gran capacidad de análisis, pero a veces nos sentimos inseguros al expresar emociones o en situaciones sociales. En este artículo presentamos estrategias prácticas para aprovechar al máximo las fortalezas del INTJ y superar los retos específicos de las entrevistas.
+Quienes nos identificamos con el INTJ solemos sentirnos a gusto analizando problemas y preparando estrategias. Mostrar entusiasmo o conversar al romper el hielo puede costarnos más. Aquí verás cómo aprovechar lo que haces bien y preparar las partes de la entrevista que te resulten más difíciles.
 
 ## Fortalezas del INTJ en las entrevistas
 
-Primero, repasemos nuestras fortalezas. Es importante afrontar la entrevista con confianza.
+Empecemos por lo que se te da bien: reconocerlo te ayudará a hablar de tus habilidades con más seguridad.
 
 ### 1. Pensamiento estratégico y capacidad de resolución de problemas
 
-El INTJ destaca en analizar problemas complejos de forma sistemática y proponer soluciones a largo plazo.
+Al INTJ se le suele dar bien descomponer problemas complejos y plantear soluciones a largo plazo.
 
 **Cómo aprovecharlo en la entrevista**:
 
 - Ante la pregunta «háblame de una experiencia en la que resolvieras un problema», explica los pasos concretos de forma lógica
 - Ante «¿qué harías en tus primeros tres meses en este puesto?», presenta un plan estratégico claro
-- En preguntas tipo caso, responde con un enfoque estructurado
+- Si te plantean un caso, explica cómo organizarías el problema antes de proponer una solución
 
 **Ejemplo**:
 > «Cuando en mi anterior empresa la satisfacción del cliente cayó un 30 %, primero analicé los datos e identifiqué tres causas principales. Después prioricé las medidas para cada causa y elaboré una hoja de ruta de seis meses. Como resultado, un año después habíamos aumentado la satisfacción en un 50 %.»
@@ -35,49 +35,49 @@ El INTJ destaca en analizar problemas complejos de forma sistemática y proponer
 
 El INTJ puede completar un trabajo de alta calidad con una supervisión mínima.
 
-**Puntos que destacar**:
+**Qué puedes destacar**:
 
 - Alta productividad en teletrabajo y con horarios flexibles
 - Capacidad de ejecutar proyectos de forma autónoma
 - Aprendizaje y crecimiento continuos
 
 **Ejemplo**:
-> «En mi anterior empresa propuse implantar una nueva herramienta de análisis de datos y la aprendí por mi cuenta. Tres meses después formé a todo el equipo y mejoramos la eficiencia operativa en un 40 %.»
+> «En mi empresa anterior propuse incorporar una herramienta de análisis de datos y aprendí a usarla por mi cuenta. Tres meses después, capacité a todo el equipo y mejoramos la eficiencia operativa en un 40 %».
 
 ### 3. Altos estándares y exigencia de calidad
 
-No se conforma con menos y persigue resultados de alta calidad hasta el último detalle.
+El INTJ suele cuidar los detalles y mantener un nivel de exigencia alto hasta el final.
 
 **Cómo transmitirlo en la entrevista**:
 
 - Mostrar con ejemplos concretos las aportaciones en control de calidad y procesos de revisión
 - Proponer medidas de mejora de la calidad con una perspectiva a largo plazo
-- Mostrar el equilibrio entre una actitud exigente y un juicio realista
+- Explicar cómo mantienes la calidad sin perder de vista lo que es viable
 
 ## Lo que le cuesta al INTJ en las entrevistas
 
 ### 1. Expresar emociones y transmitir entusiasmo
 
-**Reto**: el INTJ siente pasión en su interior, pero por fuera parece tranquilo y no muestra sus emociones, por lo que a veces se malinterpreta que «no tiene entusiasmo».
+**Reto**: aunque algo te entusiasme, tu forma tranquila de hablar puede hacer que la otra persona no se dé cuenta.
 
 **Estrategia**:
 
-#### Poner en palabras las emociones con preparación previa
-Antes de la entrevista, escribe concretamente por qué te interesa esa empresa y ese puesto.
+#### Preparar cómo explicar lo que te entusiasma
+Antes de la entrevista, anota qué te interesa de esa empresa y del puesto.
 
 - Qué parte de la misión y la visión de la empresa te atrae
-- Qué aspectos del puesto te despiertan curiosidad intelectual
+- Qué aspectos del trabajo te gustaría explorar
 - En qué momentos de tu experiencia pasada te sentiste entusiasmado
 
 #### Usar conscientemente expresiones como «es interesante» o «me atrae»
 
-Añade palabras que expresen emoción, además del tono analítico y sereno.
+Además de explicar por qué algo tiene sentido, di qué te llamó la atención o qué te gustaría hacer allí.
 
 **Mal ejemplo**:
 > «El modelo de negocio de su empresa es lógicamente superior.»
 
 **Buen ejemplo**:
-> «El modelo de negocio de su empresa es lógicamente superior y me impresionó especialmente la estrategia de X. Me entusiasma poder trabajar en un entorno tan innovador.»
+> «Me parece sólido el modelo de negocio y me llamó la atención, en particular, la estrategia de X. Me entusiasma la posibilidad de trabajar en un equipo que está probando ideas nuevas».
 
 #### Cuidar la expresión facial y el lenguaje corporal
 Practica frente al espejo y presta atención a lo siguiente:
@@ -87,9 +87,9 @@ Practica frente al espejo y presta atención a lo siguiente:
 - Inclinarte ligeramente hacia delante para mostrar interés
 - Asentir para acompañar la conversación
 
-### 2. La conversación informal y el small talk
+### 2. La charla informal
 
-**Reto**: se le da mal la charla informal del principio y el final de la entrevista. No encuentra sentido a conversaciones superficiales como «hoy hace buen día».
+**Reto**: si hablar del tiempo te parece poco útil, la charla del inicio o del final de una entrevista puede resultar incómoda.
 
 **Estrategia**:
 
@@ -98,8 +98,8 @@ Practica frente al espejo y presta atención a lo siguiente:
 - Impresiones del trayecto o del entorno de la empresa
 - Puntos en común encontrados en el perfil de LinkedIn del entrevistador
 
-#### Mantener la conversación devolviendo preguntas
-Concibe la charla informal como una «oportunidad de recoger información».
+#### Hacer una pregunta para continuar la charla
+Piensa en esos minutos como una oportunidad para conocer un poco mejor a la otra persona o el lugar de trabajo.
 
 **Ejemplo**:
 > Entrevistador: «Hoy hace frío, ¿verdad?»
@@ -108,57 +108,57 @@ Concibe la charla informal como una «oportunidad de recoger información».
 > Tú: «Está muy cerca de la estación, así que es cómodo. ¿Desde qué zona suelen venir los empleados?»
 
 #### Limitar el tiempo
-Ten presente que la charla informal dura de 3 a 5 minutos y prepárate para pasar al tema principal en el momento adecuado con un «bueno, sobre la entrevista...».
+La charla informal suele durar de 3 a 5 minutos. Cuando sea el momento de pasar a la entrevista, puedes decir: «Bueno, en cuanto al puesto...».
 
 ### 3. Hablar de los «puntos débiles»
 
-**Reto**: como el INTJ tiene estándares altos, le cuesta reconocer sus debilidades. Además, si las explica tal cual, puede sonar demasiado negativo.
+**Reto**: si te exiges mucho, puede costarte reconocer algo que aún no dominas. Si lo mencionas sin contexto, puedes dar una impresión más negativa de lo que corresponde.
 
 **Estrategia**:
 
-#### Redefinir el «punto débil» como «área de crecimiento»
+#### Explicar en qué estás mejorando
 Reconoce la debilidad y muestra al mismo tiempo cómo estás mejorando.
 
 **Mal ejemplo**:
 > «Me cuesta comunicarme con la gente.»
 
 **Buen ejemplo**:
-> «Antes tenía dificultades para transmitir mis ideas de forma concisa. Sin embargo, hice un curso de presentaciones y practico conscientemente hablando en las reuniones semanales del equipo. Como resultado, últimamente también ha mejorado el feedback de las partes interesadas.»
+> «Antes me costaba explicar mis ideas en pocas palabras. Hice un curso de presentaciones y ahora practico en las reuniones semanales del equipo. Desde entonces, he recibido mejores comentarios de las personas con las que trabajo».
 
-#### Cómo elegir «debilidades adecuadas» propias del INTJ
+#### Elegir un punto débil que puedas explicar con un ejemplo
 Estas son debilidades fáciles de presentar como parte del crecimiento:
 
 - **Comunicación emocional**: «Tiendo a inclinarme por las explicaciones lógicas, así que procuro tener en cuenta también el aspecto emocional de los demás».
-- **Perfeccionismo**: «A veces me retrasaba en los plazos por exigir demasiado la calidad, así que estoy cultivando la capacidad de decidir avanzar incluso con un 80 % de acabado».
+- **Perfeccionismo**: «A veces no cumplía los plazos por querer pulir demasiado el trabajo. Ahora practico decidir cuándo conviene avanzar aunque solo esté listo al 80 %».
 - **Trabajo en equipo**: «Como prefiero trabajar de forma independiente, he creado el hábito de compartir periódicamente los avances con los miembros del equipo».
 
 #### Mencionar también la fortaleza que equilibra la debilidad
 Añade el aspecto positivo: «sin embargo, esta característica también es una fortaleza para X».
 
 **Ejemplo**:
-> «Tengo tendencia a obsesionarme con los detalles. Sin embargo, esta característica es una fortaleza en el control de calidad y la gestión de riesgos. Ahora procuro ajustar los criterios con flexibilidad según la importancia de la tarea.»
+> «A veces me detengo demasiado en los detalles. Esa atención me ayuda en el control de calidad y la gestión de riesgos, pero ahora ajusto el nivel de exigencia según la importancia de cada tarea».
 
 ### 4. Hablar del «trabajo en equipo»
 
-**Reto**: como el INTJ prefiere trabajar de forma independiente, a veces le cuesta presentarse como «jugador de equipo».
+**Reto**: si prefieres trabajar por tu cuenta, puede costarte explicar cómo colaboras con otras personas.
 
 **Estrategia**:
 
-#### Destacar un «trabajo en equipo basado en la contribución»
-El INTJ no es del tipo que simplemente «se lleva bien», sino que «contribuye con su experiencia y su estrategia».
+#### Explicar tu aportación al equipo
+No hace falta limitarte a decir que te llevas bien con todos. Cuenta cómo tu experiencia o tu forma de planificar ayudó al equipo.
 
 **Ejemplo**:
 > «En el equipo contribuyo como especialista en análisis de datos y planificación estratégica. Por ejemplo, en mi anterior empresa me encargué del análisis de mercado en la fase inicial de un nuevo proyecto, y esa perspectiva fue clave para determinar la orientación del equipo. Además, organizo periódicamente reuniones de revisión para compartir los avances y los retos del proyecto.»
 
-#### Enfatizar la experiencia en mentoría y transmisión de conocimiento
-El INTJ encuentra sentido a transmitir conocimiento.
+#### Mostrar cómo ayudas a otras personas a aprender
+Compartir lo que sabes también es una forma de contribuir al equipo.
 
 **Ejemplo**:
-> «Me resulta muy gratificante compartir mis conocimientos mediante la mentoría de miembros junior. En reuniones individuales periódicas les apoyo en el desarrollo de sus habilidades.»
+> «Disfruto ayudando a quienes tienen menos experiencia. Me reúno con cada persona de forma periódica para acompañarla mientras desarrolla sus habilidades».
 
 ## Preparación estratégica antes de la entrevista
 
-El INTJ es bueno planificando y preparándose. Aprovechemos esa fortaleza.
+Si planificar se te da bien, aprovecha esa habilidad para llegar con ejemplos y preguntas preparados.
 
 ### 1. Investigación exhaustiva de la empresa y el sector
 
@@ -170,23 +170,23 @@ El INTJ es bueno planificando y preparándose. Aprovechemos esa fortaleza.
 - Situación financiera (si es una empresa cotizada)
 - Trayectoria del entrevistador (LinkedIn)
 
-**Puntos que profundizar**:
+**En qué vale la pena profundizar**:
 
 - ¿A qué retos se enfrenta la empresa?
 - ¿Cuáles son las tendencias del sector?
 - ¿Cómo puede contribuir tu conjunto de habilidades?
 
-Esta investigación no solo te permite dar respuestas profundas a las preguntas de la entrevista, sino también mostrar curiosidad intelectual y entusiasmo en tus propias preguntas.
+Investigar te permite dar respuestas más concretas y hacer preguntas que demuestren qué te interesa del puesto.
 
-### 2. Preparar episodios con el método STAR
+### 2. Preparar ejemplos con el método STAR
 
-Prepara de 5 a 7 ejemplos concretos para las preguntas de entrevista conductual.
+Prepara de 5 a 7 ejemplos para las preguntas sobre cómo has actuado en situaciones anteriores.
 
 **Método STAR**:
-- **Situation (situación)**: en qué situación se produjo
+- **Situation (situación)**: cuál era el contexto
 - **Task (tarea)**: qué tarea se te asignó
 - **Action (acción)**: qué hiciste concretamente
-- **Result (resultado)**: qué resultados se obtuvieron
+- **Result (resultado)**: qué cambió gracias a lo que hiciste
 
 **Temas de episodios adecuados para el INTJ**:
 
@@ -198,7 +198,7 @@ Prepara de 5 a 7 ejemplos concretos para las preguntas de entrevista conductual.
 
 ### 3. Elaborar una lista de preguntas para el entrevistador
 
-El INTJ puede demostrar su capacidad analítica y su seriedad formulando preguntas de calidad.
+Las preguntas concretas pueden mostrar tu capacidad de análisis y tu interés en el puesto.
 
 **Ejemplos de preguntas estratégicas**:
 
@@ -207,10 +207,10 @@ El INTJ puede demostrar su capacidad analítica y su seriedad formulando pregunt
 - «¿Cuál es el mayor reto al que se enfrenta este departamento?»
 - «¿Qué tienen en común los miembros del equipo que tienen éxito?»
 
-#### Sobre la concreción del puesto:
+#### Sobre las responsabilidades del puesto:
 - «¿Qué resultados se esperan en los primeros seis meses en este puesto?»
 - «¿Cómo está diseñada la trayectoria profesional para este cargo?»
-- «¿Qué proporción hay entre tareas diarias y proyectos estratégicos?»
+- «¿Cómo se reparte el tiempo entre las tareas diarias y los proyectos estratégicos?»
 
 #### Sobre la cultura y los procesos:
 - «¿Cómo está estructurado el proceso de toma de decisiones?»
@@ -230,8 +230,8 @@ El INTJ puede demostrar su capacidad analítica y su seriedad formulando pregunt
 La primera impresión es importante. Ten en cuenta lo siguiente:
 
 - **Puntualidad**: llega 10-15 minutos antes
-- **Vestimenta**: acorde con el sector, algo conservadora
-- **Apretón de manos**: firme (según la situación desde la pandemia)
+- **Vestimenta**: elige ropa acorde con el sector, más bien discreta
+- **Apretón de manos**: si es apropiado según el contexto y las normas sanitarias, saluda con un apretón firme
 - **Contacto visual**: mira a los ojos al saludar
 - **Sonrisa**: muestra interés con una sonrisa natural
 
@@ -244,33 +244,33 @@ Aprovecha el pensamiento lógico del INTJ para estructurar tus respuestas.
 1. **Conclusión**: respuesta directa a la pregunta
 2. **Motivo**: por qué es así
 3. **Ejemplo concreto**: refuérzalo con STAR
-4. **Resumen**: repasa los puntos clave
+4. **Resumen**: vuelve a la idea principal
 
 **Ejemplo**:
 
 > **Pregunta**: «¿Cuál es tu estilo de liderazgo?»
 >
-> **Conclusión**: «Mi liderazgo se basa en mostrar una visión y una estrategia claras y en respetar la autonomía de los miembros del equipo.»
+> **Conclusión**: «Me gusta marcar una dirección clara y dar al equipo autonomía para decidir cómo avanzar».
 >
-> **Motivo**: «Creo que los miembros competentes encuentran por sí mismos la mejor forma de actuar cuando tienen una dirección clara.»
+> **Motivo**: «Cuando cada persona sabe qué quiere lograr el equipo, puede elegir cómo aportar desde su área».
 >
-> **Ejemplo concreto**: «Cuando dirigí un proyecto de desarrollo de un nuevo producto en mi anterior empresa, primero presenté una hoja de ruta de seis meses y unos indicadores de éxito claros. Después di a cada miembro libertad en su área de responsabilidad. Como resultado, el equipo, muy motivado, lanzó un producto de alta calidad dos semanas antes de lo previsto.»
+> **Ejemplo concreto**: «En mi empresa anterior dirigí el desarrollo de un producto nuevo. Presenté un plan de seis meses con criterios claros para medir el éxito y dejé que cada persona decidiera cómo llevar su parte. El equipo se implicó y lanzó un producto de alta calidad dos semanas antes de lo previsto».
 >
 > **Resumen**: «El equilibrio entre claridad de visión y autonomía es el núcleo de mi liderazgo.»
 
 ### 3. Equilibrar emoción y lógica
 
-El INTJ a veces es demasiado lógico. Añade también elementos emocionales.
+Explicar el razonamiento es útil, pero también puedes decir qué te entusiasmó o por qué te importaba el resultado.
 
 **Solo lógica (antes de mejorar)**:
 > «El análisis de datos reveló que el proceso A es un 20 % más eficiente que el proceso B. Por lo tanto, deberíamos adoptar el proceso A.»
 
 **Lógica + emoción (después de mejorar)**:
-> «Cuando descubrí mediante el análisis de datos que el proceso A era un 20 % más eficiente que el proceso B, me entusiasmé de verdad. Estaba convencido de que esta perspectiva mejoraría directamente la productividad del equipo, así que propuse implantarla de inmediato. Como resultado, también aumentó la motivación de todo el equipo y surgieron nuevas ideas de mejora.»
+> «Me entusiasmó descubrir que el proceso A era un 20 % más eficiente que el proceso B. Vi que podía mejorar la productividad del equipo y propuse adoptarlo enseguida. El cambio también motivó al equipo y dio pie a nuevas ideas de mejora».
 
 ### 4. Cómo afrontar el «no lo sé»
 
-No hace falta responder perfectamente a todas las preguntas. De hecho, se valora la sinceridad.
+No hace falta que tengas una respuesta perfecta para todo. Si no sabes algo, dilo con sinceridad y explica cómo lo abordarías.
 
 **Buena respuesta**:
 
@@ -282,7 +282,7 @@ No hace falta responder perfectamente a todas las preguntas. De hecho, se valora
 
 ### 1. Entrevista conductual (Behavioral Interview)
 
-Es una oportunidad para mostrar concretamente los logros del INTJ. Aprovecha los episodios STAR que has preparado.
+Este formato te permite contar lo que lograste en situaciones reales. Usa los ejemplos que preparaste con el método STAR.
 
 **Preguntas habituales**:
 - «¿Cómo superaste una situación difícil?»
@@ -291,20 +291,20 @@ Es una oportunidad para mostrar concretamente los logros del INTJ. Aprovecha los
 
 ### 2. Entrevista de caso y resolución de problemas
 
-Es el formato de entrevista en el que el INTJ más brilla.
+Este formato suele favorecer al INTJ porque le permite explicar cómo analiza un problema.
 
 **Enfoque**:
 
 1. **Preguntar**: aclarar los puntos desconocidos
-2. **Estructurar**: descomponer el problema y aplicar un marco
+2. **Estructurar**: dividir el problema en partes y decidir cómo analizarlas
 3. **Hipótesis**: formular hipótesis basadas en datos
 4. **Analizar**: avanzar en el análisis de forma lógica
 5. **Concluir**: presentar recomendaciones claras
 
 **Aspectos a tener en cuenta**:
 
-- Compartir en voz alta el proceso de pensamiento (no quedarse en silencio)
-- Tratar al entrevistador como un compañero de debate
+- Explicar en voz alta cómo razonas para que la otra persona pueda seguirte
+- Tratar la conversación como un intercambio de ideas, no como un examen en silencio
 - Mostrar la calidad del enfoque más que una respuesta perfecta
 
 ### 3. Entrevista técnica
@@ -320,7 +320,7 @@ En las entrevistas en las que se evalúan conocimientos especializados se valora
 
 ## Seguimiento después de la entrevista
 
-Aunque la entrevista haya terminado, actúa de forma estratégica.
+Después de la entrevista, puedes agradecer el tiempo y tomar nota de lo que aprendiste.
 
 ### 1. Correo de agradecimiento (en un plazo de 24 horas)
 
@@ -329,7 +329,7 @@ Aunque la entrevista haya terminado, actúa de forma estratégica.
 1. Expresión de agradecimiento
 2. Puntos de la conversación que te impresionaron
 3. Nueva muestra de interés
-4. Expectativa ante los siguientes pasos
+4. Referencia a los siguientes pasos
 
 **Ejemplo**:
 
@@ -337,11 +337,11 @@ Aunque la entrevista haya terminado, actúa de forma estratégica.
 >
 > Estimado/a [nombre del entrevistador]:
 >
-> Muchas gracias por su valioso tiempo hoy.
+> Muchas gracias por dedicarme tiempo hoy.
 >
-> Me resultó especialmente interesante la conversación sobre el proyecto X, que me ayudó a comprender mejor la visión de su empresa. Pude imaginar de forma más concreta cómo mi experiencia en análisis estratégico podría contribuir en un entorno tan innovador.
+> Me interesó especialmente lo que conversamos sobre el proyecto X. Me ayudó a entender hacia dónde va la empresa y cómo podría aportar mi experiencia en análisis estratégico.
 >
-> Le reitero mi gran interés en este puesto. Quedo a la espera de sus noticias sobre los siguientes pasos.
+> Sigo muy interesado en el puesto y quedo pendiente de los siguientes pasos.
 >
 > Un cordial saludo,
 >
@@ -349,10 +349,10 @@ Aunque la entrevista haya terminado, actúa de forma estratégica.
 
 ### 2. Reflexión sobre la entrevista
 
-Para aplicar lo aprendido estratégicamente en la próxima ocasión, anota lo siguiente:
+Mientras tienes la conversación fresca, anota qué funcionó y qué quieres preparar de otra manera para la próxima vez:
 
 - Preguntas que respondiste bien
-- Preguntas que necesitan mejora
+- Preguntas que te costó responder
 - Reacciones del entrevistador
 - Impresión de la empresa y del puesto
 - Puntos de mejora para la próxima vez
@@ -373,9 +373,9 @@ Al afrontar una entrevista como INTJ, ten en cuenta lo siguiente:
 - Forma constructiva de hablar de los «puntos débiles»
 - Cómo destacar el trabajo en equipo
 
-**Por último**: la entrevista también es una ocasión para que tú evalúes a la empresa. Confía en la intuición del INTJ para decidir si la empresa encaja de verdad con tus valores y tu visión a largo plazo.
+**Por último**: tú también puedes aprovechar la entrevista para conocer a la empresa. Piensa si lo que has visto encaja con tus valores y con lo que buscas a largo plazo.
 
-Es normal ponerse nervioso en una entrevista, pero con una preparación suficiente y un enfoque estratégico puedes mostrar tu verdadera capacidad. ¡Afronta la entrevista con confianza!
+Es normal tener nervios. Llevar algunos ejemplos y preguntas preparados te ayudará a mostrar con más claridad lo que sabes hacer.
 
 ## Enlaces relacionados
 
@@ -386,4 +386,4 @@ Es normal ponerse nervioso en una entrevista, pero con una preparación suficien
 
 ---
 
-*Comparte en los comentarios tu preparación o tus experiencias de entrevista. ¡Tu experiencia puede ayudar a otros INTJ!*
+*Si quieres, comparte en los comentarios qué te ha servido al preparar una entrevista. Puede ayudar a otras personas que se identifican con el INTJ.*

@@ -3,17 +3,21 @@ import Link from '../components/CrawlSafeLink';
 import { Heart, Users, Briefcase, Star, Shield, Zap, Brain, Sparkles, Activity, Flower } from 'lucide-react';
 import Seo from '../components/Seo';
 import TrustNotice from '../components/TrustNotice';
-import { authoredPairSlugs, getAuthoredPairSlug } from '../lib/compatibilitySeo';
+import { authoredPairSlugs, getAuthoredPairSlug, getIndexablePairSlug, isIndexableCompatibilityPair } from '../lib/compatibilitySeo';
 import { getCompatibilityDatabase } from '../data/localized';
 import { getPairGuide } from '../data/pairGuides';
 import { normalizeLocale } from '../i18n/config';
+import { pairDefaultCopy } from '../i18n/pairDefaults';
 import { useI18n } from '../i18n';
 
 type PopularPair = {
   slug: string;
   types: string;
+  first: string;
+  second: string;
   summary: string;
   details: { love: string; friendship: string; work: string };
+  advice: Record<'love' | 'friendship' | 'work', string[]>;
 };
 
 type CompatibilityOverviewProps = {
@@ -21,7 +25,7 @@ type CompatibilityOverviewProps = {
 };
 
 const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const [selectedContext, setSelectedContext] = useState<'love' | 'friendship' | 'work'>('love');
   const [selectedType, setSelectedType] = useState<string>('INFJ');
   const [firstType, setFirstType] = useState('INFP');
@@ -126,11 +130,16 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
   ];
 
   const currentContext = contexts.find(c => c.key === selectedContext);
-  const pairSlug = (first: string, second: string) =>
-    getAuthoredPairSlug(first, second) ?? `${first}-${second}`.toLowerCase();
   const distinctTypes = firstType !== secondType;
-  const hasPairGuide = distinctTypes && Boolean(getAuthoredPairSlug(firstType, secondType));
-  const contextLink = (first: string, second: string) => `/compatibility/${pairSlug(first, second)}#${selectedContext}`;
+  const approvedSlug = getIndexablePairSlug(firstType, secondType, locale);
+  const selectedPair = popularPairs.find((pair) => pair.slug === getAuthoredPairSlug(firstType, secondType));
+  const pickerLinkClass = 'inline-block rounded-xl bg-purple-700 px-5 py-3 font-semibold text-white hover:bg-purple-800';
+
+  function selectPair(first: string, second: string) {
+    setFirstType(first.toUpperCase());
+    setSecondType(second.toUpperCase());
+    document.getElementById('compare-types-heading')?.focus();
+  }
 
   return (
     <div className="min-h-screen py-12 font-sans">
@@ -153,7 +162,7 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
         </div>
 
         <section id="compare-types" aria-labelledby="compare-types-heading" className="mx-auto mb-12 max-w-3xl scroll-mt-24 rounded-3xl border border-purple-100 bg-white p-6 shadow-sm sm:p-8">
-          <h2 id="compare-types-heading" className="text-2xl font-bold text-gray-900">{t('compat.pickerTitle')}</h2>
+          <h2 id="compare-types-heading" tabIndex={-1} className="text-2xl font-bold text-gray-900">{t('compat.pickerTitle')}</h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
             {([
               { id: 'first-type', label: t('compat.firstType'), value: firstType, update: setFirstType },
@@ -168,14 +177,24 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
             ))}
           </div>
           <div className="mt-5" aria-live="polite">
-            {distinctTypes ? (
-              <>
-                <Link href={`/compatibility/${pairSlug(firstType, secondType)}`} prefetch={false} className="inline-block rounded-xl bg-purple-700 px-5 py-3 font-semibold text-white hover:bg-purple-800">
-                  {t('pair.title', { type1: firstType, type2: secondType })} — {t(hasPairGuide ? 'compat.pickerOpenAnalysis' : 'compat.pickerOpenGeneral')}
-                </Link>
-                {!hasPairGuide && <p className="mt-2 text-sm text-gray-700">{t('pair.generalGuide')}</p>}
-              </>
-            ) : <p className="text-sm text-gray-700">{t('compat.pickerDistinct')}</p>}
+            {!distinctTypes ? <p className="text-sm text-gray-700">{t('compat.pickerDistinct')}</p> : approvedSlug ? (
+              <Link href={`/compatibility/${approvedSlug}`} prefetch={false} className={pickerLinkClass}>
+                {t('pair.title', { type1: firstType, type2: secondType })} — {t('compat.pickerOpenAnalysis')}
+              </Link>
+            ) : (
+              <div data-pair-result className="rounded-xl bg-purple-50 p-4 text-sm text-gray-700">
+                <h3 className="font-bold text-gray-900">{t('pair.title', { type1: firstType, type2: secondType })}</h3>
+                <p className="mt-2">{selectedPair?.summary ?? t('pair.generalGuide')}</p>
+                {contexts.map(({ key, label }) => (
+                  <div key={key} className="mt-4">
+                    <h4 className="font-semibold">{label}</h4>
+                    <ul className="list-disc space-y-1 pl-5">
+                      {(selectedPair?.advice[key] ?? pairDefaultCopy[locale][key].advice).map((tip) => <li key={tip}>{tip}</li>)}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         </section>
 
@@ -264,17 +283,18 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
                          level === 'good' ? t('typeDetail.good') : t('typeDetail.challenging')}
                       </h4>
                       <div className="flex flex-wrap gap-2 justify-center">
-                        {types.map((compatibleType) => (
-                          <Link
-                            key={compatibleType}
-                            href={compatibleType === selectedType ? `/type/${compatibleType.toLowerCase()}` : contextLink(selectedType, compatibleType)}
-                            prefetch={false}
-                            aria-label={compatibleType === selectedType ? undefined : t('pair.title', { type1: selectedType, type2: compatibleType })}
-                            className="px-4 py-2 bg-white/60 rounded-lg text-sm font-bold hover:bg-white/90 transition-all shadow-sm"
-                          >
-                            {compatibleType}
-                          </Link>
-                        ))}
+                        {[...new Set(types)].map((compatibleType) => {
+                          const className = 'px-4 py-2 bg-white/60 rounded-lg text-sm font-bold hover:bg-white/90 transition-all shadow-sm';
+                          const slug = getIndexablePairSlug(selectedType, compatibleType, locale);
+                          const href = compatibleType === selectedType ? `/type/${compatibleType.toLowerCase()}`
+                            : slug ? `/compatibility/${slug}#${selectedContext}` : undefined;
+                          const label = compatibleType === selectedType ? undefined : t('pair.title', { type1: selectedType, type2: compatibleType });
+                          return href ? (
+                            <Link key={compatibleType} href={href} prefetch={false} aria-label={label} className={className}>{compatibleType}</Link>
+                          ) : (
+                            <button key={compatibleType} type="button" onClick={() => selectPair(selectedType, compatibleType)} aria-label={label} className={className}>{compatibleType}</button>
+                          );
+                        })}
                       </div>
                     </div>
                   ))}
@@ -367,12 +387,15 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
                     </div>
 
                     <div className="mt-6 text-center">
-                      <Link
-                        href={`/compatibility/${pair.slug}`}
-                        className="inline-block w-full px-4 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl text-sm font-bold hover:from-purple-700 hover:to-pink-700 transition-all shadow-md"
-                      >
-                        {pair.types} — {t('compat.viewDetailAnalysis')}
-                      </Link>
+                      {isIndexableCompatibilityPair(pair.slug, locale) ? (
+                        <Link href={`/compatibility/${pair.slug}`} className={pickerLinkClass}>
+                          {pair.types} — {t('compat.viewDetailAnalysis')}
+                        </Link>
+                      ) : (
+                        <button type="button" onClick={() => selectPair(pair.first, pair.second)} className={pickerLinkClass}>
+                          {pair.types} — {t('compat.pickerTitle')}
+                        </button>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -424,11 +447,18 @@ export async function getStaticProps({ locale }: { locale?: string }) {
       return {
         slug,
         types: `${data.type1} × ${data.type2}`,
+        first: data.type1,
+        second: data.type2,
         summary: guide?.summary ?? data.cognitiveDynamics,
         details: {
           love: data.loveCompatibility.strengths[0] ?? '',
           friendship: data.friendshipCompatibility.strengths[0] ?? '',
           work: data.workCompatibility.strengths[0] ?? '',
+        },
+        advice: {
+          love: data.loveCompatibility.advice,
+          friendship: data.friendshipCompatibility.advice,
+          work: data.workCompatibility.advice,
         },
       };
     })

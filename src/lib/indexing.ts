@@ -1,6 +1,7 @@
 import { defaultLocale, localeMeta, type Locale } from '../i18n/config';
+import { isIndexableCompatibilityPair } from './compatibilitySeo';
 
-// Redirect sources stay out of sitemaps and crawlable links; every rendered page is indexable.
+// Merged blog sources stay out of sitemaps and crawlable links.
 const mergedBlogIdsByLocale: Partial<Record<Locale, ReadonlySet<string>>> = {
   ja: new Set(['510', '525', '526', '528', '529', '613', '615', '691', '699', '736', '756', '757', '760', '779', '787', '795', '804', '810']),
   en: new Set(['8']),
@@ -16,6 +17,7 @@ export function isIndexableBlogPost(id: string, locale: Locale): boolean {
 
 export function isIndexablePath(path: string, locale: Locale): boolean {
   if (path.startsWith('/blog/')) return isIndexableBlogPost(path.slice('/blog/'.length), locale);
+  if (path.startsWith('/compatibility/')) return isIndexableCompatibilityPair(path.slice('/compatibility/'.length), locale);
   return true;
 }
 
