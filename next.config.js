@@ -9,7 +9,7 @@ const nextConfig = {
   i18n: {
     locales: ['ja', 'en', 'ko', 'es', 'zh', 'ru'],
     defaultLocale: 'ja',
-    localeDetection: false,
+    localeDetection: true,
   },
   async rewrites() {
     return [
