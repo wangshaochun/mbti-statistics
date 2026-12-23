@@ -1,5 +1,5 @@
 import type { Locale } from '../i18n/config';
-import { editorialPairSlugs } from '../lib/compatibilitySeo';
+import { authoredPairSlugs } from '../lib/compatibilitySeo';
 import type { PairGuides } from './pairGuideTypes';
 import ja from './locales/pairGuides.ja';
 import en from './locales/pairGuides.en';
@@ -11,8 +11,9 @@ import ru from './locales/pairGuides.ru';
 const guides: Record<Locale, PairGuides> = { ja, en, ko, es, zh, ru };
 
 export function getPairGuide(locale: Locale, slug: string) {
-  const key = editorialPairSlugs.find((candidate) => candidate === slug);
-  if (!key) return;
-  const [first, second] = key.split('-');
-  return { type1: first.toUpperCase(), type2: second.toUpperCase(), ...guides[locale][key] };
+  const key = authoredPairSlugs.find((candidate) => candidate === slug);
+  const guide = key && guides[locale][key];
+  if (!guide) return;
+  const [first, second] = slug.split('-');
+  return { type1: first.toUpperCase(), type2: second.toUpperCase(), ...guide };
 }

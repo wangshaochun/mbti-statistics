@@ -9,6 +9,7 @@ import { allTypes } from '../../data/types';
 import { getCompatibilityDatabase, getTypeData } from '../../data/localized';
 import type { CompatibilityDetail } from '../../data/compatibility_pairs';
 import { getPairGuide } from '../../data/pairGuides';
+import type { PairGuide } from '../../data/pairGuideTypes';
 import { locales, localizedPath, normalizeLocale, type Locale } from '../../i18n/config';
 import { useI18n } from '../../i18n';
 import { pairDefaultCopy } from '../../i18n/pairDefaults';
@@ -49,7 +50,8 @@ function getDefaultCompatibility(
   };
 }
 
-type QualitativeCompatibility = Pick<CompatibilityDetail, 'type1' | 'type2' | 'cognitiveDynamics' | 'realLifeExample'> & {
+type QualitativeCompatibility = Pick<CompatibilityDetail, 'type1' | 'type2' | 'cognitiveDynamics' | 'realLifeExample'>
+  & Pick<PairGuide, 'title' | 'conversationPrompts' | 'repairGuide' | 'faq'> & {
   [Key in 'loveCompatibility' | 'friendshipCompatibility' | 'workCompatibility']: Omit<CompatibilityDetail[Key], 'rating'>;
 };
 
@@ -63,7 +65,7 @@ type CompatibilityPairPageProps = {
 
 export default function CompatibilityPairPage({ compatibility, typeNames, canonicalPair, summary, availableLocales }: CompatibilityPairPageProps) {
   const { t, locale, localePath } = useI18n();
-  const { type1, type2 } = compatibility;
+  const { type1, type2, title, conversationPrompts, repairGuide, faq } = compatibility;
   const type1Name = typeNames[type1] ?? type1;
   const type2Name = typeNames[type2] ?? type2;
 
@@ -72,7 +74,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
   return (
     <div className="min-h-screen py-12">
       <Seo
-        title={t('pair.seoTitle', { type1, type2 })}
+        title={title ?? t('pair.seoTitle', { type1, type2 })}
         description={summary ?? (canonicalPair ? t('pair.seoDescription', { type1, type2 }) : t('pair.generalGuide'))}
         canonical={pairPath}
         noIndex={!availableLocales.includes(locale)}
@@ -119,7 +121,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
           </div>
 
           <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-            {t('pair.title', { type1, type2 })}
+            {title ?? t('pair.title', { type1, type2 })}
           </h1>
 
           {(summary || !canonicalPair) && <p className="max-w-3xl mx-auto text-gray-700">{summary ?? t('pair.generalGuide')}</p>}
@@ -127,6 +129,8 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
             <a href="#love" className="underline">{t('pair.love')}</a>
             <a href="#friendship" className="underline">{t('pair.friendship')}</a>
             <a href="#work" className="underline">{t('pair.work')}</a>
+            {repairGuide && <a href="#repair-guide" className="underline">{repairGuide.heading}</a>}
+            {faq && <a href="#pair-faq" className="underline">{faq.heading}</a>}
             <a href="#type-profiles" className="underline">{t('pair.viewTypes')}</a>
           </div>
         </div>
@@ -137,6 +141,20 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
           <h2 className="text-2xl font-bold text-gray-900 mb-4">{t('pair.communication')}</h2>
           <p className="text-gray-700 leading-relaxed">{compatibility.cognitiveDynamics}</p>
         </section>}
+
+        {conversationPrompts && (
+          <section aria-labelledby="conversation-prompts" className="mb-8 rounded-2xl border border-purple-100 bg-purple-50 p-6 sm:p-8">
+            <h2 id="conversation-prompts" className="mb-4 text-2xl font-bold text-gray-900">{conversationPrompts.heading}</h2>
+            <dl className="grid gap-4 md:grid-cols-3">
+              {conversationPrompts.items.map(({ label, prompt }) => (
+                <div key={label} className="rounded-xl bg-white p-4">
+                  <dt className="font-semibold text-gray-900">{label}</dt>
+                  <dd className="mt-2 leading-relaxed text-gray-700">{prompt}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
 
         {/* Love Compatibility */}
         <div id="love" className="scroll-mt-24 bg-gradient-to-br from-pink-50 to-red-50 rounded-2xl p-8 shadow-lg mb-8 border border-pink-200">
@@ -323,6 +341,35 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
           </div>
         )}
 
+        {repairGuide && (
+          <section id="repair-guide" aria-labelledby="repair-guide-title" className="scroll-mt-24 mb-8 rounded-2xl border border-purple-100 bg-white p-6 shadow-lg sm:p-8">
+            <h2 id="repair-guide-title" className="mb-4 text-2xl font-bold text-gray-900">{repairGuide.heading}</h2>
+            <p className="mb-5 leading-relaxed text-gray-700">{repairGuide.intro}</p>
+            <ol className="list-decimal space-y-4 pl-6 text-gray-800">
+              {repairGuide.steps.map(({ title, text }) => (
+                <li key={title} className="pl-1">
+                  <h3 className="font-bold text-gray-900">{title}</h3>
+                  <p className="mt-1 leading-relaxed text-gray-700">{text}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+
+        {faq && (
+          <section id="pair-faq" aria-labelledby="pair-faq-title" className="scroll-mt-24 mb-8 rounded-2xl border border-purple-100 bg-white p-6 shadow-lg sm:p-8">
+            <h2 id="pair-faq-title" className="mb-4 text-2xl font-bold text-gray-900">{faq.heading}</h2>
+            <div className="space-y-5">
+              {faq.items.map(({ question, answer }) => (
+                <div key={question}>
+                  <h3 className="font-bold text-gray-900">{question}</h3>
+                  <p className="mt-1 leading-relaxed text-gray-700">{answer}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* Related Links */}
         <div id="type-profiles" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
           <Link
@@ -373,7 +420,7 @@ export async function getStaticPaths() {
         const type1 = allTypes[i];
         const type2 = allTypes[j];
         const pair = `${type1}-${type2}`;
-        const authored = getAuthoredPairSlug(type1, type2);
+        const authored = getAuthoredPairSlug(type1, type2, locale);
         if (authored && authored !== pair) continue;
         pairs.push({ params: { pair }, locale });
       }
@@ -390,7 +437,7 @@ export async function getStaticProps({ params, locale }: { params: { pair: strin
     return { notFound: true as const };
   }
   const [, type1, type2] = match;
-  const canonicalPair = getAuthoredPairSlug(type1, type2) ?? null;
+  const canonicalPair = getAuthoredPairSlug(type1, type2, activeLocale) ?? null;
   if (canonicalPair && canonicalPair !== params.pair) {
     return { redirect: { destination: localizedPath(`/compatibility/${canonicalPair}`, activeLocale), statusCode: 301 as const } };
   }

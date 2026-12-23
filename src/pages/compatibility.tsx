@@ -132,7 +132,7 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
   const currentContext = contexts.find(c => c.key === selectedContext);
   const distinctTypes = firstType !== secondType;
   const approvedSlug = getIndexablePairSlug(firstType, secondType, locale);
-  const selectedPair = popularPairs.find((pair) => pair.slug === getAuthoredPairSlug(firstType, secondType));
+  const selectedPair = popularPairs.find((pair) => pair.slug === getAuthoredPairSlug(firstType, secondType, locale));
   const pickerLinkClass = 'inline-block rounded-xl bg-purple-700 px-5 py-3 font-semibold text-white hover:bg-purple-800';
 
   function selectPair(first: string, second: string) {
@@ -440,7 +440,7 @@ export async function getStaticProps({ locale }: { locale?: string }) {
   const activeLocale = normalizeLocale(locale);
   const database = getCompatibilityDatabase(activeLocale);
   const popularPairs = authoredPairSlugs
-    .map((slug) => {
+    .map((slug): PopularPair | null => {
       const guide = getPairGuide(activeLocale, slug);
       const data = guide ?? database[slug];
       if (!data) return null;

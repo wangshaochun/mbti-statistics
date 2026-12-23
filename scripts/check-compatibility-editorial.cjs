@@ -73,9 +73,38 @@ function assertCrawlSafe(body, locale, url) {
 
 async function main() {
   const submitted = new Map();
-  const expectedCounts = { ja: 274, en: 281, ko: 282, es: 282, zh: 282, ru: 282 };
-  const approvedPairs = ['infp-enfp', 'infp-intj', 'infj-enfp', 'intj-entp', 'istj-esfj', 'intp-entj', 'enfp-intj', 'isfp-esfj', 'estp-isfj', 'infp-enfj'];
+  const expectedCounts = { ja: 287, en: 281, ko: 282, es: 282, zh: 282, ru: 282 };
+  const jaOnlyPairs = new Set([
+    'enfp-isfp', 'enfp-entp', 'infp-infj', 'intp-isfp',
+    'infp-istp', 'entp-infj', 'enfp-isfj', 'enfp-esfp', 'esfp-istp',
+    'infp-isfp', 'infp-entj', 'istj-esfp', 'istp-esfj',
+  ]);
+  const genericPairs = ['istj-infp', 'intj-intp', 'infj-enfj', 'enfj-intp', 'intj-istp', 'enfp-istp', 'entp-isfp'];
+  const approvedPairs = ['infp-enfp', 'infp-intj', 'infj-enfp', 'intj-entp', 'istj-esfj', 'intp-entj', 'enfp-intj', 'isfp-esfj', 'estp-isfj', 'infp-enfj', ...jaOnlyPairs];
   const aliases = approvedPairs.map((slug) => slug.split('-').reverse().join('-'));
+  const pilotPrompts = {
+    'enfp-intj': '続け方を見直す条件',
+    'infj-enfp': '伝える前に聞く？',
+    'intj-entp': '今は案を出す時間？',
+    'intp-entj': 'どこまで分かれば決める？',
+    'enfp-isfp': '残したい結果は？',
+    'infp-enfj': 'まず二人で決める？',
+    'istj-esfj': '決めておくこと',
+    'isfp-esfj': '声をかける前に',
+    'estp-isfj': 'どれくらい急？',
+    'enfp-entp': '何を残したい？',
+    'infp-infj': '言い直されたら',
+    'intp-isfp': 'どの場面でそう感じた？',
+    'infp-istp': '預けたいのはどこまで？',
+    'entp-infj': '誰の選択を話している？',
+    'enfp-isfj': '始める前に誰が動く？',
+    'enfp-esfp': '一人になりたくない事情はある？',
+    'esfp-istp': '途中で止める合図は？',
+    'infp-isfp': '変わると寂しいのはどこ？',
+    'infp-entj': '減らしたくないものは？',
+    'istj-esfp': '動かすと誰が待つ？',
+    'istp-esfj': '何を試して確かめた？',
+  };
   for (const locale of locales) {
     const entries = collectSitemap({ language: locale });
     assert.equal(entries.length, expectedCounts[locale], locale);
@@ -111,8 +140,16 @@ async function main() {
   ]));
   const pairPaths = await pairPage.getStaticPaths();
   assert.equal(pairPaths.fallback, 'blocking');
-  assert.equal(pairPaths.paths.length, 230 * locales.length);
-  assert.ok(pairPaths.paths.every(({ params }) => !aliases.includes(params.pair)));
+  assert.equal(pairPaths.paths.length, 230 * locales.length - jaOnlyPairs.size);
+  for (const locale of locales) {
+    const pathsForLocale = new Set(pairPaths.paths.filter((entry) => entry.locale === locale).map(({ params }) => params.pair));
+    assert.equal(pathsForLocale.size, locale === 'ja' ? 230 - jaOnlyPairs.size : 230, locale);
+    for (const [index, slug] of approvedPairs.entries()) {
+      const reverse = aliases[index];
+      assert.ok(pathsForLocale.has(slug), `${locale} ${slug}`);
+      assert.equal(pathsForLocale.has(reverse), locale !== 'ja' && jaOnlyPairs.has(slug), `${locale} ${reverse}`);
+    }
+  }
 
   function assertPairRender(props, slug, locale, indexable) {
     const path = pairPath(slug);
@@ -126,6 +163,39 @@ async function main() {
     assert.deepEqual(alternates, indexable ? { ja: url, 'x-default': url } : {}, url);
     assert.deepEqual(alternates, submitted.get(url) ?? {}, url);
     assertCrawlSafe(body, locale, url);
+    const hasExtendedGuide = locale === 'ja' && jaOnlyPairs.has(slug);
+    for (const id of ['repair-guide', 'pair-faq']) {
+      assert.equal(body.includes(`id="${id}"`), hasExtendedGuide, url);
+      assert.equal(body.includes(`href="#${id}"`), hasExtendedGuide, url);
+    }
+    if (hasExtendedGuide) {
+      const { repairGuide, faq } = props.compatibility;
+      assert.equal(repairGuide.steps.length, 3, url);
+      assert.equal(faq.items.length, 3, url);
+      for (const text of [repairGuide.heading, repairGuide.intro, ...repairGuide.steps.flatMap(({ title, text }) => [title, text]), faq.heading, ...faq.items.flatMap(({ question, answer }) => [question, answer])]) {
+        assert.ok(text.trim() && body.includes(text), url);
+      }
+      for (const key of ['loveCompatibility', 'friendshipCompatibility', 'workCompatibility']) {
+        assert.equal(props.compatibility[key].advice.length, 2, `${url} ${key}`);
+      }
+    }
+    if (Object.hasOwn(pilotPrompts, slug)) {
+      const hasPilotGuide = locale === 'ja';
+      assert.equal(body.includes('id="conversation-prompts"'), hasPilotGuide, url);
+      assert.equal(body.includes(pilotPrompts[slug]), hasPilotGuide, url);
+      if (hasPilotGuide) {
+        const { title } = props.compatibility;
+        assert.ok(title && head.includes(`<title>${title} | `), url);
+        assert.ok(body.match(/<h1[^>]*>(.*?)<\/h1>/)?.[1] === title, url);
+        assert.ok(props.summary && body.includes(props.summary) && head.includes(props.summary), url);
+        assert.ok(body.includes('架空の会話') && !/完璧に補完|\d+%/.test(body), url);
+        const pageLinks = links(body);
+        for (const type of slug.split('-')) assert.ok(pageLinks.has(`/type/${type}`), url);
+      } else {
+        assert.equal(props.summary, null, url);
+        assert.equal(props.compatibility.title, undefined, url);
+      }
+    }
   }
   let renderedCount = 0;
   for (const locale of locales) {
@@ -133,14 +203,26 @@ async function main() {
       const { props } = await pairPage.getStaticProps({ params: { pair: slug }, locale });
       assertPairRender(props, slug, locale, locale === 'ja');
       const alias = aliases[index];
-      assert.deepEqual(await pairPage.getStaticProps({ params: { pair: alias }, locale }), {
-        redirect: { destination: localizedPath(pairPath(slug), locale), statusCode: 301 },
-      });
-      assert.equal(isIndexablePath(pairPath(alias), locale), false);
+      const hasAuthoredPair = locale === 'ja' || !jaOnlyPairs.has(slug);
+      assert.equal(props.canonicalPair, hasAuthoredPair ? slug : null, `${locale} ${slug}`);
+      if (hasAuthoredPair) {
+        assert.deepEqual(await pairPage.getStaticProps({ params: { pair: alias }, locale }), {
+          redirect: { destination: localizedPath(pairPath(slug), locale), statusCode: 301 },
+        });
+        assert.equal(isIndexablePath(pairPath(alias), locale), false);
+      } else {
+        const { props: aliasProps } = await pairPage.getStaticProps({ params: { pair: alias }, locale });
+        assert.equal(aliasProps.canonicalPair, null, `${locale} ${alias}`);
+        assertPairRender(aliasProps, alias, locale, false);
+      }
     }
-    for (const slug of ['istj-infp', 'infp-istj']) {
-      const { props } = await pairPage.getStaticProps({ params: { pair: slug }, locale });
-      assertPairRender(props, slug, locale, false);
+    for (const pair of genericPairs) {
+      for (const slug of [pair, pair.split('-').reverse().join('-')]) {
+        const { props } = await pairPage.getStaticProps({ params: { pair: slug }, locale });
+        assert.equal(props.canonicalPair, null, `${locale} ${slug}`);
+        assert.equal(props.summary, null, `${locale} ${slug}`);
+        assertPairRender(props, slug, locale, false);
+      }
     }
     for (const slug of ['infp-infp', 'enfp-inpf', 'infp-enfp-extra']) {
       assert.deepEqual(await pairPage.getStaticProps({ params: { pair: slug }, locale }), { notFound: true });
@@ -154,7 +236,7 @@ async function main() {
     const hubHtml = render(hub.default, hubProps, locale, '/compatibility').body;
     assert.ok(hubHtml.includes('id="compare-types"'), locale);
     const hubPairLinks = [...links(hubHtml)].filter((link) => stripLocalePrefix(link).startsWith('/compatibility/'));
-    assert.equal(new Set(hubPairLinks.map((link) => link.split('#')[0])).size, locale === 'ja' ? 10 : 0, locale);
+    assert.equal(new Set(hubPairLinks.map((link) => link.split('#')[0])).size, locale === 'ja' ? approvedPairs.length : 0, locale);
     const genericHub = render(hub.default, { popularPairs: [] }, locale, '/compatibility').body;
     if (locale !== 'ja') {
       assert.ok(genericHub.includes('data-pair-result'), locale);
@@ -162,6 +244,12 @@ async function main() {
       assert.ok(genericHub.includes(genericAdvice), locale);
     }
     assertCrawlSafe(hubHtml, locale, site + localizedPath('/compatibility', locale));
+    if (locale === 'ja') {
+      for (const slug of Object.keys(pilotPrompts)) {
+        const { props } = await pairPage.getStaticProps({ params: { pair: slug }, locale });
+        assert.equal(hubProps.popularPairs.find((pair) => pair.slug === slug)?.summary, props.summary, slug);
+      }
+    }
     const surfaces = [
       { page: Home.default, props: (await Home.getStaticProps({ locale })).props, pathname: '/', asPath: '/' },
       { page: Types.default, props: (await Types.getStaticProps({ locale })).props, pathname: '/types', asPath: '/types' },
@@ -235,6 +323,10 @@ async function main() {
         assert.equal(props.post.updatedDate, '2026-12-19', url);
         assert.equal(props.post.image, undefined, url);
         assert.ok(props.post.content.includes('/blog/13'), url);
+      }
+      if (locale === 'ja' && id === '817') {
+        for (const slug of Object.keys(pilotPrompts)) assert.ok(links(body).has(pairPath(slug)), slug);
+        assert.ok(links(body).has('/compatibility#compare-types'), url);
       }
       if (locale !== 'ja' && id === '817') {
         const rows = [...props.post.content.matchAll(/^\| \[([A-Z]{4})\]\(\/type\/([a-z]{4})\) \| (.*?) \| (.*?) \|$/gm)];

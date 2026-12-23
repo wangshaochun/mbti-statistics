@@ -21,7 +21,7 @@ const { renderToStaticMarkup } = require('react-dom/server');
 const { RouterContext } = require('next/dist/shared/lib/router-context.shared-runtime');
 const { I18nProvider } = require('../src/i18n/provider.tsx');
 const { locales, localizedPath } = require('../src/i18n/config.ts');
-const { authoredPairSlugs, editorialPairSlugs } = require('../src/lib/compatibilitySeo.ts');
+const { authoredPairSlugs, editorialPairSlugs, sharedAuthoredPairSlugs } = require('../src/lib/compatibilitySeo.ts');
 const hub = require('../src/pages/compatibility.tsx');
 const pairPage = require('../src/pages/compatibility/[pair].tsx');
 const profile = require('../src/pages/type/[type].tsx');
@@ -42,27 +42,28 @@ async function main() {
     send(body) { xml = body; },
   });
   const submitted = new Set(Array.from(xml.matchAll(/<loc>([^<]+)<\/loc>/g), (match) => match[1]));
-  assert.equal(submitted.size, locales.length * (authoredPairSlugs.length + 1));
+  assert.equal(submitted.size, locales.length + authoredPairSlugs.length);
 
   for (const locale of locales) {
     const { props: hubProps } = await hub.getStaticProps({ locale });
     const hubHtml = render(hub.default, hubProps, locale, '/compatibility');
-    assert.equal(hubProps.popularPairs.length, authoredPairSlugs.length);
+    assert.equal(hubProps.popularPairs.length, locale === 'ja' ? authoredPairSlugs.length : sharedAuthoredPairSlugs.length);
     assert.equal((hubHtml.match(/<option\b/g) ?? []).length, 32);
     assert.ok(hubHtml.includes('id="compare-types"'));
     const summaries = new Set();
-    for (const slug of editorialPairSlugs) {
+    const guideSlugs = locale === 'ja' ? authoredPairSlugs : editorialPairSlugs;
+    for (const slug of guideSlugs) {
       const codes = slug.split('-');
       const reverse = [...codes].reverse().join('-');
       const canonicalPath = localizedPath(`/compatibility/${slug}`, locale);
-      assert.ok(submitted.has(`https://mbti-aisho.com${canonicalPath}`));
+      assert.equal(submitted.has(`https://mbti-aisho.com${canonicalPath}`), locale === 'ja');
       assert.ok(!submitted.has(`https://mbti-aisho.com${localizedPath(`/compatibility/${reverse}`, locale)}`));
-      assert.ok(hubHtml.includes(`href="${canonicalPath}"`), `${locale} ${canonicalPath}: ${hubHtml.match(/href="[^"]*infp-[^"]*"/g)?.join(', ')}`);
+      assert.equal(hubHtml.includes(`href="${canonicalPath}"`), locale === 'ja', `${locale} ${canonicalPath}`);
       assert.ok(routes.paths.some((entry) => entry.locale === locale && entry.params.pair === slug));
       const { props } = await pairPage.getStaticProps({ params: { pair: slug }, locale });
-      const { props: reversed } = await pairPage.getStaticProps({ params: { pair: reverse }, locale });
+      const { redirect } = await pairPage.getStaticProps({ params: { pair: reverse }, locale });
       assert.equal(props.canonicalPair, slug);
-      assert.deepEqual(reversed, props);
+      assert.deepEqual(redirect, { destination: canonicalPath, statusCode: 301 });
       assert.ok(props.summary?.trim());
       summaries.add(props.summary);
       assert.ok(props.compatibility.realLifeExample.trim());
@@ -80,15 +81,15 @@ async function main() {
         assert.ok(pairHtml.includes(`href="${localizedPath(`/type/${type}`, locale)}"`));
         const { props: typeProps } = await profile.getStaticProps({ params: { type }, locale });
         const profileHtml = render(profile.default, typeProps, locale, '/type/[type]', `/type/${type}`);
-        assert.ok(profileHtml.includes(`href="${canonicalPath}"`));
+        assert.equal(profileHtml.includes(`href="${canonicalPath}"`), locale === 'ja');
       }
     }
-    assert.equal(summaries.size, editorialPairSlugs.length);
+    assert.equal(summaries.size, guideSlugs.length);
     const { props: fallback } = await pairPage.getStaticProps({ params: { pair: 'istj-infp' }, locale });
     assert.equal(fallback.canonicalPair, null);
     assert.equal(fallback.summary, null);
   }
-  console.log('Pair journey: six locales, both guides, profile links, reverse order, generic fallback and sitemap passed.');
+  console.log('Pair journey: six locales, editorial guides, profile links, redirects, generic fallback and sitemap passed.');
 }
 
 main().catch((error) => { console.error(error); process.exitCode = 1; });
