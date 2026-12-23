@@ -25,6 +25,8 @@ if (dateOption !== '--date' || !isDate(date) || ![undefined, '--write', '--check
 // issues only, not a factual pass or a full review of the article/translation.
 const manual = new Map([
   ['8', ['D', 'Image-led stub. Noindex; kept accessible and linked to the fuller chart at /blog/817.']],
+  ['ja/656', ['REWRITE', 'Restored the high-traffic URL reported by the owner; verified a 2.7% INTP example in the German sample and removed the unsupported four-type claim.']],
+  ['ja/666', ['REWRITE', 'Restored the high-traffic URL reported by the owner; replaced the unsupported fixed INFJ share with two documented sample results.']],
   ['756', ['metadata-repaired', 'Localized metadata now emphasizes growth and communication; nickname-intent overlap with /blog/808 still merits review.']],
   ['en/808', ['overlap-review', 'Both 808 and 756 discuss the little butterfly nickname; 756 metadata now emphasizes growth and communication.']],
   ['ja/525', ['MERGE_301', 'Keirsey four-temperament overview consolidated into /blog/618; did not retain gender-role claims.']],

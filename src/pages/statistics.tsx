@@ -85,7 +85,7 @@ const Statistics = ({ typeNames, careerStats, regionalStats }: StatisticsProps) 
           </p>
           {locale === 'ja' && (
             <p className="mt-3 text-sm text-gray-600">
-              順位を比較する前に、<Link href="/blog/13" className="font-semibold text-blue-700 underline underline-offset-4">MBTI割合とランキングの読み方</Link>で調査の対象と分母を確認してください。
+              順位を比較する前に、<Link href="/blog/13" className="font-semibold text-blue-700 underline underline-offset-4">MBTI割合とランキングの読み方</Link>で調査の対象と分母を確認してください。「約2.7%はどのタイプ？」と気になる方には、<Link href="/blog/656" className="font-semibold text-blue-700 underline underline-offset-4">割合からタイプを調べるときの見方</Link>もあります。
             </p>
           )}
         </div>

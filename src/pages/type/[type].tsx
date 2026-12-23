@@ -374,7 +374,7 @@ export default function TypeDetailPage({
           <section className="mt-6 rounded-2xl border border-[var(--surface-border)] bg-white p-5 text-sm leading-7 sm:p-6">
             <h2 className="font-heading text-lg font-extrabold">INFJは珍しい？ 割合だけでは分からないこと</h2>
             <p className="mt-2 text-[var(--text-muted)]">
-              INFJが最も少ないかどうかは、調査の対象と判定方法を確かめずには言えません。SNSで「最も珍しい」と見かけたら、どの地域の誰を数えた数字なのかを確認してください。<Link href="/blog/13" className={guideLinkClass}>MBTI割合とランキングの読み方</Link>で確認手順を紹介しています。
+              INFJが最も少ないかどうかは、調査の対象と判定方法を確かめずには言えません。「INFJは2.7%」と見かけたら、<Link href="/blog/666" className={guideLinkClass}>INFJの割合と実際の調査例</Link>で分母や対象を確認できます。16タイプの順位を比較するなら、<Link href="/blog/13" className={guideLinkClass}>MBTI割合とランキングの読み方</Link>も参考にしてください。
             </p>
             <p className="mt-2 text-[var(--text-muted)]">
               職場で話し合いが長引くと、結論の筋道に気を取られて担当や締め切りが曖昧なままになることもあります。「誰が・いつまでに・何をするか」を最後に確認してみましょう。恋人や友人との間では、相手の気持ちに気づいたつもりでも、「今は話を聞いてほしい？」と本人に聞くほうが確かです。いずれも、タイプが能力を決めるという話ではありません。
