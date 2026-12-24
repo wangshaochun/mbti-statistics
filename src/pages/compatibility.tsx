@@ -157,6 +157,11 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
             {t('compat.subtitle2')}
           </p>
           <p className="mt-4 text-sm text-gray-700">{t('compat.editorialNote')}</p>
+          {locale === 'en' && (
+            <Link href="/blog/817" className="mt-4 mr-4 inline-block font-semibold text-purple-700 underline">
+              Read the 16-type compatibility chart
+            </Link>
+          )}
           {isBlogEnabled(locale) && (
             <Link href="/blog/12" className="mt-4 inline-block font-semibold text-purple-700 underline">
               {t('compat.rankingsGuide')}

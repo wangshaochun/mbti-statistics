@@ -2,19 +2,29 @@ import { locales, type Locale } from '../i18n/config';
 
 export const editorialPairSlugs = ['infp-enfp', 'infp-intj'] as const;
 export const sharedAuthoredPairSlugs = [...editorialPairSlugs, 'infj-enfp', 'intj-entp', 'istj-esfj', 'intp-entj', 'enfp-intj', 'isfp-esfj', 'estp-isfj', 'infp-enfj'] as const;
-export const jaOnlyAuthoredPairSlugs = [
+const jaAuthoredPairSlugs = [
   'enfp-isfp', 'enfp-entp', 'infp-infj', 'intp-isfp',
   'infp-istp', 'entp-infj', 'enfp-isfj', 'enfp-esfp', 'esfp-istp',
   'infp-isfp', 'infp-entj', 'istj-esfp', 'istp-esfj',
 ] as const;
-export const authoredPairSlugs = [...sharedAuthoredPairSlugs, ...jaOnlyAuthoredPairSlugs] as const;
-const authoredPairs = new Set<string>(authoredPairSlugs);
+const enOnlyAuthoredPairSlugs = ['enfj-entj', 'infp-intp'] as const;
+const enLocalizedAuthoredPairSlugs = [
+  'entp-infj', 'enfp-entp', 'infp-entj', 'istp-esfj', 'enfp-isfp', 'enfp-isfj',
+] as const satisfies readonly (typeof jaAuthoredPairSlugs)[number][];
+export const authoredPairSlugs = [...sharedAuthoredPairSlugs, ...jaAuthoredPairSlugs, ...enOnlyAuthoredPairSlugs] as const;
 const sharedAuthoredPairs = new Set<string>(sharedAuthoredPairSlugs);
-const jaOnlyAuthoredPairs = new Set<string>(jaOnlyAuthoredPairSlugs);
+const localizedAuthoredPairs: Partial<Record<Locale, ReadonlySet<string>>> = {
+  ja: new Set(jaAuthoredPairSlugs),
+  en: new Set([...enLocalizedAuthoredPairSlugs, ...enOnlyAuthoredPairSlugs]),
+};
 
 // Index approval is separate from the existence of localized content.
 const approvedPairsByLocale: Partial<Record<Locale, ReadonlySet<string>>> = {
-  ja: new Set([...sharedAuthoredPairSlugs, ...jaOnlyAuthoredPairSlugs]),
+  ja: new Set([...sharedAuthoredPairSlugs, ...jaAuthoredPairSlugs]),
+  en: new Set([
+    'infp-enfp', 'infj-enfp', 'infp-enfj', 'enfp-intj', 'intp-entj', 'estp-isfj', 'infp-intj',
+    ...enLocalizedAuthoredPairSlugs, ...enOnlyAuthoredPairSlugs,
+  ]),
 };
 
 export function isIndexableCompatibilityPair(slug: string, locale: Locale): boolean {
@@ -26,7 +36,7 @@ export function getIndexablePairLocales(slug: string): Locale[] {
 }
 
 function isAuthoredPairInLocale(slug: string, locale: Locale): boolean {
-  return sharedAuthoredPairs.has(slug) || (locale === 'ja' && jaOnlyAuthoredPairs.has(slug));
+  return sharedAuthoredPairs.has(slug) || (localizedAuthoredPairs[locale]?.has(slug) ?? false);
 }
 
 /** Keep the editorial URL order already used by the compatibility hub. */
@@ -34,7 +44,7 @@ export function getAuthoredPairSlug(first: string | undefined, second: string, l
   if (!first) return;
   const a = first.toLowerCase();
   const b = second.toLowerCase();
-  return [`${a}-${b}`, `${b}-${a}`].find((slug) => authoredPairs.has(slug) && isAuthoredPairInLocale(slug, locale));
+  return [`${a}-${b}`, `${b}-${a}`].find((slug) => isAuthoredPairInLocale(slug, locale));
 }
 
 export function getIndexablePairSlug(first: string | undefined, second: string, locale: Locale): string | undefined {

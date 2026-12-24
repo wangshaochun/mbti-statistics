@@ -21,7 +21,7 @@ const { HeadManagerContext } = require('next/dist/shared/lib/head-manager-contex
 const { I18nProvider } = require('../src/i18n/provider.tsx');
 const { locales, localeMeta, localizedPath, stripLocalePrefix } = require('../src/i18n/config.ts');
 const { getAllBlogIds } = require('../src/lib/blog.ts');
-const { isIndexableBlogPost, isIndexablePath, isMergedBlogPost } = require('../src/lib/indexing.ts');
+const { isBlogEnabled, isIndexableBlogPost, isIndexablePath, isMergedBlogPost } = require('../src/lib/indexing.ts');
 const { getTypeData } = require('../src/data/localized.ts');
 const { allTypes } = require('../src/data/types.ts');
 const Header = require('../src/components/Header.tsx').default;
@@ -73,15 +73,43 @@ function assertCrawlSafe(body, locale, url) {
 
 async function main() {
   const submitted = new Map();
-  const expectedCounts = { ja: 287, en: 281, ko: 282, es: 282, zh: 282, ru: 282 };
-  const jaOnlyPairs = new Set([
+  const expectedCounts = { ja: 349, en: 301, ko: 287, es: 287, zh: 42, ru: 287 };
+  const englishPrompts = {
+    'infp-enfp': 'Is this an idea or a request?',
+    'infj-enfp': 'What kind of space would help?',
+    'entp-infj': 'Would a counterpoint help here?',
+    'infp-enfj': 'Would a reminder be welcome?',
+    'enfp-entp': 'Is this a variation or a replacement?',
+    'enfj-entj': 'Who decides this part?',
+    'infp-entj': 'What did you actually notice?',
+    'enfp-intj': 'What would be hard to change later?',
+    'intp-entj': 'What would change our decision?',
+    'estp-isfj': 'Can I offer this on my own?',
+    'infp-intj': 'Whose day gets easier?',
+    'istp-esfj': 'Which effort did you notice?',
+    'infp-intp': 'What would that look like next time?',
+    'enfp-isfp': 'What would you point out to me?',
+    'enfp-isfj': 'What would we miss if this stopped?',
+  };
+  const jaLocalizedPairs = [
     'enfp-isfp', 'enfp-entp', 'infp-infj', 'intp-isfp',
     'infp-istp', 'entp-infj', 'enfp-isfj', 'enfp-esfp', 'esfp-istp',
     'infp-isfp', 'infp-entj', 'istj-esfp', 'istp-esfj',
-  ]);
-  const genericPairs = ['istj-infp', 'intj-intp', 'infj-enfj', 'enfj-intp', 'intj-istp', 'enfp-istp', 'entp-isfp'];
-  const approvedPairs = ['infp-enfp', 'infp-intj', 'infj-enfp', 'intj-entp', 'istj-esfj', 'intp-entj', 'enfp-intj', 'isfp-esfj', 'estp-isfj', 'infp-enfj', ...jaOnlyPairs];
-  const aliases = approvedPairs.map((slug) => slug.split('-').reverse().join('-'));
+  ];
+  const enLocalizedPairs = [
+    'entp-infj', 'enfp-entp', 'infp-entj', 'enfj-entj', 'istp-esfj', 'infp-intp', 'enfp-isfp', 'enfp-isfj',
+  ];
+  const localizedPairsByLocale = { ja: jaLocalizedPairs, en: enLocalizedPairs };
+  const localizedPairs = new Set([...jaLocalizedPairs, ...enLocalizedPairs]);
+  const genericPairs = [
+    'istj-infp', 'intj-intp', 'infj-enfj', 'enfj-intp', 'intj-istp', 'enfp-istp', 'entp-isfp', 'entp-infp',
+    'infj-intj', 'intj-entj', 'estj-isfp',
+  ];
+  const sharedPairs = ['infp-enfp', 'infp-intj', 'infj-enfp', 'intj-entp', 'istj-esfj', 'intp-entj', 'enfp-intj', 'isfp-esfj', 'estp-isfj', 'infp-enfj'];
+  const pairs = [...sharedPairs, ...localizedPairs];
+  const aliases = pairs.map((slug) => slug.split('-').reverse().join('-'));
+  const indexedPairs = { ja: [...sharedPairs, ...jaLocalizedPairs], en: Object.keys(englishPrompts) };
+  const hasAuthoredPair = (slug, locale) => sharedPairs.includes(slug) || (localizedPairsByLocale[locale]?.includes(slug) ?? false);
   const pilotPrompts = {
     'enfp-intj': '続け方を見直す条件',
     'infj-enfp': '伝える前に聞く？',
@@ -131,23 +159,27 @@ async function main() {
   const { paths } = await article.getStaticPaths({});
   const generatedPaths = new Set(paths.map(({ params, locale }) => localizedPath(`/blog/${params.id}`, locale)));
   assert.ok([...sources].every((source) => !generatedPaths.has(source)), 'merged source is still generated');
-  assert.equal(generatedPaths.size, 1434 - sources.size, 'unexpected generated blog count');
+  assert.equal(generatedPaths.size, 1258, 'unexpected generated blog count');
+  assert.ok([...generatedPaths].every((path) => !path.startsWith('/zh/blog/')), 'Chinese blog must not be generated');
   const pairPath = (slug) => `/compatibility/${slug}`;
   const pairUrls = [...submitted.keys()].filter((url) => url.startsWith(site + '/compatibility/') || /\/[a-z]{2}\/compatibility\//.test(url));
-  assert.deepEqual(new Set(pairUrls), new Set(approvedPairs.map((slug) => site + pairPath(slug))));
+  assert.deepEqual(new Set(pairUrls), new Set(locales.flatMap((locale) =>
+    (indexedPairs[locale] ?? []).map((slug) => site + localizedPath(pairPath(slug), locale)))));
   assert.deepEqual(new Set(collectSitemap({ section: 'compatibility' }).map(([url]) => url)), new Set([
     ...locales.map((locale) => site + localizedPath('/compatibility', locale)), ...pairUrls,
   ]));
   const pairPaths = await pairPage.getStaticPaths();
   assert.equal(pairPaths.fallback, 'blocking');
-  assert.equal(pairPaths.paths.length, 230 * locales.length - jaOnlyPairs.size);
+  const localizedRouteCount = jaLocalizedPairs.length + enLocalizedPairs.length;
+  assert.equal(pairPaths.paths.length, (240 - sharedPairs.length) * locales.length - localizedRouteCount);
   for (const locale of locales) {
     const pathsForLocale = new Set(pairPaths.paths.filter((entry) => entry.locale === locale).map(({ params }) => params.pair));
-    assert.equal(pathsForLocale.size, locale === 'ja' ? 230 - jaOnlyPairs.size : 230, locale);
-    for (const [index, slug] of approvedPairs.entries()) {
+    const localizedCount = localizedPairsByLocale[locale]?.length ?? 0;
+    assert.equal(pathsForLocale.size, 240 - sharedPairs.length - localizedCount, locale);
+    for (const [index, slug] of pairs.entries()) {
       const reverse = aliases[index];
       assert.ok(pathsForLocale.has(slug), `${locale} ${slug}`);
-      assert.equal(pathsForLocale.has(reverse), locale !== 'ja' && jaOnlyPairs.has(slug), `${locale} ${reverse}`);
+      assert.equal(pathsForLocale.has(reverse), !hasAuthoredPair(slug, locale), `${locale} ${reverse}`);
     }
   }
 
@@ -160,10 +192,15 @@ async function main() {
     assert.equal(head.includes('content="noindex,follow"'), !indexable, url);
     const alternates = Object.fromEntries([...head.matchAll(/<link rel="alternate" hrefLang="([^"]+)" href="([^"]+)"/g)]
       .map(([, lang, href]) => [lang, href]));
-    assert.deepEqual(alternates, indexable ? { ja: url, 'x-default': url } : {}, url);
+    const jaUrl = site + pairPath(slug);
+    const expectedAlternates = {};
+    if (indexable && indexedPairs.ja.includes(slug)) Object.assign(expectedAlternates, { ja: jaUrl, 'x-default': jaUrl });
+    if (indexable && indexedPairs.en.includes(slug)) expectedAlternates.en = site + localizedPath(path, 'en');
+    assert.deepEqual(alternates, expectedAlternates, url);
     assert.deepEqual(alternates, submitted.get(url) ?? {}, url);
     assertCrawlSafe(body, locale, url);
-    const hasExtendedGuide = locale === 'ja' && jaOnlyPairs.has(slug);
+    const hasEnglishGuide = locale === 'en' && Object.hasOwn(englishPrompts, slug);
+    const hasExtendedGuide = (locale === 'ja' && jaLocalizedPairs.includes(slug)) || hasEnglishGuide;
     for (const id of ['repair-guide', 'pair-faq']) {
       assert.equal(body.includes(`id="${id}"`), hasExtendedGuide, url);
       assert.equal(body.includes(`href="#${id}"`), hasExtendedGuide, url);
@@ -173,15 +210,27 @@ async function main() {
       assert.equal(repairGuide.steps.length, 3, url);
       assert.equal(faq.items.length, 3, url);
       for (const text of [repairGuide.heading, repairGuide.intro, ...repairGuide.steps.flatMap(({ title, text }) => [title, text]), faq.heading, ...faq.items.flatMap(({ question, answer }) => [question, answer])]) {
-        assert.ok(text.trim() && body.includes(text), url);
+        const escaped = renderToStaticMarkup(h('span', null, text)).slice(6, -7);
+        assert.ok(text.trim() && body.includes(escaped), url);
       }
       for (const key of ['loveCompatibility', 'friendshipCompatibility', 'workCompatibility']) {
         assert.equal(props.compatibility[key].advice.length, 2, `${url} ${key}`);
       }
     }
+    if (Object.hasOwn(englishPrompts, slug)) {
+      assert.equal(body.includes(englishPrompts[slug]), hasEnglishGuide, url);
+      if (hasEnglishGuide) {
+        const { title } = props.compatibility;
+        assert.ok(title && head.includes(`<title>${title} | `), url);
+        assert.equal(body.match(/<h1[^>]*>(.*?)<\/h1>/)?.[1], title, url);
+        assert.ok(props.summary && body.includes(props.summary) && head.includes(props.summary), url);
+        assert.ok(body.includes('Fictional dialogue:') && !/\d+%/.test(body), url);
+      }
+    }
+    const hasJapaneseGuide = locale === 'ja' && Object.hasOwn(pilotPrompts, slug);
+    assert.equal(body.includes('id="conversation-prompts"'), hasJapaneseGuide || hasEnglishGuide, url);
     if (Object.hasOwn(pilotPrompts, slug)) {
-      const hasPilotGuide = locale === 'ja';
-      assert.equal(body.includes('id="conversation-prompts"'), hasPilotGuide, url);
+      const hasPilotGuide = hasJapaneseGuide;
       assert.equal(body.includes(pilotPrompts[slug]), hasPilotGuide, url);
       if (hasPilotGuide) {
         const { title } = props.compatibility;
@@ -191,7 +240,7 @@ async function main() {
         assert.ok(body.includes('架空の会話') && !/完璧に補完|\d+%/.test(body), url);
         const pageLinks = links(body);
         for (const type of slug.split('-')) assert.ok(pageLinks.has(`/type/${type}`), url);
-      } else {
+      } else if (!hasEnglishGuide) {
         assert.equal(props.summary, null, url);
         assert.equal(props.compatibility.title, undefined, url);
       }
@@ -199,13 +248,13 @@ async function main() {
   }
   let renderedCount = 0;
   for (const locale of locales) {
-    for (const [index, slug] of approvedPairs.entries()) {
+    for (const [index, slug] of pairs.entries()) {
       const { props } = await pairPage.getStaticProps({ params: { pair: slug }, locale });
-      assertPairRender(props, slug, locale, locale === 'ja');
+      assertPairRender(props, slug, locale, indexedPairs[locale]?.includes(slug) ?? false);
       const alias = aliases[index];
-      const hasAuthoredPair = locale === 'ja' || !jaOnlyPairs.has(slug);
-      assert.equal(props.canonicalPair, hasAuthoredPair ? slug : null, `${locale} ${slug}`);
-      if (hasAuthoredPair) {
+      const authored = hasAuthoredPair(slug, locale);
+      assert.equal(props.canonicalPair, authored ? slug : null, `${locale} ${slug}`);
+      if (authored) {
         assert.deepEqual(await pairPage.getStaticProps({ params: { pair: alias }, locale }), {
           redirect: { destination: localizedPath(pairPath(slug), locale), statusCode: 301 },
         });
@@ -227,18 +276,32 @@ async function main() {
     for (const slug of ['infp-infp', 'enfp-inpf', 'infp-enfp-extra']) {
       assert.deepEqual(await pairPage.getStaticProps({ params: { pair: slug }, locale }), { notFound: true });
     }
-    const { props: catalogProps } = await catalog.getStaticProps({ locale });
-    const { body: catalogHtml } = render(catalog.default, catalogProps, locale, '/blog');
-    const catalogLinks = new Set([...links(catalogHtml)].filter((target) => target.startsWith(localizedPath('/blog/', locale))));
-    assert.deepEqual(catalogLinks, new Set(getAllBlogIds(locale).filter((id) => !isMergedBlogPost(id, locale) && isIndexableBlogPost(id, locale))
-      .map((id) => localizedPath(`/blog/${id}`, locale))));
+    const catalogResult = await catalog.getStaticProps({ locale });
+    if (isBlogEnabled(locale)) {
+      const { body: catalogHtml } = render(catalog.default, catalogResult.props, locale, '/blog');
+      const catalogLinks = new Set([...links(catalogHtml)].filter((target) => target.startsWith(localizedPath('/blog/', locale))));
+      assert.deepEqual(catalogLinks, new Set(getAllBlogIds(locale).filter((id) => isIndexableBlogPost(id, locale))
+        .map((id) => localizedPath(`/blog/${id}`, locale))));
+    } else {
+      assert.deepEqual(catalogResult, { notFound: true }, locale);
+      assert.ok(![...submitted.keys()].some((url) => url === `${site}/${locale}/blog` || url.startsWith(`${site}/${locale}/blog/`)), locale);
+    }
     const { props: hubProps } = await hub.getStaticProps({ locale });
     const hubHtml = render(hub.default, hubProps, locale, '/compatibility').body;
     assert.ok(hubHtml.includes('id="compare-types"'), locale);
     const hubPairLinks = [...links(hubHtml)].filter((link) => stripLocalePrefix(link).startsWith('/compatibility/'));
-    assert.equal(new Set(hubPairLinks.map((link) => link.split('#')[0])).size, locale === 'ja' ? approvedPairs.length : 0, locale);
-    const genericHub = render(hub.default, { popularPairs: [] }, locale, '/compatibility').body;
-    if (locale !== 'ja') {
+    assert.deepEqual(new Set(hubPairLinks.map((link) => link.split('#')[0])), new Set(
+      (indexedPairs[locale] ?? []).map((slug) => localizedPath(pairPath(slug), locale))));
+    if (locale === 'en') {
+      assert.ok(links(hubHtml).has('/en/blog/817'), locale);
+      assert.ok(!/ideal (match|partner)|best matches/i.test(hubHtml), 'English hub must not promise a match');
+      for (const slug of indexedPairs.en) {
+        const { props } = await pairPage.getStaticProps({ params: { pair: slug }, locale });
+        assert.equal(hubProps.popularPairs.find((pair) => pair.slug === slug)?.summary, props.summary, slug);
+      }
+    }
+    if (!indexedPairs[locale]?.includes('infp-enfp')) {
+      const genericHub = render(hub.default, { popularPairs: [] }, locale, '/compatibility').body;
       assert.ok(genericHub.includes('data-pair-result'), locale);
       const genericAdvice = renderToStaticMarkup(h('li', null, pairDefaultCopy[locale].love.advice[0]));
       assert.ok(genericHub.includes(genericAdvice), locale);
@@ -272,11 +335,12 @@ async function main() {
     for (const id of ['8', '12', '13', '699', '817']) {
       const path = `/blog/${id}`;
       const url = site + localizedPath(path, locale);
-      const { props } = await article.getStaticProps({ params: { id }, locale });
-      if (isMergedBlogPost(id, locale)) {
-        assert.equal(props, undefined, `${url} merged source must not render`);
+      const articleResult = await article.getStaticProps({ params: { id }, locale });
+      if (!isBlogEnabled(locale) || isMergedBlogPost(id, locale)) {
+        assert.deepEqual(articleResult, { notFound: true }, url);
         continue;
       }
+      const { props } = articleResult;
       assert.ok(props, url);
       const { body, head } = render(article.default, props, locale, '/blog/[id]', path);
       renderedCount++;
@@ -303,7 +367,7 @@ async function main() {
       if (locale !== 'ja' && ['12', '817'].includes(id)) {
         const published = id === '12' ? '2025-12-12' : '2026-12-17';
         assert.equal(props.post.publishDate, published, url);
-        assert.equal(props.post.updatedDate, '2026-12-19', url);
+        assert.equal(props.post.updatedDate, locale === 'en' && id === '817' ? '2026-12-24' : '2026-12-19', url);
         if (locale === 'en' || id === '12') {
           assert.ok(body.includes('Myers &amp; Briggs Foundation'), url);
         }
@@ -329,6 +393,9 @@ async function main() {
         assert.ok(links(body).has('/compatibility#compare-types'), url);
       }
       if (locale !== 'ja' && id === '817') {
+        if (locale === 'en') {
+          for (const slug of indexedPairs.en) assert.ok(links(body).has(localizedPath(pairPath(slug), locale)), slug);
+        }
         const rows = [...props.post.content.matchAll(/^\| \[([A-Z]{4})\]\(\/type\/([a-z]{4})\) \| (.*?) \| (.*?) \|$/gm)];
         const localTypes = getTypeData(locale);
         assert.equal(rows.length, 16, url);
@@ -343,7 +410,7 @@ async function main() {
       }
     }
   }
-  console.log(`${renderedCount} article renders, six catalogs and sitemaps, ${redirects.length} blog redirects, and compatibility index/redirect checks: passed.`);
+  console.log(`${renderedCount} article renders, catalog and sitemap policies for six locales, ${redirects.length} blog redirects, and compatibility index/redirect checks: passed.`);
 }
 
 main().catch((error) => { console.error(error); process.exitCode = 1; });

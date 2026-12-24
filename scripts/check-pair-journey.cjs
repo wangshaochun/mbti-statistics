@@ -21,7 +21,7 @@ const { renderToStaticMarkup } = require('react-dom/server');
 const { RouterContext } = require('next/dist/shared/lib/router-context.shared-runtime');
 const { I18nProvider } = require('../src/i18n/provider.tsx');
 const { locales, localizedPath } = require('../src/i18n/config.ts');
-const { authoredPairSlugs, editorialPairSlugs, sharedAuthoredPairSlugs } = require('../src/lib/compatibilitySeo.ts');
+const { editorialPairSlugs, sharedAuthoredPairSlugs } = require('../src/lib/compatibilitySeo.ts');
 const hub = require('../src/pages/compatibility.tsx');
 const pairPage = require('../src/pages/compatibility/[pair].tsx');
 const profile = require('../src/pages/type/[type].tsx');
@@ -42,23 +42,31 @@ async function main() {
     send(body) { xml = body; },
   });
   const submitted = new Set(Array.from(xml.matchAll(/<loc>([^<]+)<\/loc>/g), (match) => match[1]));
-  assert.equal(submitted.size, locales.length + authoredPairSlugs.length);
+  const japanesePairCount = 23;
+  const englishPairs = [
+    'infp-enfp', 'infj-enfp', 'infp-enfj', 'entp-infj', 'enfp-entp', 'enfj-entj', 'infp-entj',
+    'enfp-intj', 'intp-entj', 'estp-isfj', 'infp-intj', 'istp-esfj', 'infp-intp', 'enfp-isfp', 'enfp-isfj',
+  ];
+  assert.equal(submitted.size, locales.length + japanesePairCount + englishPairs.length);
 
   for (const locale of locales) {
     const { props: hubProps } = await hub.getStaticProps({ locale });
     const hubHtml = render(hub.default, hubProps, locale, '/compatibility');
-    assert.equal(hubProps.popularPairs.length, locale === 'ja' ? authoredPairSlugs.length : sharedAuthoredPairSlugs.length);
+    const expectedCardCount = locale === 'ja' ? japanesePairCount : sharedAuthoredPairSlugs.length + (locale === 'en' ? 8 : 0);
+    assert.equal(hubProps.popularPairs.length, expectedCardCount, locale);
     assert.equal((hubHtml.match(/<option\b/g) ?? []).length, 32);
     assert.ok(hubHtml.includes('id="compare-types"'));
     const summaries = new Set();
-    const guideSlugs = locale === 'ja' ? authoredPairSlugs : editorialPairSlugs;
+    const guideSlugs = locale === 'ja' ? hubProps.popularPairs.map(({ slug }) => slug)
+      : locale === 'en' ? [...new Set([...editorialPairSlugs, ...englishPairs])] : editorialPairSlugs;
     for (const slug of guideSlugs) {
       const codes = slug.split('-');
       const reverse = [...codes].reverse().join('-');
       const canonicalPath = localizedPath(`/compatibility/${slug}`, locale);
-      assert.equal(submitted.has(`https://mbti-aisho.com${canonicalPath}`), locale === 'ja');
+      const indexable = locale === 'ja' || (locale === 'en' && englishPairs.includes(slug));
+      assert.equal(submitted.has(`https://mbti-aisho.com${canonicalPath}`), indexable);
       assert.ok(!submitted.has(`https://mbti-aisho.com${localizedPath(`/compatibility/${reverse}`, locale)}`));
-      assert.equal(hubHtml.includes(`href="${canonicalPath}"`), locale === 'ja', `${locale} ${canonicalPath}`);
+      assert.equal(hubHtml.includes(`href="${canonicalPath}"`), indexable, `${locale} ${canonicalPath}`);
       assert.ok(routes.paths.some((entry) => entry.locale === locale && entry.params.pair === slug));
       const { props } = await pairPage.getStaticProps({ params: { pair: slug }, locale });
       const { redirect } = await pairPage.getStaticProps({ params: { pair: reverse }, locale });
@@ -81,7 +89,7 @@ async function main() {
         assert.ok(pairHtml.includes(`href="${localizedPath(`/type/${type}`, locale)}"`));
         const { props: typeProps } = await profile.getStaticProps({ params: { type }, locale });
         const profileHtml = render(profile.default, typeProps, locale, '/type/[type]', `/type/${type}`);
-        assert.equal(profileHtml.includes(`href="${canonicalPath}"`), locale === 'ja');
+        assert.equal(profileHtml.includes(`href="${canonicalPath}"`), indexable);
       }
     }
     assert.equal(summaries.size, guideSlugs.length);
