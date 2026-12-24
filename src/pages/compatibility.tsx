@@ -7,6 +7,7 @@ import { authoredPairSlugs, getAuthoredPairSlug, getIndexablePairSlug, isIndexab
 import { getCompatibilityDatabase } from '../data/localized';
 import { getPairGuide } from '../data/pairGuides';
 import { normalizeLocale } from '../i18n/config';
+import { isBlogEnabled } from '../lib/indexing';
 import { pairDefaultCopy } from '../i18n/pairDefaults';
 import { useI18n } from '../i18n';
 
@@ -156,9 +157,11 @@ const CompatibilityOverview = ({ popularPairs }: CompatibilityOverviewProps) => 
             {t('compat.subtitle2')}
           </p>
           <p className="mt-4 text-sm text-gray-700">{t('compat.editorialNote')}</p>
-          <Link href="/blog/12" className="mt-4 inline-block font-semibold text-purple-700 underline">
-            {t('compat.rankingsGuide')}
-          </Link>
+          {isBlogEnabled(locale) && (
+            <Link href="/blog/12" className="mt-4 inline-block font-semibold text-purple-700 underline">
+              {t('compat.rankingsGuide')}
+            </Link>
+          )}
         </div>
 
         <section id="compare-types" aria-labelledby="compare-types-heading" className="mx-auto mb-12 max-w-3xl scroll-mt-24 rounded-3xl border border-purple-100 bg-white p-6 shadow-sm sm:p-8">

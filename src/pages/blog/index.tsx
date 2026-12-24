@@ -4,8 +4,8 @@ import { useRouter } from 'next/router';
 import { Calendar, Clock, User, Tag, ChevronLeft, ChevronRight } from 'lucide-react';
 import Seo from '../../components/Seo';
 import type { BlogPostMeta } from '../../lib/blog';
-import { normalizeLocale } from '../../i18n/config';
-import { isMergedBlogPost } from '../../lib/indexing';
+import { locales, normalizeLocale } from '../../i18n/config';
+import { isBlogEnabled, isIndexableBlogPost } from '../../lib/indexing';
 import { useI18n } from '../../i18n';
 
 type BlogPageProps = {
@@ -14,9 +14,10 @@ type BlogPageProps = {
 };
 
 export async function getStaticProps({ locale }: { locale?: string }) {
-  const { getAllBlogMetas, getPopularTags } = await import('../../lib/blog');
   const activeLocale = normalizeLocale(locale);
-  const posts = getAllBlogMetas(activeLocale).filter((post) => !isMergedBlogPost(post.id, activeLocale));
+  if (!isBlogEnabled(activeLocale)) return { notFound: true } as const;
+  const { getAllBlogMetas, getPopularTags } = await import('../../lib/blog');
+  const posts = getAllBlogMetas(activeLocale).filter((post) => isIndexableBlogPost(post.id, activeLocale));
   const popularTags = getPopularTags(activeLocale);
   return { props: { posts, popularTags } };
 }
@@ -71,6 +72,7 @@ const BlogPage = ({ posts, popularTags }: BlogPageProps) => {
       <Seo
         title={t('blog.seoTitle')}
         description={t('blog.seoDescription')}
+        availableLocales={locales.filter(isBlogEnabled)}
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* ヘッダーセクション */}

@@ -11,11 +11,16 @@ export function isMergedBlogPost(id: string, locale: Locale): boolean {
   return mergedBlogIdsByLocale[locale]?.has(id) ?? false;
 }
 
+export function isBlogEnabled(locale: Locale): boolean {
+  return locale !== 'zh';
+}
+
 export function isIndexableBlogPost(id: string, locale: Locale): boolean {
-  return !isMergedBlogPost(id, locale);
+  return isBlogEnabled(locale) && !isMergedBlogPost(id, locale);
 }
 
 export function isIndexablePath(path: string, locale: Locale): boolean {
+  if (path === '/blog') return isBlogEnabled(locale);
   if (path.startsWith('/blog/')) return isIndexableBlogPost(path.slice('/blog/'.length), locale);
   if (path.startsWith('/compatibility/')) return isIndexableCompatibilityPair(path.slice('/compatibility/'.length), locale);
   return true;

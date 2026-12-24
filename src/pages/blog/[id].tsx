@@ -4,7 +4,7 @@ import Link from '../../components/CrawlSafeLink';
 import { Calendar, Clock, User, Tag, ArrowLeft } from 'lucide-react';
 import Seo from '../../components/Seo';
 import { BreadcrumbStructuredData } from '../../components/StructuredData';
-import { isIndexableBlogPost, isMergedBlogPost } from '../../lib/indexing';
+import { isBlogEnabled, isIndexableBlogPost } from '../../lib/indexing';
 import MarkdownRenderer from '../../components/MarkdownRenderer';
 import seoConfig from '../../config/seo.config';
 
@@ -232,8 +232,9 @@ export const getStaticPaths: GetStaticPaths = async ({ locales: buildLocales }) 
   const paths: Array<{ params: { id: string }; locale: string }> = [];
   for (const locale of buildLocales ?? locales) {
     const activeLocale = normalizeLocale(locale);
+    if (!isBlogEnabled(activeLocale)) continue;
     for (const id of getAllBlogIds(activeLocale)) {
-      if (isMergedBlogPost(id, activeLocale)) continue;
+      if (!isIndexableBlogPost(id, activeLocale)) continue;
       paths.push({ params: { id }, locale });
     }
   }
@@ -248,8 +249,9 @@ export const getStaticPaths: GetStaticPaths = async ({ locales: buildLocales }) 
 export const getStaticProps: GetStaticProps<BlogPostPageProps> = async ({ params, locale }) => {
   const id = params?.id as string;
   const activeLocale = normalizeLocale(locale);
+  if (!isIndexableBlogPost(id, activeLocale)) return { notFound: true };
   const { getBlogById, getAllBlogMetas, getBlogAvailableLocales, hasBlogPost } = await import('../../lib/blog');
-  if (!hasBlogPost(id, activeLocale) || isMergedBlogPost(id, activeLocale)) return { notFound: true };
+  if (!hasBlogPost(id, activeLocale)) return { notFound: true };
   const post = getBlogById(id, activeLocale);
   const relatedPosts = getAllBlogMetas(activeLocale)
     .filter((candidate) => candidate.id !== post.id && isIndexableBlogPost(candidate.id, activeLocale))
@@ -263,7 +265,7 @@ export const getStaticProps: GetStaticProps<BlogPostPageProps> = async ({ params
     props: {
       post,
       relatedPosts,
-      availableLocales: getBlogAvailableLocales(id).filter((candidate) => !isMergedBlogPost(id, candidate)),
+      availableLocales: getBlogAvailableLocales(id).filter((candidate) => isIndexableBlogPost(id, candidate)),
     },
   };
 };

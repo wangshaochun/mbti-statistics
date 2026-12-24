@@ -5,6 +5,7 @@ import seoConfig from '../../config/seo.config';
 import Link from '../../components/CrawlSafeLink';
 import { ArrowLeft, Heart, Users, Briefcase, AlertTriangle, CheckCircle, MessageCircle } from 'lucide-react';
 import { getAuthoredPairSlug, getIndexablePairLocales } from '../../lib/compatibilitySeo';
+import { isBlogEnabled } from '../../lib/indexing';
 import { allTypes } from '../../data/types';
 import { getCompatibilityDatabase, getTypeData } from '../../data/localized';
 import type { CompatibilityDetail } from '../../data/compatibility_pairs';
@@ -389,7 +390,7 @@ export default function CompatibilityPairPage({ compatibility, typeNames, canoni
           </Link>
         </div>
 
-        {canonicalPair && <p className="mb-8 text-center">
+        {canonicalPair && isBlogEnabled(locale) && <p className="mb-8 text-center">
           <Link href="/blog/12" className="font-semibold text-purple-700 underline">{t('compat.rankingsGuide')}</Link>
         </p>}
 

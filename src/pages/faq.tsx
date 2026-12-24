@@ -7,12 +7,13 @@ import { getFaqData } from '../data/localized';
 import type { FAQItem } from '../data/faqs';
 import { useI18n } from '../i18n';
 import { normalizeLocale } from '../i18n/config';
+import { isBlogEnabled } from '../lib/indexing';
 import { seoConfig } from '../config/seo.config';
 
 type FAQPageProps = { faqs: FAQItem[] };
 
 export default function FAQPage({ faqs }: FAQPageProps) {
-  const { t, localePath } = useI18n();
+  const { t, locale, localePath } = useI18n();
   const allCategory = t('faq.allCategory');
   const [selectedCategory, setSelectedCategory] = useState(allCategory);
   const [searchTerm, setSearchTerm] = useState('');
@@ -217,12 +218,14 @@ export default function FAQPage({ faqs }: FAQPageProps) {
             {t('faq.ctaSubtitle')}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              href="/blog"
-              className="inline-block px-8 py-3 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-50 transition-colors"
-            >
-              {t('nav.blog')}
-            </Link>
+            {isBlogEnabled(locale) && (
+              <Link
+                href="/blog"
+                className="inline-block px-8 py-3 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-50 transition-colors"
+              >
+                {t('nav.blog')}
+              </Link>
+            )}
             <Link
               href="/types"
               className="inline-block px-8 py-3 bg-transparent border-2 border-white text-white font-semibold rounded-lg hover:bg-white/10 transition-colors"

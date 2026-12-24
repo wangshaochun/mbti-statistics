@@ -4,7 +4,7 @@ import { allCareerSlugs } from '../../data/careers';
 import { allComparisonSlugs } from '../../data/comparisons';
 import { getAllBlogMetas } from '../../lib/blog';
 import { authoredPairSlugs } from '../../lib/compatibilitySeo';
-import { getAlternateLanguages, isIndexablePath } from '../../lib/indexing';
+import { getAlternateLanguages, isBlogEnabled, isIndexablePath } from '../../lib/indexing';
 import seoConfig from '../../config/seo.config';
 import { isLocale, locales, localizedPath, type Locale } from '../../i18n/config';
 
@@ -35,8 +35,9 @@ function urlEntries(path: string, language?: Locale, lastmods?: Partial<Record<L
 }
 
 function blogEntries(language?: Locale) {
+  if (language && !isBlogEnabled(language)) return [];
   const posts = new Map<string, Partial<Record<Locale, string>>>();
-  for (const locale of locales) {
+  for (const locale of locales.filter(isBlogEnabled)) {
     for (const post of getAllBlogMetas(locale)) {
       if (!isIndexablePath(`/blog/${post.id}`, locale)) continue;
       const dates = posts.get(post.id) ?? {};

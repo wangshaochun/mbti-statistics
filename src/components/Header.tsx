@@ -4,7 +4,7 @@ import { useRouter } from 'next/router';
 import { Menu, X, Globe, Check, ChevronDown, ArrowRight } from 'lucide-react';
 import { useI18n } from '../i18n';
 import { localeMeta, localizedPath, stripLocalePrefix, type Locale } from '../i18n/config';
-import { isIndexablePath } from '../lib/indexing';
+import { isBlogEnabled, isIndexablePath } from '../lib/indexing';
 
 const Header = ({ availableLocales }: { availableLocales?: Locale[] }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -19,7 +19,7 @@ const Header = ({ availableLocales }: { availableLocales?: Locale[] }) => {
     { path: '/characters', label: t('nav.characters') },
     { path: '/diagnostics', label: t('nav.diagnostics') },
     { path: '/careers', label: t('nav.careers') },
-    { path: '/blog', label: t('nav.blog') },
+    ...(isBlogEnabled(locale) ? [{ path: '/blog', label: t('nav.blog') }] : []),
   ];
 
   const isActivePath = (path: string) => {
@@ -31,6 +31,7 @@ const Header = ({ availableLocales }: { availableLocales?: Locale[] }) => {
 
   function languageTarget(nextLocale: Locale) {
     if (router.pathname === '/404') return '/';
+    if ((router.pathname === '/blog' || router.pathname === '/blog/[id]') && !isBlogEnabled(nextLocale)) return '/';
     if (router.pathname === '/blog/[id]' && !availableLocales?.includes(nextLocale)) return '/blog';
     if (router.pathname === '/compatibility/[pair]' && !availableLocales?.includes(nextLocale)) return '/compatibility#compare-types';
     return router.asPath.split(/[?#]/, 1)[0];
